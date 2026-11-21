@@ -4,174 +4,194 @@ import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { 
-  GraduationCap, 
+  Terminal,
   Clock, 
   BookOpen, 
   FileText, 
   AlertTriangle, 
   Network, 
   BarChart3, 
-  ExternalLink,
   Sparkles,
-  Moon, 
-  Sun,
   Menu,
-  X
+  X,
+  Zap,
+  Target
 } from 'lucide-react';
 import { useProgressStore } from '@/lib/store/useProgressStore';
 
 export default function Navbar() {
   const pathname = usePathname();
-  const [isDark, setIsDark] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
+
   const mistakes = useProgressStore((state) => state.mistakes);
   const mistakeCount = Object.keys(mistakes).length;
+  const completedCount = useProgressStore((state) => state.completedQuestionsCount);
 
   useEffect(() => {
-    if (typeof window !== 'undefined') {
-      const isDarkMode = document.documentElement.classList.contains('dark') || 
-        window.matchMedia('(prefers-color-scheme: dark)').matches;
-      setIsDark(isDarkMode);
-      if (isDarkMode) {
-        document.documentElement.classList.add('dark');
-      }
-    }
+    setMounted(true);
   }, []);
 
-  const toggleTheme = () => {
-    setIsDark(!isDark);
-    if (!isDark) {
-      document.documentElement.classList.add('dark');
-      localStorage.setItem('theme', 'dark');
-    } else {
-      document.documentElement.classList.remove('dark');
-      localStorage.setItem('theme', 'light');
-    }
-  };
-
   const navLinks = [
-    { name: 'Mock Test', href: '/mock-test', icon: Clock },
-    { name: 'Practice', href: '/practice', icon: BookOpen },
-    { name: 'Study Notes', href: '/notes', icon: FileText },
-    { name: 'Mistakes', href: '/mistakes', icon: AlertTriangle, badge: mistakeCount },
-    { name: 'AI Lab', href: '/ai-generator', icon: Sparkles },
-    { name: 'Knowledge Graph', href: '/knowledge-map', icon: Network },
-    { name: 'Analytics', href: '/analytics', icon: BarChart3 },
-    { name: 'Resources', href: '/resources', icon: ExternalLink },
+    { href: '/mock-test', label: 'CBT Exam Simulator', icon: Clock, badge: '100 Qs' },
+    { href: '/practice', label: 'Practice & Traps', icon: BookOpen },
+    { href: '/knowledge-map', label: 'Knowledge Graph', icon: Network, badge: '149 Topics' },
+    { href: '/ai-generator', label: 'AI Question Lab', icon: Sparkles, highlight: true },
+    { href: '/notes', label: 'Cheat Sheets', icon: FileText },
+    { href: '/analytics', label: 'Readiness Index', icon: BarChart3 },
   ];
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-[var(--border)] bg-[var(--background)]/90 backdrop-blur-md">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-        {/* Brand Logo */}
-        <Link href="/" className="flex items-center gap-2.5 group">
-          <div className="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
-            <GraduationCap className="w-6 h-6" />
-          </div>
-          <div>
-            <div className="flex items-center gap-1.5">
-              <span className="font-extrabold text-lg tracking-tight">NSCT <span className="text-emerald-600 dark:text-emerald-400">MASTER</span></span>
-              <span className="text-[10px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 px-1.5 py-0.5 rounded-full border border-emerald-300 dark:border-emerald-800">
-                2027
-              </span>
-            </div>
-            <p className="text-[11px] text-[var(--muted)] font-medium hidden sm:block">National Skill Competency Test Hub</p>
-          </div>
-        </Link>
-
-        {/* Desktop Nav Links */}
-        <nav className="hidden lg:flex items-center gap-1">
-          {navLinks.map((link) => {
-            const Icon = link.icon;
-            const isActive = pathname === link.href || pathname.startsWith(link.href + '/');
-            return (
-              <Link
-                key={link.name}
-                href={link.href}
-                className={`relative px-3 py-1.5 rounded-lg text-sm font-semibold transition-colors flex items-center gap-1.5 ${
-                  isActive
-                    ? 'text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60'
-                    : 'text-[var(--muted)] hover:text-[var(--foreground)] hover:bg-[var(--accent)]'
-                }`}
-              >
-                <Icon className="w-4 h-4" />
-                <span>{link.name}</span>
-                {link.badge !== undefined && link.badge > 0 && (
-                  <span className="ml-1 px-1.5 py-0.2 text-[10px] font-bold rounded-full bg-rose-500 text-white">
-                    {link.badge}
+    <header className="sticky top-0 z-50 backdrop-blur-xl bg-[#090d16]/85 border-b border-slate-800/80 transition-colors">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between h-16">
+          
+          {/* Logo & Brand */}
+          <div className="flex items-center gap-3">
+            <Link href="/" className="flex items-center gap-2.5 group">
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center shadow-lg shadow-emerald-500/20 group-hover:scale-105 transition-transform border border-emerald-400/30">
+                <Terminal className="w-5 h-5 text-white" />
+              </div>
+              <div className="flex flex-col">
+                <div className="flex items-center gap-1.5">
+                  <span className="font-black text-lg tracking-tight text-white">
+                    NSCT<span className="text-emerald-400">2027</span>
                   </span>
-                )}
-              </Link>
-            );
-          })}
-        </nav>
+                  <span className="text-[10px] font-mono uppercase px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-bold">
+                    CBT PRO
+                  </span>
+                </div>
+                <span className="text-[10px] text-slate-400 tracking-wider uppercase font-semibold">
+                  HEC / VU Test Prep Terminal
+                </span>
+              </div>
+            </Link>
+          </div>
 
-        {/* Action Controls */}
-        <div className="flex items-center gap-2">
-          <button
-            onClick={toggleTheme}
-            aria-label="Toggle Theme"
-            className="p-2 rounded-lg text-[var(--muted)] hover:text-[var(--foreground)] hover:bg-[var(--accent)] transition-colors"
-          >
-            {isDark ? <Sun className="w-5 h-5 text-amber-400" /> : <Moon className="w-5 h-5 text-slate-600" />}
-          </button>
+          {/* Desktop Navigation Links */}
+          <nav className="hidden lg:flex items-center gap-1">
+            {navLinks.map((link) => {
+              const Icon = link.icon;
+              const isActive = pathname === link.href || pathname?.startsWith(link.href + '/');
+              return (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className={`relative px-3 py-2 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 ${
+                    isActive
+                      ? 'bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 shadow-sm'
+                      : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
+                  }`}
+                >
+                  <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-emerald-400' : 'text-slate-400'}`} />
+                  <span>{link.label}</span>
+                  {link.badge && (
+                    <span className="text-[9px] px-1.5 py-0.2 rounded-full font-mono bg-slate-800 text-slate-300 border border-slate-700">
+                      {link.badge}
+                    </span>
+                  )}
+                  {link.highlight && (
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                  )}
+                </Link>
+              );
+            })}
+          </nav>
 
-          <Link
-            href="/mock-test"
-            className="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 text-sm font-bold rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition-all hover:shadow"
-          >
-            <Clock className="w-4 h-4" />
-            <span>Launch Mock</span>
-          </Link>
+          {/* Right Action Widgets */}
+          <div className="hidden sm:flex items-center gap-2.5">
+            {/* Mistake Bank Button */}
+            <Link
+              href="/mistakes"
+              className={`px-2.5 py-1.5 rounded-lg text-xs font-bold transition-colors flex items-center gap-1.5 border ${
+                mistakeCount > 0
+                  ? 'bg-rose-500/10 text-rose-300 border-rose-500/30 hover:bg-rose-500/20'
+                  : 'bg-slate-800/40 text-slate-400 border-slate-800 hover:bg-slate-800'
+              }`}
+              title="Mistake Bank: Review & Clear Inaccurate Answers"
+            >
+              <AlertTriangle className={`w-3.5 h-3.5 ${mistakeCount > 0 ? 'text-rose-400' : 'text-slate-500'}`} />
+              <span>Mistakes</span>
+              {mounted && mistakeCount > 0 && (
+                <span className="px-1.5 py-0.2 rounded-full text-[10px] font-mono font-bold bg-rose-500 text-white">
+                  {mistakeCount}
+                </span>
+              )}
+            </Link>
 
-          {/* Mobile hamburger button */}
-          <button
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="lg:hidden p-2 rounded-lg text-[var(--muted)] hover:text-[var(--foreground)] hover:bg-[var(--accent)]"
-            aria-label="Toggle Menu"
-          >
-            {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-          </button>
+            {/* Live CBT Simulation CTA */}
+            <Link
+              href="/mock-test/live"
+              className="px-3.5 py-1.5 rounded-lg text-xs font-extrabold bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-slate-950 shadow-md shadow-emerald-500/20 hover:scale-[1.02] transition-all flex items-center gap-1.5"
+            >
+              <span className="w-2 h-2 rounded-full bg-slate-950 animate-ping"></span>
+              <span>Live CBT Exam</span>
+            </Link>
+          </div>
+
+          {/* Mobile menu button */}
+          <div className="flex lg:hidden items-center gap-2">
+            <Link
+              href="/mock-test/live"
+              className="px-2.5 py-1 rounded-md text-xs font-bold bg-emerald-500 text-slate-950"
+            >
+              CBT Test
+            </Link>
+            <button
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              className="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/60 focus:outline-none"
+              aria-label="Toggle menu"
+            >
+              {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+            </button>
+          </div>
         </div>
       </div>
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden border-b border-[var(--border)] bg-[var(--card)] px-4 pt-3 pb-6 space-y-2">
+        <div className="lg:hidden border-b border-slate-800 bg-[#090d16] px-4 pt-3 pb-6 space-y-2 animate-in slide-in-from-top-2">
           {navLinks.map((link) => {
             const Icon = link.icon;
-            const isActive = pathname === link.href;
+            const isActive = pathname === link.href || pathname?.startsWith(link.href + '/');
             return (
               <Link
-                key={link.name}
+                key={link.href}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className={`flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-semibold ${
-                  isActive
-                    ? 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400'
-                    : 'text-[var(--muted)] hover:bg-[var(--accent)]'
+                className={`flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-semibold transition-colors ${
+                  isActive 
+                    ? 'bg-emerald-500/10 text-emerald-400 border border-emerald-500/30' 
+                    : 'text-slate-300 hover:bg-slate-800'
                 }`}
               >
                 <div className="flex items-center gap-2.5">
-                  <Icon className="w-5 h-5" />
-                  <span>{link.name}</span>
+                  <Icon className="w-4 h-4 text-emerald-400" />
+                  <span>{link.label}</span>
                 </div>
-                {link.badge !== undefined && link.badge > 0 && (
-                  <span className="px-2 py-0.5 text-xs font-bold rounded-full bg-rose-500 text-white">
+                {link.badge && (
+                  <span className="text-xs px-2 py-0.5 rounded-full bg-slate-800 text-slate-400 border border-slate-700">
                     {link.badge}
                   </span>
                 )}
               </Link>
             );
           })}
-          <div className="pt-2">
+          <div className="pt-3 border-t border-slate-800 flex items-center justify-between">
             <Link
-              href="/mock-test"
+              href="/mistakes"
               onClick={() => setMobileMenuOpen(false)}
-              className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl bg-emerald-600 text-white font-bold text-sm shadow-sm"
+              className="text-xs font-bold text-rose-400 flex items-center gap-1.5"
             >
-              <Clock className="w-4 h-4" />
-              <span>Launch 100-Q CBT Mock Exam</span>
+              <AlertTriangle className="w-4 h-4" />
+              <span>Mistakes ({mounted ? mistakeCount : 0})</span>
+            </Link>
+            <Link
+              href="/resources"
+              onClick={() => setMobileMenuOpen(false)}
+              className="text-xs font-bold text-slate-400 hover:text-white"
+            >
+              External Resources →
             </Link>
           </div>
         </div>

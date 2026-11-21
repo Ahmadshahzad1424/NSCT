@@ -10,7 +10,8 @@ import {
   Layers, 
   ArrowRight,
   Filter,
-  CheckCircle2
+  CheckCircle2,
+  Sparkles
 } from 'lucide-react';
 import { getKnowledgeGraph, SUBJECT_METAS } from '@/lib/data-loader';
 

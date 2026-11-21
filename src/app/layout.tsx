@@ -4,8 +4,11 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'NSCT Prep Master — National Skill Competency Test 2027',
-  description: 'The definitive preparation platform for Pakistan HEC/VU National Skill Competency Test (NSCT). 2,144+ verified MCQs, 100-Q CBT exam simulator, 149-topic Knowledge Graph, and Common Trap alerts.',
+  title: 'NSCT 2027 Command Center — National Skill Competency Test Preparation',
+  description: 'The definitive high-yield preparation terminal for the Pakistan HEC/Virtual University NSCT 2027. 2,144+ verified MCQs, 1:1 CBT simulation, 149-topic Knowledge Graph, and Common Trap diagnostics.',
+  icons: {
+    icon: '/icon.svg',
+  },
 };
 
 export default function RootLayout({
@@ -14,8 +17,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className="min-h-screen flex flex-col antialiased">
+    <html lang="en" className="dark" suppressHydrationWarning>
+      <body className="min-h-screen flex flex-col antialiased bg-[#090d16] text-slate-100 selection:bg-emerald-500/30 selection:text-emerald-300">
         <Navbar />
         <main className="flex-1">
           {children}

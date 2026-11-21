@@ -35,6 +35,7 @@ export interface SubjectMeta {
   official_topics_count: number;
   icon: string;
   color: string;
+  questionsCount?: number;
 }
 
 export interface ExamSession {

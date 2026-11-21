@@ -20,7 +20,7 @@ import { SUBJECT_METAS, getKnowledgeGraph } from '@/lib/data-loader';
 import { useProgressStore } from '@/lib/store/useProgressStore';
 import { Question } from '@/types';
 
-export default function AIGeneratorPage() {
+function AIGeneratorContent() {
   const searchParams = useSearchParams();
   const initialNodeId = searchParams.get('nodeId');
 
@@ -329,5 +329,13 @@ export default function AIGeneratorPage() {
         </div>
       )}
     </div>
+  );
+}
+
+export default function AIGeneratorPage() {
+  return (
+    <React.Suspense fallback={<div className="max-w-4xl mx-auto px-4 py-16 text-center text-slate-400">Loading AI Generator...</div>}>
+      <AIGeneratorContent />
+    </React.Suspense>
   );
 }
