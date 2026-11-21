@@ -152,6 +152,10 @@ def extract_tokens(pdf_path):
 
 def parse_full_subject(meta):
     pdf_path = meta["file"]
+    if not os.path.exists(pdf_path):
+        candidate = os.path.join("docs", "sources", meta["file"])
+        if os.path.exists(candidate):
+            pdf_path = candidate
     tokens = extract_tokens(pdf_path)
     
     questions = []
@@ -551,7 +555,9 @@ def main():
 
     # Parse official syllabus from HTML
     print("\n--- PHASE 2: EXTRACTING 149 OFFICIAL TOPICS ---")
-    official_syl = parse_official_topics_from_html("NSCT 2027.html")
+    html_candidate = os.path.join("docs", "research", "NSCT 2027.html")
+    html_path = html_candidate if os.path.exists(html_candidate) else "NSCT 2027.html"
+    official_syl = parse_official_topics_from_html(html_path)
     total_official_topics = sum(len(s["topics"]) for s in official_syl)
     print(f"Extracted {len(official_syl)} Subject Competency areas with {total_official_topics} total official subtopics.")
 

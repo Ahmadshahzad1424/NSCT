@@ -1,11 +1,7 @@
 import json
-import sys, os
-sys.path.insert(0, os.path.abspath('.'))
-from scripts.extract_mcqs import extract_tokens
+import os
 
 def extract_resources():
-    tokens = extract_tokens('NSCT_File_00_Master-Resources.pdf')
-    
     # We map the 10 subjects with their verified resources
     resources = [
         {
