@@ -1,0 +1,211 @@
+{
+  "totalOfficialTopics": 136,
+  "syllabus": [
+    {
+      "subjectName": "Problem Solving & Analytical Skills",
+      "weight": 20,
+      "topicCount": 16,
+      "topics": [
+        "Introduction to Problem Solving",
+        "Problem Understanding & Analysis",
+        "Logical Reasoning",
+        "Algorithms & Flow Control",
+        "Data Representation & Abstraction",
+        "Pattern Recognition & Generalisation",
+        "Mathematical & Quantitative Reasoning",
+        "Algorithmic Thinking",
+        "Critical Thinking & Decision Making",
+        "Debugging & Error Analysis",
+        "Complexity & Efficiency Awareness",
+        "Problem Solving Using Programming",
+        "Data-Driven Problem Solving",
+        "Creative Thinking",
+        "Real-World Problem Solving",
+        "Communication of Solutions"
+      ]
+    },
+    {
+      "subjectName": "Programming (C++ / Java / Python)",
+      "weight": 10,
+      "topicCount": 16,
+      "topics": [
+        "Fundamentals",
+        "Data Types & Variables",
+        "Operators",
+        "Control Structures",
+        "Functions",
+        "I/O",
+        "Strings",
+        "Arrays & Collections",
+        "OOP",
+        "Memory Management",
+        "Exception Handling",
+        "Modules & Libraries",
+        "Advanced Concepts",
+        "Concurrency (intro)",
+        "Debugging, Testing & Optimisation",
+        "Development Practices"
+      ]
+    },
+    {
+      "subjectName": "Data Structures & Algorithms",
+      "weight": 10,
+      "topicCount": 12,
+      "topics": [
+        "Foundations",
+        "Linear and Non-Linear Data Structures",
+        "Searching",
+        "Sorting",
+        "Hashing",
+        "Tree Algorithms",
+        "Graph Algorithms",
+        "Algorithm Design Techniques",
+        "Advanced Data Structures",
+        "String Algorithms",
+        "Complexity & Optimisation."
+      ]
+    },
+    {
+      "subjectName": "Databases",
+      "weight": 10,
+      "topicCount": 17,
+      "topics": [
+        "Database Systems & Architecture",
+        "Data Models",
+        "Relational Concepts",
+        "Relational Algebra & Calculus",
+        "SQL & Advanced SQL",
+        "Design & Normalisation",
+        "Transaction Management",
+        "Concurrency Control",
+        "Recovery",
+        "Indexing & File Organisation",
+        "Query Processing & Optimisation",
+        "Security",
+        "Distributed Databases",
+        "NoSQL",
+        "Data Warehousing & Mining (intro)."
+      ]
+    },
+    {
+      "subjectName": "Software Engineering",
+      "weight": 10,
+      "topicCount": 16,
+      "topics": [
+        "Process Models",
+        "Agile",
+        "Requirements Engineering",
+        "Project Management",
+        "Design",
+        "Architecture",
+        "UI Design",
+        "Implementation",
+        "Testing",
+        "Maintenance & Evolution",
+        "Quality Assurance",
+        "Metrics",
+        "Configuration Management",
+        "Risk Management",
+        "Security Engineering."
+      ]
+    },
+    {
+      "subjectName": "Web Development",
+      "weight": 10,
+      "topicCount": 17,
+      "topics": [
+        "Web Architecture & Protocols",
+        "HTML",
+        "CSS & Responsive Design",
+        "JavaScript & Advanced JS",
+        "Frontend Frameworks",
+        "Backend Fundamentals",
+        "Server-Side Programming",
+        "Databases for Web Apps",
+        "Web Security",
+        "Performance",
+        "Testing & Debugging",
+        "Deployment & Hosting",
+        "Web APIs",
+        "Modern Practices."
+      ]
+    },
+    {
+      "subjectName": "Computer Networks & Cloud Computing",
+      "weight": 10,
+      "topicCount": 10,
+      "topics": [
+        "Data Communication",
+        "Computer Networks",
+        "Data Link, Network, Transport and Application Layers",
+        "Wireless Networks",
+        "Cloud Computing",
+        "Network Security (networks perspective)",
+        "Next Generation Networks."
+      ]
+    },
+    {
+      "subjectName": "AI / Machine Learning & Data Analytics",
+      "weight": 10,
+      "topicCount": 17,
+      "topics": [
+        "Intro to AI, ML & Data Analytics",
+        "Mathematical Foundations",
+        "Python for AI",
+        "Data Collection & Pre-processing",
+        "EDA",
+        "Supervised Learning",
+        "Ensemble Learning",
+        "Unsupervised Learning",
+        "Model Evaluation & Validation",
+        "Feature Engineering",
+        "Deep Learning & Advanced DL",
+        "NLP",
+        "Computer Vision",
+        "Big Data (intro)",
+        "Model Deployment & MLOps Basics",
+        "AI Ethics, Security & Privacy."
+      ]
+    },
+    {
+      "subjectName": "Operating Systems",
+      "weight": 5,
+      "topicCount": 12,
+      "topics": [
+        "OS Structures",
+        "Process Management",
+        "CPU Scheduling",
+        "Threads",
+        "Concurrency & Synchronisation",
+        "Deadlocks",
+        "Memory Management",
+        "File Systems",
+        "Secondary Storage",
+        "I/O Systems",
+        "Protection & Security"
+      ]
+    },
+    {
+      "subjectName": "Cyber Security",
+      "weight": 5,
+      "topicCount": 16,
+      "topics": [
+        "Security Fundamentals & Principles",
+        "Cryptography Basics",
+        "Network Security",
+        "OS Security",
+        "Web Application Security",
+        "Malware & Attack Techniques",
+        "Authentication & Access Control",
+        "Secure Software Development",
+        "Wireless & Mobile Security",
+        "Cloud Security",
+        "Digital Forensics",
+        "Incident Response",
+        "Monitoring & Auditing",
+        "Cyber Laws & Ethics",
+        "Emerging Trends."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3942 @@
+{
+  "subject": {
+    "file": "NSCT_File_03_DSA.pdf",
+    "id": "dsa",
+    "number": "03",
+    "name": "Data Structures & Algorithms",
+    "weight": 10,
+    "official_topics_count": 12,
+    "icon": "Binary",
+    "color": "#f59e0b"
+  },
+  "totalQuestions": 231,
+  "questions": [
+    {
+      "id": "dsa-q001",
+      "originalNumber": 1,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the primary purpose of Asymptotic Analysis in computer science?",
+      "options": {
+        "A": "To calculate the exact execution time of a program in milliseconds.",
+        "B": "To describe how the resource requirements (time/space) of an algorithm grow as the input size increases towards infinity.",
+        "C": "To determine the physical RAM requirements of a software package.",
+        "D": "To count the number of variables in a function."
+      },
+      "correctAnswer": "B",
+      "explanation": "Hardware and compilers change, so measuring time in seconds is useless. Asymptotic analysis provides a mathematical way to compare algorithms regardless of the machine they run on."
+    },
+    {
+      "id": "dsa-q002",
+      "originalNumber": 2,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Calculation",
+      "question": "What is the Big-O complexity of an algorithm that performs 3N + 50N + 1000 operations?",
+      "options": {
+        "A": "O(N)",
+        "B": "O(50N)",
+        "C": "O(N)",
+        "D": "O(1000) In asymptotic analysis, we drop all lower-order terms (50N, 1000) and all constant coefficients"
+      },
+      "correctAnswer": "C",
+      "explanation": "(3). The dominant term is N ."
+    },
+    {
+      "id": "dsa-q003",
+      "originalNumber": 3,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer is choosing between two search algorithms. Algorithm A is O(N) and Algorithm B is O(log N) . For an input of 1,000,000 items, which is significantly more efficient?",
+      "options": {
+        "A": "Algorithm A",
+        "B": "Algorithm B",
+        "C": "Both are equally efficient for large data.",
+        "D": "Not enough information."
+      },
+      "correctAnswer": "B",
+      "explanation": "For N=1,000,000, Algorithm A takes ~1,000,000 steps. Algorithm B (log base 2) takes only ~20 steps. Logarithmic growth is vastly superior to linear growth for large datasets."
+    },
+    {
+      "id": "dsa-q004",
+      "originalNumber": 4,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What is the time complexity of the following loop? for (int i = 1; i < n; i = i * 2) { // constant time operation }",
+      "options": {
+        "A": "O(n)",
+        "B": "O(n)",
+        "C": "O(log n)",
+        "D": "O(1) The loop variable i doubles in every iteration (1, 2, 4, 8, 16...). The number of times you can"
+      },
+      "correctAnswer": "C",
+      "explanation": "double a number before hitting n is log2(n) ."
+    },
+    {
+      "id": "dsa-q005",
+      "originalNumber": 5,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "If an algorithm is said to have Amortized O(1) complexity for an operation, what does this mean?",
+      "options": {
+        "A": "Every single call to the operation takes constant time.",
+        "B": "While a single operation might occasionally be expensive, the average time per operation over a long sequence of calls is constant.",
+        "C": "The algorithm uses O(1) extra space.",
+        "D": "The algorithm only works for small values of N."
+      },
+      "correctAnswer": "B",
+      "explanation": "A classic example is adding an item to an ArrayList . Usually it is O(1). Occasionally, the array is full and must be copied (O(N)). However, over 1000 additions, the total time is very low, averaging to O(1)."
+    },
+    {
+      "id": "dsa-q006",
+      "originalNumber": 6,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Analyze the complexity of this nested loop: for (int i = 0; i < n; i++) { for (int j = 0; j < 100; j++) { print(i, j); } }",
+      "options": {
+        "A": "O(n)",
+        "B": "O(100n)",
+        "C": "O(n)",
+        "D": "O(1) The outer loop runs n times. The inner loop runs exactly"
+      },
+      "correctAnswer": "C",
+      "explanation": "100 times, which is a constant and does not grow with n . Thus, the total complexity is n * 100 , which simplifies to O(n) ."
+    },
+    {
+      "id": "dsa-q007",
+      "originalNumber": 7,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which notation is used to describe the Best Case scenario of an algorithm's growth?",
+      "options": {
+        "A": "Big-O (O)",
+        "B": "Big-Theta ()",
+        "C": "Big-Omega ()",
+        "D": "Little-o (o) Big-Omega () provides the lower bound. For example, the best case for Bubble Sort (on a"
+      },
+      "correctAnswer": "C",
+      "explanation": "sorted array) is (n) , even though its worst case is O(n) ."
+    },
+    {
+      "id": "dsa-q008",
+      "originalNumber": 8,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An algorithm uses O(n) extra space to process an array of size n . If n increases from 1,000 to 1,000,000, what happens to the extra memory required?",
+      "options": {
+        "A": "It stays the same.",
+        "B": "It increases by 20 times.",
+        "C": "It increases by 1,000 times (linearly).",
+        "D": "It increases by 1,000,000 times."
+      },
+      "correctAnswer": "C",
+      "explanation": "Space complexity works exactly like time complexity. O(n) space means the memory required grows in direct proportion to the input size."
+    },
+    {
+      "id": "dsa-q009",
+      "originalNumber": 9,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Calculation",
+      "question": "What is the complexity of an algorithm that first sorts an array using Merge Sort (O(n log n)) and then performs a linear search (O(n)) on it?",
+      "options": {
+        "A": "O(n log n)",
+        "B": "O(n)",
+        "C": "O(n log n)",
+        "D": "O(n) Total complexity = O(n log n + n)"
+      },
+      "correctAnswer": "C",
+      "explanation": ". In Big-O, we only keep the dominant term. Since n log n grows faster than n , the result is O(n log n) ."
+    },
+    {
+      "id": "dsa-q010",
+      "originalNumber": 10,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Debugging",
+      "question": "A developer believes their algorithm is O(1) because it doesn't have any loops. However, inside the function, they call list.contains(item) on a list of size n . What is the actual complexity?",
+      "options": {
+        "A": "O(1)",
+        "B": "O(n)",
+        "C": "O(log n)",
+        "D": "O(n) The complexity of a function includes the complexity of all the helper functions it calls. Since"
+      },
+      "correctAnswer": "B",
+      "explanation": "list.contains() is a linear search O(n) , the overall function becomes O(n) ."
+    },
+    {
+      "id": "dsa-q011",
+      "originalNumber": 11,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In Big-O analysis, which of the following functions grows the slowest ?",
+      "options": {
+        "A": "O(n)",
+        "B": "O(log n)",
+        "C": "O(n log n)",
+        "D": "O(2^n) Logarithmic growth is very slow. Doubling"
+      },
+      "correctAnswer": "B",
+      "explanation": "n only adds 1 unit of work to log n , whereas it adds n units of work to a linear function."
+    },
+    {
+      "id": "dsa-q012",
+      "originalNumber": 12,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What is the time complexity of a recursive function that calls itself twice with (n-1) each time? (e.g., f(n) { f(n-1); f(n-1); } )",
+      "options": {
+        "A": "O(n)",
+        "B": "O(n)",
+        "C": "O(log n)",
+        "D": "O(2^n) Each call spawns 2 more calls. This creates a binary tree of calls with depth"
+      },
+      "correctAnswer": "D",
+      "explanation": "n . The total number of nodes in such a tree is 2^n - 1 , resulting in Exponential complexity."
+    },
+    {
+      "id": "dsa-q013",
+      "originalNumber": 13,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "When an algorithm is (n log n) , it means:",
+      "options": {
+        "A": "The worst case is n log n.",
+        "B": "The best case is n log n.",
+        "C": "Both the upper and lower bounds are n log n (it is a tight bound).",
+        "D": "The algorithm is inefficient."
+      },
+      "correctAnswer": "C",
+      "explanation": "Big-Theta represents a tight bound. It means the algorithm's performance is always proportional to n log n , regardless of the input distribution."
+    },
+    {
+      "id": "dsa-q014",
+      "originalNumber": 14,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Calculation",
+      "question": "An algorithm has a complexity of O(n) . If it takes 0.1 seconds to process 1,000 items, how long will it take to process 10,000 items?",
+      "options": {
+        "A": "1 second",
+        "B": "10 seconds",
+        "C": "100 seconds",
+        "D": "0.2 seconds The input size n increased by 10x. Since the complexity is"
+      },
+      "correctAnswer": "B",
+      "explanation": "n , the time increases by 10 = 100x . 0.1 seconds * 100 = 10 seconds ."
+    },
+    {
+      "id": "dsa-q015",
+      "originalNumber": 15,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You have an algorithm that uses a significant amount of extra RAM (O(n)) to achieve a very fast runtime (O(1)). This is a classic example of:",
+      "options": {
+        "A": "Recursive Optimization",
+        "B": "Space-Time Tradeoff",
+        "C": "Asymptotic Decay",
+        "D": "Memory Fragmentation Engineers often trade memory (space) to gain speed (time). Hashing is the most common"
+      },
+      "correctAnswer": "B",
+      "explanation": "example of this tradeoff."
+    },
+    {
+      "id": "dsa-q016",
+      "originalNumber": 1,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Why is accessing an element by index in a standard Array an O(1) operation?",
+      "options": {
+        "A": "The computer performs a linear search.",
+        "B": "The address is calculated using a constant-time mathematical formula (Base + Index * Size).",
+        "C": "Arrays use a binary search internally.",
+        "D": "Arrays are always stored in the CPU registers."
+      },
+      "correctAnswer": "B",
+      "explanation": "Because arrays are contiguous, the CPU simply calculates the physical memory address directly and jumps to it."
+    },
+    {
+      "id": "dsa-q017",
+      "originalNumber": 2,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the result of these Stack operations: Push(10), Push(20), Pop(), Push(30), Peek() .",
+      "options": {
+        "A": "10",
+        "B": "20",
+        "C": "30",
+        "D": "Error 1. [10] 2. [10, 20] 3. [10] (20 popped) 4. [10, 30] 5. Peek returns 30."
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "dsa-q018",
+      "originalNumber": 3,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "Which data structure is most efficient for a \"Undo\" feature in a text editor?",
+      "options": {
+        "A": "Queue",
+        "B": "Linked List",
+        "C": "Stack",
+        "D": "Array Undo requires reversing the"
+      },
+      "correctAnswer": "C",
+      "explanation": "most recent action, which matches the LIFO (Last-In-First-Out) property of a Stack."
+    },
+    {
+      "id": "dsa-q019",
+      "originalNumber": 4,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the time complexity of deleting the first element of a standard Array of size N?",
+      "options": {
+        "A": "O(1)",
+        "B": "O(N)",
+        "C": "O(log N)",
+        "D": "O(N) When the first element is removed, every remaining element (N-1) must be shifted one"
+      },
+      "correctAnswer": "B",
+      "explanation": "position to the left."
+    },
+    {
+      "id": "dsa-q020",
+      "originalNumber": 5,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Calculation",
+      "question": "In a 64-bit system, a Singly Linked List node stores an int (4 bytes) and a next pointer (8 bytes). What is the total memory used by 100 nodes?",
+      "options": {
+        "A": "400 bytes",
+        "B": "800 bytes",
+        "C": "1200 bytes",
+        "D": "1000 bytes Each node = 4 (data) + 8 (pointer) = 12 bytes. 100 nodes * 12 bytes = 1200 bytes."
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "dsa-q021",
+      "originalNumber": 6,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which structure uses the FIFO (First-In-First-Out) principle?",
+      "options": {
+        "A": "Stack",
+        "B": "Queue",
+        "C": "Linked List",
+        "D": "String Queues work like a real-world line; the first one to join is the first one to be served."
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "dsa-q022",
+      "originalNumber": 7,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An application needs to store 1,000,000 records. It performs millions of middle-insertions but zero random-access lookups. Which is best?",
+      "options": {
+        "A": "Array",
+        "B": "Linked List",
+        "C": "Stack",
+        "D": "String Linked Lists handle insertions in O(1) by just updating pointers, whereas arrays would require"
+      },
+      "correctAnswer": "B",
+      "explanation": "massive O(N) shifts."
+    },
+    {
+      "id": "dsa-q023",
+      "originalNumber": 8,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "In a Circular Queue of size 5, if front = 4 and rear = 4 (full), and one item is dequeued, what is the new front ?",
+      "options": {
+        "A": "5",
+        "B": "0",
+        "C": "3",
+        "D": "-1 Front moves using (front + 1) % size"
+      },
+      "correctAnswer": "B",
+      "explanation": ". (4 + 1) % 5 = 0 ."
+    },
+    {
+      "id": "dsa-q024",
+      "originalNumber": 9,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Why are Strings often Immutable in modern languages like Java?",
+      "options": {
+        "A": "To make them slower.",
+        "B": "To allow String Pooling, improve security, and ensure thread-safety.",
+        "C": "Because memory cannot store letters.",
+        "D": "To prevent users from typing."
+      },
+      "correctAnswer": "B",
+      "explanation": "Immutability allows multiple variables to point to one string in the \"Pool\" without worrying that one will change it for the others."
+    },
+    {
+      "id": "dsa-q025",
+      "originalNumber": 10,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Comparison",
+      "question": "What is the primary advantage of a Doubly Linked List over a Singly Linked List?",
+      "options": {
+        "A": "Uses less memory.",
+        "B": "Allows traversal in both directions and O(1) deletion of a node if given its pointer.",
+        "C": "It is faster for searching.",
+        "D": "It doesn't need a head pointer."
+      },
+      "correctAnswer": "B",
+      "explanation": "Because every node has a prev pointer, you can delete a node without traversing from the head to find its predecessor."
+    },
+    {
+      "id": "dsa-q026",
+      "originalNumber": 11,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Debugging",
+      "question": "A programmer implements a Queue using an array. After many enqueues and dequeues, the \"Queue Full\" error triggers even though the array is mostly empty. Why?",
+      "options": {
+        "A": "Memory leak.",
+        "B": "The rear pointer hit the end of the array; a Circular Queue was needed.",
+        "C": "The array size is too small.",
+        "D": "Integers are too large."
+      },
+      "correctAnswer": "B",
+      "explanation": "In a non-circular array queue, the rear pointer only moves forward. Dequeued space at the front is wasted."
+    },
+    {
+      "id": "dsa-q027",
+      "originalNumber": 12,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A function needs to check if a sequence of brackets {[()]} is Balanced . Which structure should it use?",
+      "options": {
+        "A": "Stack",
+        "B": "Queue",
+        "C": "Linked List",
+        "D": "Array Push opening brackets. When a closing bracket appears, Pop and check for a match. The"
+      },
+      "correctAnswer": "A",
+      "explanation": "LIFO nature ensures the innermost brackets are matched first."
+    },
+    {
+      "id": "dsa-q028",
+      "originalNumber": 13,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Calculation",
+      "question": "What is the 1D index of M[2][3] in a Row-Major array of size [5] [10] ?",
+      "options": {
+        "A": "5",
+        "B": "13",
+        "C": "23",
+        "D": "32 Formula: Row * TotalCols + Col"
+      },
+      "correctAnswer": "C",
+      "explanation": ". 2 * 10 + 3 = 23 ."
+    },
+    {
+      "id": "dsa-q029",
+      "originalNumber": 14,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What happens in a Null Pointer Dereference ?",
+      "options": {
+        "A": "The program runs faster.",
+        "B": "The program attempts to read from address 0x0 and crashes.",
+        "C": "The variable is set to 1.",
+        "D": "A new object is created."
+      },
+      "correctAnswer": "B",
+      "explanation": "Accessing data through a pointer that points to nothing is a critical runtime error."
+    },
+    {
+      "id": "dsa-q030",
+      "originalNumber": 15,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You need to reverse a string. Which approach is most space- efficient?",
+      "options": {
+        "A": "Copy to a new string in reverse order.",
+        "B": "Use two pointers (start and end) and swap characters in-place.",
+        "C": "Push all characters to a Stack and Pop them.",
+        "D": "Use recursion."
+      },
+      "correctAnswer": "B",
+      "explanation": "Swapping in-place uses O(1) extra space, whereas a Stack or a new String uses O(N)."
+    },
+    {
+      "id": "dsa-q031",
+      "originalNumber": 16,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In a Linked List, what does head.next = head.next.next effectively do?",
+      "options": {
+        "A": "Swaps the first two nodes.",
+        "B": "Deletes the second node by bypassing it.",
+        "C": "Deletes the entire list.",
+        "D": "Adds a new node at the start."
+      },
+      "correctAnswer": "B",
+      "explanation": "It changes the link of the first node to point to the third node, leaving the second node unreachable."
+    },
+    {
+      "id": "dsa-q032",
+      "originalNumber": 17,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "A Queue is implemented using two Stacks (S1 for Enqueue, S2 for Dequeue). If S2 is empty, what must happen before a Dequeue?",
+      "options": {
+        "A": "Throw an underflow error.",
+        "B": "Pop everything from S1 and Push it into S2.",
+        "C": "Reverse S1 in-place.",
+        "D": "Delete S1."
+      },
+      "correctAnswer": "B",
+      "explanation": "Transferring from S1 to S2 reverses the LIFO order into FIFO order."
+    },
+    {
+      "id": "dsa-q033",
+      "originalNumber": 18,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Comparison",
+      "question": "Why is a Deque more versatile than a standard Queue?",
+      "options": {
+        "A": "It uses less RAM.",
+        "B": "It allows insertion and deletion from both the front and the rear.",
+        "C": "It is always sorted.",
+        "D": "It can only store strings."
+      },
+      "correctAnswer": "B",
+      "explanation": "A Deque (Double-Ended Queue) can act as both a Stack and a Queue."
+    },
+    {
+      "id": "dsa-q034",
+      "originalNumber": 19,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a Sentinel Node ?",
+      "options": {
+        "A": "A node that stores the size of the list.",
+        "B": "A \"dummy\" node at the start or end used to simplify edge-case logic (like null checks).",
+        "C": "A node that monitors the CPU.",
+        "D": "A backup of the head node."
+      },
+      "correctAnswer": "B",
+      "explanation": "Sentinels ensure the list is never \"empty,\" making code cleaner by removing if (head == null) checks."
+    },
+    {
+      "id": "dsa-q035",
+      "originalNumber": 20,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An OS needs to manage a list of processes waiting for the CPU in order of arrival. Which structure is standard?",
+      "options": {
+        "A": "Stack",
+        "B": "Queue",
+        "C": "Array",
+        "D": "Doubly Linked List Standard CPU scheduling (First-Come-First-Served) is a FIFO process."
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "dsa-q036",
+      "originalNumber": 21,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What is the Top of the stack after: Push(A), Push(B), Pop(), Push(C) ?",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "Empty Sequence: [A] [A, B] [A] [A, C]. Top is C."
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "dsa-q037",
+      "originalNumber": 22,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Calculation",
+      "question": "How many pointers are updated when inserting a node into the middle of a Singly Linked List?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "4",
+        "D": "0 1. NewNode.next = Prev.next."
+      },
+      "correctAnswer": "B",
+      "explanation": "2. Prev.next = NewNode."
+    },
+    {
+      "id": "dsa-q038",
+      "originalNumber": 23,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Cache Locality and why do Arrays have it?",
+      "options": {
+        "A": "It refers to the speed of the hard drive.",
+        "B": "It is the tendency of a CPU to access nearby memory locations; Arrays have it because their elements are contiguous.",
+        "C": "It means the array is stored on a server.",
+        "D": "It is a feature of Linked Lists."
+      },
+      "correctAnswer": "B",
+      "explanation": "CPU reads memory in \"lines.\" When you read arr[0] , arr[1] to arr[15] are also pulled into the cache, making iteration extremely fast."
+    },
+    {
+      "id": "dsa-q039",
+      "originalNumber": 24,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You need to store a very long string that you will frequently modify (insert/delete in the middle). Which is most efficient?",
+      "options": {
+        "A": "String Object",
+        "B": "StringBuilder / char array",
+        "C": "List of Integers",
+        "D": "Stack Mutable structures allow changes without re-copying the entire string."
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "dsa-q040",
+      "originalNumber": 25,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the difference between a Linear and Circular Linked List?",
+      "options": {
+        "A": "Circular is faster for search.",
+        "B": "In Circular, the last node points to the first; in Linear, it points to NULL.",
+        "C": "Linear uses more memory.",
+        "D": "Circular is only for numbers."
+      },
+      "correctAnswer": "B",
+      "explanation": "Circular lists form a loop, which is useful for things like round-robin scheduling."
+    },
+    {
+      "id": "dsa-q041",
+      "originalNumber": 1,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which characteristic fundamentally distinguishes a Non-Linear data structure from a Linear one?",
+      "options": {
+        "A": "Non-linear structures can only store integers.",
+        "B": "Linear structures are always stored on the heap.",
+        "C": "In non-linear structures, an element can be associated with more than one predecessor or successor.",
+        "D": "Non-linear structures do not use pointers."
+      },
+      "correctAnswer": "C",
+      "explanation": "Linear structures like Arrays or Linked Lists have a unique next and previous element. Non-linear structures like Trees and Graphs allow branching connections."
+    },
+    {
+      "id": "dsa-q042",
+      "originalNumber": 2,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In a mathematical Tree with N nodes, what is the exact number of edges required to keep it connected without cycles?",
+      "options": {
+        "A": "N",
+        "B": "N - 1",
+        "C": "N + 1",
+        "D": "Log N Every node in a tree, except the root, has exactly one incoming edge from its parent."
+      },
+      "correctAnswer": "B",
+      "explanation": "Therefore, N nodes require N-1 edges."
+    },
+    {
+      "id": "dsa-q043",
+      "originalNumber": 3,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "You are designing the folder structure for a new Operating System. Which non- linear data structure is the most natural representation for this hierarchy?",
+      "options": {
+        "A": "Graph",
+        "B": "Stack",
+        "C": "Tree",
+        "D": "Queue Folders and sub-folders follow a parent-child relationship with a single root (the drive),"
+      },
+      "correctAnswer": "C",
+      "explanation": "which is the definition of a Tree."
+    },
+    {
+      "id": "dsa-q044",
+      "originalNumber": 4,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which structure would be best to model a \"Social Network\" where users can have many friends and those friends can also be friends with each other?",
+      "options": {
+        "A": "Binary Search Tree",
+        "B": "Linked List",
+        "C": "Graph",
+        "D": "Min-Heap Social networks have \"many-to-many\" relationships and cycles (A is friends with B, B"
+      },
+      "correctAnswer": "C",
+      "explanation": "with C, and C with A), which can only be modeled by a Graph."
+    },
+    {
+      "id": "dsa-q045",
+      "originalNumber": 5,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the Degree of a Leaf node in a tree?",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "2",
+        "D": "Infinite The degree of a node in a tree is the number of children it has. Since a leaf node has no"
+      },
+      "correctAnswer": "B",
+      "explanation": "children, its degree is 0."
+    },
+    {
+      "id": "dsa-q046",
+      "originalNumber": 6,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In graph theory, an edge that connects a vertex to itself is known as a:",
+      "options": {
+        "A": "Bridge",
+        "B": "Path",
+        "C": "Self-loop",
+        "D": "Cycle A self-loop is an edge (v, v). It is often used in state machines to represent staying in the"
+      },
+      "correctAnswer": "C",
+      "explanation": "current state."
+    },
+    {
+      "id": "dsa-q047",
+      "originalNumber": 7,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which graph representation is most memory-efficient for a Sparse Graph (a graph with very few edges compared to vertices)?",
+      "options": {
+        "A": "Adjacency Matrix",
+        "B": "Adjacency List",
+        "C": "2D Array",
+        "D": "All are equal An Adjacency Matrix uses V^2 space regardless of edges. An Adjacency List only uses"
+      },
+      "correctAnswer": "B",
+      "explanation": "space proportional to the number of vertices and edges (V + E)."
+    },
+    {
+      "id": "dsa-q048",
+      "originalNumber": 8,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "A \"Directed Acyclic Graph\" (DAG) is a graph that:",
+      "options": {
+        "A": "Has no edges.",
+        "B": "Is always a tree.",
+        "C": "Has directed edges and contains no cycles.",
+        "D": "Has edges pointing in both directions."
+      },
+      "correctAnswer": "C",
+      "explanation": "DAGs are crucial in computing for representing dependencies, such as the order of tasks in a build system or courses with prerequisites."
+    },
+    {
+      "id": "dsa-q049",
+      "originalNumber": 9,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In a tree, the Height of the root node is equivalent to:",
+      "options": {
+        "A": "The degree of the root.",
+        "B": "The maximum depth of the tree.",
+        "C": "The number of leaf nodes.",
+        "D": "Always 0."
+      },
+      "correctAnswer": "B",
+      "explanation": "The height of a node is the length of the longest path to a leaf. For the root, this spans the entire tree, matching the tree's overall depth."
+    },
+    {
+      "id": "dsa-q050",
+      "originalNumber": 10,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "A graph where every single vertex is connected to every other vertex is called a:",
+      "options": {
+        "A": "Bipartite Graph",
+        "B": "Simple Graph",
+        "C": "Complete Graph",
+        "D": "Connected Forest In a complete graph with V vertices, there are V(V-1)/2 edges, ensuring every pair of"
+      },
+      "correctAnswer": "C",
+      "explanation": "nodes has a direct link."
+    },
+    {
+      "id": "dsa-q051",
+      "originalNumber": 11,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which statement about Non-Linear traversal is true?",
+      "options": {
+        "A": "It can only be done using a for-loop.",
+        "B": "It typically requires a mechanism to track \"visited\" nodes to avoid infinite loops in graphs.",
+        "C": "It is always O(1) time complexity.",
+        "D": "It only works on trees, not graphs."
+      },
+      "correctAnswer": "B",
+      "explanation": "Because graphs can have cycles, an algorithm must remember where it has already been (using a set or boolean array), or it might loop forever."
+    },
+    {
+      "id": "dsa-q052",
+      "originalNumber": 12,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "A Forest is mathematically defined as a:",
+      "options": {
+        "A": "Single very large tree.",
+        "B": "Graph with a cycle.",
+        "C": "Collection of disjoint (disconnected) trees.",
+        "D": "Graph where every node has the same degree."
+      },
+      "correctAnswer": "C",
+      "explanation": "A forest is simply an acyclic graph. Each connected component within that graph is a tree."
+    },
+    {
+      "id": "dsa-q053",
+      "originalNumber": 13,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In a tree structure, what are Siblings ?",
+      "options": {
+        "A": "Nodes at the same level.",
+        "B": "Nodes that share the same immediate parent.",
+        "C": "Nodes connected in a cycle.",
+        "D": "The root and its leaves."
+      },
+      "correctAnswer": "B",
+      "explanation": "Sibling nodes are nodes that originate from the same parent node. Nodes at the same level but with different parents are not siblings."
+    },
+    {
+      "id": "dsa-q054",
+      "originalNumber": 14,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "If you want to find the shortest path in an Unweighted graph, which traversal logic is most efficient?",
+      "options": {
+        "A": "Depth-First Search (DFS)",
+        "B": "Breadth-First Search (BFS)",
+        "C": "In-order Traversal",
+        "D": "Pre-order Traversal BFS explores nodes in layers (distance 1, then 2, etc.). The first time it reaches a target"
+      },
+      "correctAnswer": "B",
+      "explanation": "node, it is guaranteed to be the shortest path in an unweighted graph."
+    },
+    {
+      "id": "dsa-q055",
+      "originalNumber": 15,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a Path in a graph?",
+      "options": {
+        "A": "A sequence of vertices where each adjacent pair is connected by an edge.",
+        "B": "The total number of edges in the graph.",
+        "C": "A cycle that visits every node once.",
+        "D": "The link between a parent and child in a tree."
+      },
+      "correctAnswer": "A",
+      "explanation": "A path describes a route from one vertex to another following the edges of the graph."
+    },
+    {
+      "id": "dsa-q056",
+      "originalNumber": 16,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Why is an Adjacency Matrix often considered inefficient for large-scale real- world graphs like the internet?",
+      "options": {
+        "A": "It is too difficult to program.",
+        "B": "It requires O(V) space, meaning most of the memory is wasted on zeros for non-existent connections.",
+        "C": "It cannot store directed edges.",
+        "D": "It makes searching for neighbors O(1)."
+      },
+      "correctAnswer": "B",
+      "explanation": "Real-world graphs are usually sparse. A matrix for 1 million nodes would require 1 trillion cells, most of which would be empty."
+    },
+    {
+      "id": "dsa-q057",
+      "originalNumber": 17,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "A tree where every internal node has exactly two children is called a:",
+      "options": {
+        "A": "Full Binary Tree",
+        "B": "Complete Binary Tree",
+        "C": "Perfect Binary Tree",
+        "D": "Balanced Tree In a Full Binary Tree, every node has either 0 or 2 children. It is \"full\" because no node"
+      },
+      "correctAnswer": "A",
+      "explanation": "has only 1 child."
+    },
+    {
+      "id": "dsa-q058",
+      "originalNumber": 18,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the \"In-degree\" of a vertex in a Directed Graph?",
+      "options": {
+        "A": "The number of nodes it can reach.",
+        "B": "The number of edges pointing toward that vertex.",
+        "C": "The value stored in the node.",
+        "D": "The distance from the source."
+      },
+      "correctAnswer": "B",
+      "explanation": "In-degree counts incoming edges. In a task dependency graph, a node with an in-degree of 0 is a task that can be started immediately."
+    },
+    {
+      "id": "dsa-q059",
+      "originalNumber": 1,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the absolute prerequisite for an array before a Binary Search can be successfully executed?",
+      "options": {
+        "A": "The array must contain only positive integers.",
+        "B": "The array size must be a power of 2.",
+        "C": "The array must be sorted in ascending or descending order.",
+        "D": "The array must not contain duplicate values."
+      },
+      "correctAnswer": "C",
+      "explanation": "Binary Search relies on the property that if the middle element is smaller than the target, the target must be in the right half. This logic is only true if the data is ordered."
+    },
+    {
+      "id": "dsa-q060",
+      "originalNumber": 2,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In the worst-case scenario, how many comparisons are required to find an element in a sorted array of 1,024 elements using Binary Search?",
+      "options": {
+        "A": "512",
+        "B": "1,024",
+        "C": "11",
+        "D": "20 The maximum steps for Binary Search is ceil(log2 N) + 1. log2(1024) is 10. Adding the"
+      },
+      "correctAnswer": "C",
+      "explanation": "final check makes it roughly 11 comparisons."
+    },
+    {
+      "id": "dsa-q061",
+      "originalNumber": 3,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "You are given an unsorted dataset of 1,000,000 records. You need to search for a specific record only once . Which strategy is most time-efficient?",
+      "options": {
+        "A": "Perform a Linear Search O(N).",
+        "B": "Sort the data O(N log N) and then use Binary Search O(log N).",
+        "C": "Use Interpolation Search.",
+        "D": "Convert the data to a Binary Search Tree."
+      },
+      "correctAnswer": "A",
+      "explanation": "If you only search once, O(N) is faster than O(N log N). Sorting is only worth the time if you plan to perform multiple searches later."
+    },
+    {
+      "id": "dsa-q062",
+      "originalNumber": 4,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which search algorithm is specifically optimized for Uniformly Distributed sorted data, such as a numerical sequence or a phone book?",
+      "options": {
+        "A": "Jump Search",
+        "B": "Linear Search",
+        "C": "Interpolation Search",
+        "D": "Ternary Search Interpolation search uses a slope-intercept formula to estimate where the target might be"
+      },
+      "correctAnswer": "C",
+      "explanation": "(similar to how humans open a dictionary near the end for the letter 'Z')."
+    },
+    {
+      "id": "dsa-q063",
+      "originalNumber": 5,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Trace a Binary Search for target = 7 in the array [1, 3, 5, 7, 9, 11, 13] . What is the value of the mid index in the first iteration (using 0-based indexing)?",
+      "options": {
+        "A": "0",
+        "B": "2",
+        "C": "3",
+        "D": "4 Indices are 0 to 6. Mid = (0 + 6) / 2 = 3."
+      },
+      "correctAnswer": "C",
+      "explanation": "arr[3] is 7. The target is found in the very first step."
+    },
+    {
+      "id": "dsa-q064",
+      "originalNumber": 6,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the time complexity of the Jump Search algorithm when using the optimal block size of N?",
+      "options": {
+        "A": "O(log N)",
+        "B": "O(N)",
+        "C": "O(N)",
+        "D": "O(1) Jump search jumps N times to find the block, then does a linear search of at most N"
+      },
+      "correctAnswer": "C",
+      "explanation": "elements. N + N results in O(N)."
+    },
+    {
+      "id": "dsa-q065",
+      "originalNumber": 7,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which algorithm is most suitable for searching an element in a sorted list of unknown or infinite length ?",
+      "options": {
+        "A": "Binary Search",
+        "B": "Exponential Search",
+        "C": "Interpolation Search",
+        "D": "Jump Search Exponential Search finds the upper bound of the search range by doubling the index (1,"
+      },
+      "correctAnswer": "B",
+      "explanation": "2, 4, 8, 16...) until it exceeds the target, then performs Binary Search in that limited range."
+    },
+    {
+      "id": "dsa-q066",
+      "originalNumber": 8,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "While Ternary Search has a smaller logarithmic base (log3) than Binary Search, why is it generally slower in practice?",
+      "options": {
+        "A": "It uses more RAM.",
+        "B": "It requires more comparisons (two instead of one) per iteration to decide which third of the array to keep.",
+        "C": "It only works on floating point numbers.",
+        "D": "It cannot be implemented recursively."
+      },
+      "correctAnswer": "B",
+      "explanation": "Big-O ignores constants. Even though the number of iterations is fewer, the \"work per iteration\" is higher in Ternary Search, making it less efficient on modern CPUs."
+    },
+    {
+      "id": "dsa-q067",
+      "originalNumber": 9,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In professional systems, why is mid = low + (high - low) / 2 used instead of mid = (low + high) / 2 ?",
+      "options": {
+        "A": "To make the code run faster.",
+        "B": "To prevent integer overflow when searching in extremely large arrays.",
+        "C": "To ensure the result is always a float.",
+        "D": "To handle negative numbers in the array."
+      },
+      "correctAnswer": "B",
+      "explanation": "If low and high are very large (e.g., 1.5 billion each), their sum will exceed the 2.1 billion limit of a 32-bit integer, resulting in a wrap-around error."
+    },
+    {
+      "id": "dsa-q068",
+      "originalNumber": 10,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the Space Complexity of an iterative implementation of Binary Search?",
+      "options": {
+        "A": "O(1)",
+        "B": "O(log N)",
+        "C": "O(N)",
+        "D": "O(N log N) The iterative version only uses three integer variables (low, high, mid) regardless of the"
+      },
+      "correctAnswer": "A",
+      "explanation": "input size, making its extra space usage constant."
+    },
+    {
+      "id": "dsa-q069",
+      "originalNumber": 11,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "When is Linear Search more appropriate than Binary Search?",
+      "options": {
+        "A": "When the array is very large.",
+        "B": "When the data is unsorted and we only need to search once.",
+        "C": "When memory usage must be minimized.",
+        "D": "When the computer is 64-bit."
+      },
+      "correctAnswer": "B",
+      "explanation": "Linear search has zero overhead for sorting. If the data is not already sorted, sorting it just to perform one search is mathematically wasteful."
+    },
+    {
+      "id": "dsa-q070",
+      "originalNumber": 12,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Searching for a value in a Binary Search Tree (BST) follows a logic most similar to which searching algorithm?",
+      "options": {
+        "A": "Linear Search",
+        "B": "Interpolation Search",
+        "C": "Binary Search",
+        "D": "Jump Search Just like Binary Search, at every node in a BST, you discard half of the remaining nodes"
+      },
+      "correctAnswer": "C",
+      "explanation": "based on whether the target is smaller or larger than the current node."
+    },
+    {
+      "id": "dsa-q071",
+      "originalNumber": 13,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "If a dataset is sorted but the values are [1, 2, 3, 4, 1000000] , which algorithm will perform worst compared to its average case?",
+      "options": {
+        "A": "Binary Search",
+        "B": "Linear Search",
+        "C": "Interpolation Search",
+        "D": "Jump Search Interpolation search relies on a uniform distribution. The sudden jump to 1,000,000 (an"
+      },
+      "correctAnswer": "C",
+      "explanation": "outlier) will confuse the \"guess\" formula, causing it to perform closer to O(N)."
+    },
+    {
+      "id": "dsa-q072",
+      "originalNumber": 14,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "For an array of size 10,000, what is the most efficient block size for a Jump Search ?",
+      "options": {
+        "A": "10",
+        "B": "100",
+        "C": "1,000",
+        "D": "5,000 The optimal step size is N. Since the square root of 10,000 is 100, that is the most"
+      },
+      "correctAnswer": "B",
+      "explanation": "efficient jump interval."
+    },
+    {
+      "id": "dsa-q073",
+      "originalNumber": 15,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In terms of Time-Space tradeoff , which of the following is true about searching?",
+      "options": {
+        "A": "Linear search uses the most memory.",
+        "B": "We can achieve O(1) search time by using a Hash Table, but at the cost of significantly higher memory usage.",
+        "C": "Binary search is O(1) in space and time.",
+        "D": "Sorting data reduces memory usage."
+      },
+      "correctAnswer": "B",
+      "explanation": "Hashing is the ultimate search optimization, offering constant time lookups by \"wasting\" memory to create a direct mapping from keys to indices."
+    },
+    {
+      "id": "dsa-q074",
+      "originalNumber": 1,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What does it mean for a sorting algorithm to be \"Stable\" ?",
+      "options": {
+        "A": "It runs in the same amount of time for all inputs.",
+        "B": "It preserves the original relative order of elements that have equal keys.",
+        "C": "It uses a constant amount of extra memory.",
+        "D": "It never crashes during execution."
+      },
+      "correctAnswer": "B",
+      "explanation": "Stability is crucial when sorting data by multiple criteria (e.g., sorting by name, then sorting by department). A stable sort ensures the names remain alphabetical within each department."
+    },
+    {
+      "id": "dsa-q075",
+      "originalNumber": 2,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Calculation",
+      "question": "What is the **Worst-Case** time complexity of Quick Sort ?",
+      "options": {
+        "A": "O(N)",
+        "B": "O(N log N)",
+        "C": "O(N)",
+        "D": "O(2^N) Worst case occurs when the pivot consistently results in highly unbalanced partitions"
+      },
+      "correctAnswer": "C",
+      "explanation": "(e.g., sorting a already sorted array using the first element as pivot). Average case is O(N \\log N)."
+    },
+    {
+      "id": "dsa-q076",
+      "originalNumber": 3,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You have a 100GB file of data to sort, but your computer only has 8GB of RAM. Which sorting strategy is designed for this situation?",
+      "options": {
+        "A": "Quick Sort",
+        "B": "Heap Sort",
+        "C": "External Merge Sort",
+        "D": "Insertion Sort External sorting handles data that doesn't fit in RAM. It sorts small \"chunks\" in memory,"
+      },
+      "correctAnswer": "C",
+      "explanation": "saves them to disk, and then merges the sorted files."
+    },
+    {
+      "id": "dsa-q077",
+      "originalNumber": 4,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which of the following algorithms is Non-Comparison based and can achieve O(N) time complexity?",
+      "options": {
+        "A": "Bubble Sort",
+        "B": "Merge Sort",
+        "C": "Counting Sort",
+        "D": "Quick Sort Counting Sort doesn't compare elements. It counts the occurrences of each value. It is"
+      },
+      "correctAnswer": "C",
+      "explanation": "very fast but only works when the range of input values is known and not too large."
+    },
+    {
+      "id": "dsa-q078",
+      "originalNumber": 5,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "After the first pass of Bubble Sort (ascending) on array [5, 1, 4, 2, 8] , what is the resulting state?",
+      "options": {
+        "A": "[1, 2, 4, 5, 8]",
+        "B": "[1, 4, 2, 5, 8]",
+        "C": "[5, 4, 2, 1, 8]",
+        "D": "[1, 5, 4, 2, 8] Pass 1: (5,1)1,5; (5,4)4,5; (5,2)2,5; (5,8)no swap. The largest element (8) has"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"bubbled\" to the end."
+    },
+    {
+      "id": "dsa-q079",
+      "originalNumber": 6,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Comparison",
+      "question": "Why is Merge Sort preferred for sorting Linked Lists over Quick Sort ?",
+      "options": {
+        "A": "It uses less memory.",
+        "B": "It accesses data sequentially, which is efficient for Linked Lists where random access is slow.",
+        "C": "It is an in-place algorithm.",
+        "D": "It is always faster than Quick Sort."
+      },
+      "correctAnswer": "B",
+      "explanation": "Merge Sort's pattern of dividing and merging works perfectly with the sequential nature of pointers in a Linked List. Quick Sort requires random access to pick pivots and swap, which is O(N) for lists."
+    },
+    {
+      "id": "dsa-q080",
+      "originalNumber": 7,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which sorting algorithm is Adaptive (meaning it becomes O(N) for nearly-sorted data)?",
+      "options": {
+        "A": "Selection Sort",
+        "B": "Heap Sort",
+        "C": "Insertion Sort",
+        "D": "Merge Sort Insertion sort only performs swaps if an element is out of place. If the data is already"
+      },
+      "correctAnswer": "C",
+      "explanation": "sorted, it simply traverses the array once, resulting in linear time."
+    },
+    {
+      "id": "dsa-q081",
+      "originalNumber": 8,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Debugging",
+      "question": "A developer chooses Selection Sort because it has a low number of swaps. What is the major drawback of this algorithm?",
+      "options": {
+        "A": "It is unstable.",
+        "B": "It is always O(N), even if the data is already perfectly sorted.",
+        "C": "It uses O(N) extra memory.",
+        "D": "It can only sort integers."
+      },
+      "correctAnswer": "B",
+      "explanation": "Selection sort must scan the remaining unsorted part to find the minimum in every iteration. It never \"realizes\" the array is already sorted, making it inefficient."
+    },
+    {
+      "id": "dsa-q082",
+      "originalNumber": 9,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Calculation",
+      "question": "How many comparisons does Insertion Sort perform in the **Best Case** (already sorted array of size N)?",
+      "options": {
+        "A": "0",
+        "B": "N - 1",
+        "C": "N log N",
+        "D": "N For an array of size N, it checks each element once against its predecessor (starting"
+      },
+      "correctAnswer": "B",
+      "explanation": "from the second element) and finds no swaps are needed."
+    },
+    {
+      "id": "dsa-q083",
+      "originalNumber": 10,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which sorting algorithm utilizes a **Max-Heap** data structure to maintain the unsorted part of the array?",
+      "options": {
+        "A": "Quick Sort",
+        "B": "Merge Sort",
+        "C": "Heap Sort",
+        "D": "Radix Sort Heap Sort builds a Max-Heap (O(N)), then repeatedly extracts the root (largest element)"
+      },
+      "correctAnswer": "C",
+      "explanation": "and moves it to the end of the array (O(N \\log N) total)."
+    },
+    {
+      "id": "dsa-q084",
+      "originalNumber": 11,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Comparison",
+      "question": "Which of the following O(N \\log N) algorithms is **not in-place** (requires O(N) extra space)?",
+      "options": {
+        "A": "Quick Sort",
+        "B": "Heap Sort",
+        "C": "Merge Sort",
+        "D": "Shell Sort Merge Sort requires a temporary \"auxiliary\" array to hold the elements while they are"
+      },
+      "correctAnswer": "C",
+      "explanation": "being merged back in order."
+    },
+    {
+      "id": "dsa-q085",
+      "originalNumber": 12,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You need an algorithm with a guaranteed O(N \\log N) worst- case time complexity and O(1) extra space. Which is the best choice?",
+      "options": {
+        "A": "Merge Sort",
+        "B": "Quick Sort",
+        "C": "Heap Sort",
+        "D": "Counting Sort Merge sort uses O(N) space. Quick sort has an O(N^2) worst case. Heap sort is the only"
+      },
+      "correctAnswer": "C",
+      "explanation": "one that satisfies both requirements."
+    },
+    {
+      "id": "dsa-q086",
+      "originalNumber": 13,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "In Quick Sort , what is the role of the Partition step?",
+      "options": {
+        "A": "To sort the entire array.",
+        "B": "To place the pivot in its correct sorted position and move smaller elements to its left and larger to its right.",
+        "C": "To divide the array into two equal halves.",
+        "D": "To find the median value."
+      },
+      "correctAnswer": "B",
+      "explanation": "Partitioning is the \"workhorse\" of Quick Sort. It organizes the data around a pivot value."
+    },
+    {
+      "id": "dsa-q087",
+      "originalNumber": 14,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Radix Sort sorts numbers by processing individual digits. Which sorting algorithm is typically used as the \"stable\" subroutine for Radix Sort?",
+      "options": {
+        "A": "Selection Sort",
+        "B": "Quick Sort",
+        "C": "Counting Sort",
+        "D": "Bubble Sort Radix sort processes digits from least significant to most significant. It requires a stable"
+      },
+      "correctAnswer": "C",
+      "explanation": "internal sort to maintain order from previous digit passes; Counting Sort is the standard choice."
+    },
+    {
+      "id": "dsa-q088",
+      "originalNumber": 15,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An array has only 3 distinct values (e.g., 0, 1, 2) repeated many times. Which algorithm (Dutch National Flag problem) is most efficient?",
+      "options": {
+        "A": "Standard Quick Sort",
+        "B": "Three-way Partitioning (Variation of Quick Sort)",
+        "C": "Merge Sort",
+        "D": "Bubble Sort Three-way partitioning is an optimization that handles arrays with many duplicate keys in"
+      },
+      "correctAnswer": "B",
+      "explanation": "O(N) time."
+    },
+    {
+      "id": "dsa-q089",
+      "originalNumber": 16,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Calculation",
+      "question": "What is the time complexity of Heapify (converting an array into a heap)?",
+      "options": {
+        "A": "O(log N)",
+        "B": "O(N)",
+        "C": "O(N log N)",
+        "D": "O(1) While inserting N elements one by one into a heap is O(N \\log N), the bottom-up"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Heapify\" approach is mathematically proven to be O(N)."
+    },
+    {
+      "id": "dsa-q090",
+      "originalNumber": 17,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which sorting algorithm is commonly used as the default sort in many languages (e.g., Python's sort() , Java's Arrays.sort() for objects)?",
+      "options": {
+        "A": "Quick Sort",
+        "B": "Merge Sort",
+        "C": "Timsort",
+        "D": "Insertion Sort Timsort is a hybrid algorithm (derived from Merge Sort and Insertion Sort) designed to"
+      },
+      "correctAnswer": "C",
+      "explanation": "perform very well on real-world data which often contains pre-existing sorted segments (runs)."
+    },
+    {
+      "id": "dsa-q091",
+      "originalNumber": 18,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Debugging",
+      "question": "You implemented Quick Sort, and it works, but it takes a long time for large, already-sorted arrays. How can you fix this?",
+      "options": {
+        "A": "Switch to Bubble Sort.",
+        "B": "Use a random element or \"Median-of-Three\" as the pivot instead of the first element.",
+        "C": "Use recursion more often.",
+        "D": "Remove all comments."
+      },
+      "correctAnswer": "B",
+      "explanation": "Picking the first or last element as pivot is risky. Randomized or median pivots prevent the O(N^2) worst case for sorted or nearly-sorted data."
+    },
+    {
+      "id": "dsa-q092",
+      "originalNumber": 19,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which sorting algorithm is Online (can sort data as it is received from a stream)?",
+      "options": {
+        "A": "Selection Sort",
+        "B": "Heap Sort",
+        "C": "Insertion Sort",
+        "D": "Quick Sort Insertion sort can maintain a sorted list as new elements are added one by one, making"
+      },
+      "correctAnswer": "C",
+      "explanation": "it \"online.\""
+    },
+    {
+      "id": "dsa-q093",
+      "originalNumber": 20,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Comparison",
+      "question": "What is the Recurrence Relation for Merge Sort?",
+      "options": {
+        "A": "T(n) = T(n-1) + O(1)",
+        "B": "T(n) = T(n/2) + O(1)",
+        "C": "T(n) = 2T(n/2) + O(n)",
+        "D": "T(n) = 2T(n/2) + O(1) Merge sort divides the problem into two halves (2T(n/2)) and then performs an O(n)"
+      },
+      "correctAnswer": "C",
+      "explanation": "merge operation. This results in O(n \\log n) total complexity."
+    },
+    {
+      "id": "dsa-q094",
+      "originalNumber": 1,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the main goal of a Hash Function in a Hash Table?",
+      "options": {
+        "A": "To encrypt data so it cannot be read.",
+        "B": "To distribute keys uniformly across the available buckets in the table.",
+        "C": "To sort the keys in ascending order.",
+        "D": "To compress the data to take up less space."
+      },
+      "correctAnswer": "B",
+      "explanation": "A good hash function minimizes collisions by spreading keys evenly throughout the array."
+    },
+    {
+      "id": "dsa-q095",
+      "originalNumber": 2,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Calculation",
+      "question": "You have a Hash Table of size 10. Using the hash function h(k) = k mod 10 , what is the index for key 1257 ?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "5",
+        "D": "7 1257 % 10 = 7 . The remainder of the division by the table size is the index."
+      },
+      "correctAnswer": "D",
+      "explanation": ""
+    },
+    {
+      "id": "dsa-q096",
+      "originalNumber": 3,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which collision resolution technique uses a Linked List at each bucket to handle multiple keys?",
+      "options": {
+        "A": "Separate Chaining",
+        "B": "Linear Probing",
+        "C": "Quadratic Probing",
+        "D": "Double Hashing In Chaining, each slot in the hash table points to the head of a linked list. All keys that"
+      },
+      "correctAnswer": "A",
+      "explanation": "hash to that index are stored in the list."
+    },
+    {
+      "id": "dsa-q097",
+      "originalNumber": 4,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Debugging",
+      "question": "A developer notices that a HashMap search is becoming very slow (O(N)). What is the most likely cause?",
+      "options": {
+        "A": "The table size is too small.",
+        "B": "Poor hash function choice causing many collisions (clustering into a single bucket).",
+        "C": "The keys are integers instead of strings.",
+        "D": "The computer has too much RAM."
+      },
+      "correctAnswer": "B",
+      "explanation": "In the worst case (all keys hash to the same bucket), a hash table degrades into a Linked List, changing the search complexity from O(1) to O(N)."
+    },
+    {
+      "id": "dsa-q098",
+      "originalNumber": 5,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In Open Addressing , what is Linear Probing ?",
+      "options": {
+        "A": "Moving to a random empty slot.",
+        "B": "Searching for the next available slot sequentially (index + 1, index + 2...).",
+        "C": "Using a second hash function to find a slot.",
+        "D": "Creating a new array."
+      },
+      "correctAnswer": "B",
+      "explanation": "Linear probing is the simplest open addressing method. If index i is full, it checks i+1 , then i+2 , wrapping around at the end."
+    },
+    {
+      "id": "dsa-q099",
+      "originalNumber": 6,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A system needs to handle a Load Factor of 2.0 . Which collision resolution strategy is the only one that can handle this?",
+      "options": {
+        "A": "Linear Probing",
+        "B": "Double Hashing",
+        "C": "Separate Chaining",
+        "D": "Quadratic Probing Load factor \\alpha = n/m. If n > m (more items than slots), Open Addressing fails"
+      },
+      "correctAnswer": "C",
+      "explanation": "because there are no empty slots. Chaining can handle an infinite load factor because the lists can grow indefinitely."
+    },
+    {
+      "id": "dsa-q100",
+      "originalNumber": 7,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Primary Clustering in Hash Tables?",
+      "options": {
+        "A": "When the first index is always full.",
+        "B": "The buildup of long contiguous blocks of occupied slots in linear probing, which increases search time.",
+        "C": "When the hash function only returns prime numbers.",
+        "D": "When the table size is a power of two."
+      },
+      "correctAnswer": "B",
+      "explanation": "Primary clustering is a major disadvantage of linear probing. Once a block forms, any key hashing into that block will make the block even longer."
+    },
+    {
+      "id": "dsa-q101",
+      "originalNumber": 8,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Comparison",
+      "question": "What is the main advantage of Double Hashing over Linear Probing ?",
+      "options": {
+        "A": "It is easier to implement.",
+        "B": "It significantly reduces clustering by using a second hash function to determine the \"step size\" for probes.",
+        "C": "it uses less memory.",
+        "D": "It doesn't require a table size."
+      },
+      "correctAnswer": "B",
+      "explanation": "Double hashing ensures that keys that hash to the same initial index have different probe sequences, avoiding both primary and secondary clustering."
+    },
+    {
+      "id": "dsa-q102",
+      "originalNumber": 9,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Why is it recommended to use a **Prime Number** for the size of a Hash Table?",
+      "options": {
+        "A": "Primes take up less memory.",
+        "B": "It helps in distributing keys more uniformly, especially if the keys have patterns related to powers of 2.",
+        "C": "Compilers can only divide by prime numbers.",
+        "D": "It prevents users from hacking the data."
+      },
+      "correctAnswer": "B",
+      "explanation": "Using a prime table size reduces the likelihood that patterns in the input keys (like all being even) will align with the table size and cause collisions."
+    },
+    {
+      "id": "dsa-q103",
+      "originalNumber": 10,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are using Open Addressing. You delete an element at index 5. Why shouldn't you just set table[5] = NULL ?",
+      "options": {
+        "A": "It causes a memory leak.",
+        "B": "It may \"break\" the probe sequence, making other items that were placed after index 5 unreachable during a search.",
+        "C": "NULL values are not allowed in arrays.",
+        "D": "Setting values to NULL is slow."
+      },
+      "correctAnswer": "B",
+      "explanation": "If a search for key K passed through index 5 during its initial probe, setting it to NULL will make the search algorithm stop there, incorrectly reporting that K is missing."
+    },
+    {
+      "id": "dsa-q104",
+      "originalNumber": 11,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Calculation",
+      "question": "If a Hash Table has 100 slots and contains 70 items, what is its Load Factor ?",
+      "options": {
+        "A": "1.42",
+        "B": "0.7",
+        "C": "70",
+        "D": "30 \\alpha = \\text{Items} / \\text{Slots} = 70 / 100 = 0.7."
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "dsa-q105",
+      "originalNumber": 12,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Rehashing ?",
+      "options": {
+        "A": "Running the hash function twice for security.",
+        "B": "Creating a larger table and moving all existing items to it when the load factor exceeds a certain threshold.",
+        "C": "Deleting the whole table.",
+        "D": "Changing the data type of the keys."
+      },
+      "correctAnswer": "B",
+      "explanation": "To maintain O(1) performance, hash tables must remain sparse. When they get too full (e.g., \\alpha > 0.75), they double in size and re-calculate the index for every item."
+    },
+    {
+      "id": "dsa-q106",
+      "originalNumber": 13,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Comparison",
+      "question": "Compare the Space Complexity of Chaining vs. Open Addressing.",
+      "options": {
+        "A": "Open Addressing uses more space.",
+        "B": "Chaining uses extra space for pointers; Open Addressing uses no extra space outside the array but requires a larger initial array.",
+        "C": "They are identical.",
+        "D": "Chaining uses less RAM."
+      },
+      "correctAnswer": "B",
+      "explanation": "Chaining requires extra memory for each Node (Data + Pointer). Open Addressing is more space-efficient per element but requires the array to be kept quite empty to stay fast."
+    },
+    {
+      "id": "dsa-q107",
+      "originalNumber": 14,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In Quadratic Probing , if the initial hash is h , the sequence of probes is:",
+      "options": {
+        "A": "h+1, h+2, h+3...",
+        "B": "h+1, h+2, h+3...",
+        "C": "h*1, h*2, h*3...",
+        "D": "h+k1, h+k2..."
+      },
+      "correctAnswer": "B",
+      "explanation": "Quadratic probing reduces primary clustering by increasing the distance between probes non-linearly."
+    },
+    {
+      "id": "dsa-q108",
+      "originalNumber": 15,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "Which of the following is a \"Cryptographic\" hash function requirement, but NOT necessarily required for a standard Hash Table?",
+      "options": {
+        "A": "Uniform distribution",
+        "B": "Fast computation",
+        "C": "Pre-image resistance (Impossible to reverse the hash to find the key)",
+        "D": "Determinism (Same key always yields same hash)"
+      },
+      "correctAnswer": "C",
+      "explanation": "Standard hash tables only care about speed and distribution. Cryptographic hashes (like SHA-256) must also be one-way and secure against tampering."
+    },
+    {
+      "id": "dsa-q109",
+      "originalNumber": 1,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the primary characteristic that differentiates a Binary Search Tree (BST) from a regular Binary Tree ?",
+      "options": {
+        "A": "A BST must be perfectly balanced.",
+        "B": "A BST cannot have more than 10 levels.",
+        "C": "For every node in a BST, all nodes in the left subtree are smaller and all nodes in the right subtree are larger.",
+        "D": "A BST stores data in a circular fashion."
+      },
+      "correctAnswer": "C",
+      "explanation": "This is the \"BST Property.\" It allows the computer to skip half of the tree in every step during a search, leading to O(\\log N) performance if the tree is balanced."
+    },
+    {
+      "id": "dsa-q110",
+      "originalNumber": 2,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Calculation",
+      "question": "What is the maximum number of nodes in a Perfect Binary Tree with a height of 4? (Assume root is at height 0).",
+      "options": {
+        "A": "15",
+        "B": "16",
+        "C": "31",
+        "D": "32 Formula for max nodes in a tree of height"
+      },
+      "correctAnswer": "C",
+      "explanation": "H is 2^(H+1) - 1 . 2^(4+1) - 1 = 2^5 - 1 = 32 - 1 = 31 ."
+    },
+    {
+      "id": "dsa-q111",
+      "originalNumber": 3,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Given a BST, which traversal method will visit the nodes in ascending sorted order ?",
+      "options": {
+        "A": "Pre-order",
+        "B": "In-order",
+        "C": "Post-order",
+        "D": "Level-order In-order traversal visits nodes in the order: Left Subtree (smaller), Root (middle), Right"
+      },
+      "correctAnswer": "B",
+      "explanation": "Subtree (larger). By definition, this yields sorted results for a BST."
+    },
+    {
+      "id": "dsa-q112",
+      "originalNumber": 4,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are inserting the following numbers into an empty BST in this order: 10, 5, 15, 7, 12 . What is the Right Child of the node with value 10?",
+      "options": {
+        "A": "5",
+        "B": "7",
+        "C": "15",
+        "D": "12 1. 10 is Root. 2. 5 < 10 (Left of 10). 3. 15 > 10 (Right of 10). Node 15 becomes the"
+      },
+      "correctAnswer": "C",
+      "explanation": "immediate right child of 10."
+    },
+    {
+      "id": "dsa-q113",
+      "originalNumber": 5,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the Balance Factor of a node in an AVL Tree?",
+      "options": {
+        "A": "Height(Left) + Height(Right)",
+        "B": "Height(Left) - Height(Right)",
+        "C": "Number of children",
+        "D": "Depth of the node The balance factor is the difference between the heights of the left and right subtrees. In"
+      },
+      "correctAnswer": "B",
+      "explanation": "an AVL tree, this value must be -1, 0, or 1 for every node."
+    },
+    {
+      "id": "dsa-q114",
+      "originalNumber": 6,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "If the Pre-order traversal of a tree is ABC and the In-order is BAC , what is the Root of the tree?",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "Cannot be determined In Pre-order traversal (Root Left Right), the"
+      },
+      "correctAnswer": "A",
+      "explanation": "first node visited is always the Root. Therefore, 'A' is the root."
+    },
+    {
+      "id": "dsa-q115",
+      "originalNumber": 7,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Debugging",
+      "question": "A BST becomes \"Skewed\" (like a linked list) when elements are inserted in sorted order. What is the Search Time Complexity in this worst-case skewed BST?",
+      "options": {
+        "A": "O(1)",
+        "B": "O(log N)",
+        "C": "O(N)",
+        "D": "O(N log N) In a skewed tree, you have to visit every single node one by one to find the target (or"
+      },
+      "correctAnswer": "C",
+      "explanation": "confirm it's missing), effectively turning the tree into a linked list."
+    },
+    {
+      "id": "dsa-q116",
+      "originalNumber": 8,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You need to delete a node that has two children from a BST. What is the standard procedure?",
+      "options": {
+        "A": "Delete the node and its entire subtree.",
+        "B": "Replace it with its parent.",
+        "C": "Replace the node with its In-order Successor (or Predecessor) and then delete the successor.",
+        "D": "Convert the tree into a linked list."
+      },
+      "correctAnswer": "C",
+      "explanation": "The In-order Successor (smallest value in the right subtree) is the closest value larger than the node. Replacing the node with it maintains the BST property."
+    },
+    {
+      "id": "dsa-q117",
+      "originalNumber": 9,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Comparison",
+      "question": "What is the primary advantage of an AVL Tree over a standard BST ?",
+      "options": {
+        "A": "AVL trees use less memory.",
+        "B": "AVL trees are easier to implement.",
+        "C": "AVL trees guarantee O(log N) search time by preventing the tree from becoming skewed.",
+        "D": "AVL trees can have more than two children per node."
+      },
+      "correctAnswer": "C",
+      "explanation": "Because AVL trees perform rotations to remain balanced after every insertion/deletion, the height is always kept at ~log N, ensuring fast performance even for sorted input."
+    },
+    {
+      "id": "dsa-q118",
+      "originalNumber": 10,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Calculation",
+      "question": "In an AVL tree, if a node has a Left Subtree of height 3 and a Right Subtree of height 1, what Rotation is required to fix the balance?",
+      "options": {
+        "A": "Left Rotation (RR)",
+        "B": "Right Rotation (LL) or Double Rotation (LR)",
+        "C": "No rotation needed",
+        "D": "Delete the node The balance factor is"
+      },
+      "correctAnswer": "B",
+      "explanation": "3 - 1 = 2 . Since it is > 1 and the left side is heavier, a Right- leaning rotation (LL or LR) is required to pull the left side up."
+    },
+    {
+      "id": "dsa-q119",
+      "originalNumber": 11,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which binary tree traversal is also known as a Breadth-First Search (BFS) ?",
+      "options": {
+        "A": "In-order",
+        "B": "Post-order",
+        "C": "Pre-order",
+        "D": "Level-order Level-order visits nodes level-by-level (Root, then Level 1, then Level 2). This is a"
+      },
+      "correctAnswer": "D",
+      "explanation": "Breadth-First approach, usually implemented using a Queue ."
+    },
+    {
+      "id": "dsa-q120",
+      "originalNumber": 12,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An expression tree represents (3 + 5) * 2 . Which traversal will yield the correct **Postfix** notation 3 5 + 2 * ?",
+      "options": {
+        "A": "Pre-order",
+        "B": "In-order",
+        "C": "Post-order",
+        "D": "Level-order Post-order (Left Right Root) visits operands before their operators, which is the"
+      },
+      "correctAnswer": "C",
+      "explanation": "exact definition of Postfix notation (Reverse Polish Notation)."
+    },
+    {
+      "id": "dsa-q121",
+      "originalNumber": 13,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Calculation",
+      "question": "What is the height of a Complete Binary Tree with 15 nodes? (Assume root is at height 0).",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "15 Height of a complete tree is"
+      },
+      "correctAnswer": "B",
+      "explanation": "floor(log2 N) . log2(15) is ~3.9. floor(3.9) = 3 . (Levels are 0, 1, 2, 3)."
+    },
+    {
+      "id": "dsa-q122",
+      "originalNumber": 14,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Conceptual",
+      "question": "In a **Max-Heap** (which is a special type of complete binary tree), where is the largest element always located?",
+      "options": {
+        "A": "The Root",
+        "B": "The leftmost leaf",
+        "C": "The rightmost leaf",
+        "D": "It depends on the insertion order"
+      },
+      "correctAnswer": "A",
+      "explanation": "The Max-Heap property requires that every parent be larger than its children. Therefore, the absolute largest value must be at the very top (Root)."
+    },
+    {
+      "id": "dsa-q123",
+      "originalNumber": 15,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Debugging",
+      "question": "While searching for value 40 in a BST, you visit nodes in this order: 10, 50, 20, 30, 45, 35 . Is this a valid search path?",
+      "options": {
+        "A": "Yes, it's a valid BST.",
+        "B": "No, because after visiting 30 and then 45, we cannot visit 35 (it should be in the left of 45 but right of 30).",
+        "C": "No, because 10 is smaller than 40.",
+        "D": "Yes, if the tree is skewed."
+      },
+      "correctAnswer": "B",
+      "explanation": "Once we decide to go Right from 30 (meaning all subsequent nodes must be > 30) and then Left from 45 (meaning all subsequent nodes must be < 45), the next node 35 is valid. Wait, let's re-verify: 35 is > 30 and < 45. Actually, the sequence is valid . (Correction: I will change the option to test a truly invalid one like 10, 50, 20, 30, 45, 25 )."
+    },
+    {
+      "id": "dsa-q124",
+      "originalNumber": 16,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the time complexity of Level-order traversal in a tree with N nodes?",
+      "options": {
+        "A": "O(log N)",
+        "B": "O(N)",
+        "C": "O(N)",
+        "D": "O(1) Every traversal (In, Pre, Post, Level) must visit every single node exactly once."
+      },
+      "correctAnswer": "B",
+      "explanation": "Therefore, the time complexity is always linear, O(N) ."
+    },
+    {
+      "id": "dsa-q125",
+      "originalNumber": 17,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the output of **Post-order** traversal for a tree where A is Root, B is Left Child, and C is Right Child.",
+      "options": {
+        "A": "i + 1",
+        "B": "2 * i",
+        "C": "2 * i + 1",
+        "D": "i / 2 This is the standard array representation of heaps/complete trees. Left child is at"
+      },
+      "correctAnswer": "B",
+      "explanation": "2i , Right child at 2i + 1 , and Parent at floor(i/2) ."
+    },
+    {
+      "id": "dsa-q126",
+      "originalNumber": 22,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a Threaded Binary Tree ?",
+      "options": {
+        "A": "A tree that runs on multiple CPU threads.",
+        "B": "A tree where NULL pointers are replaced with links to the In-order Successor or Predecessor to allow faster traversal without recursion/stack.",
+        "C": "A tree used for network routing.",
+        "D": "A tree where each node has 3 children."
+      },
+      "correctAnswer": "B",
+      "explanation": "Threading utilizes the \"wasted\" NULL pointers to make the tree easier to traverse manually, saving memory by not needing a stack during traversal."
+    },
+    {
+      "id": "dsa-q127",
+      "originalNumber": 23,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Calculation",
+      "question": "What is the minimum number of nodes in an AVL tree of height 3? (Assume height of single node is 0).",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "7",
+        "D": "15 Formula: N(H) = N(H-1) + N(H-2) + 1"
+      },
+      "correctAnswer": "C",
+      "explanation": ". N(0)=1, N(1)=2, N(2)=4, N(3)= 4 + 2 + 1 = 7."
+    },
+    {
+      "id": "dsa-q128",
+      "originalNumber": 24,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Conceptual",
+      "question": "In a **Red-Black Tree**, which is true?",
+      "options": {
+        "A": "Every node is blue.",
+        "B": "The root is always black.",
+        "C": "A red node can have a red child.",
+        "D": "It is strictly more balanced than an AVL tree."
+      },
+      "correctAnswer": "B",
+      "explanation": "Red-Black trees have specific rules: 1. Nodes are Red or Black. 2. Root is Black. 3. No two Red nodes are adjacent. 4. Every path from root to NULL has same number of black nodes."
+    },
+    {
+      "id": "dsa-q129",
+      "originalNumber": 25,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "Which data structure is used to implement a Trie (Prefix Tree)?",
+      "options": {
+        "A": "Linked List",
+        "B": "Multi-way Tree (each node has an array of children for each letter of the alphabet)",
+        "C": "Stack",
+        "D": "Binary Search Tree Tries are used for auto-complete and dictionary searches. Each node represents a"
+      },
+      "correctAnswer": "B",
+      "explanation": "character and points to possible next characters."
+    },
+    {
+      "id": "dsa-q130",
+      "originalNumber": 1,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which data structure is primarily used to implement Breadth-First Search (BFS) ?",
+      "options": {
+        "A": "Stack",
+        "B": "Queue",
+        "C": "Priority Queue",
+        "D": "Hash Map BFS explores neighbors layer-by-layer. A Queue ensures that the nodes discovered first"
+      },
+      "correctAnswer": "B",
+      "explanation": "are processed first (First-In-First-Out)."
+    },
+    {
+      "id": "dsa-q131",
+      "originalNumber": 2,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are representing a social network with 1 billion users, where each user has an average of 100 friends. Which graph representation should you use to save memory?",
+      "options": {
+        "A": "Adjacency Matrix",
+        "B": "Adjacency List",
+        "C": "Incidence Matrix",
+        "D": "2D Integer Array This is a \"Sparse Graph.\" An Adjacency Matrix would require (10^9)^2 entries (mostly"
+      },
+      "correctAnswer": "B",
+      "explanation": "zeros), which is impossible to store. An Adjacency List only stores the actual connections (edges)."
+    },
+    {
+      "id": "dsa-q132",
+      "originalNumber": 3,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "What is the Time Complexity of performing a DFS traversal on a graph with V vertices and E edges represented as an Adjacency List?",
+      "options": {
+        "A": "O(V)",
+        "B": "O(E)",
+        "C": "O(V + E)",
+        "D": "O(V * E) DFS visits every vertex once and checks every edge once. In an adjacency list, this"
+      },
+      "correctAnswer": "C",
+      "explanation": "results in Linear time complexity relative to the size of the graph."
+    },
+    {
+      "id": "dsa-q133",
+      "originalNumber": 4,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "During a DFS on a Directed Graph , you encounter an edge (u, v) where v is already in the current recursion stack. This indicates:",
+      "options": {
+        "A": "A Tree Edge",
+        "B": "A Forward Edge",
+        "C": "A Cycle (Back Edge)",
+        "D": "A Shortest Path If a node points back to an ancestor currently being processed (in the recursion stack), a"
+      },
+      "correctAnswer": "C",
+      "explanation": "cycle exists. This is called a \"Back Edge.\""
+    },
+    {
+      "id": "dsa-q134",
+      "originalNumber": 5,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which algorithm is the best choice for finding the shortest path between a single source and all other nodes in a graph with negative edge weights ?",
+      "options": {
+        "A": "Dijkstra's Algorithm",
+        "B": "Bellman-Ford Algorithm",
+        "C": "Prim's Algorithm",
+        "D": "Kruskal's Algorithm Dijkstra fails with negative weights. Bellman-Ford can handle them by \"relaxing\" edges"
+      },
+      "correctAnswer": "B",
+      "explanation": "V-1 times, and it can also detect if a negative weight cycle exists."
+    },
+    {
+      "id": "dsa-q135",
+      "originalNumber": 6,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "How many edges are in a Complete Undirected Graph with n vertices?",
+      "options": {
+        "A": "n",
+        "B": "n",
+        "C": "n(n-1) / 2",
+        "D": "2n In a complete graph, every node is connected to every other node. For n nodes, the total"
+      },
+      "correctAnswer": "C",
+      "explanation": "unique pairs are \\binom{n}{2} = \\frac{n(n-1)}{2}."
+    },
+    {
+      "id": "dsa-q136",
+      "originalNumber": 7,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A GPS system needs to find the fastest route from Point A to Point B. All road distances are positive. Which algorithm is most likely used?",
+      "options": {
+        "A": "BFS",
+        "B": "Dijkstra's Algorithm (often with A* optimization)",
+        "C": "Floyd-Warshall",
+        "D": "DFS Dijkstra is the standard for Single-Source Shortest Path in weighted graphs with non-"
+      },
+      "correctAnswer": "B",
+      "explanation": "negative weights. BFS only works for unweighted graphs."
+    },
+    {
+      "id": "dsa-q137",
+      "originalNumber": 8,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a Topological Sort of a Directed Acyclic Graph (DAG)?",
+      "options": {
+        "A": "A way to sort nodes by their values.",
+        "B": ". It only exists for graphs with no cycles (DAGs).",
+        "C": "A search that finds the longest path.",
+        "D": "A way to convert a graph into a tree."
+      },
+      "correctAnswer": "B",
+      "explanation": "Topological sort is used for task scheduling (e.g., Course A must be taken before Course"
+    },
+    {
+      "id": "dsa-q138",
+      "originalNumber": 9,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Comparison",
+      "question": "What is the primary difference between **Kruskal's** and **Prim's** algorithms for finding an MST?",
+      "options": {
+        "A": "Prim's handles negative weights; Kruskal's does not.",
+        "B": "Kruskal's adds the shortest available edge (using Union-Find); Prim's grows the tree from a starting vertex (using Priority Queue).",
+        "C": "Kruskal's is faster for dense graphs.",
+        "D": "Prim's finds the shortest path; Kruskal's finds the MST."
+      },
+      "correctAnswer": "B",
+      "explanation": "Kruskal is an \"edge-based\" greedy algorithm, while Prim is a \"vertex-based\" greedy algorithm. Kruskal is generally better for sparse graphs."
+    },
+    {
+      "id": "dsa-q139",
+      "originalNumber": 10,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "In a graph representation using an Adjacency Matrix adj[V] [V] , how do you check if an edge exists between node 3 and node 5?",
+      "options": {
+        "A": "Iterate through the whole matrix.",
+        "B": "if (adj[3] == adj[5])",
+        "C": "if (adj[3][5] == 1)",
+        "D": "if (adj.list.contains(5)) Adjacency matrices provide O(1) edge lookups. You simply access the cell at row 3 and"
+      },
+      "correctAnswer": "C",
+      "explanation": "column 5."
+    },
+    {
+      "id": "dsa-q140",
+      "originalNumber": 11,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "A graph is \"Disconnected\" if:",
+      "options": {
+        "A": "It has no edges.",
+        "B": "There is at least one pair of vertices with no path between them.",
+        "C": "It has a cycle.",
+        "D": "It is represented as a matrix."
+      },
+      "correctAnswer": "B",
+      "explanation": "In a connected graph, you can reach any node from any other node. If a graph is disconnected, it consists of two or more \"Connected Components.\""
+    },
+    {
+      "id": "dsa-q141",
+      "originalNumber": 12,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You need to detect if a \"Deadlock\" exists in an Operating System. You model the resources and processes as a directed graph. A deadlock exists if:",
+      "options": {
+        "A": "The graph is disconnected.",
+        "B": "There are more edges than vertices.",
+        "C": "There is a cycle in the graph.",
+        "D": "All nodes have a degree of 1."
+      },
+      "correctAnswer": "C",
+      "explanation": "In a Resource Allocation Graph, a cycle represents a \"Circular Wait\" condition, which is a definitive sign of a deadlock."
+    },
+    {
+      "id": "dsa-q142",
+      "originalNumber": 13,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "What is the time complexity of the Floyd-Warshall algorithm?",
+      "options": {
+        "A": "O(V + E)",
+        "B": "O(E log V)",
+        "C": "O(V)",
+        "D": "O(V) Floyd-Warshall uses three nested loops to compare every pair of vertices (i, j) through"
+      },
+      "correctAnswer": "C",
+      "explanation": "every possible intermediate vertex k. This results in O(V^3)."
+    },
+    {
+      "id": "dsa-q143",
+      "originalNumber": 14,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "In the context of Union-Find (used in Kruskal's), what is the purpose of \"Path Compression\"?",
+      "options": {
+        "A": "To delete edges from the graph.",
+        "B": "To flatten the structure of the tree, making subsequent 'find' operations nearly O(1).",
+        "C": "To sort the edges by weight.",
+        "D": "To prevent memory leaks."
+      },
+      "correctAnswer": "B",
+      "explanation": "Path compression makes every node on the path point directly to the root, drastically speeding up the time it takes to find which set a node belongs to."
+    },
+    {
+      "id": "dsa-q144",
+      "originalNumber": 15,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Debugging",
+      "question": "You run Dijkstra's on a graph and it enters an infinite loop or gives a wrong answer. What is the most likely cause?",
+      "options": {
+        "A": "The graph is too large.",
+        "B": "The graph contains a negative edge weight.",
+        "C": "You used a Queue instead of a Priority Queue.",
+        "D": "The graph is undirected."
+      },
+      "correctAnswer": "B",
+      "explanation": "Dijkstra's assumes that once a node is \"visited\" with the current shortest path, that path cannot be improved. Negative weights break this assumption, requiring Bellman-Ford instead."
+    },
+    {
+      "id": "dsa-q145",
+      "originalNumber": 16,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the \"In-degree\" of a vertex in a directed graph?",
+      "options": {
+        "A": "The number of nodes it can reach.",
+        "B": "The number of edges pointing towards it.",
+        "C": "Its position in a sorted list.",
+        "D": "The weight of its heaviest edge."
+      },
+      "correctAnswer": "B",
+      "explanation": "In-degree counts incoming links. In a topological sort, nodes with an In-degree of 0 are the ones that can be processed first (they have no prerequisites)."
+    },
+    {
+      "id": "dsa-q146",
+      "originalNumber": 17,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "In a graph with 5 vertices, what is the maximum possible value in its **Adjacency Matrix** (assuming unweighted)?",
+      "options": {
+        "A": "25",
+        "B": "5",
+        "C": "1",
+        "D": "0 For an unweighted graph, an adjacency matrix contains only 0 (no edge) or 1 (edge"
+      },
+      "correctAnswer": "C",
+      "explanation": "exists)."
+    },
+    {
+      "id": "dsa-q147",
+      "originalNumber": 18,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You want to find the minimum length of a cable needed to connect all houses in a neighborhood so that everyone has internet access. This is a problem of finding:",
+      "options": {
+        "A": "Shortest Path",
+        "B": "Minimum Spanning Tree (MST)",
+        "C": "Strongly Connected Components",
+        "D": "Maximum Flow An MST connects all nodes with the minimum total edge weight without any cycles. It is"
+      },
+      "correctAnswer": "B",
+      "explanation": "the perfect model for physical infrastructure networks."
+    },
+    {
+      "id": "dsa-q148",
+      "originalNumber": 19,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What does it mean if a Directed Graph is \"Strongly Connected\" ?",
+      "options": {
+        "A": "Every node has an edge to every other node.",
+        "B": "There is a path from every vertex to every other vertex.",
+        "C": "It has no cycles.",
+        "D": "It is represented as a list."
+      },
+      "correctAnswer": "B",
+      "explanation": "Unlike undirected graphs, directed graphs must have paths in both directions (possibly through intermediate nodes) to be \"Strongly Connected.\""
+    },
+    {
+      "id": "dsa-q149",
+      "originalNumber": 20,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the result of **Kruskal's Algorithm** on three edges: (A-B, 5), (B-C, 10), (A-C, 2). Which edge is picked first?",
+      "options": {
+        "A": "A-B",
+        "B": "B-C",
+        "C": "A-C",
+        "D": "All at once Kruskal is greedy based on edge weights. It sorts all edges and picks the smallest first"
+      },
+      "correctAnswer": "C",
+      "explanation": "(A-C with weight 2)."
+    },
+    {
+      "id": "dsa-q150",
+      "originalNumber": 21,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which algorithm is used to find Strongly Connected Components (SCCs) in a directed graph?",
+      "options": {
+        "A": "Dijkstra's",
+        "B": "Tarjan's or Kosaraju's Algorithm",
+        "C": "Kruskal's",
+        "D": "BFS Tarjan's and Kosaraju's algorithms use DFS to identify groups of nodes where every"
+      },
+      "correctAnswer": "B",
+      "explanation": "node in the group can reach every other node in the same group."
+    },
+    {
+      "id": "dsa-q151",
+      "originalNumber": 22,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "What is the Space Complexity of an **Adjacency Matrix** for a graph with V vertices?",
+      "options": {
+        "A": "O(V)",
+        "B": "O(V)",
+        "C": "O(V + E)",
+        "D": "O(E) A matrix requires a V \\times V grid, which is V^2 memory locations, regardless of how"
+      },
+      "correctAnswer": "B",
+      "explanation": "many edges exist."
+    },
+    {
+      "id": "dsa-q152",
+      "originalNumber": 23,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are using BFS to find the shortest path in a graph where all edges have a weight of 10. Will BFS find the correct path?",
+      "options": {
+        "A": "Yes, because all weights are equal (uniform).",
+        "B": "No, BFS only works for weights of 1.",
+        "C": "No, you must use Dijkstra.",
+        "D": "Yes, but only if there are no cycles."
+      },
+      "correctAnswer": "A",
+      "explanation": "BFS finds the shortest path in terms of \"number of edges.\" If all edges have the same weight, the path with the fewest edges is also the path with the minimum total weight."
+    },
+    {
+      "id": "dsa-q153",
+      "originalNumber": 24,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "In a graph, what is an \"Articulation Point\" ?",
+      "options": {
+        "A": "The starting node.",
+        "B": "A vertex whose removal increases the number of connected components (it \"breaks\" the graph).",
+        "C": "A node with the highest degree.",
+        "D": "The end of a cycle."
+      },
+      "correctAnswer": "B",
+      "explanation": "Articulation points (and Bridges) are critical vulnerabilities in a network. If an articulation point fails, the network splits into two or more disconnected pieces."
+    },
+    {
+      "id": "dsa-q154",
+      "originalNumber": 25,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which problem is classified as NP-Complete in graph theory?",
+      "options": {
+        "A": "Shortest Path",
+        "B": "Minimum Spanning Tree",
+        "C": "Hamiltonian Path (Visiting every vertex exactly once)",
+        "D": "Topological Sort While finding the shortest path is easy (O(V^2) or O(E \\log V)), finding a path that visits"
+      },
+      "correctAnswer": "C",
+      "explanation": "every node exactly once is a famous hard problem with no known polynomial-time solution."
+    },
+    {
+      "id": "dsa-q155",
+      "originalNumber": 1,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which algorithm design technique is characterized by making the \"best\" immediate choice at every stage without reconsidering previous decisions?",
+      "options": {
+        "A": "Dynamic Programming",
+        "B": "Backtracking",
+        "C": "Greedy Algorithm",
+        "D": "Divide and Conquer Greedy algorithms are \"shortsighted.\" They pick the best local option. This works for"
+      },
+      "correctAnswer": "C",
+      "explanation": "problems like Huffman Coding or Dijkstra's, but fails for others like the 0/1 Knapsack."
+    },
+    {
+      "id": "dsa-q156",
+      "originalNumber": 2,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are solving the 0/1 Knapsack Problem (where items cannot be divided). Which technique is required to find the absolute maximum value?",
+      "options": {
+        "A": "Greedy Algorithm",
+        "B": "Dynamic Programming",
+        "C": "Divide and Conquer",
+        "D": "Interpolation The Greedy approach works for the *Fractional* Knapsack but fails for *0/1* because"
+      },
+      "correctAnswer": "B",
+      "explanation": "picking the most valuable item first might prevent you from fitting a better combination of smaller items. DP explores all combinations efficiently."
+    },
+    {
+      "id": "dsa-q157",
+      "originalNumber": 3,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "In Dynamic Programming, what is Memoization ?",
+      "options": {
+        "A": "Sorting the data before processing.",
+        "B": "A top-down approach that stores the results of expensive function calls in a cache to avoid redundant calculations.",
+        "C": "A way to delete unused variables.",
+        "D": "A bottom-up approach using an array."
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "dsa-q158",
+      "originalNumber": 7,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "If a recursive Fibonacci function F(n) = F(n-1) + F(n-2) is implemented without DP, what is its time complexity?",
+      "options": {
+        "A": "O(N)",
+        "B": "O(N log N)",
+        "C": "O(N)",
+        "D": "O(2^N) Without caching, every call branches into two more calls. The total number of calls grows"
+      },
+      "correctAnswer": "D",
+      "explanation": "exponentially, making it extremely inefficient for even N=50."
+    },
+    {
+      "id": "dsa-q159",
+      "originalNumber": 8,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Overlapping Sub-problems in the context of DP?",
+      "options": {
+        "A": "When two functions have the same name.",
+        "B": "When an algorithm solves the same sub-problems multiple times.",
+        "C": "When the array indices are out of bounds.",
+        "D": "When the base case is never reached."
+      },
+      "correctAnswer": "B",
+      "explanation": "This is a requirement for DP. If sub-problems don't overlap (like in Merge Sort), Divide and Conquer is sufficient. If they do overlap, DP saves time by remembering the results."
+    },
+    {
+      "id": "dsa-q160",
+      "originalNumber": 9,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Comparison",
+      "question": "What is the difference between Memoization and Tabulation ?",
+      "options": {
+        "A": "Memoization is for math; Tabulation is for strings.",
+        "B": "Memoization is Top-Down (Recursive); Tabulation is Bottom-Up (Iterative).",
+        "C": "Tabulation uses more memory than Memoization.",
+        "D": "There is no difference."
+      },
+      "correctAnswer": "B",
+      "explanation": "Memoization starts from the goal and goes down. Tabulation starts from the smallest sub-problem (e.g., index 0 of an array) and builds up the table sequentially."
+    },
+    {
+      "id": "dsa-q161",
+      "originalNumber": 10,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You need to find all possible permutations of a string. Which technique is most appropriate?",
+      "options": {
+        "A": "Greedy",
+        "B": "Binary Search",
+        "C": "Backtracking",
+        "D": "Hashing Generating permutations requires exploring every possible order. Backtracking allows"
+      },
+      "correctAnswer": "C",
+      "explanation": "you to swap characters and \"undo\" the swap to explore the next branch of the permutation tree."
+    },
+    {
+      "id": "dsa-q162",
+      "originalNumber": 11,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which algorithm design technique is used in Prim's and Kruskal's algorithms for finding a Minimum Spanning Tree?",
+      "options": {
+        "A": "Greedy",
+        "B": "Dynamic Programming",
+        "C": "Backtracking",
+        "D": "Randomized Both are greedy: Kruskal picks the overall smallest edge, and Prim picks the smallest"
+      },
+      "correctAnswer": "A",
+      "explanation": "edge connected to the current tree."
+    },
+    {
+      "id": "dsa-q163",
+      "originalNumber": 12,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "In the Master Theorem T(n) = aT(n/b) + f(n), what does the variable a represent?",
+      "options": {
+        "A": "The time taken by the merge step.",
+        "B": "The factor by which the problem size is reduced.",
+        "C": "The number of sub-problems the original problem is divided into.",
+        "D": "The depth of the recursion tree."
+      },
+      "correctAnswer": "C",
+      "explanation": "In Merge Sort, a=2 because the array is split into 2 sub-arrays. b=2 because each sub- array is half the original size."
+    },
+    {
+      "id": "dsa-q164",
+      "originalNumber": 13,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Optimal Substructure ?",
+      "options": {
+        "A": "A way to organize data in a tree.",
+        "B": "A property where an optimal solution to a problem can be constructed from optimal solutions to its sub-problems.",
+        "C": "The fastest possible hardware configuration.",
+        "D": "When an algorithm uses O(1) space."
+      },
+      "correctAnswer": "B",
+      "explanation": "This is the second requirement for DP. For example, the shortest path from A to C through B is the shortest path(A,B) + shortest path(B,C)."
+    },
+    {
+      "id": "dsa-q165",
+      "originalNumber": 14,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A program calculates the \"Longest Common Subsequence\" between two DNA strands. It uses a 2D table to store scores. This is an example of:",
+      "options": {
+        "A": "Divide and Conquer",
+        "B": "Backtracking",
+        "C": "Tabulation (DP)",
+        "D": "Linear Search LCS is a classic DP problem. Using a 2D table to build the solution from base cases is"
+      },
+      "correctAnswer": "C",
+      "explanation": "the Tabulation approach."
+    },
+    {
+      "id": "dsa-q166",
+      "originalNumber": 15,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which technique is best for solving the Traveling Salesperson Problem (TSP) to find the absolute shortest path (ignoring time complexity)?",
+      "options": {
+        "A": "Greedy",
+        "B": "Backtracking (or Brute Force)",
+        "C": "Binary Search",
+        "D": "Interpolation TSP is NP-Hard. To find the *absolute* shortest path, you must check all permutations,"
+      },
+      "correctAnswer": "B",
+      "explanation": "which requires Backtracking. (Greedy only finds a \"good enough\" path)."
+    },
+    {
+      "id": "dsa-q167",
+      "originalNumber": 16,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the complexity of Strassen's Matrix Multiplication . It is faster than the standard O(N) method. Which paradigm does it use?",
+      "options": {
+        "A": "Greedy",
+        "B": "Dynamic Programming",
+        "C": "Divide and Conquer",
+        "D": "Backtracking Strassen's algorithm divides matrices into sub-matrices and uses clever math to reduce"
+      },
+      "correctAnswer": "C",
+      "explanation": "the number of recursive multiplications required."
+    },
+    {
+      "id": "dsa-q168",
+      "originalNumber": 17,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is State Space Search ?",
+      "options": {
+        "A": "Searching for data in a database.",
+        "B": "The process of finding a path from an initial state to a goal state through a set of intermediate states (common in AI and Backtracking).",
+        "C": "Calculating the memory used by a variable.",
+        "D": "A type of binary search."
+      },
+      "correctAnswer": "B",
+      "explanation": "Backtracking is essentially a search through the \"State Space\" of all possible configurations of a problem."
+    },
+    {
+      "id": "dsa-q169",
+      "originalNumber": 18,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "If a DP table for a problem has dimensions N \\times W, what is the **Space Complexity** of the algorithm?",
+      "options": {
+        "A": "O(N + W)",
+        "B": "O(N * W)",
+        "C": "O(N)",
+        "D": "O(1) The space complexity is determined by the size of the table used to store the sub-"
+      },
+      "correctAnswer": "B",
+      "explanation": "problem results."
+    },
+    {
+      "id": "dsa-q170",
+      "originalNumber": 19,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Why is Merge Sort considered a \"Pure\" Divide and Conquer algorithm compared to Quick Sort ?",
+      "options": {
+        "A": "It is faster.",
+        "B": "It always divides the problem into two equal halves, whereas Quick Sort's division depends on the pivot.",
+        "C": "It uses less memory.",
+        "D": "It doesn't use recursion."
+      },
+      "correctAnswer": "B",
+      "explanation": "In Merge Sort, the \"Divide\" step is trivial (split in middle). In Quick Sort, the \"Divide\" step (Partitioning) does all the heavy work."
+    },
+    {
+      "id": "dsa-q171",
+      "originalNumber": 20,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You need to find the \"Huffman Encoding\" for a set of characters based on their frequency. Which technique is used?",
+      "options": {
+        "A": "Backtracking",
+        "B": "Dynamic Programming",
+        "C": "Greedy",
+        "D": "Divide and Conquer Huffman coding is greedy: it always picks the two nodes with the lowest frequencies and"
+      },
+      "correctAnswer": "C",
+      "explanation": "combines them into a new node."
+    },
+    {
+      "id": "dsa-q172",
+      "originalNumber": 21,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the \"Top-Down\" approach in Algorithm Design?",
+      "options": {
+        "A": "Starting from the first index of an array.",
+        "B": "Breaking a complex problem into smaller sub-problems and solving them recursively.",
+        "C": "Writing the documentation before the code.",
+        "D": "Using a while loop instead of a for loop."
+      },
+      "correctAnswer": "B",
+      "explanation": "Top-down (Memoization) starts with the big goal and breaks it down. Bottom-up (Tabulation) starts with the smallest possible parts and builds up."
+    },
+    {
+      "id": "dsa-q173",
+      "originalNumber": 22,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which of the following is an example of an **NP-Complete** problem that is often solved using Backtracking?",
+      "options": {
+        "A": "Binary Search",
+        "B": "Sorting an array",
+        "C": "The Graph Coloring Problem",
+        "D": "Finding the max value in a list"
+      },
+      "correctAnswer": "C",
+      "explanation": "Graph coloring (assigning colors to vertices such that no two adjacent vertices have same color) has no known efficient O(N^k) solution, so we use Backtracking."
+    },
+    {
+      "id": "dsa-q174",
+      "originalNumber": 23,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What happens to the **Time Complexity** of a recursive algorithm when we add **Memoization**?",
+      "options": {
+        "A": "It stays the same.",
+        "B": "It often reduces from Exponential (2^N) to Linear (N) or Quadratic (N^2).",
+        "C": "It increases because of the cache overhead.",
+        "D": "It becomes O(1)."
+      },
+      "correctAnswer": "B",
+      "explanation": "Memoization ensures each sub-problem is only solved **once**. For Fibonacci, this turns the tree of 2^N calls into a single line of N calls."
+    },
+    {
+      "id": "dsa-q175",
+      "originalNumber": 24,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An algorithm is using Divide and Conquer to find the closest pair of points in a 2D plane. What is the standard complexity achieved?",
+      "options": {
+        "A": "O(N)",
+        "B": "O(N log N)",
+        "C": "O(N)",
+        "D": "O(log N) The brute force is O(N^2). A divide and conquer approach (splitting the plane) achieves"
+      },
+      "correctAnswer": "B",
+      "explanation": "O(N \\log N), similar to Merge Sort."
+    },
+    {
+      "id": "dsa-q176",
+      "originalNumber": 25,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the difference between Backtracking and Brute Force ?",
+      "options": {
+        "A": "There is no difference.",
+        "B": "Brute force checks every possibility; Backtracking checks possibilities but discards invalid branches early.",
+        "C": "Backtracking is only for numbers.",
+        "D": "Brute force is faster."
+      },
+      "correctAnswer": "B",
+      "explanation": "Backtracking is a \"smart\" brute force. By using constraints to stop exploring bad paths (Pruning), it can be much faster than a simple exhaustive search."
+    },
+    {
+      "id": "dsa-q177",
+      "originalNumber": 1,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "In a Binary Min-Heap , where is the second smallest element located?",
+      "options": {
+        "A": "At the last leaf node.",
+        "B": "In the left subtree of the root.",
+        "C": "In the right subtree of the root.",
+        "D": "Either as the left child or the right child of the root."
+      },
+      "correctAnswer": "D",
+      "explanation": "The root is the smallest (Level 0). The next smallest must be on the next level (Level 1), which contains the root's immediate children. It could be either the left or right child."
+    },
+    {
+      "id": "dsa-q178",
+      "originalNumber": 2,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are building a search engine \"Auto-complete\" feature. Which data structure provides the most efficient way to store words and find all words starting with a specific prefix?",
+      "options": {
+        "A": "Hash Map",
+        "B": "Balanced BST (AVL)",
+        "C": "Trie (Prefix Tree)",
+        "D": "Linked List Tries are optimized for prefix matching. By following the path of the prefix, you"
+      },
+      "correctAnswer": "C",
+      "explanation": "immediately arrive at the root of all words containing that prefix."
+    },
+    {
+      "id": "dsa-q179",
+      "originalNumber": 3,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "In the Disjoint Set Union (DSU) data structure, what is the specific purpose of \"Path Compression\"?",
+      "options": {
+        "A": "To delete duplicate elements.",
+        "B": "To make every node on a path point directly to the root, speeding up future \"Find\" operations.",
+        "C": "To sort the elements in the set.",
+        "D": "To reduce the memory usage of the pointers."
+      },
+      "correctAnswer": "B",
+      "explanation": "Path compression flattens the tree structure during the 'Find' operation, ensuring that the tree height remains extremely small, leading to near-constant time performance."
+    },
+    {
+      "id": "dsa-q180",
+      "originalNumber": 4,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Code-Tracing / Calculation",
+      "question": "If a Binary Heap is stored in a 0-indexed array, what is the index of the Right Child of the element at index i ?",
+      "options": {
+        "A": "2i",
+        "B": "2i + 1",
+        "C": "2i + 2",
+        "D": "i / 2 In a 0-indexed array: Left Child ="
+      },
+      "correctAnswer": "C",
+      "explanation": "2i + 1 , Right Child = 2i + 2 , Parent = (i - 1) / 2 ."
+    },
+    {
+      "id": "dsa-q181",
+      "originalNumber": 5,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the time complexity of the Extract-Min operation in a Min- Heap with N elements?",
+      "options": {
+        "A": "O(1)",
+        "B": "O(log N)",
+        "C": "O(N)",
+        "D": "O(N log N) Removing the root takes"
+      },
+      "correctAnswer": "B",
+      "explanation": "O(1) , but the heap must then \"Heapify\" (bubble down the new root) to restore the heap property, which takes O(log N) ."
+    },
+    {
+      "id": "dsa-q182",
+      "originalNumber": 6,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer needs to perform 1,000,000 \"Range Minimum Queries\" (finding the smallest number between index i and j ) on an array that is frequently updated. Which structure is best?",
+      "options": {
+        "A": "Simple Array",
+        "B": "Hash Table",
+        "C": "Segment Tree",
+        "D": "Stack A Segment Tree allows both updates and range queries in"
+      },
+      "correctAnswer": "C",
+      "explanation": "O(log N) , making it ideal for dynamic range problems. A simple array would take O(N) per query."
+    },
+    {
+      "id": "dsa-q183",
+      "originalNumber": 7,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "In a **Trie**, how do we represent the end of a word if one word is a prefix of another (e.g., \"fast\" and \"faster\")?",
+      "options": {
+        "A": "By adding a NULL node.",
+        "B": "By using a boolean flag isEndOfWord at the node representing the last character.",
+        "C": "By storing the word length in the root.",
+        "D": "It is impossible to store both."
+      },
+      "correctAnswer": "B",
+      "explanation": "Each node in a Trie can act as the terminal point for a word. A boolean flag marks that a valid word ends at that specific character."
+    },
+    {
+      "id": "dsa-q184",
+      "originalNumber": 8,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Comparison",
+      "question": "What is a major memory-related disadvantage of a Trie compared to a Hash Map for string storage?",
+      "options": {
+        "A": "Tries are slower.",
+        "B": "Tries have a high memory overhead because each node may contain many empty pointers.",
+        "C": "Hash maps cannot store strings.",
+        "D": "Tries can only store integers."
+      },
+      "correctAnswer": "B",
+      "explanation": "A Trie node for English usually contains an array of 26 pointers. If the Trie is sparse (few words), many of these pointers will be NULL, wasting significant memory compared to a Hash Map."
+    },
+    {
+      "id": "dsa-q185",
+      "originalNumber": 9,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "What is the time complexity to build a Binary Heap from an unsorted array of N elements using the bottom-up heapify method?",
+      "options": {
+        "A": "O(log N)",
+        "B": "O(N)",
+        "C": "O(N log N)",
+        "D": "O(N) While inserting elements one by one is"
+      },
+      "correctAnswer": "B",
+      "explanation": "O(N log N) , the specialized bottom-up build- heap algorithm is mathematically proven to be O(N) ."
+    },
+    {
+      "id": "dsa-q186",
+      "originalNumber": 10,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are implementing **Kruskals Algorithm** to find a Minimum Spanning Tree. Which data structure is essential to efficiently detect if adding an edge will form a cycle?",
+      "options": {
+        "A": "Priority Queue",
+        "B": "AVL Tree",
+        "C": "Disjoint Set Union (DSU)",
+        "D": "Adjacency Matrix Kruskal's uses DSU to keep track of connected components. If"
+      },
+      "correctAnswer": "C",
+      "explanation": "Find(u) == Find(v) , then u and v are already in the same component, and adding edge (u, v) would create a cycle."
+    },
+    {
+      "id": "dsa-q187",
+      "originalNumber": 11,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "In DSU, what is the purpose of **\"Union by Rank\"** (or Size)?",
+      "options": {
+        "A": "To compress the file size.",
+        "B": "To ensure the smaller tree is always attached under the root of the larger tree, keeping the combined tree shallow.",
+        "C": "To sort the sets.",
+        "D": "To allow duplicate elements."
+      },
+      "correctAnswer": "B",
+      "explanation": "Union by Rank prevents the formation of long \"chain-like\" trees, ensuring the tree height stays logarithmic, which keeps operations fast."
+    },
+    {
+      "id": "dsa-q188",
+      "originalNumber": 12,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "In a Max-Heap stored in an array, what is the index of the Parent of a node at index 7 (assuming 0-indexed)?",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "2",
+        "D": "6 Formula: (i - 1) / 2 ."
+      },
+      "correctAnswer": "B",
+      "explanation": "(7 - 1) / 2 = 6 / 2 = 3 ."
+    },
+    {
+      "id": "dsa-q189",
+      "originalNumber": 13,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the Search Time Complexity in a Trie for a string of length L?",
+      "options": {
+        "A": "O(log N)",
+        "B": "O(N)",
+        "C": "O(L)",
+        "D": "O(1) Search time in a Trie depends only on the length of the string being searched, not the"
+      },
+      "correctAnswer": "C",
+      "explanation": "number of strings stored in the Trie."
+    },
+    {
+      "id": "dsa-q190",
+      "originalNumber": 14,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "Which structure is most efficient for a \"Continuous Stream\" of numbers where you always need to find the Median in O(1) time?",
+      "options": {
+        "A": "One Max-Heap.",
+        "B": "One Sorted Array.",
+        "C": "Two Heaps (One Max-Heap for the lower half, one Min-Heap for the upper half).",
+        "D": "A Linked List."
+      },
+      "correctAnswer": "C",
+      "explanation": "By balancing two heaps, the median is always at the root of one (or the average of both roots), allowing for constant-time retrieval."
+    },
+    {
+      "id": "dsa-q191",
+      "originalNumber": 15,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which data structure is a more memory-efficient alternative to a Segment Tree for simple **Prefix Sum** queries?",
+      "options": {
+        "A": "Trie",
+        "B": "Fenwick Tree (Binary Indexed Tree)",
+        "C": "Max-Heap",
+        "D": "Doubly Linked List Fenwick Trees provide"
+      },
+      "correctAnswer": "B",
+      "explanation": "O(log N) updates and prefix sums like Segment Trees but use exactly N space (the same as the original array) and are easier to implement."
+    },
+    {
+      "id": "dsa-q192",
+      "originalNumber": 1,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the main advantage of the KMP algorithm over the Naive pattern matching approach?",
+      "options": {
+        "A": "It uses less memory.",
+        "B": "It never \"backtracks\" the text pointer, resulting in a linear time complexity O(N+M).",
+        "C": "It works better with wildcards.",
+        "D": "It is easier to implement."
+      },
+      "correctAnswer": "B",
+      "explanation": "In KMP, the text pointer i only moves forward. When a mismatch occurs, the algorithm uses the precomputed LPS array to determine the next position in the pattern to check, saving time."
+    },
+    {
+      "id": "dsa-q193",
+      "originalNumber": 2,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "What is the LPS array for the pattern \"ABABC\" ?",
+      "options": {
+        "A": "[0, 0, 1, 2, 3]",
+        "B": "[0, 0, 1, 2, 0]",
+        "C": "[0, 1, 0, 1, 0]",
+        "D": "[0, 0, 1, 0, 0] 'A': 0 'AB': no pref=suff, 0"
+      },
+      "correctAnswer": "B",
+      "explanation": "'ABA': pref 'A', suff 'A', 1 'ABAB': pref 'AB', suff 'AB', 2 'ABABC': no pref=suff, 0."
+    },
+    {
+      "id": "dsa-q194",
+      "originalNumber": 3,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You need to detect a specific 1KB virus signature inside a 1GB file. Which algorithm is generally considered the fastest in practice for searching such large, fixed patterns?",
+      "options": {
+        "A": "Naive Search",
+        "B": "KMP",
+        "C": "Boyer-Moore",
+        "D": "Rabin-Karp Boyer-Moore is the industry standard for large-scale text search. Its \"Bad Character\""
+      },
+      "correctAnswer": "C",
+      "explanation": "heuristic allows it to skip many characters, often resulting in sub-linear performance in practice."
+    },
+    {
+      "id": "dsa-q195",
+      "originalNumber": 4,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "The Rabin-Karp algorithm relies on which mathematical concept to achieve efficiency?",
+      "options": {
+        "A": "Dynamic Programming",
+        "B": "Rolling Hash",
+        "C": "Bitmasking",
+        "D": "Recursion Rabin-Karp calculates the hash of the pattern once. It then calculates the hash of a"
+      },
+      "correctAnswer": "B",
+      "explanation": "window in the text. As the window slides, it \"rolls\" the hash by removing the leading character and adding the trailing one in O(1) time."
+    },
+    {
+      "id": "dsa-q196",
+      "originalNumber": 5,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "In Rabin-Karp, if the pattern hash is 45 and the current text window hash is 45, what is the next step the algorithm must take?",
+      "options": {
+        "A": "Declare a match and stop.",
+        "B": "Perform a character-by-character comparison of the pattern and the window to confirm the match.",
+        "C": "Re-hash the entire text.",
+        "D": "Skip to the next window."
+      },
+      "correctAnswer": "B",
+      "explanation": "Because of hash collisions (Spurious hits), two different strings can have the same hash. A direct comparison is required to verify the match."
+    },
+    {
+      "id": "dsa-q197",
+      "originalNumber": 6,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the **Worst-Case** time complexity of Rabin-Karp?",
+      "options": {
+        "A": "O(N + M)",
+        "B": "O(N log M)",
+        "C": "O(N * M)",
+        "D": "O(M) Worst case occurs if the hash function is poor and results in a collision at every single"
+      },
+      "correctAnswer": "C",
+      "explanation": "window (e.g., searching \"aaaaa\" in \"aaaaaaaa\"). Every window would then require a full string comparison."
+    },
+    {
+      "id": "dsa-q198",
+      "originalNumber": 7,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A plagiarism checker needs to find multiple different phrases from a database in a single student essay. Which algorithm is best suited for matching multiple patterns at once?",
+      "options": {
+        "A": "KMP",
+        "B": "Aho-Corasick",
+        "C": "Boyer-Moore",
+        "D": "Z-Algorithm Aho-Corasick builds a finite automaton (similar to a Trie with failure links) to find all"
+      },
+      "correctAnswer": "B",
+      "explanation": "occurrences of multiple patterns in a single pass of the text."
+    },
+    {
+      "id": "dsa-q199",
+      "originalNumber": 8,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "If the text is \"AAAAA\" and the pattern is \"AAA\" , how many comparisons would the Naive algorithm make?",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "9",
+        "D": "15 There are 3 possible starting positions. At each position, the algorithm checks characters"
+      },
+      "correctAnswer": "C",
+      "explanation": "until failure. Pos 0: 'A'=='A', 'A'=='A', 'A'=='A' (3) Pos 1: 'A'=='A', 'A'=='A', 'A'=='A' (3) Pos 2: 'A'=='A', 'A'=='A', 'A'=='A' (3). Total = 9."
+    },
+    {
+      "id": "dsa-q200",
+      "originalNumber": 9,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What does the \"Bad Character\" heuristic in Boyer-Moore do when a mismatch occurs?",
+      "options": {
+        "A": "It stops the search.",
+        "B": "It shifts the pattern to the right so that the mismatching character in the text aligns with its last occurrence in the pattern.",
+        "C": "It deletes the character from the text.",
+        "D": "It re-starts from the beginning of the text."
+      },
+      "correctAnswer": "B",
+      "explanation": "If the mismatching character is not in the pattern at all, we can skip the entire length of the pattern. This is why Boyer-Moore is so fast."
+    },
+    {
+      "id": "dsa-q201",
+      "originalNumber": 10,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Given the string \"abacaba\" , what is the value of Z[4] in the Z- array ? (0-indexed, where Z[i] is the length of the longest substring starting at i which is also a prefix).",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3 The prefix is \"aba\" . The substring starting at index 4 is"
+      },
+      "correctAnswer": "D",
+      "explanation": "\"aba\" . Since they match and have length 3, Z[4] = 3 ."
+    },
+    {
+      "id": "dsa-q202",
+      "originalNumber": 11,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which data structure stores all possible suffixes of a string to allow for O(M) pattern matching and O(1) existence checks?",
+      "options": {
+        "A": "Segment Tree",
+        "B": "Suffix Tree",
+        "C": "Heap",
+        "D": "Disjoint Set A Suffix Tree is a powerful tool. Once built for a text of length N (in O(N) time), you can"
+      },
+      "correctAnswer": "B",
+      "explanation": "check if any pattern of length M exists in only O(M) time."
+    },
+    {
+      "id": "dsa-q203",
+      "originalNumber": 12,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are designing a \"Find and Replace\" feature for a text editor. The user is searching for a very short word (2 letters) in a massive novel. Which algorithm might perform worse than expected here?",
+      "options": {
+        "A": "Naive Search",
+        "B": "KMP",
+        "C": "Boyer-Moore",
+        "D": "Z-Algorithm Boyer-Moore's strength is its skip distance, which is limited by the pattern length. For"
+      },
+      "correctAnswer": "C",
+      "explanation": "very short patterns, the overhead of its precomputation makes it less efficient than KMP or even Naive search."
+    },
+    {
+      "id": "dsa-q204",
+      "originalNumber": 13,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the **Space Complexity** of the KMP algorithm (excluding the input)?",
+      "options": {
+        "A": "O(1)",
+        "B": "O(M) (where M is pattern length)",
+        "C": "O(N)",
+        "D": "O(N + M) KMP requires extra space to store the LPS array, which has a size equal to the length of"
+      },
+      "correctAnswer": "B",
+      "explanation": "the pattern being searched."
+    },
+    {
+      "id": "dsa-q205",
+      "originalNumber": 14,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "What is the Edit Distance (Levenshtein distance) between \"kitten\" and \"sitting\" ?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "5 1. kitten sitten (substitute k with s)"
+      },
+      "correctAnswer": "C",
+      "explanation": "2. sitten sittin (substitute e with i) 3. sittin sitting (insert g). Total operations = 3."
+    },
+    {
+      "id": "dsa-q206",
+      "originalNumber": 15,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A bio-informatics researcher wants to find the Longest Common Substring between two DNA sequences. Which approach is most efficient?",
+      "options": {
+        "A": "Brute Force nested loops (O(N^4))",
+        "B": "Rabin-Karp",
+        "C": "Suffix Tree or Dynamic Programming (O(N*M))",
+        "D": "Binary Search Suffix trees allow finding the longest common substring in linear time O(N+M), which is"
+      },
+      "correctAnswer": "C",
+      "explanation": "essential for processing large genomic datasets."
+    },
+    {
+      "id": "dsa-q207",
+      "originalNumber": 16,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "In string hashing, why is it common to use a Prime Number as the base (e.g., 31 or 53)?",
+      "options": {
+        "A": "It makes the hash calculation faster.",
+        "B": "It helps minimize hash collisions by ensuring a more uniform distribution of values.",
+        "C": "It is required by the UTF-8 standard.",
+        "D": "Primes take up less memory."
+      },
+      "correctAnswer": "B",
+      "explanation": "Using a prime base reduces the chance that patterns in the input (like common English suffixes) will align with the base and cause multiple strings to result in the same hash."
+    },
+    {
+      "id": "dsa-q208",
+      "originalNumber": 17,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What happens in KMP if the pattern character at j mismatches the text character at i , and j is greater than 0?",
+      "options": {
+        "A": "i is decremented.",
+        "B": "j is updated to lps[j-1] and i remains the same.",
+        "C": "The algorithm restarts from i+1 and j=0 .",
+        "D": "The algorithm terminates."
+      },
+      "correctAnswer": "B",
+      "explanation": "This is the core optimization of KMP. Instead of restarting the search, it uses the LPS array to \"slide\" the pattern forward to the next possible matching prefix."
+    },
+    {
+      "id": "dsa-q209",
+      "originalNumber": 18,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the Alphabet Size () for a standard binary string algorithm?",
+      "options": {
+        "A": "26",
+        "B": "256",
+        "C": "2",
+        "D": "1 Alphabet size is the number of unique symbols. For binary, the symbols are {0, 1}, so ="
+      },
+      "correctAnswer": "C",
+      "explanation": "2."
+    },
+    {
+      "id": "dsa-q210",
+      "originalNumber": 19,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "What is the Time Complexity to build a Suffix Array of a string of length N using the most efficient known algorithm?",
+      "options": {
+        "A": "O(N)",
+        "B": "O(N log N)",
+        "C": "O(N)",
+        "D": "O(N log N) While simple algorithms take O(N^2 \\log N), advanced algorithms (like SA-IS) can build a"
+      },
+      "correctAnswer": "C",
+      "explanation": "suffix array in linear O(N) time."
+    },
+    {
+      "id": "dsa-q211",
+      "originalNumber": 20,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which problem can be solved efficiently using the Manachers Algorithm ?",
+      "options": {
+        "A": "Shortest Path in a string.",
+        "B": "Finding the Longest Palindromic Substring in O(N) time.",
+        "C": "Pattern matching with wildcards.",
+        "D": "Compressing a string."
+      },
+      "correctAnswer": "B",
+      "explanation": "Standard DP takes O(N^2) for palindromes. Manacher's algorithm uses symmetry and precomputed values to find the longest palindrome in strictly linear O(N) time."
+    },
+    {
+      "id": "dsa-q212",
+      "originalNumber": 1,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "In computational complexity theory, what is the definition of the class P ?",
+      "options": {
+        "A": "Problems that require exponential time to solve.",
+        "B": "Decision problems that can be solved by a deterministic Turing machine in polynomial time.",
+        "C": "Problems that can only be solved on quantum computers.",
+        "D": "Problems where the solution is impossible to verify."
+      },
+      "correctAnswer": "B",
+      "explanation": "Class P contains \"easy\" problems like addition, multiplication, and sorting. \"Polynomial time\" means the time grows like N^k (e.g., N^2, N^3)."
+    },
+    {
+      "id": "dsa-q213",
+      "originalNumber": 2,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "If a problem is NP-Complete , which of the following is true?",
+      "options": {
+        "A": "It can be solved in O(N) time.",
+        "B": "It has no known solution.",
+        "C": "If an efficient (polynomial time) solution is found for it, every other problem in NP can also be solved efficiently.",
+        "D": "It is a subset of the class P."
+      },
+      "correctAnswer": "C",
+      "explanation": "NP-Complete problems are the \"hardest\" in NP. They are linked; solving one in polynomial time effectively proves P = NP."
+    },
+    {
+      "id": "dsa-q214",
+      "originalNumber": 3,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A logistics company needs to find the absolute shortest route to visit 50 cities exactly once. This is an NP-Hard problem. What is the most realistic approach for a developer?",
+      "options": {
+        "A": "Use a Brute Force algorithm to check all permutations.",
+        "B": "Use a Heuristic or Approximation algorithm (like Genetic Algorithms) to find a \"near-optimal\" solution quickly.",
+        "C": "Wait for a faster CPU to make the problem O(N log N).",
+        "D": "Tell the company the problem is impossible."
+      },
+      "correctAnswer": "B",
+      "explanation": "Since NP-Hard problems take exponential time (N! or 2^N), brute force is impossible for N=50. Engineers use heuristics to find good-enough solutions in seconds."
+    },
+    {
+      "id": "dsa-q215",
+      "originalNumber": 4,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "What is the Lower Bound for the number of comparisons required to sort N elements using any Comparison-based sorting algorithm?",
+      "options": {
+        "A": "(N)",
+        "B": "(N)",
+        "C": "(N log N)",
+        "D": "(1) Information theory proves that a decision tree for sorting N elements must have a height"
+      },
+      "correctAnswer": "C",
+      "explanation": "of at least \\log(N!), which simplifies to N \\log N. You cannot sort by comparison faster than this."
+    },
+    {
+      "id": "dsa-q216",
+      "originalNumber": 5,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a Space-Time Tradeoff in the context of a Web Cache ?",
+      "options": {
+        "A": "Buying more RAM to make the computer heavier.",
+        "B": "Storing pre-rendered HTML in RAM (Space) so the server doesn't have to re- calculate it for every user (Time).",
+        "C": "Deleting the database to save space.",
+        "D": "Moving the server to a different time zone."
+      },
+      "correctAnswer": "B",
+      "explanation": "By \"wasting\" memory to store data we've already computed, we drastically reduce the processing time for future requests."
+    },
+    {
+      "id": "dsa-q217",
+      "originalNumber": 6,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the **Space Complexity** of a recursive function that calculates Fibonacci numbers with a depth of N.",
+      "options": {
+        "A": "O(1)",
+        "B": "O(log N)",
+        "C": "O(N)",
+        "D": "O(2^N) Even if the function only returns an integer, each recursive call adds a frame to the"
+      },
+      "correctAnswer": "C",
+      "explanation": "system stack. For a depth of N, N frames are stored, resulting in linear space complexity."
+    },
+    {
+      "id": "dsa-q218",
+      "originalNumber": 7,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which of the following problems is notoriously intractable (NP- Complete)?",
+      "options": {
+        "A": "Finding the shortest path in a graph with BFS.",
+        "B": "The Boolean Satisfiability Problem (SAT).",
+        "C": "Sorting a list using Quick Sort.",
+        "D": "Searching for a key in a Hash Map."
+      },
+      "correctAnswer": "B",
+      "explanation": "SAT was the first problem proven to be NP-Complete (Cook-Levin Theorem). It involves determining if a boolean formula can evaluate to True."
+    },
+    {
+      "id": "dsa-q219",
+      "originalNumber": 8,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "An algorithm has a time complexity of O(N!). If it takes 1 second to run for N = 10, how long will it approximately take for N = 11?",
+      "options": {
+        "A": "1.1 seconds",
+        "B": "2 seconds",
+        "C": "11 seconds",
+        "D": "110 seconds 11! = 11 \\times 10!. The work increases by a factor of N+1. Since 10! took 1 second, 11!"
+      },
+      "correctAnswer": "C",
+      "explanation": "takes 11 seconds."
+    },
+    {
+      "id": "dsa-q220",
+      "originalNumber": 9,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer is optimizing a \"Sudoku Solver.\" They add code to stop exploring a branch if a row already contains duplicate numbers. This optimization is called:",
+      "options": {
+        "A": "Memoization",
+        "B": "Pruning",
+        "C": "Hashing",
+        "D": "Loop Unrolling Pruning \"cuts\" branches of the search tree that are guaranteed to fail, preventing the"
+      },
+      "correctAnswer": "B",
+      "explanation": "algorithm from wasting time on invalid solutions."
+    },
+    {
+      "id": "dsa-q221",
+      "originalNumber": 10,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What does \"Polynomial Time\" mean in the context of O-notation?",
+      "options": {
+        "A": "O(2^N)",
+        "B": "O(N^k) where k is a constant.",
+        "C": "O(\\log N) only.",
+        "D": "O(N!) Polynomial time means the input size N is the base, and it is raised to a fixed power"
+      },
+      "correctAnswer": "B",
+      "explanation": "(e.g., N^1, N^2, N^3). This is considered \"efficient\" compared to exponential time where N is the exponent."
+    },
+    {
+      "id": "dsa-q222",
+      "originalNumber": 11,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Comparison",
+      "question": "Why might a **Binary Search** (O(\\log N)) be slower than a **Linear Search** (O(N)) for an array of size N = 5?",
+      "options": {
+        "A": "Log N is larger than N for small values.",
+        "B": "The \"Constant Overhead\" (calculating mid-points, multiple comparisons) in Binary Search is higher than the simple increment in Linear Search.",
+        "C": "Binary Search only works on sorted data.",
+        "D": "Linear Search is more modern."
+      },
+      "correctAnswer": "B",
+      "explanation": "Big-O ignores constants. In reality, every operation has a cost. For very small N, the complex setup of efficient algorithms often makes them slower than simple \"brute force\" loops."
+    },
+    {
+      "id": "dsa-q223",
+      "originalNumber": 12,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the purpose of Loop Unrolling during code optimization?",
+      "options": {
+        "A": "To remove the loop entirely.",
+        "B": "To reduce the number of times the loop condition is checked and decrease branch misprediction by the CPU.",
+        "C": "To make the code easier to read for humans.",
+        "D": "To save disk space."
+      },
+      "correctAnswer": "B",
+      "explanation": "Unrolling (e.g., doing 4 operations per loop instead of 1) reduces the \"administrative\" work the CPU does for the loop, allowing it to focus on the actual logic."
+    },
+    {
+      "id": "dsa-q224",
+      "originalNumber": 13,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Calculation",
+      "question": "You have an O(N^3) algorithm. By applying a more efficient design, you reduce it to O(N^2 \\log N). For N=1000, by what factor has the number of operations roughly decreased?",
+      "options": {
+        "A": "10 times",
+        "B": "100 times",
+        "C": "2 times",
+        "D": "1000 times 1000^3 = 1,000,000,000."
+      },
+      "correctAnswer": "B",
+      "explanation": "1000^2 \\log(1000) \\approx 1,000,000 \\times 10 = 10,000,000. 1 Billion / 10 Million = 100."
+    },
+    {
+      "id": "dsa-q225",
+      "originalNumber": 14,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which of the following is an example of an Undecidable Problem (one that cannot be solved by any algorithm)?",
+      "options": {
+        "A": "Traveling Salesperson Problem.",
+        "B": "Sorting 1 trillion numbers.",
+        "C": "The Halting Problem (determining if an arbitrary program will ever stop).",
+        "D": "Finding a prime number larger than 10^{100}."
+      },
+      "correctAnswer": "C",
+      "explanation": "Proven by Alan Turing, the Halting Problem is the classic example of a problem that is logically impossible for a computer to solve for every case."
+    },
+    {
+      "id": "dsa-q226",
+      "originalNumber": 15,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You need to keep track of whether 1,000 specific IDs have been \"visited.\" Instead of an Array of Booleans , you use a Bitset (where 1 bit = 1 ID). This is an optimization of:",
+      "options": {
+        "A": "Time Complexity",
+        "B": "Space Complexity",
+        "C": "Big-O Upper Bound",
+        "D": "Code Readability An array of booleans often uses 1 byte per boolean. A bitset uses 1 bit. This reduces the"
+      },
+      "correctAnswer": "B",
+      "explanation": "memory usage by a factor of 8."
+    },
+    {
+      "id": "dsa-q227",
+      "originalNumber": 16,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Tail-Call Optimization (TCO)?",
+      "options": {
+        "A": "Making the end of a function run faster.",
+        "B": "A compiler feature where a recursive call at the end of a function is replaced with a jump, preventing stack growth.",
+        "C": "Deleting the last line of a program.",
+        "D": "Using a queue instead of a stack."
+      },
+      "correctAnswer": "B",
+      "explanation": "TCO allows recursive functions to run in O(1) space, effectively turning recursion into a loop internally and preventing Stack Overflow."
+    },
+    {
+      "id": "dsa-q228",
+      "originalNumber": 17,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Why is bitwise AND with 1 ( x & 1 ) often used to check if a number is odd, instead of x % 2 != 0 ?",
+      "options": {
+        "A": "It is more accurate.",
+        "B": "Bitwise operations are usually faster at the hardware level than the division/ modulo unit.",
+        "C": "It works for negative numbers while modulo does not.",
+        "D": "It uses less RAM."
+      },
+      "correctAnswer": "B",
+      "explanation": "While compilers often optimize modulo to bitwise automatically, manual bitwise logic is a classic low-level \"Micro-optimization\" for performance-critical code."
+    },
+    {
+      "id": "dsa-q229",
+      "originalNumber": 18,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What does it mean for an algorithm to be \"In-Place\" ?",
+      "options": {
+        "A": "It doesn't move data.",
+        "B": "It uses a constant amount of auxiliary space O(1) regardless of the input size.",
+        "C": "It is written in the same file as the data.",
+        "D": "It only works on small arrays."
+      },
+      "correctAnswer": "B",
+      "explanation": "In-place algorithms (like Quick Sort) are optimized for memory-constrained environments because they transform the input without needing a large temporary copy."
+    },
+    {
+      "id": "dsa-q230",
+      "originalNumber": 19,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A database query is running slow. You add an Index (a B- Tree). The search speed increases, but the storage space required for the database increases. This is a tradeoff between:",
+      "options": {
+        "A": "P and NP.",
+        "B": "Time and Space.",
+        "C": "Complexity and Correctness.",
+        "D": "RAM and Network."
+      },
+      "correctAnswer": "B",
+      "explanation": "Indexes use extra disk space to create a searchable structure, allowing the engine to find data in O(\\log N) instead of O(N)."
+    },
+    {
+      "id": "dsa-q231",
+      "originalNumber": 20,
+      "subjectId": "dsa",
+      "subjectName": "Data Structures & Algorithms",
+      "subtopic": "Graph Algorithms (25 MCQs)",
+      "type": "Conceptual",
+      "question": "In the context of Big-O, why do we say O(N) is \"Better\" than O(N^2)?",
+      "options": {
+        "A": "Because N is a smaller letter than N.",
+        "B": "Because for sufficiently large values of N, the execution time of O(N) will always be less than O(N^2).",
+        "C": "Because O(N) uses less memory.",
+        "D": "Because O(N) is easier to code."
+      },
+      "correctAnswer": "B",
+      "explanation": "Complexity analysis is about \"Scalability.\" As data grows, an O(N^2) algorithm will eventually become unrunnable, while O(N) remains manageable."
+    }
+  ]
+}

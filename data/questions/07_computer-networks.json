@@ -1,0 +1,3194 @@
+{
+  "subject": {
+    "file": "NSCT_File_07_Computer-Networks_&_Cloud-Computing.pdf",
+    "id": "computer-networks",
+    "number": "07",
+    "name": "Computer Networks & Cloud Computing",
+    "weight": 10,
+    "official_topics_count": 10,
+    "icon": "Network",
+    "color": "#6366f1"
+  },
+  "totalQuestions": 187,
+  "questions": [
+    {
+      "id": "computer-networks-q001",
+      "originalNumber": 1,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Communication (15 MCQs)",
+      "type": "Conceptual",
+      "question": "A communication system can transmit data in both directions simultaneously. What is this mode called?",
+      "options": {
+        "A": "Simplex",
+        "B": "Half Duplex",
+        "C": "Full Duplex",
+        "D": "Multiplex Full Duplex allows simultaneous bi-directional communication. Half Duplex allows bi-"
+      },
+      "correctAnswer": "C",
+      "explanation": "directional communication but only one direction at a time. Simplex is one-way only."
+    },
+    {
+      "id": "computer-networks-q002",
+      "originalNumber": 2,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Communication (15 MCQs)",
+      "type": "Calculation",
+      "question": "According to the Shannon-Hartley theorem, if the bandwidth B of a channel is 3000 Hz and the Signal-to-Noise ratio (S/N) is 7, what is the channel capacity?",
+      "options": {
+        "A": "3000 bps",
+        "B": "9000 bps",
+        "C": "6000 bps",
+        "D": "12000 bps C = B * log2(1 + S/N)."
+      },
+      "correctAnswer": "B",
+      "explanation": "C = 3000 * log2(1 + 7) = 3000 * log2(8). Since log2(8) = 3, Capacity = 3000 * 3 = 9000 bps."
+    },
+    {
+      "id": "computer-networks-q003",
+      "originalNumber": 3,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Communication (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "Which transmission medium is most immune to electromagnetic interference (EMI)?",
+      "options": {
+        "A": "Twisted Pair",
+        "B": "Coaxial Cable",
+        "C": "Fiber Optic Cable",
+        "D": "Radio waves Fiber optics use light signals instead of electrical currents. Because they do not conduct"
+      },
+      "correctAnswer": "C",
+      "explanation": "electricity, they are completely immune to EMI and crosstalk."
+    },
+    {
+      "id": "computer-networks-q004",
+      "originalNumber": 4,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Communication (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the primary purpose of Multiplexing ?",
+      "options": {
+        "A": "To encrypt data during transmission.",
+        "B": "To allow multiple signals to share a single physical transmission medium.",
+        "C": "To increase the length of the cable.",
+        "D": "To convert analog signals to digital."
+      },
+      "correctAnswer": "B",
+      "explanation": "Multiplexing splits a single high-bandwidth channel into multiple smaller logical channels so that multiple users or data streams can travel simultaneously without collisions."
+    },
+    {
+      "id": "computer-networks-q005",
+      "originalNumber": 5,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Communication (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In Time Division Multiplexing (TDM) , how are different signals separated?",
+      "options": {
+        "A": "By assigning each signal a different frequency.",
+        "B": "By assigning each signal a specific, repeating time slot in the transmission sequence.",
+        "C": "By assigning each signal a different wavelength of light.",
+        "D": "By sending signals only during the day."
+      },
+      "correctAnswer": "B",
+      "explanation": "In TDM, the link is divided into time segments. Each source gets its \"turn\" to send data for a very brief period, creating the illusion of a continuous connection."
+    },
+    {
+      "id": "computer-networks-q006",
+      "originalNumber": 6,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Communication (15 MCQs)",
+      "type": "Code/Logic",
+      "question": "A network engineer is monitoring signal changes per second. If a signal changes state 1000 times per second, and each signal state represents 4 bits, what is the bit rate ?",
+      "options": {
+        "A": "1000 bps",
+        "B": "250 bps",
+        "C": "4000 bps",
+        "D": "8000 bps Bit Rate = Baud Rate * Bits per Signal. 1000 (Baud) * 4 (bits/signal) = 4000 bps."
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "computer-networks-q007",
+      "originalNumber": 7,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Communication (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Crosstalk ?",
+      "options": {
+        "A": "A form of data encryption.",
+        "B": "A noise caused by atmospheric storms.",
+        "C": "Interference caused by the magnetic field of one wire inducing a current in an adjacent wire.",
+        "D": "The delay in signal transmission."
+      },
+      "correctAnswer": "C",
+      "explanation": "Crosstalk is common in twisted-pair cables where electrical signals \"bleed\" from one wire to another. This is why the wires are \"twisted\"to cancel out the interference."
+    },
+    {
+      "id": "computer-networks-q008",
+      "originalNumber": 8,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Communication (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the difference between Baseband and Broadband transmission?",
+      "options": {
+        "A": "Baseband is for fiber; Broadband is for copper.",
+        "B": "Baseband transmits a digital signal over the whole bandwidth; Broadband transmits modulated analog signals on different frequencies.",
+        "C": "Broadband is only for internal LANs.",
+        "D": "Baseband cannot carry audio."
+      },
+      "correctAnswer": "B",
+      "explanation": "Baseband sends the digital signal directly (e.g., Ethernet). Broadband modulates the signal onto a carrier wave, allowing multiple signals (like TV and Internet) to share the same physical wire."
+    },
+    {
+      "id": "computer-networks-q009",
+      "originalNumber": 9,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Communication (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An engineer needs to connect two buildings that are 5km apart. Which medium is most suitable?",
+      "options": {
+        "A": "Category 6 Ethernet Cable",
+        "B": "Coaxial Cable",
+        "C": "Single-mode Fiber Optic Cable",
+        "D": "Bluetooth Copper cables (Ethernet/Coax) have a distance limit (typically 100m for Ethernet). Fiber optic,"
+      },
+      "correctAnswer": "C",
+      "explanation": "specifically Single-mode, can travel kilometers without needing a repeater."
+    },
+    {
+      "id": "computer-networks-q010",
+      "originalNumber": 10,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Communication (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which multiplexing technique is specifically used for Fiber Optic cables to send multiple light signals at once?",
+      "options": {
+        "A": "TDM",
+        "B": "FDM",
+        "C": "WDM (Wavelength Division Multiplexing)",
+        "D": "PCM WDM sends multiple light signals with different wavelengths (colors) through the same fiber"
+      },
+      "correctAnswer": "C",
+      "explanation": "strand simultaneously."
+    },
+    {
+      "id": "computer-networks-q011",
+      "originalNumber": 1,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "In the OSI model, which layer is responsible for Data Compression, Encryption, and Decryption ?",
+      "options": {
+        "A": "Application Layer",
+        "B": "Presentation Layer",
+        "C": "Session Layer",
+        "D": "Transport Layer The Presentation Layer handles data formatting, ensuring that the application-level data is in a"
+      },
+      "correctAnswer": "B",
+      "explanation": "syntax (e.g., JPEG, ASCII, Encrypted) that the receiving system can understand."
+    },
+    {
+      "id": "computer-networks-q012",
+      "originalNumber": 2,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A network uses a central hub (like a Switch) where every computer has its own dedicated connection to the hub. If one cable fails, only that computer loses connectivity. Which topology is this?",
+      "options": {
+        "A": "Bus Topology",
+        "B": "Star Topology",
+        "C": "Ring Topology",
+        "D": "Mesh Topology Star topology is the most common architecture. It relies on a central node (Switch/Hub) to"
+      },
+      "correctAnswer": "B",
+      "explanation": "route traffic. Its main benefit is fault isolation: one node's failure does not impact the rest of the network."
+    },
+    {
+      "id": "computer-networks-q013",
+      "originalNumber": 3,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the main difference between the TCP/IP model and the OSI model regarding the Application layer?",
+      "options": {
+        "A": "TCP/IP has 7 layers; OSI has 4.",
+        "B": "TCP/IP merges the Application, Presentation, and Session layers into a single Application layer.",
+        "C": "TCP/IP does not have a physical layer.",
+        "D": "OSI model is the standard used for real-world internet routing."
+      },
+      "correctAnswer": "B",
+      "explanation": "OSI is a 7-layer theoretical framework. TCP/IP is the practical 4-layer suite used by the real internet, which groups the high-level OSI layers together for simplicity."
+    },
+    {
+      "id": "computer-networks-q014",
+      "originalNumber": 4,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Comparison",
+      "question": "In a Peer-to-Peer (P2P) network, what is the primary role of each computer?",
+      "options": {
+        "A": "Every computer only requests files from a central server.",
+        "B": "Each computer acts as both a client and a server, sharing its own resources with others.",
+        "C": "Only one computer is allowed to communicate with the network.",
+        "D": "A P2P network is strictly for wireless networks."
+      },
+      "correctAnswer": "B",
+      "explanation": "In P2P, there is no centralized authority. Each peer contributes storage, bandwidth, or computing power to the network."
+    },
+    {
+      "id": "computer-networks-q015",
+      "originalNumber": 5,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Code/Logic",
+      "question": "A network admin traces the packet flow. At which OSI layer does Router operation primarily occur?",
+      "options": {
+        "A": "Data Link Layer (Layer 2)",
+        "B": "Network Layer (Layer 3)",
+        "C": "Transport Layer (Layer 4)",
+        "D": "Application Layer (Layer 7) network_trace.log"
+      },
+      "correctAnswer": "B",
+      "explanation": "[2024-05-12] Packet arriving at gateway... [2024-05-12] Checking IP Header destination... [2024-05-12] Forwarding to next hop... Routers operate at the Network Layer, making routing decisions based on IP addresses found in the packet's IP header."
+    },
+    {
+      "id": "computer-networks-q016",
+      "originalNumber": 6,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What does \"Encapsulation\" mean when data moves down the OSI layers from Layer 7 to Layer 1?",
+      "options": {
+        "A": "The data is deleted at each step to save space.",
+        "B": "Each layer wraps the data from the layer above it with its own header and sometimes a footer.",
+        "C": "The data is compressed to fit through the cable.",
+        "D": "The data is translated into binary code only at Layer 1."
+      },
+      "correctAnswer": "B",
+      "explanation": "As data moves down, the Transport layer adds a header (segment), the Network layer adds a header (packet), and the Data Link layer adds a header/footer (frame). This \"wrapper\" allows each layer to perform its task."
+    },
+    {
+      "id": "computer-networks-q017",
+      "originalNumber": 7,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "If a network uses a Mesh Topology with 5 nodes, where every node is connected to every other node, how many physical links are required?",
+      "options": {
+        "A": "5",
+        "B": "15",
+        "C": "10",
+        "D": "20 The formula for links in a full mesh is $n(n-1)/2$. For 5 nodes: $5(4)/2 = 20/2 = 10$. Mesh"
+      },
+      "correctAnswer": "C",
+      "explanation": "networks are expensive due to cabling costs."
+    },
+    {
+      "id": "computer-networks-q018",
+      "originalNumber": 8,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "Which layer ensures Error-Free transmission between two adjacent nodes (hop-to-hop) in a network?",
+      "options": {
+        "A": "Network Layer",
+        "B": "Data Link Layer",
+        "C": "Presentation Layer",
+        "D": "Application Layer The Data Link Layer is responsible for framing and hop-to-hop error detection (e.g., using"
+      },
+      "correctAnswer": "B",
+      "explanation": "CRC checks on a frame)."
+    },
+    {
+      "id": "computer-networks-q019",
+      "originalNumber": 9,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the main drawback of a Bus Topology ?",
+      "options": {
+        "A": "It is too expensive to install.",
+        "B": "It requires a central server.",
+        "C": "The entire network goes down if the main cable (backbone) is cut.",
+        "D": "It cannot support more than two devices."
+      },
+      "correctAnswer": "C",
+      "explanation": "In a bus topology, all devices share a single cable. If that cable is damaged, the signal cannot propagate, and the entire network fails."
+    },
+    {
+      "id": "computer-networks-q020",
+      "originalNumber": 10,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "Which device operates at the Data Link Layer (Layer 2) and uses MAC addresses to forward data?",
+      "options": {
+        "A": "Router",
+        "B": "Switch",
+        "C": "Hub",
+        "D": "Gateway A Switch is \"smarter\" than a Hub; it learns MAC addresses and sends traffic only to the port"
+      },
+      "correctAnswer": "B",
+      "explanation": "where the intended recipient is connected, rather than broadcasting to everyone."
+    },
+    {
+      "id": "computer-networks-q021",
+      "originalNumber": 11,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Comparison",
+      "question": "What is the difference between a Bridge and a Switch ?",
+      "options": {
+        "A": "A bridge works at Layer 3; a switch works at Layer 2.",
+        "B": "A bridge is faster than a switch.",
+        "C": "A bridge connects two network segments; a switch connects multiple devices and is essentially a multi-port bridge.",
+        "D": "There is no functional difference."
+      },
+      "correctAnswer": "C",
+      "explanation": "A switch is essentially an evolved, multi-port version of a bridge. Both filter traffic based on MAC addresses."
+    },
+    {
+      "id": "computer-networks-q022",
+      "originalNumber": 12,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "If a hub connects four computers, and computer A sends a message to computer B, what happens to the message?",
+      "options": {
+        "A": "It is routed only to B.",
+        "B": "It is broadcast to all ports (A, B, C, and D).",
+        "C": "It is stored in the hub's buffer until requested.",
+        "D": "The hub refuses the message."
+      },
+      "correctAnswer": "B",
+      "explanation": "A hub is a \"dumb\" device. It doesn't know where computers are. It acts as an electrical repeater: whatever comes in on one port is sent out to all other ports."
+    },
+    {
+      "id": "computer-networks-q023",
+      "originalNumber": 13,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "Which model describes a network where tasks are divided between \"service providers\" and \"service requesters\"?",
+      "options": {
+        "A": "Mesh Model",
+        "B": "Client-Server Model",
+        "C": "Hierarchical Model",
+        "D": "Star Model The Client-Server model is the standard for the internet. The server provides a service (e.g.,"
+      },
+      "correctAnswer": "B",
+      "explanation": "website files) and the client requests that service."
+    },
+    {
+      "id": "computer-networks-q024",
+      "originalNumber": 14,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "Which layer of the OSI model does the TCP protocol belong to?",
+      "options": {
+        "A": "Application Layer",
+        "B": "Transport Layer",
+        "C": "Network Layer",
+        "D": "Physical Layer TCP (Transmission Control Protocol) is responsible for end-to-end communication,"
+      },
+      "correctAnswer": "B",
+      "explanation": "segmentation, and reliability, which are Layer 4 functions."
+    },
+    {
+      "id": "computer-networks-q025",
+      "originalNumber": 15,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Comparison",
+      "question": "What is the main benefit of Mesh Topology ?",
+      "options": {
+        "A": "Low cost.",
+        "B": "Easy to set up.",
+        "C": "High Redundancy (Fault Tolerance); if one link breaks, there's always another path.",
+        "D": "Uses no wires."
+      },
+      "correctAnswer": "C",
+      "explanation": "In a full mesh, if a cable breaks, data simply takes an alternative route to the destination. This is why backbone ISP networks use mesh configurations."
+    },
+    {
+      "id": "computer-networks-q026",
+      "originalNumber": 16,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Protocol Data Unit (PDU) in the Physical Layer called?",
+      "options": {
+        "A": "Packet",
+        "B": "Frame",
+        "C": "Segment",
+        "D": "Bits Data units at the physical layer are just raw 1s and 0s (Bits). Layer 2 uses Frames, Layer 3"
+      },
+      "correctAnswer": "D",
+      "explanation": "uses Packets, and Layer 4 uses Segments."
+    },
+    {
+      "id": "computer-networks-q027",
+      "originalNumber": 17,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "Why is a Tree Topology often called a \"Hierarchical Topology\"?",
+      "options": {
+        "A": "Because it must be made of wood.",
+        "B": "Because it is essentially a collection of Star networks connected together, creating a tiered hierarchy of control.",
+        "C": "Because it is only for small networks.",
+        "D": "Because it is the slowest topology."
+      },
+      "correctAnswer": "B",
+      "explanation": "A tree topology consists of root nodes, sub-branches, and leaves. It is often used in large office buildings where a central \"core\" switch connects to \"distribution\" switches."
+    },
+    {
+      "id": "computer-networks-q028",
+      "originalNumber": 18,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What layer of the OSI model ensures that a connection is established, managed, and terminated?",
+      "options": {
+        "A": "Network Layer",
+        "B": "Transport Layer",
+        "C": "Session Layer",
+        "D": "Application Layer The Session Layer maintains the connection (dialogue) between two applications. It handles"
+      },
+      "correctAnswer": "C",
+      "explanation": "the \"start, stop, and restart\" logic."
+    },
+    {
+      "id": "computer-networks-q029",
+      "originalNumber": 19,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Comparison",
+      "question": "Compare a Gateway with a Router . What is the key difference?",
+      "options": {
+        "A": "Routers connect different protocols; Gateways only connect similar networks.",
+        "B": "A Gateway can connect two completely different network architectures (e.g., protocol translation); a Router connects two similar networks (e.g., two IP networks).",
+        "C": "Gateways are faster.",
+        "D": "Routers are for home use only."
+      },
+      "correctAnswer": "B",
+      "explanation": "A gateway acts as a protocol converter (e.g., converting an internal corporate network protocol to the public Internet's TCP/IP). A router simply directs packets within compatible IP networks."
+    },
+    {
+      "id": "computer-networks-q030",
+      "originalNumber": 20,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Computer Networks (Architectures/Models) (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What address format does a Layer 2 device use to deliver data?",
+      "options": {
+        "A": "MAC Address",
+        "B": "IP Address",
+        "C": "Port Number",
+        "D": "URL Layer 2 (Data Link) is concerned with physical delivery on a local network. It doesn't know"
+      },
+      "correctAnswer": "A",
+      "explanation": "about IPs; it uses the hardware MAC address of the physical Network Interface Card (NIC)."
+    },
+    {
+      "id": "computer-networks-q031",
+      "originalNumber": 1,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Conceptual",
+      "question": "Why is the Data Link Layer divided into two sublayers: LLC and MAC?",
+      "options": {
+        "A": "To increase the speed of the internet.",
+        "B": "To separate the responsibility of framing/media access (MAC) from the logical link/flow control (LLC).",
+        "C": "To allow the network layer to bypass the physical layer.",
+        "D": "To make the OSI model easier to draw."
+      },
+      "correctAnswer": "B",
+      "explanation": "MAC controls how different devices share the physical cable/airwaves. LLC acts as the interface between the hardware-focused MAC layer and the software-focused Network layer."
+    },
+    {
+      "id": "computer-networks-q032",
+      "originalNumber": 2,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "In an Ethernet network, two devices try to send data at the exact same time, causing a collision. Which protocol does the network use to detect this and retry?",
+      "options": {
+        "A": "CSMA/CA",
+        "B": "CSMA/CD",
+        "C": "ALOHA",
+        "D": "Token Ring CSMA/CD (Carrier Sense Multiple Access with Collision Detection) is the classic wired"
+      },
+      "correctAnswer": "B",
+      "explanation": "Ethernet protocol. If a collision is detected, both nodes stop, wait a random time, and retry."
+    },
+    {
+      "id": "computer-networks-q033",
+      "originalNumber": 3,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Calculation/Logic",
+      "question": "A CRC (Cyclic Redundancy Check) uses a generator polynomial. If a frame has 8 bits of data and the CRC checksum is 4 bits, how many bits are actually transmitted?",
+      "options": {
+        "A": "8",
+        "B": "12",
+        "C": "4",
+        "D": "16 The frame consists of the original data (8 bits) plus the checksum (4 bits) calculated by the"
+      },
+      "correctAnswer": "B",
+      "explanation": "sender. The receiver uses the same polynomial to verify the combined 12 bits."
+    },
+    {
+      "id": "computer-networks-q034",
+      "originalNumber": 4,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the primary purpose of Flow Control at the Data Link Layer?",
+      "options": {
+        "A": "To route packets across the internet.",
+        "B": "To ensure the sender does not transmit data faster than the receiver can process it.",
+        "C": "To encrypt the data frames.",
+        "D": "To compress the frames."
+      },
+      "correctAnswer": "B",
+      "explanation": "If a fast sender sends frames to a slow receiver, the receiver's buffer will overflow and data will be lost. Flow control algorithms (like Sliding Window) throttle the sender."
+    },
+    {
+      "id": "computer-networks-q035",
+      "originalNumber": 5,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "Which of the following is NOT an advantage of Token Ring networks?",
+      "options": {
+        "A": "No collisions occur because only the holder of the token can send.",
+        "B": "Predictable performance under high load.",
+        "C": "High speed and low latency in a small, simple network compared to Ethernet.",
+        "D": "Deterministic access to the medium."
+      },
+      "correctAnswer": "C",
+      "explanation": "Token Ring is generally slower and more complex/expensive to implement than Ethernet. Ethernet's simple \"contention\" model (CSMA/CD) won the market because it was cheaper and faster."
+    },
+    {
+      "id": "computer-networks-q036",
+      "originalNumber": 6,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Code/Logic",
+      "question": "A network admin checks the frame format. Based on the hex dump below, what is the MAC address of the source device? wireshark-frame-dump",
+      "options": {
+        "A": "FF:FF:FF:FF:FF:FF",
+        "B": "00:0A:95:9D:68:16",
+        "C": "0x0800",
+        "D": "None of the above The frame header explicitly labels the source. FF:FF... is the broadcast address for the"
+      },
+      "correctAnswer": "B",
+      "explanation": "destination, not the source."
+    },
+    {
+      "id": "computer-networks-q037",
+      "originalNumber": 7,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Conceptual",
+      "question": "Why is CSMA/CD NOT used in modern Wi-Fi networks?",
+      "options": {
+        "A": "Wi-Fi is too slow for collision detection.",
+        "B": "Wireless devices cannot detect collisions while transmitting (the signal strength of their own transmission drowns out incoming signals).",
+        "C": "Wi-Fi uses a central server for all traffic.",
+        "D": "Wireless signals don't collide."
+      },
+      "correctAnswer": "B",
+      "explanation": "In a wire, you can listen while you talk. In wireless, your own transmission is so loud that you cannot \"hear\" another device trying to talk simultaneously (the \"Hidden Node\" problem). Thus, Wi-Fi uses CSMA/CA (Avoidance)."
+    },
+    {
+      "id": "computer-networks-q038",
+      "originalNumber": 8,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Calculation",
+      "question": "A network frame uses a 16-bit CRC. How many different error patterns can this CRC detect?",
+      "options": {
+        "A": "All possible error patterns.",
+        "B": "Any burst error of length up to 16 bits.",
+        "C": "Only single-bit errors.",
+        "D": "Exactly 16 errors."
+      },
+      "correctAnswer": "B",
+      "explanation": "A CRC of length N bits can detect any \"burst\" error of length N or less, and a vast majority of longer burst errors. This makes it far more robust than simple parity bits."
+    },
+    {
+      "id": "computer-networks-q039",
+      "originalNumber": 9,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What happens to a frame if the CRC check fails at the receiver? [Dest MAC]: FF:FF:FF:FF:FF:FF [Source MAC]: 00:0A:95:9D:68:16 [EtherType]: 0x0800 (IPv4)",
+      "options": {
+        "A": "It is delivered to the Network Layer anyway.",
+        "B": "It is silently discarded by the Data Link Layer, and the sender is expected to retransmit (if the protocol supports it).",
+        "C": "The receiver automatically repairs the frame.",
+        "D": "The whole network shuts down."
+      },
+      "correctAnswer": "B",
+      "explanation": "The Data Link layer's job is error detection, not error correction. If the checksum fails, the frame is corrupted, so the only safe action is to drop it and let higher layers handle the retransmission."
+    },
+    {
+      "id": "computer-networks-q040",
+      "originalNumber": 10,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Conceptual",
+      "question": "Which device operates at Layer 2 and maintains a \"CAM Table\" (Content Addressable Memory) to map MAC addresses to physical ports?",
+      "options": {
+        "A": "Hub",
+        "B": "Switch",
+        "C": "Router",
+        "D": "Gateway A Switch is \"Layer 2 aware.\" It remembers which MAC address is on which cable, allowing it"
+      },
+      "correctAnswer": "B",
+      "explanation": "to send data only to the destination, whereas a Hub broadcasts it to every cable."
+    },
+    {
+      "id": "computer-networks-q041",
+      "originalNumber": 11,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "In the Data Link Layer, what is \"Framing\" ?",
+      "options": {
+        "A": "The process of framing a message for a police report.",
+        "B": "Marking the boundaries (start and end) of a stream of bits so the receiver knows when one packet ends and the next begins.",
+        "C": "Encrypting the data for safety.",
+        "D": "Compressing data."
+      },
+      "correctAnswer": "B",
+      "explanation": "Without framing, a continuous stream of bits would be a jumble. The DLL adds \"Start\" and \"Stop\" flags (or headers) so the receiver knows when to process a complete block."
+    },
+    {
+      "id": "computer-networks-q042",
+      "originalNumber": 12,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Comparison",
+      "question": "Compare Stop-and-Wait and Sliding Window flow control.",
+      "options": {
+        "A": "Stop-and-Wait is faster.",
+        "B": "Sliding Window allows multiple unacknowledged frames to be in transit, making it much more efficient for high-latency links.",
+        "C": "Stop-and-Wait is used in Gigabit Ethernet.",
+        "D": "Sliding Window is used only in hubs."
+      },
+      "correctAnswer": "B",
+      "explanation": "Stop-and-Wait is like sending a letter and waiting for a reply before sending another. Sliding Window is like sending a batch of letters; it keeps the pipe full of data."
+    },
+    {
+      "id": "computer-networks-q043",
+      "originalNumber": 13,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is an \"Address Resolution Protocol\" (ARP) packet used for?",
+      "options": {
+        "A": "To find the domain name of a website.",
+        "B": "To map an IP address (Layer 3) to a physical MAC address (Layer 2).",
+        "C": "To map a user's password to a hash.",
+        "D": "To test internet speed."
+      },
+      "correctAnswer": "B",
+      "explanation": "You know the IP you want to talk to, but to send an Ethernet Frame, you need the physical MAC address. ARP broadcasts \"Who has this IP?\" and the owner replies with their MAC address."
+    },
+    {
+      "id": "computer-networks-q044",
+      "originalNumber": 14,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the Broadcast Address in Ethernet?",
+      "options": {
+        "A": "00:00:00:00:00:00",
+        "B": "FF:FF:FF:FF:FF:FF",
+        "C": "127.0.0.1",
+        "D": "255.255.255.255 Every NIC is programmed to accept frames sent to FF:FF:FF:FF:FF:FF. This is used for ARP"
+      },
+      "correctAnswer": "B",
+      "explanation": "requests and other network-wide announcements."
+    },
+    {
+      "id": "computer-networks-q045",
+      "originalNumber": 15,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A network uses VLANs (Virtual LANs) . At which OSI layer does this tagging occur?",
+      "options": {
+        "A": "Physical Layer",
+        "B": "Data Link Layer",
+        "C": "Network Layer",
+        "D": "Transport Layer VLAN tagging (802.1Q) adds a small tag inside the Ethernet frame header (Layer 2). This"
+      },
+      "correctAnswer": "B",
+      "explanation": "allows a single physical switch to behave as if it were multiple separate switches."
+    },
+    {
+      "id": "computer-networks-q046",
+      "originalNumber": 16,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Calculation",
+      "question": "If a system uses 1-bit parity for error detection, what is the limitation?",
+      "options": {
+        "A": "It can detect any number of errors.",
+        "B": "It can only detect an odd number of bit errors; it cannot detect an even number of bit errors.",
+        "C": "It detects all errors but can't fix them.",
+        "D": "It makes the data transfer 2x slower."
+      },
+      "correctAnswer": "B",
+      "explanation": "Parity only checks if the number of 1s is even or odd. If two bits flip, the parity remains correct, and the error remains undetected."
+    },
+    {
+      "id": "computer-networks-q047",
+      "originalNumber": 17,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Transparent Bridging ?",
+      "options": {
+        "A": "A bridge that lets you see the physical wires.",
+        "B": "A bridge that automatically learns which MAC addresses are on which side, without requiring manual configuration.",
+        "C": "A bridge that encrypts data.",
+        "D": "A bridge that is hidden in the OS."
+      },
+      "correctAnswer": "B",
+      "explanation": "It is \"transparent\" because the stations on the network don't know the bridge exists. It builds its own forwarding table by listening to the traffic on the lines."
+    },
+    {
+      "id": "computer-networks-q048",
+      "originalNumber": 18,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the Preamble in an Ethernet frame?",
+      "options": {
+        "A": "The source MAC address.",
+        "B": "A 7-byte pattern of alternating 1s and 0s used for synchronization between sender and receiver.",
+        "C": "The data being sent.",
+        "D": "The error check code."
+      },
+      "correctAnswer": "B",
+      "explanation": "Ethernet is asynchronous. The receiver needs a brief \"warm-up\" to align its clock with the incoming signal before the actual frame starts. The preamble acts as this wake-up signal."
+    },
+    {
+      "id": "computer-networks-q049",
+      "originalNumber": 19,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "What is the purpose of the Inter-Frame Gap (IFG) in Ethernet?",
+      "options": {
+        "A": "To encrypt the frame.",
+        "B": "To provide a brief period of idle time, allowing stations to reset after a transmission and preventing a single station from hogging the wire.",
+        "C": "To identify the destination.",
+        "D": "To synchronize the clock."
+      },
+      "correctAnswer": "B",
+      "explanation": "Even in high-speed networks, there must be a short silence between frames so that receivers can process the frame and stations can reset their collision-detection logic."
+    },
+    {
+      "id": "computer-networks-q050",
+      "originalNumber": 20,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Data Link Layer (20 MCQs)",
+      "type": "Conceptual",
+      "question": "Which of these is a Random Access MAC protocol?",
+      "options": {
+        "A": "Token Ring",
+        "B": "TDM",
+        "C": "CSMA/CD",
+        "D": "Polling Random access protocols (like ALOHA or CSMA/CD) allow stations to try to send data without"
+      },
+      "correctAnswer": "C",
+      "explanation": "a pre-assigned turn or central controller, dealing with collisions after they happen."
+    },
+    {
+      "id": "computer-networks-q051",
+      "originalNumber": 1,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Calculation",
+      "question": "You have an IP address 192.168.1.0/26 . How many usable host IP addresses are available in this subnet?",
+      "options": {
+        "A": "256",
+        "B": "128",
+        "C": "62",
+        "D": "64 A /26 prefix means 32 - 26 = 6 bits are for hosts. $2^6 = 64$ total addresses. Subtract 2"
+      },
+      "correctAnswer": "C",
+      "explanation": "(Network address + Broadcast address) = 62 usable hosts."
+    },
+    {
+      "id": "computer-networks-q052",
+      "originalNumber": 2,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which field in the IPv4 header is primarily responsible for preventing packets from looping indefinitely in a network?",
+      "options": {
+        "A": "Fragment Offset",
+        "B": "Time to Live (TTL)",
+        "C": "Protocol",
+        "D": "Header Checksum TTL is decremented by 1 at every router. If it reaches 0, the packet is discarded, preventing a"
+      },
+      "correctAnswer": "B",
+      "explanation": "packet from cycling through the network forever if there is a routing loop."
+    },
+    {
+      "id": "computer-networks-q053",
+      "originalNumber": 3,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Code/Console Logic",
+      "question": "A network admin checks the routing table. Based on the output below, what is the next hop for a packet destined for 10.0.5.1 ? netstat -rn Destination Gateway Genmask 10.0.0.0 192.168.1.1 255.255.0.0 10.0.5.0 192.168.1.254 255.255.255.0 default 192.168.1.1 0.0.0.0",
+      "options": {
+        "A": "192.168.1.1",
+        "B": "192.168.1.254",
+        "C": "0.0.0.0",
+        "D": "10.0.5.1 The destination 10.0.5.1"
+      },
+      "correctAnswer": "B",
+      "explanation": "matches the subnet 10.0.5.0/24 . Therefore, the router will use the most specific matching gateway, which is 192.168.1.254 ."
+    },
+    {
+      "id": "computer-networks-q054",
+      "originalNumber": 4,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which of the following is a Link-State routing protocol?",
+      "options": {
+        "A": "RIP (Routing Information Protocol)",
+        "B": "OSPF (Open Shortest Path First)",
+        "C": "BGP (Border Gateway Protocol)",
+        "D": "ARP OSPF builds a map of the entire network topology, whereas RIP (a Distance-Vector protocol)"
+      },
+      "correctAnswer": "B",
+      "explanation": "only knows the distance and direction to the next hop."
+    },
+    {
+      "id": "computer-networks-q055",
+      "originalNumber": 5,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An IPv4 packet arrives at a router. The packet size is 2000 bytes, but the next link's MTU (Maximum Transmission Unit) is 1500 bytes. What must the router do?",
+      "options": {
+        "A": "Drop the packet and send an ICMP error.",
+        "B": "Fragment the packet into two smaller pieces.",
+        "C": "Compress the packet until it fits.",
+        "D": "Merge it with another packet."
+      },
+      "correctAnswer": "B",
+      "explanation": "When a packet exceeds the MTU of the next link, the router must perform fragmentation. It splits the packet, updates the \"Fragment Offset\" and \"Flags\" in the IP header, and sends them separately."
+    },
+    {
+      "id": "computer-networks-q056",
+      "originalNumber": 6,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the role of ICMP (Internet Control Message Protocol) ?",
+      "options": {
+        "A": "It transfers web pages.",
+        "B": "It communicates error messages and operational information (e.g., Ping, Destination Unreachable).",
+        "C": "It assigns IP addresses automatically.",
+        "D": "It encrypts network traffic."
+      },
+      "correctAnswer": "B",
+      "explanation": "ICMP is not for user data; it is for network diagnostics. When a router cannot reach a destination, it sends an ICMP \"Destination Unreachable\" message back to the sender."
+    },
+    {
+      "id": "computer-networks-q057",
+      "originalNumber": 7,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Comparison",
+      "question": "What is the primary advantage of IPv6 over IPv4 ?",
+      "options": {
+        "A": "IPv6 is faster because it uses shorter headers.",
+        "B": "IPv6 provides a significantly larger address space (128-bit) and built-in support for security (IPsec).",
+        "C": "IPv6 is compatible with IPv4 by default.",
+        "D": "IPv6 doesn't need DNS."
+      },
+      "correctAnswer": "B",
+      "explanation": "The main driver for IPv6 was the exhaustion of IPv4 addresses. IPv6 also simplifies header processing, making routing more efficient for hardware routers."
+    },
+    {
+      "id": "computer-networks-q058",
+      "originalNumber": 8,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Calculation",
+      "question": "What is the decimal representation of the CIDR prefix /24 in a subnet mask?",
+      "options": {
+        "A": "255.255.0.0",
+        "B": "255.255.255.0",
+        "C": "255.0.0.0",
+        "D": "255.255.255.255 A /24 means the first 24 bits are 1s (8+8+8). Binary:"
+      },
+      "correctAnswer": "B",
+      "explanation": "11111111.11111111.11111111.00000000 . This equals 255.255.255.0."
+    },
+    {
+      "id": "computer-networks-q059",
+      "originalNumber": 9,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "In the context of the Network Layer, what is \"Convergence\" ?",
+      "options": {
+        "A": "The speed at which a packet travels.",
+        "B": "The total number of routers in a network.",
+        "C": "The process by which all routers in a network arrive at a consistent routing table after a topology change.",
+        "D": "The act of combining two packets into one."
+      },
+      "correctAnswer": "C",
+      "explanation": "When a link fails, routers must update their tables. The time it takes for every router in the network to learn about this change and agree on the new topology is the \"convergence time.\""
+    },
+    {
+      "id": "computer-networks-q060",
+      "originalNumber": 10,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Code/Logic",
+      "question": "Given a subnet mask 255.255.255.224 , how many bits are used for the host portion?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "8 255.255.255.224 is 11111111.11111111.11111111.11100000"
+      },
+      "correctAnswer": "C",
+      "explanation": "(27 bits). Since IPv4 is 32 bits, 32 - 27 = 5 bits for hosts."
+    },
+    {
+      "id": "computer-networks-q061",
+      "originalNumber": 11,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Comparison",
+      "question": "What is the difference between Unicast , Multicast , and Broadcast ?",
+      "options": {
+        "A": "Unicast is for email; Multicast is for files.",
+        "B": "Unicast: 1-to-1; Multicast: 1-to-Many (specific group); Broadcast: 1-to-Everyone on the segment.",
+        "C": "Broadcast is the fastest.",
+        "D": "Unicast is not allowed on the internet."
+      },
+      "correctAnswer": "B",
+      "explanation": "Unicast sends to a specific host. Multicast sends to a group (e.g., video streaming to members of a channel). Broadcast sends to every host on the subnet (rare in modern routed networks)."
+    },
+    {
+      "id": "computer-networks-q062",
+      "originalNumber": 12,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An IP address 169.254.0.1 is assigned to a device when it cannot reach a DHCP server. This is known as:",
+      "options": {
+        "A": "Static IP",
+        "B": "Public IP",
+        "C": "APIPA (Automatic Private IP Addressing)",
+        "D": "Multicast IP APIPA (link-local address) is assigned by the OS when a client fails to receive an IP from a"
+      },
+      "correctAnswer": "C",
+      "explanation": "DHCP server. It allows devices to communicate locally but not across the internet."
+    },
+    {
+      "id": "computer-networks-q063",
+      "originalNumber": 13,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a Default Route ( 0.0.0.0/0 )?",
+      "options": {
+        "A": "A route to the local printer.",
+        "B": "The route used when no other specific path matches the destination IP.",
+        "C": "The path to the ISP's DNS server.",
+        "D": "A security rule to block all traffic."
+      },
+      "correctAnswer": "B",
+      "explanation": "If a router doesn't know where to send a packet for a specific destination, it sends it to the default route, which usually leads to the Internet or the next higher-level router."
+    },
+    {
+      "id": "computer-networks-q064",
+      "originalNumber": 14,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Calculation",
+      "question": "Which IP addresses are Private (RFC 1918) and cannot be routed on the public Internet?",
+      "options": {
+        "A": "8.8.8.8",
+        "B": "1.1.1.1",
+        "C": "192.168.x.x",
+        "D": "203.0.113.5 Private ranges include 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16. These are used inside"
+      },
+      "correctAnswer": "C",
+      "explanation": "home/corporate networks and require NAT (Network Address Translation) to talk to the public web."
+    },
+    {
+      "id": "computer-networks-q065",
+      "originalNumber": 15,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Comparison",
+      "question": "What is the main purpose of NAT (Network Address Translation) ?",
+      "options": {
+        "A": "To make the internet faster.",
+        "B": "To map multiple private local IP addresses to a single public IP address, mitigating IPv4 address exhaustion.",
+        "C": "To protect against SQL Injection.",
+        "D": "To replace DNS."
+      },
+      "correctAnswer": "B",
+      "explanation": "NAT allows an entire office building (with hundreds of local IPs) to appear as one public IP address on the internet, effectively extending the lifespan of IPv4."
+    },
+    {
+      "id": "computer-networks-q066",
+      "originalNumber": 16,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A router receives a packet with TTL = 1. What will the router do?",
+      "options": {
+        "A": "Forward it to the next hop.",
+        "B": "Discard it and send an ICMP \"Time Exceeded\" message back to the sender.",
+        "C": "Increment the TTL to 2.",
+        "D": "Store it for 1 second."
+      },
+      "correctAnswer": "B",
+      "explanation": "When a router receives a packet with TTL=1, it decrements it to 0. Since the packet cannot be forwarded with TTL=0, it is dropped and the sender is notified."
+    },
+    {
+      "id": "computer-networks-q067",
+      "originalNumber": 17,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the \"Default Gateway\" ?",
+      "options": {
+        "A": "The IP of the user's PC.",
+        "B": "The IP address of the local router that connects the local network to the rest of the world.",
+        "C": "The server that hosts the website.",
+        "D": "The IP address of the DNS server."
+      },
+      "correctAnswer": "B",
+      "explanation": "The gateway is the \"doorway\" to external networks. Packets destined for an outside IP are sent to this address, where the router then makes the final decision on where they go."
+    },
+    {
+      "id": "computer-networks-q068",
+      "originalNumber": 18,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which field in the IP header is used for Quality of Service (QoS) labeling?",
+      "options": {
+        "A": "Fragment Offset",
+        "B": "Differentiated Services Code Point (DSCP)",
+        "C": "Source IP",
+        "D": "Checksum DSCP (formerly Type of Service) allows routers to prioritize certain packets (like VoIP or"
+      },
+      "correctAnswer": "B",
+      "explanation": "streaming) over low-priority packets (like email or file downloads) based on traffic class."
+    },
+    {
+      "id": "computer-networks-q069",
+      "originalNumber": 19,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "How does an IP address 224.0.0.1 behave differently than a normal IP?",
+      "options": {
+        "A": "It is the loopback address.",
+        "B": "It is a Multicast address used for sending data to a group of hosts.",
+        "C": "It is a broadcast address.",
+        "D": "It is an invalid address."
+      },
+      "correctAnswer": "B",
+      "explanation": "The 224.0.0.0/4 range is reserved for Multicast. Any device that \"joins\" this group receives packets sent to this destination address."
+    },
+    {
+      "id": "computer-networks-q070",
+      "originalNumber": 20,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Layer (25 MCQs)",
+      "type": "Code/Logic",
+      "question": "Looking at this ping output, what is the most significant network diagnostic info? ping -c 4 google.com 64 bytes from 142.250.190.46: icmp_seq=1 ttl=115 time=24.5 ms 64 bytes from 142.250.190.46: icmp_seq=2 ttl=115 time=23.8 ms",
+      "options": {
+        "A": "64 bytes is the total file size.",
+        "B": "The low packet loss and low time (latency) indicate a stable, healthy path.",
+        "C": "The connection is insecure.",
+        "D": "The TTL value proves the router is broken."
+      },
+      "correctAnswer": "B",
+      "explanation": "Ping measures RTT (Latency) and reliability (Packet Loss). A low time (24ms) and 0% loss indicate a high-quality, efficient path to the destination."
+    },
+    {
+      "id": "computer-networks-q071",
+      "originalNumber": 1,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which field in the TCP header is primarily responsible for ensuring that segments arrive at the destination in the correct order?",
+      "options": {
+        "A": "Window Size",
+        "B": "Sequence Number",
+        "C": "Acknowledgement Number",
+        "D": "Checksum The Sequence Number keeps track of the byte-stream offset. The receiver uses this to"
+      },
+      "correctAnswer": "B",
+      "explanation": "reassemble out-of-order packets correctly."
+    },
+    {
+      "id": "computer-networks-q072",
+      "originalNumber": 2,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A VoIP (Voice over IP) application needs to be fast and is willing to sacrifice some packet loss for lower latency. Which protocol is the best choice?",
+      "options": {
+        "A": "TCP",
+        "B": "UDP",
+        "C": "ICMP",
+        "D": "ARP UDP is connectionless and does not perform retransmissions. In voice/video, a slightly"
+      },
+      "correctAnswer": "B",
+      "explanation": "distorted frame is better than a 2-second delay caused by TCP retransmission wait times."
+    },
+    {
+      "id": "computer-networks-q073",
+      "originalNumber": 3,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Code/Logic",
+      "question": "In the TCP 3-way handshake, if the client sends a SYN, what is the server's expected response?",
+      "options": {
+        "A": "ACK",
+        "B": "SYN",
+        "C": "SYN-ACK",
+        "D": "FIN The handshake is: Client(SYN) Server(SYN-ACK) Client(ACK)."
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "computer-networks-q074",
+      "originalNumber": 4,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Calculation",
+      "question": "If a TCP window size is 64KB and the round-trip time is 100ms, what is the maximum throughput (ignoring overhead)?",
+      "options": {
+        "A": "640 KBps",
+        "B": "640 KBps (64KB / 0.1s)",
+        "C": "6.4 KBps",
+        "D": "64 MBps Throughput = Window Size / RTT. 64KB / 0.1s = 640KB per second."
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "computer-networks-q075",
+      "originalNumber": 5,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the \"Slow Start\" mechanism in TCP Congestion Control?",
+      "options": {
+        "A": "Sending packets slowly to wait for the user to be ready.",
+        "B": "Gradually increasing the window size exponentially to probe available network bandwidth without causing immediate congestion.",
+        "C": "Pausing the connection for 1 second.",
+        "D": "Dropping all packets at the start of a session."
+      },
+      "correctAnswer": "B",
+      "explanation": "Slow Start prevents the \"burst\" of packets from crashing a network that might already be congested. It starts small and doubles the window size for every ACK received until a threshold is hit."
+    },
+    {
+      "id": "computer-networks-q076",
+      "originalNumber": 6,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Code/Logic",
+      "question": "Look at this socket state snapshot. Which state indicates the connection is being closed gracefully?",
+      "options": {
+        "A": "ESTABLISHED",
+        "B": "LISTEN",
+        "C": "FIN_WAIT_1",
+        "D": "SYN_SENT FIN_WAIT_1 means the local TCP endpoint has sent a FIN packet (requesting to close the"
+      },
+      "correctAnswer": "C",
+      "explanation": "connection) and is waiting for an acknowledgment or a FIN from the remote host. netstat -an Proto Local Address State TCP 192.168.1.5:80 FIN_WAIT_1"
+    },
+    {
+      "id": "computer-networks-q077",
+      "originalNumber": 7,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "How does TCP handle data integrity ?",
+      "options": {
+        "A": "By encrypting the payload.",
+        "B": "By calculating a checksum for the segment and dropping it if the checksum does not match.",
+        "C": "By asking the user for confirmation.",
+        "D": "By slowing down the connection."
+      },
+      "correctAnswer": "B",
+      "explanation": "TCP includes a checksum field in its header. If the receiver calculates a checksum that differs from the one in the header, the receiver silently drops the packet, and the sender eventually retransmits."
+    },
+    {
+      "id": "computer-networks-q078",
+      "originalNumber": 8,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "What is a \"Half-Open\" connection?",
+      "options": {
+        "A": "A connection that is currently downloading.",
+        "B": "A connection where one side has closed it, but the other side is unaware and still sending data.",
+        "C": "A connection that is encrypted.",
+        "D": "A connection using both TCP and UDP."
+      },
+      "correctAnswer": "B",
+      "explanation": "This usually happens when one machine crashes without sending a FIN packet. The other machine waits indefinitely for data, holding onto resources. \"Keep-alive\" packets are often used to detect this."
+    },
+    {
+      "id": "computer-networks-q079",
+      "originalNumber": 9,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which port range is designated as Registered Ports ?",
+      "options": {
+        "A": "0-1023",
+        "B": "1024-49151",
+        "C": "49152-65535",
+        "D": "0-65535 0-1023 are Well-Known (System) ports. 1024-49151 are Registered (e.g., MySQL,"
+      },
+      "correctAnswer": "B",
+      "explanation": "PostgreSQL ports). 49152-65535 are Dynamic/Private."
+    },
+    {
+      "id": "computer-networks-q080",
+      "originalNumber": 10,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Calculation",
+      "question": "In the 3-way handshake, what is the role of the ISN (Initial Sequence Number) ?",
+      "options": {
+        "A": "To identify the port number.",
+        "B": "To provide a unique starting point for the byte sequence, preventing old segments from a previous connection from being accepted.",
+        "C": "To define the window size.",
+        "D": "To encrypt the payload."
+      },
+      "correctAnswer": "B",
+      "explanation": "ISNs are generated randomly. They prevent \"delayed duplicates\" from a previous connection on the same IP/Port from being confused with the current connection."
+    },
+    {
+      "id": "computer-networks-q081",
+      "originalNumber": 11,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Comparison",
+      "question": "Compare the Selective Repeat and Go-Back-N ARQ protocols.",
+      "options": {
+        "A": "Go-Back-N is more efficient than Selective Repeat.",
+        "B": "Selective Repeat retransmits only the single lost frame, whereas Go-Back-N retransmits the lost frame and all subsequent frames.",
+        "C": "Both handle UDP equally.",
+        "D": "Selective Repeat is for hubs only."
+      },
+      "correctAnswer": "B",
+      "explanation": "Go-Back-N is simpler but wastes bandwidth on retransmitting correct frames. Selective Repeat is more complex (requires more buffer at receiver) but much more efficient for high- error links."
+    },
+    {
+      "id": "computer-networks-q082",
+      "originalNumber": 12,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A server is overwhelmed and sends a TCP Zero Window advertisement to the client. What must the client do?",
+      "options": {
+        "A": "Increase transmission speed.",
+        "B": "Stop sending data and wait for a \"Window Update\" from the server.",
+        "C": "Send a FIN packet.",
+        "D": "Switch to UDP."
+      },
+      "correctAnswer": "B",
+      "explanation": "A Zero Window means the receiver's buffer is full. The sender must stop sending data to avoid packet loss. It will periodically poll the server to see if the window has reopened."
+    },
+    {
+      "id": "computer-networks-q083",
+      "originalNumber": 13,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the MSS (Maximum Segment Size) ?",
+      "options": {
+        "A": "The maximum size of the entire IP packet.",
+        "B": "The maximum amount of data in bytes that a TCP segment can carry, excluding the TCP/IP header.",
+        "C": "The amount of time a connection stays open.",
+        "D": "The total number of ports allowed."
+      },
+      "correctAnswer": "B",
+      "explanation": "MSS is negotiated during the handshake. It ensures the TCP segment fits into the IP packet without triggering IP-level fragmentation."
+    },
+    {
+      "id": "computer-networks-q084",
+      "originalNumber": 14,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Code/Logic",
+      "question": "If an application is using UDP , which of the following is true?",
+      "options": {
+        "A": "The server confirms every packet received.",
+        "B": "Packets are guaranteed to arrive in order.",
+        "C": "The developer must handle packet loss and ordering at the Application Layer if needed.",
+        "D": "It is impossible to send data via UDP."
+      },
+      "correctAnswer": "C",
+      "explanation": "UDP provides \"fire and forget\" delivery. It is the application's responsibility (e.g., the video streaming logic) to handle missing frames or out-of-order packets."
+    },
+    {
+      "id": "computer-networks-q085",
+      "originalNumber": 15,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Comparison",
+      "question": "What is the Nagle Algorithm ?",
+      "options": {
+        "A": "An algorithm to prioritize large packets.",
+        "B": "An algorithm that buffers small outgoing packets to combine them into one larger segment, reducing network overhead.",
+        "C": "A decryption algorithm.",
+        "D": "A way to detect deadlocks."
+      },
+      "correctAnswer": "B",
+      "explanation": "Nagle's algorithm helps reduce the number of small packets (e.g., single keystrokes in Telnet) by waiting until it has enough data to fill a full packet. It can be disabled ( TCP_NODELAY ) for latency-sensitive apps (like stock trading)."
+    },
+    {
+      "id": "computer-networks-q086",
+      "originalNumber": 16,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A SYN-Flood attack involves an attacker sending thousands of SYN packets. What does the server do with these requests?",
+      "options": {
+        "A": "Rejects them immediately.",
+        "B": "Allocates a TCB (Transmission Control Block) and waits for an ACK that never comes, exhausting resources.",
+        "C": "Sends back encrypted data.",
+        "D": "Redirects the attacker to a honeypot."
+      },
+      "correctAnswer": "B",
+      "explanation": "The server reserves memory (TCB) for each connection attempt. If thousands arrive, the server runs out of memory, causing legitimate connections to be dropped."
+    },
+    {
+      "id": "computer-networks-q087",
+      "originalNumber": 17,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the function of the TCP Keep-Alive mechanism?",
+      "options": {
+        "A": "To keep the website open in the browser.",
+        "B": "To send empty probes to verify that the remote end of a connection is still active.",
+        "C": "To keep the CPU warm.",
+        "D": "To prevent hackers from entering."
+      },
+      "correctAnswer": "B",
+      "explanation": "If a connection is idle, Keep-Alive probes ensure the connection hasn't been silently dropped by an intermediate firewall or due to a remote crash."
+    },
+    {
+      "id": "computer-networks-q088",
+      "originalNumber": 18,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Comparison",
+      "question": "What is Multi-homing in the context of transport layer services?",
+      "options": {
+        "A": "Running two different OS on one machine.",
+        "B": "The ability for a host to have multiple IP addresses or paths, improving connection redundancy.",
+        "C": "Having two keyboards on one PC.",
+        "D": "Storing data in two different clouds."
+      },
+      "correctAnswer": "B",
+      "explanation": "Multi-homing allows a server to stay connected even if one ISP link goes down by providing alternate paths/IPs for data traffic."
+    },
+    {
+      "id": "computer-networks-q089",
+      "originalNumber": 19,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "In TCP Fast Retransmit , what triggers an immediate retransmission?",
+      "options": {
+        "A": "A timeout timer.",
+        "B": "The receipt of three duplicate ACK packets.",
+        "C": "A manual reset command.",
+        "D": "A memory error."
+      },
+      "correctAnswer": "B",
+      "explanation": "If the sender receives 3 duplicate ACKs, it assumes the packet was lost and resends it *before* waiting for the standard retransmission timeout."
+    },
+    {
+      "id": "computer-networks-q090",
+      "originalNumber": 20,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Comparison",
+      "question": "Which of the following is true regarding TCP's Congestion Control ?",
+      "options": {
+        "A": "It is solely managed by the receiving application.",
+        "B": "The sender monitors packet loss and ACK delays to infer network congestion and reduces its transmission rate accordingly.",
+        "C": "It relies on an external monitor server.",
+        "D": "It simply sends packets faster when there is congestion."
+      },
+      "correctAnswer": "B",
+      "explanation": "TCP is \"cooperative.\" When it detects packet loss or high RTT, it assumes the network is congested and voluntarily reduces its transmission speed to let the network clear."
+    },
+    {
+      "id": "computer-networks-q091",
+      "originalNumber": 21,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Calculation",
+      "question": "If the sequence number of a segment is 1000 and the segment contains 500 bytes of data, what will be the sequence number of the *next* segment sent by the same sender?",
+      "options": {
+        "A": "1000",
+        "B": "1001",
+        "C": "1500",
+        "D": "500 The sequence number is the byte offset. If you start at 1000 and send 500 bytes, the next"
+      },
+      "correctAnswer": "C",
+      "explanation": "available byte is 1000 + 500 = 1500."
+    },
+    {
+      "id": "computer-networks-q092",
+      "originalNumber": 22,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "When a TCP connection is closing, why is the TIME_WAIT state necessary?",
+      "options": {
+        "A": "To allow the developer to debug the logs.",
+        "B": "To ensure delayed or out-of-order packets from the old connection are not incorrectly accepted by a new connection.",
+        "C": "To cool down the server CPU.",
+        "D": "To finish re-sending the entire file."
+      },
+      "correctAnswer": "B",
+      "explanation": "If a new connection is opened immediately using the same IP/Port, old \"lost\" packets from the previous connection might arrive. TIME_WAIT ensures those packets are ignored by keeping the port reserved for a short duration."
+    },
+    {
+      "id": "computer-networks-q093",
+      "originalNumber": 23,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Selective ACK (SACK) in TCP?",
+      "options": {
+        "A": "An acknowledgement that all packets are lost.",
+        "B": "A feature that allows the receiver to report non-contiguous blocks of data that have been received, avoiding full retransmission.",
+        "C": "A tool to encrypt the data.",
+        "D": "An alternative to the 3-way handshake."
+      },
+      "correctAnswer": "B",
+      "explanation": "Standard ACK only confirms the last *in-order* byte received. SACK allows the receiver to say: \"I got bytes 1-100 and 200-300, but I'm missing 101-199.\""
+    },
+    {
+      "id": "computer-networks-q094",
+      "originalNumber": 24,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An application detects a network congestion. What does the Congestion Window (cwnd) do?",
+      "options": {
+        "A": "Remains constant.",
+        "B": "Reduces to half (or is reset to a small value) to slow down the data stream.",
+        "C": "Increases significantly.",
+        "D": "Disables the window entirely."
+      },
+      "correctAnswer": "B",
+      "explanation": "Upon detecting congestion, TCP enters \"Fast Recovery\" or \"Slow Start,\" drastically cutting the transmission rate to alleviate the network bottleneck."
+    },
+    {
+      "id": "computer-networks-q095",
+      "originalNumber": 25,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the main purpose of Port 22 ?",
+      "options": {
+        "A": "HTTP",
+        "B": "FTP",
+        "C": "SSH (Secure Shell)",
+        "D": "SMTP Port 22 is the standard, secure port for SSH remote administration."
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": "computer-networks-q096",
+      "originalNumber": 1,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "When you type google.com into your browser, which protocol is responsible for the very first step of finding the server's IP address?",
+      "options": {
+        "A": "HTTP",
+        "B": "TCP",
+        "C": "DNS",
+        "D": "FTP DNS (Domain Name System) is the \"phonebook\" of the internet. Before the browser can send"
+      },
+      "correctAnswer": "C",
+      "explanation": "an HTTP request, it must resolve the human-readable domain name (google.com) into a machine-readable IP address."
+    },
+    {
+      "id": "computer-networks-q097",
+      "originalNumber": 2,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the primary difference between IMAP and POP3 email protocols?",
+      "options": {
+        "A": "IMAP is faster than POP3.",
+        "B": "POP3 encrypts emails; IMAP does not.",
+        "C": "IMAP synchronizes emails between the server and multiple devices; POP3 downloads them and typically deletes them from the server.",
+        "D": "IMAP is only for sending emails."
+      },
+      "correctAnswer": "C",
+      "explanation": "IMAP (Internet Message Access Protocol) is designed for accessing mail from multiple devices simultaneously, keeping everything in sync. POP3 is an older, simpler protocol meant for a single machine."
+    },
+    {
+      "id": "computer-networks-q098",
+      "originalNumber": 3,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A user is on a corporate Wi-Fi. They connect their laptop, and it is automatically assigned an IP address, subnet mask, and gateway. Which protocol provided these details?",
+      "options": {
+        "A": "DNS",
+        "B": "HTTP",
+        "C": "DHCP",
+        "D": "SMTP DHCP (Dynamic Host Configuration Protocol) manages the automatic assignment of IP"
+      },
+      "correctAnswer": "C",
+      "explanation": "addresses and network configuration details to hosts on a network."
+    },
+    {
+      "id": "computer-networks-q099",
+      "originalNumber": 4,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Code/Logic",
+      "question": "Looking at this DNS query trace, what does the A record indicate?",
+      "options": {
+        "A": "A mapping of a hostname to an IPv4 address.",
+        "B": "A mapping of a hostname to another hostname (Alias).",
+        "C": "The mail server for the domain.",
+        "D": "The security key for the domain."
+      },
+      "correctAnswer": "A",
+      "explanation": "The \"A\" (Address) record is the standard DNS record type used to map a domain name to its corresponding 32-bit IPv4 address."
+    },
+    {
+      "id": "computer-networks-q100",
+      "originalNumber": 5,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which protocol is used to send emails from a client to a server?",
+      "options": {
+        "A": "IMAP",
+        "B": "POP3",
+        "C": "SMTP",
+        "D": "HTTP SMTP (Simple Mail Transfer Protocol) is strictly for sending email from the client to the server,"
+      },
+      "correctAnswer": "C",
+      "explanation": "or between servers. It is not used for retrieving emails. dig google.com ;; ANSWER SECTION: google.com. 300 IN A 142.250.190.46"
+    },
+    {
+      "id": "computer-networks-q101",
+      "originalNumber": 6,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are downloading a large installation file using an FTP client. Which port is typically used for the FTP control connection?",
+      "options": {
+        "A": "80",
+        "B": "25",
+        "C": "21",
+        "D": "53 FTP uses two ports: 21 for the control connection (commands) and 20 for the actual data"
+      },
+      "correctAnswer": "C",
+      "explanation": "transfer."
+    },
+    {
+      "id": "computer-networks-q102",
+      "originalNumber": 7,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Comparison",
+      "question": "What is an Authoritative Name Server in DNS?",
+      "options": {
+        "A": "The first server that the user asks.",
+        "B": "The server that holds the actual DNS records for a domain and has the final word on what the IP is.",
+        "C": "A server that caches IP addresses.",
+        "D": "A server that protects the network from DDoS."
+      },
+      "correctAnswer": "B",
+      "explanation": "Recursive servers ask around, but the Authoritative server is the one designated as the master for that domain; it is the final source of truth for the domain's records."
+    },
+    {
+      "id": "computer-networks-q103",
+      "originalNumber": 8,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the \"Root Server\" in the DNS hierarchy?",
+      "options": {
+        "A": "The server that runs the OS for a domain.",
+        "B": "The server that stores user passwords.",
+        "C": "The server at the top of the hierarchy that directs queries to the appropriate TLD (Top Level Domain) server (e.g., .com or .org).",
+        "D": "The local computer's cache."
+      },
+      "correctAnswer": "C",
+      "explanation": "The Root Servers (managed by ICANN) are the starting point for DNS resolution. They don't know the IP of google.com , but they know where the .com registry is."
+    },
+    {
+      "id": "computer-networks-q104",
+      "originalNumber": 9,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is an HTTP Cookie used for?",
+      "options": {
+        "A": "To store binary images in the database.",
+        "B": "To enable session persistence, since HTTP is inherently stateless.",
+        "C": "To encrypt the connection.",
+        "D": "To execute scripts in the browser."
+      },
+      "correctAnswer": "B",
+      "explanation": "Because HTTP doesn't \"remember\" you between clicks, the server sends a cookie to your browser. Your browser then sends that cookie back on every subsequent request, acting as your \"ID card\" so the server knows who you are."
+    },
+    {
+      "id": "computer-networks-q105",
+      "originalNumber": 10,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A client tries to connect to a server via DHCP, but the server is down. What happens?",
+      "options": {
+        "A": "The client defaults to a public IP.",
+        "B": "The client gets an APIPA address (169.254.x.x) and cannot reach the Internet.",
+        "C": "The client waits forever.",
+        "D": "The client crashes."
+      },
+      "correctAnswer": "B",
+      "explanation": "APIPA (Automatic Private IP Addressing) is a fail-safe mechanism in modern OSs that assigns a local-link address so the device can at least talk to other local devices if the DHCP server fails."
+    },
+    {
+      "id": "computer-networks-q106",
+      "originalNumber": 11,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Persistent HTTP (Keep-Alive) ?",
+      "options": {
+        "A": "Closing the connection after every file.",
+        "B": "Maintaining a single TCP connection for multiple HTTP requests to save the overhead of repeated handshakes.",
+        "C": "A protocol for streaming video.",
+        "D": "An encryption standard."
+      },
+      "correctAnswer": "B",
+      "explanation": "In HTTP/1.0, you established a new TCP connection for every single image and file. Persistent connections (default in 1.1) keep the pipe open, allowing you to fetch everything in one go."
+    },
+    {
+      "id": "computer-networks-q107",
+      "originalNumber": 12,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You need to troubleshoot a website that is not resolving its domain name to an IP. Which command-line tool is specifically designed to query DNS servers?",
+      "options": {
+        "A": "ping",
+        "B": "tracert",
+        "C": "dig or nslookup",
+        "D": "netstat dig (Domain Information Groper) or"
+      },
+      "correctAnswer": "C",
+      "explanation": "nslookup are standard utilities to query DNS servers directly, bypassing your system's cached records to see the actual records held by the TLD/ Authoritative servers."
+    },
+    {
+      "id": "computer-networks-q108",
+      "originalNumber": 13,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "In DNS, what is a TTL (Time to Live) value?",
+      "options": {
+        "A": "The time it takes for the website to load.",
+        "B": "The duration, in seconds, for which a DNS record should be cached by a recursive resolver.",
+        "C": "The time the website owner bought the domain.",
+        "D": "The server's uptime."
+      },
+      "correctAnswer": "B",
+      "explanation": "A low TTL (e.g., 60 seconds) means DNS changes propagate quickly. A high TTL (e.g., 86400 seconds / 24 hours) reduces DNS server load but makes domain updates very slow."
+    },
+    {
+      "id": "computer-networks-q109",
+      "originalNumber": 14,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a Mail Transfer Agent (MTA) ?",
+      "options": {
+        "A": "The app where you read email.",
+        "B": "The server-side software responsible for routing and delivering email across the internet (using SMTP).",
+        "C": "The recipient's inbox.",
+        "D": "A tool that encrypts emails."
+      },
+      "correctAnswer": "B",
+      "explanation": "When you send an email, your client sends it to an MTA. That MTA talks to the destination's MTA to hop the email from server to server until it reaches the destination inbox."
+    },
+    {
+      "id": "computer-networks-q110",
+      "originalNumber": 15,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Comparison",
+      "question": "What is the main security risk of using FTP instead of SFTP ?",
+      "options": {
+        "A": "FTP is slower.",
+        "B": "FTP transmits data and credentials in plain text, making them easily readable by anyone on the network.",
+        "C": "FTP does not allow directory browsing.",
+        "D": "FTP is only for local networks."
+      },
+      "correctAnswer": "B",
+      "explanation": "FTP (File Transfer Protocol) provides no encryption. SFTP (Secure FTP) runs over SSH and encrypts everything, protecting your credentials and files from packet sniffing."
+    },
+    {
+      "id": "computer-networks-q111",
+      "originalNumber": 16,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "In the context of DNS, what is Recursive Resolution ?",
+      "options": {
+        "A": "When you look up the same domain twice.",
+        "B": "The process where a DNS server queries other DNS servers on your behalf until it finds the IP.",
+        "C": "When the root server answers every question.",
+        "D": "When the user is asked to provide the IP."
+      },
+      "correctAnswer": "B",
+      "explanation": "Most user machines query a \"Recursive Resolver\" (like your ISP's DNS). It does the hard worktalking to the root, then TLD, then Authoritative serversbefore returning the final answer to you."
+    },
+    {
+      "id": "computer-networks-q112",
+      "originalNumber": 17,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which application layer protocol is used for Remote Terminal Access ?",
+      "options": {
+        "A": "HTTP",
+        "B": "SSH",
+        "C": "DHCP",
+        "D": "FTP SSH (Secure Shell) provides a secure, encrypted way to access a remote computer's"
+      },
+      "correctAnswer": "B",
+      "explanation": "command line, replacing the insecure Telnet protocol."
+    },
+    {
+      "id": "computer-networks-q113",
+      "originalNumber": 18,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "Why is a URL (Uniform Resource Locator) considered a type of URI (Uniform Resource Identifier)?",
+      "options": {
+        "A": "Because all URIs start with www.",
+        "B": "Because a URL is a URI that also specifies the *mechanism* (protocol) to access the resource (e.g., http://).",
+        "C": "Because URL is a more modern standard.",
+        "D": "Because URL stands for \"Universal Resource Location\"."
+      },
+      "correctAnswer": "B",
+      "explanation": "A URI identifies a resource; a URL identifies it and tells you how to get it (the protocol/ location). Every URL is a URI, but not every URI is a URL."
+    },
+    {
+      "id": "computer-networks-q114",
+      "originalNumber": 19,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Code/Logic",
+      "question": "A web server has an A record and a AAAA record . What do they resolve to respectively?",
+      "options": {
+        "A": "Both resolve to IPv4.",
+        "B": "Both resolve to IPv6.",
+        "C": "A resolves to IPv4; AAAA resolves to IPv6.",
+        "D": "Both resolve to a hostname."
+      },
+      "correctAnswer": "C",
+      "explanation": "A record = 32-bit IPv4 address. AAAA record = 128-bit IPv6 address. AAAA is essentially \"IPv6\" spelled out (4 times the size of IPv4)."
+    },
+    {
+      "id": "computer-networks-q115",
+      "originalNumber": 20,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Transport Layer (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is SNMP (Simple Network Management Protocol) used for?",
+      "options": {
+        "A": "Web browsing.",
+        "B": "Sending emails.",
+        "C": "Monitoring network devices (routers, switches, servers) and collecting management information.",
+        "D": "Assigning IP addresses."
+      },
+      "correctAnswer": "C",
+      "explanation": "SNMP is the standard tool used by network admins to pull stats (CPU usage, bandwidth, error rates) from hardware devices remotely."
+    },
+    {
+      "id": "computer-networks-q116",
+      "originalNumber": 1,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Wireless Networks (12 MCQs)",
+      "type": "Conceptual",
+      "question": "Why is CSMA/CA (Collision Avoidance) used in wireless networks instead of CSMA/CD (Collision Detection)?",
+      "options": {
+        "A": "Collision detection is too fast for wireless.",
+        "B": "A wireless device cannot listen for collisions while transmitting, as its own signal strength masks others.",
+        "C": "Collision detection is a patent-protected technology.",
+        "D": "Wireless networks don't have collisions."
+      },
+      "correctAnswer": "B",
+      "explanation": "Wireless radios are half-duplex at the signal level. When a radio is transmitting, it cannot receive (it's deaf). Therefore, it cannot \"detect\" a collision in real-time, making CA (Avoidance) the only viable option."
+    },
+    {
+      "id": "computer-networks-q117",
+      "originalNumber": 2,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Wireless Networks (12 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A user is in a crowded office where many Bluetooth devices are active. How does Bluetooth prevent interference with other nearby devices?",
+      "options": {
+        "A": "It uses a single fixed frequency for all devices.",
+        "B": "It uses Frequency Hopping Spread Spectrum (FHSS), changing frequencies thousands of times per second.",
+        "C": "It uses high-power signals to drown out others.",
+        "D": "It relies on the router to assign frequencies."
+      },
+      "correctAnswer": "B",
+      "explanation": "FHSS hops between 79 channels in the 2.4GHz band. If one frequency is noisy, the signal just jumps to the next one, ensuring reliability in busy environments."
+    },
+    {
+      "id": "computer-networks-q118",
+      "originalNumber": 3,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Wireless Networks (12 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the primary function of an Access Point (AP) in a wireless network?",
+      "options": {
+        "A": "To act as a firewall for the entire office.",
+        "B": "To convert Wi-Fi signals to cellular data.",
+        "C": "To bridge wireless devices (stations) to a wired network or to each other.",
+        "D": "To limit the speed of all connected devices."
+      },
+      "correctAnswer": "C",
+      "explanation": "In infrastructure mode, the AP acts as a base station. Every wireless device sends data to the AP, and the AP forwards it to the wired network or back to another wireless device."
+    },
+    {
+      "id": "computer-networks-q119",
+      "originalNumber": 4,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Wireless Networks (12 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the \"Hidden Node Problem\" in wireless networking?",
+      "options": {
+        "A": "When a hacker hides their MAC address.",
+        "B": "When a device is turned off.",
+        "C": "When two devices are within range of an Access Point but cannot see each other, leading to unintentional collisions.",
+        "D": "When the network password is forgotten."
+      },
+      "correctAnswer": "C",
+      "explanation": "If device A and device C are both far from each other but both near AP B, A and C might both start transmitting to B simultaneously because they can't detect each other, causing a collision at the AP."
+    },
+    {
+      "id": "computer-networks-q120",
+      "originalNumber": 5,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Wireless Networks (12 MCQs)",
+      "type": "Code/Logic",
+      "question": "A network admin is analyzing the Wi-Fi spectrum. Based on the 802.11 standards, which frequency band provides the fastest theoretical data rates but the lowest range ?",
+      "options": {
+        "A": "2.4 GHz",
+        "B": "5 GHz",
+        "C": "6 GHz",
+        "D": "All are equal Higher frequencies (6GHz) have higher bandwidth potential (data rate) but are more easily"
+      },
+      "correctAnswer": "C",
+      "explanation": "blocked by walls and objects, resulting in shorter effective range compared to 2.4GHz. wifi-analyzer.sh Frequency List: 1. 2.4 GHz 2. 5 GHz 3. 6 GHz (Wi-Fi 6E/7)"
+    },
+    {
+      "id": "computer-networks-q121",
+      "originalNumber": 6,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Wireless Networks (12 MCQs)",
+      "type": "Conceptual",
+      "question": "What does the RTS/CTS (Request to Send / Clear to Send) mechanism solve?",
+      "options": {
+        "A": "Packet encryption.",
+        "B": "The Hidden Node Problem by forcing nodes to ask for permission before sending large frames.",
+        "C": "IP address conflicts.",
+        "D": "Slow internet browsing."
+      },
+      "correctAnswer": "B",
+      "explanation": "By sending an RTS to the AP, a device requests a \"clearance.\" The AP responds with a CTS (Clear to Send), which everyone else hears, telling them to be quiet for a moment while the device transmits."
+    },
+    {
+      "id": "computer-networks-q122",
+      "originalNumber": 7,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Wireless Networks (12 MCQs)",
+      "type": "Comparison",
+      "question": "What is the main difference between Ad-Hoc and Infrastructure mode in Wi-Fi?",
+      "options": {
+        "A": "Ad-Hoc is faster.",
+        "B": "Infrastructure uses a central Access Point; Ad-Hoc connects devices directly to each other.",
+        "C": "Infrastructure is for personal phones only.",
+        "D": "Ad-Hoc is required for the Internet."
+      },
+      "correctAnswer": "B",
+      "explanation": "Infrastructure mode is standard (your home router). Ad-Hoc is a temporary, \"peer-to-peer\" network where phones or laptops connect to each other directly to share files or data."
+    },
+    {
+      "id": "computer-networks-q123",
+      "originalNumber": 8,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Wireless Networks (12 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A 5G network uses Massive MIMO . What does \"MIMO\" stand for and what does it do?",
+      "options": {
+        "A": "Minimum Input Maximum Output (for saving battery).",
+        "B": "Multiple Input Multiple Output (using multiple antennas to increase data capacity).",
+        "C": "Mobile Internet Monitoring Organization.",
+        "D": "Medium-Range Integrated Microwave Optimization."
+      },
+      "correctAnswer": "B",
+      "explanation": "MIMO uses multiple antennas on both the transmitter and receiver to send and receive more than one data signal simultaneously, vastly increasing spectral efficiency and data rates."
+    },
+    {
+      "id": "computer-networks-q124",
+      "originalNumber": 9,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Wireless Networks (12 MCQs)",
+      "type": "Conceptual",
+      "question": "Which wireless technology uses Spread Spectrum and is designed for very low power consumption?",
+      "options": {
+        "A": "Wi-Fi 6",
+        "B": "Bluetooth",
+        "C": "5G Satellite",
+        "D": "WiMAX Bluetooth uses FHSS (a type of Spread Spectrum) to jump between frequencies, allowing it to"
+      },
+      "correctAnswer": "B",
+      "explanation": "stay resilient while operating at extremely low power levels for headphones, sensors, and mice."
+    },
+    {
+      "id": "computer-networks-q125",
+      "originalNumber": 10,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Wireless Networks (12 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a Hotspot in wireless networking?",
+      "options": {
+        "A": "A dangerous overheating point on a router.",
+        "B": "A physical location that offers Internet access, usually via Wi-Fi, to the public.",
+        "C": "The area where the network signal is strongest.",
+        "D": "A type of server in the cloud."
+      },
+      "correctAnswer": "B",
+      "explanation": "A hotspot is a physical site (like a coffee shop or airport) where a router or gateway provides Internet access to wireless devices."
+    },
+    {
+      "id": "computer-networks-q126",
+      "originalNumber": 11,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Wireless Networks (12 MCQs)",
+      "type": "Comparison",
+      "question": "Which of the following is a limitation of Infrared (IR) wireless communication?",
+      "options": {
+        "A": "It is too fast for common hardware.",
+        "B": "It requires a line-of-sight and cannot penetrate walls.",
+        "C": "It causes interference with Wi-Fi.",
+        "D": "It is only used by military grade systems."
+      },
+      "correctAnswer": "B",
+      "explanation": "IR is limited to line-of-sight and cannot pass through solid objects, making it impractical for general networking, though it is standard for TV remotes and short-range sensors."
+    },
+    {
+      "id": "computer-networks-q127",
+      "originalNumber": 12,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Wireless Networks (12 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the main security advantage of WPA3 over WPA2?",
+      "options": {
+        "A": "WPA3 makes Wi-Fi range longer.",
+        "B": "It includes SAE (Simultaneous Authentication of Equals), making the network resistant to offline dictionary attacks.",
+        "C": "It removes the password requirement.",
+        "D": "It provides a built-in VPN."
+      },
+      "correctAnswer": "B",
+      "explanation": "WPA2 can be cracked by capturing a \"handshake\" and guessing the password offline (Dictionary Attack). WPA3 uses SAE, which makes it impossible to perform an offline password guess, securing even weak passwords."
+    },
+    {
+      "id": "computer-networks-q128",
+      "originalNumber": 1,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which cloud service model offers the highest level of control to the user, allowing them to manage the Operating System and middleware?",
+      "options": {
+        "A": "SaaS",
+        "B": "PaaS",
+        "C": "IaaS",
+        "D": "FaaS In IaaS (Infrastructure as a Service), the cloud provider gives you the virtual hardware. You"
+      },
+      "correctAnswer": "C",
+      "explanation": "are responsible for installing the OS, updating patches, and configuring the software stack."
+    },
+    {
+      "id": "computer-networks-q129",
+      "originalNumber": 2,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An application handles an unpredictable \"flash sale\" spike, where user traffic jumps from 100 to 10,000 users in seconds. What cloud characteristic is most critical here?",
+      "options": {
+        "A": "Measured Service",
+        "B": "Rapid Elasticity",
+        "C": "Resource Pooling",
+        "D": "Broad Network Access Elasticity allows the system to automatically increase or decrease compute resources based"
+      },
+      "correctAnswer": "B",
+      "explanation": "on demand, ensuring performance during the spike and cost savings afterward."
+    },
+    {
+      "id": "computer-networks-q130",
+      "originalNumber": 3,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the main security advantage of Hardware Virtualization in the cloud?",
+      "options": {
+        "A": "It makes the data faster to retrieve.",
+        "B": "It provides isolation, ensuring one user's virtual machine cannot access the memory of another user's machine on the same physical host.",
+        "C": "It allows the host machine to run without electricity.",
+        "D": "It eliminates the need for passwords."
+      },
+      "correctAnswer": "B",
+      "explanation": "The hypervisor creates a sandbox for each VM. Even though different customers share a physical server, their OS kernels and memory spaces are strictly isolated from one another."
+    },
+    {
+      "id": "computer-networks-q131",
+      "originalNumber": 4,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Code/Logic",
+      "question": "A developer is looking at a cloud infrastructure file. What type of configuration is this?",
+      "options": {
+        "A": "A SQL database query.",
+        "B": "A JavaScript object.",
+        "C": "Infrastructure as Code (IaC) configuration.",
+        "D": "A server-side application logic."
+      },
+      "correctAnswer": "C",
+      "explanation": "Terraform (or CloudFormation) uses code to describe infrastructure. Instead of clicking buttons in a web dashboard, you define your servers, networks, and databases in code, making them reproducible."
+    },
+    {
+      "id": "computer-networks-q132",
+      "originalNumber": 5,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a Hypervisor ?",
+      "options": {
+        "A": "A fast network cable.",
+        "B": "A thin layer of software that runs on physical hardware to create and manage multiple virtual machines.",
+        "C": "A backup device.",
+        "D": "A cloud storage interface."
+      },
+      "correctAnswer": "B",
+      "explanation": "The hypervisor (like KVM, Xen, or ESXi) is the \"manager\" that allocates physical CPU/RAM to each Virtual Machine. It is the core technology that makes cloud computing possible."
+    },
+    {
+      "id": "computer-networks-q133",
+      "originalNumber": 6,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A company stores highly sensitive financial records on-premise in their own building, but uses the public cloud to host their website's public content. This is known as:",
+      "options": {
+        "A": "Public Cloud",
+        "B": "Private Cloud",
+        "C": "Hybrid Cloud",
+        "D": "Community Cloud A Hybrid Cloud combines private infrastructure (on-premise) with public cloud services,"
+      },
+      "correctAnswer": "C",
+      "explanation": "allowing data to be moved between them as needed. terraform.tf resource \"aws_instance\" \"web_server\" { ami = \"ami-0c55b159\" instance_type = \"t2.micro\" }"
+    },
+    {
+      "id": "computer-networks-q134",
+      "originalNumber": 7,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the meaning of \"Multi-tenancy\" in cloud computing?",
+      "options": {
+        "A": "Using multiple types of databases.",
+        "B": "A single instance of software serving multiple customers, where each customer is isolated.",
+        "C": "Renting a dedicated physical server to one client.",
+        "D": "Having multiple data centers in different regions."
+      },
+      "correctAnswer": "B",
+      "explanation": "Cloud providers achieve economies of scale by having many customers (\"tenants\") share the same physical server. Security and logical isolation ensure that Tenant A cannot see Tenant B's data."
+    },
+    {
+      "id": "computer-networks-q135",
+      "originalNumber": 8,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An application uses AWS Lambda. It doesn't run until a request comes in, runs for 200ms, and then disappears. What is this service model?",
+      "options": {
+        "A": "IaaS",
+        "B": "PaaS",
+        "C": "Serverless (FaaS)",
+        "D": "SaaS Serverless (Function as a Service) is \"event-driven.\" You don't have a long-running server."
+      },
+      "correctAnswer": "C",
+      "explanation": "You define a function, and the cloud provider runs it only when an event (like an HTTP request) triggers it."
+    },
+    {
+      "id": "computer-networks-q136",
+      "originalNumber": 9,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the main disadvantage of Vendor Lock-in in cloud computing?",
+      "options": {
+        "A": "The vendor will steal your code.",
+        "B": "It is difficult or expensive to migrate your application to a different cloud provider if the vendor raises prices or changes terms.",
+        "C": "Cloud vendors only support one programming language.",
+        "D": "The vendor charges by the hour."
+      },
+      "correctAnswer": "B",
+      "explanation": "If you heavily use proprietary services (like DynamoDB or specific AWS tooling), moving to Google Cloud or Azure requires significant code changes. Companies avoid this by using \"Cloud Agnostic\" tools like Docker or Kubernetes."
+    },
+    {
+      "id": "computer-networks-q137",
+      "originalNumber": 14,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Container Orchestration (e.g., Kubernetes)?",
+      "options": {
+        "A": "Writing code inside a browser.",
+        "B": "Automating the deployment, scaling, and management of containerized applications.",
+        "C": "Organizing files in a local folder.",
+        "D": "Managing database backups."
+      },
+      "correctAnswer": "B",
+      "explanation": "If you have thousands of Docker containers, you need a system (Kubernetes) to decide which server each container goes on and to restart them if they crash."
+    },
+    {
+      "id": "computer-networks-q138",
+      "originalNumber": 15,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the primary benefit of Cloud Elasticity during a predictable event (like a Black Friday sale)?",
+      "options": {
+        "A": "It lowers the cost of the hardware.",
+        "B": "It automatically scales resources up to handle the load and down when traffic drops to optimize costs.",
+        "C": "It allows the database to process data offline.",
+        "D": "It encrypts the user traffic."
+      },
+      "correctAnswer": "B",
+      "explanation": "Elasticity is the core \"On-demand\" benefit. You only pay for what you need during the surge, avoiding the massive cost of buying servers that would sit idle for the rest of the year."
+    },
+    {
+      "id": "computer-networks-q139",
+      "originalNumber": 16,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A user reports their app is lagging. You see high latency. Which cloud strategy can help?",
+      "options": {
+        "A": "Using a larger database.",
+        "B": "Geographically distributing services closer to the user (Edge Computing).",
+        "C": "Compressing the CSS.",
+        "D": "Removing the encryption."
+      },
+      "correctAnswer": "B",
+      "explanation": "Latency is often physical distance. Edge computing moves the application logic to points closer to the user, drastically lowering the round-trip time."
+    },
+    {
+      "id": "computer-networks-q140",
+      "originalNumber": 17,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Infrastructure as a Service (IaaS) ?",
+      "options": {
+        "A": "A browser-based app.",
+        "B": "Renting virtual machines, networks, and storage from a cloud provider.",
+        "C": "Writing code in the cloud.",
+        "D": "Storing files on a PC."
+      },
+      "correctAnswer": "B",
+      "explanation": "IaaS gives you the foundation. You pick the OS (Linux/Windows), the CPU, the RAM, and then you are responsible for the rest."
+    },
+    {
+      "id": "computer-networks-q141",
+      "originalNumber": 18,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the \"Shared Responsibility Model\" in cloud security?",
+      "options": {
+        "A": "The cloud provider pays for all security.",
+        "B": "The developer pays for all security.",
+        "C": "The provider is responsible for the security of the infrastructure; the customer is responsible for the security of their data and OS/Apps.",
+        "D": "It is an insurance policy."
+      },
+      "correctAnswer": "C",
+      "explanation": "In IaaS, AWS secures the physical servers. You secure the data *inside* your VM. If you leave your VM password as 'admin', it's your fault, not AWS's."
+    },
+    {
+      "id": "computer-networks-q142",
+      "originalNumber": 19,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Comparison",
+      "question": "What is a Service Level Agreement (SLA) ?",
+      "options": {
+        "A": "A contract between two developers.",
+        "B": "A commitment between a service provider and a customer regarding uptime and service quality (with penalties if unmet).",
+        "C": "The price of a cloud instance.",
+        "D": "A list of all server IPs."
+      },
+      "correctAnswer": "B",
+      "explanation": "The SLA outlines the \"guaranteed\" level of service (e.g., 99.9% uptime). If the provider dips below this, they often owe the customer service credits or refunds."
+    },
+    {
+      "id": "computer-networks-q143",
+      "originalNumber": 20,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which cloud service is most suitable for running a static website (HTML/ CSS/JS only) without a backend?",
+      "options": {
+        "A": "AWS EC2",
+        "B": "AWS Lambda",
+        "C": "AWS S3 (as a Static Website)",
+        "D": "AWS RDS Object storage (like S3) is the cheapest and most scalable way to host a static website. You"
+      },
+      "correctAnswer": "C",
+      "explanation": "don't need a server/OS for static files."
+    },
+    {
+      "id": "computer-networks-q144",
+      "originalNumber": 21,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An app needs to run a task every day at 2 AM. What is the standard cloud solution?",
+      "options": {
+        "A": "Buy a dedicated server.",
+        "B": "Use a Scheduler (e.g., Lambda + EventBridge) to trigger a function.",
+        "C": "Run a continuous loop in code.",
+        "D": "Ask a human to click a button."
+      },
+      "correctAnswer": "B",
+      "explanation": "Scheduling serverless functions is standard practice to save moneydon't run a server 24/7 for a task that takes 5 minutes once a day."
+    },
+    {
+      "id": "computer-networks-q145",
+      "originalNumber": 22,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the main benefit of Virtualization ?",
+      "options": {
+        "A": "It makes hardware cheaper.",
+        "B": "It allows efficient hardware usage by running multiple virtual machines on one physical machine.",
+        "C": "It creates more electricity.",
+        "D": "It removes the need for an OS."
+      },
+      "correctAnswer": "B",
+      "explanation": "Before cloud, servers were often used at 10% capacity. Virtualization allows \"server consolidation,\" cramming dozens of smaller virtual servers onto one powerful machine."
+    },
+    {
+      "id": "computer-networks-q146",
+      "originalNumber": 23,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Comparison",
+      "question": "Compare Docker (Container) and Virtual Machine (VM) .",
+      "options": {
+        "A": "Containers are slower.",
+        "B": "Containers share the host OS kernel, making them much lighter and faster to start than full VMs which include a full guest OS.",
+        "C": "VMs are lighter.",
+        "D": "Containers don't need code."
+      },
+      "correctAnswer": "B",
+      "explanation": "A VM includes a whole OS (GBs of storage). A container only includes the app and its dependencies, running on the host kernel (MBs of storage), which is much more efficient."
+    },
+    {
+      "id": "computer-networks-q147",
+      "originalNumber": 24,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "What is a \"Lock-in\" avoidance strategy?",
+      "options": {
+        "A": "Always use the cheapest provider.",
+        "B": "Using multi-cloud strategies or platform-agnostic tools like Docker/Kubernetes.",
+        "C": "Asking the provider for a discount.",
+        "D": "Deleting the data."
+      },
+      "correctAnswer": "B",
+      "explanation": "By using standards like Kubernetes, you can take your app from AWS to Azure with minimal rework, rather than being stuck because you use only AWS-specific proprietary tools."
+    },
+    {
+      "id": "computer-networks-q148",
+      "originalNumber": 25,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Cloud Computing (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is \"Pay-as-you-go\" pricing?",
+      "options": {
+        "A": "You pay upfront for 1 year.",
+        "B": "You are billed based on the exact resources consumed (time, data, CPU), allowing for granular budgeting.",
+        "C": "You get the service for free.",
+        "D": "You pay for hardware installation."
+      },
+      "correctAnswer": "B",
+      "explanation": "The utility model (like electricity bills) is the core economic benefit of the cloud. You only pay for what you actually use."
+    },
+    {
+      "id": "computer-networks-q149",
+      "originalNumber": 1,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An organization wants to allow employees to work from home securely, ensuring that their traffic appears to be coming from the office network and is encrypted. Which technology is best?",
+      "options": {
+        "A": "A public Proxy server",
+        "B": "A VPN (Virtual Private Network)",
+        "C": "A packet filtering firewall",
+        "D": "A static IP address A VPN creates an encrypted \"tunnel\" between the home user and the corporate network,"
+      },
+      "correctAnswer": "B",
+      "explanation": "ensuring data integrity and confidentiality over the public Internet."
+    },
+    {
+      "id": "computer-networks-q150",
+      "originalNumber": 2,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the primary difference between an IDS and an IPS ?",
+      "options": {
+        "A": "IDS is for hardware; IPS is for software.",
+        "B": "IDS blocks traffic; IPS only alerts.",
+        "C": "IDS detects and alerts; IPS detects and actively prevents (blocks) the threat.",
+        "D": "There is no functional difference."
+      },
+      "correctAnswer": "C",
+      "explanation": "The \"P\" in IPS stands for Prevention. An IPS sits in the path of the traffic and can drop packets in real-time, whereas an IDS acts as a \"watchdog\" that notifies administrators."
+    },
+    {
+      "id": "computer-networks-q151",
+      "originalNumber": 3,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A firewall rule is configured as follows. What is the effect?",
+      "options": {
+        "A": "It allows all SSH connections.",
+        "B": "It drops all incoming TCP traffic destined for Port 22 (SSH).",
+        "C": "It forwards SSH traffic to a secondary server.",
+        "D": "It forces SSH traffic to use HTTPS."
+      },
+      "correctAnswer": "B",
+      "explanation": "Port 22 is the standard port for SSH. The DROP command in the INPUT chain tells the firewall to discard any incoming TCP packets trying to connect to Port 22, effectively blocking remote access."
+    },
+    {
+      "id": "computer-networks-q152",
+      "originalNumber": 4,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a DMZ (Demilitarized Zone) in network security?",
+      "options": {
+        "A": "A network with no internet access.",
+        "B": "A small sub-network between the internal network and the Internet, housing public-facing servers.",
+        "C": "A server located in the cloud.",
+        "D": "A network that only uses Wi-Fi."
+      },
+      "correctAnswer": "B",
+      "explanation": "The DMZ adds an extra layer of security. If your web server is compromised, the attacker is still stuck in the DMZ and cannot directly access the secure internal database or file servers."
+    },
+    {
+      "id": "computer-networks-q153",
+      "originalNumber": 5,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A network is being hit by a SYN Flood attack. How does this attack work?",
+      "options": {
+        "A": "By sending too much data in a single packet.",
+        "B": "By initiating thousands of TCP handshakes (SYN) but never finishing them (ACK), overwhelming the server's connection table.",
+        "C": "By guessing the administrator password.",
+        "D": "By shutting down the physical power to the server."
+      },
+      "correctAnswer": "B",
+      "explanation": "The server reserves memory (TCB) for every SYN packet. By sending thousands of SYNs, the attacker exhausts the server's memory, so it can no longer accept legitimate connections. iptables - rule iptables -A INPUT -p tcp --dport 22 -j DROP"
+    },
+    {
+      "id": "computer-networks-q154",
+      "originalNumber": 6,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Deep Packet Inspection (DPI) ?",
+      "options": {
+        "A": "Checking only the source and destination IP.",
+        "B": "Inspecting the actual data content inside the packet payload, not just the headers.",
+        "C": "Encrypting the packet payload.",
+        "D": "Counting the number of packets."
+      },
+      "correctAnswer": "B",
+      "explanation": "DPI allows the firewall to look for specific malicious strings, viruses, or protocol violations inside the data of the packet (e.g., looking for SQL injection keywords in an HTTP request)."
+    },
+    {
+      "id": "computer-networks-q155",
+      "originalNumber": 7,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Comparison",
+      "question": "How do Stateful Firewalls differ from Packet Filtering (Stateless) firewalls?",
+      "options": {
+        "A": "Stateful firewalls are always faster.",
+        "B": "Stateful firewalls remember the state of active connections (e.g., if a packet is a valid response to an earlier request), while stateless firewalls examine packets in isolation.",
+        "C": "Stateless firewalls are more secure.",
+        "D": "Stateful firewalls do not support TCP."
+      },
+      "correctAnswer": "B",
+      "explanation": "Stateless firewalls treat every packet as an independent event. Stateful firewalls maintain a \"Connection State Table,\" which allows them to automatically permit return traffic for requests initiated from the inside."
+    },
+    {
+      "id": "computer-networks-q156",
+      "originalNumber": 8,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "Why would a company use Anycast routing to mitigate a DDoS attack?",
+      "options": {
+        "A": "To block all traffic.",
+        "B": "To distribute the malicious attack traffic across multiple global nodes, preventing any single data center from being overwhelmed.",
+        "C": "To hide the server's identity.",
+        "D": "To make the website faster."
+      },
+      "correctAnswer": "B",
+      "explanation": "Anycast allows the same IP address to be served by servers globally. An attacker in Asia will hit an Asian server, while one in Europe hits a European server, \"diluting\" the attack traffic."
+    },
+    {
+      "id": "computer-networks-q157",
+      "originalNumber": 9,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the main security risk of using an Open/Public Wi-Fi network?",
+      "options": {
+        "A": "The internet speed is always low.",
+        "B": "Packet Sniffing: An attacker can easily intercept non-encrypted traffic sent over the network.",
+        "C": "The router is physically too far away.",
+        "D": "It automatically installs malware."
+      },
+      "correctAnswer": "B",
+      "explanation": "Without encryption (like WPA3), anyone on the same Wi-Fi can use tools like Wireshark to \"sniff\" or \"capture\" the data packets passing through the air. Always use HTTPS or a VPN."
+    },
+    {
+      "id": "computer-networks-q158",
+      "originalNumber": 10,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What does IP Spoofing mean?",
+      "options": {
+        "A": "Changing the MAC address.",
+        "B": "Creating Internet Protocol (IP) packets with a falsified source IP address to hide the sender's identity.",
+        "C": "Stealing an SSL certificate.",
+        "D": "Using a different browser."
+      },
+      "correctAnswer": "B",
+      "explanation": "Attackers use spoofing to make an attack look like its coming from a trusted internal IP, often to bypass simple IP-based ACLs (Access Control Lists)."
+    },
+    {
+      "id": "computer-networks-q159",
+      "originalNumber": 11,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Network Segmentation ?",
+      "options": {
+        "A": "Dividing the cable into two pieces.",
+        "B": "Splitting a network into smaller sub-networks (VLANs) to prevent lateral movement of attackers.",
+        "C": "A type of routing protocol.",
+        "D": "A method for increasing Wi-Fi speed."
+      },
+      "correctAnswer": "B",
+      "explanation": "If a hacker gets into the \"Guest Wi-Fi\" segment, segmentation ensures they cannot jump over to the \"Production Database\" segment. It's about containing breaches."
+    },
+    {
+      "id": "computer-networks-q160",
+      "originalNumber": 12,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An engineer sees a Port Scan alert in the logs. What should be the immediate reaction?",
+      "options": {
+        "A": "Shutdown the entire server.",
+        "B": "Investigate the source IP and verify if it's an authorized internal scan or a reconnaissance attempt by an attacker.",
+        "C": "Do nothing, as ports don't matter.",
+        "D": "Delete the firewall rules."
+      },
+      "correctAnswer": "B",
+      "explanation": "Port scans are the \"knocking on doors\" phase of an attack. It isn't an attack yet, but its a strong indicator that an attacker is trying to map your surface area."
+    },
+    {
+      "id": "computer-networks-q161",
+      "originalNumber": 13,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Comparison",
+      "question": "What is a HoneyPot ?",
+      "options": {
+        "A": "A server used to store passwords.",
+        "B": "A decoy system designed to be probed or attacked, used to gather intelligence on attacker tactics.",
+        "C": "A tool for website performance testing.",
+        "D": "A secure backup repository."
+      },
+      "correctAnswer": "B",
+      "explanation": "A HoneyPot has no legitimate traffic. Any traffic it gets is likely malicious. This allows researchers to safely study the tools and methods attackers use without putting production data at risk."
+    },
+    {
+      "id": "computer-networks-q162",
+      "originalNumber": 14,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "In Network Security , what does the \"Principle of Least Privilege\" (PoLP) mandate for firewall rules?",
+      "options": {
+        "A": "All ports should be open to the public.",
+        "B": "Only allow the specific ports and IPs required for the service to function, and explicitly drop all other traffic.",
+        "C": "Everyone should have root access.",
+        "D": "Firewalls should be updated once a year."
+      },
+      "correctAnswer": "B",
+      "explanation": "The \"Default Deny\" policy is the safest configuration. By only opening the required ports (e.g., 80, 443), you minimize the attack surface to the bare minimum."
+    },
+    {
+      "id": "computer-networks-q163",
+      "originalNumber": 15,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An attacker uses ARP Spoofing . How does it work?",
+      "options": {
+        "A": "They change their IP address.",
+        "B": "They send fake ARP messages to map their own MAC address to the IP of the default gateway (the router).",
+        "C": "They overload the Wi-Fi signal.",
+        "D": "They brute-force the Wi-Fi password."
+      },
+      "correctAnswer": "B",
+      "explanation": "By poisoning the ARP cache, the attacker makes the victim send all their traffic to the attacker's machine instead of the real router. The attacker then forwards the data to the router after reading/modifying it (Man-in-the-Middle)."
+    },
+    {
+      "id": "computer-networks-q164",
+      "originalNumber": 16,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Traffic Scrubbing in DDoS protection?",
+      "options": {
+        "A": "Deleting all logs.",
+        "B": "Inspecting incoming traffic and removing malicious packets while allowing legitimate requests to pass through.",
+        "C": "Cleaning the physical network cables.",
+        "D": "Refreshing the router's power."
+      },
+      "correctAnswer": "B",
+      "explanation": "Scrubbing centers sit \"upstream.\" They take the massive flood of traffic, pass it through an IPS, filter out the attack, and send only clean traffic back to your origin server."
+    },
+    {
+      "id": "computer-networks-q165",
+      "originalNumber": 17,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is 802.1X used for?",
+      "options": {
+        "A": "Increasing Wi-Fi speed.",
+        "B": "Network Access Control (NAC): Authenticating devices before they are allowed to connect to a network port or Wi-Fi.",
+        "C": "Encrypting IP addresses.",
+        "D": "Routing packets between networks."
+      },
+      "correctAnswer": "B",
+      "explanation": "802.1X prevents unauthorized hardware (like a random laptop) from joining a secure corporate network by requiring credentials (like a certificate or username/password) at the Data Link layer."
+    },
+    {
+      "id": "computer-networks-q166",
+      "originalNumber": 18,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is IPSec ?",
+      "options": {
+        "A": "A protocol for web browsing.",
+        "B": "A suite of protocols to secure IP communications by authenticating and encrypting each IP packet.",
+        "C": "A method to speed up database queries.",
+        "D": "A type of router configuration."
+      },
+      "correctAnswer": "B",
+      "explanation": "IPsec operates at the Network Layer (Layer 3) to secure communication between two nodes (e.g., site-to-site VPNs)."
+    },
+    {
+      "id": "computer-networks-q167",
+      "originalNumber": 19,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Code/Logic",
+      "question": "What is the command used to show current network connections and their status?",
+      "options": {
+        "A": "It deletes the network.",
+        "B": "It restarts the network interface.",
+        "C": "It lists all active TCP connections.",
+        "D": "It pings all connected servers."
+      },
+      "correctAnswer": "C",
+      "explanation": "netstat is a classic utility to monitor network status. The flags -an show \"all\" sockets in \"numerical\" format."
+    },
+    {
+      "id": "computer-networks-q168",
+      "originalNumber": 20,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Network Security (Networks Perspective) (20 MCQs)",
+      "type": "Comparison",
+      "question": "What is Zero Trust Architecture ?",
+      "options": {
+        "A": "A network with no security at all.",
+        "B": "An approach that assumes no entity (inside or outside the network) is trustworthy, requiring constant verification.",
+        "C": "A system that relies only on the firewall.",
+        "D": "A network that has no users."
+      },
+      "correctAnswer": "B",
+      "explanation": "\"Never trust, always verify.\" Traditional networks assumed \"Inside = Safe.\" Zero Trust assumes the perimeter has already been breached and requires authentication for every single internal resource request."
+    },
+    {
+      "id": "computer-networks-q169",
+      "originalNumber": 1,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Conceptual",
+      "question": "In Software-Defined Networking (SDN) , which plane is responsible for the actual movement and forwarding of packets based on predefined rules?",
+      "options": {
+        "A": "Control Plane",
+        "B": "Data Plane (Forwarding Plane)",
+        "C": "Management Plane",
+        "D": "Application Plane The Data Plane performs the high-speed \"heavy lifting\" of forwarding packets based on"
+      },
+      "correctAnswer": "B",
+      "explanation": "instructions. The Control Plane holds the \"brains\" and tells the Data Plane what to do."
+    },
+    {
+      "id": "computer-networks-q170",
+      "originalNumber": 2,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A telecom company wants to deploy a firewall and a load balancer across their network, but they want to avoid buying physical appliances for every branch office. Which technology should they implement?",
+      "options": {
+        "A": "SDN",
+        "B": "NFV (Network Functions Virtualization)",
+        "C": "5G Slicing",
+        "D": "MQTT NFV allows network functions (like firewalls or load balancers) to run as virtual software"
+      },
+      "correctAnswer": "B",
+      "explanation": "instances on standard servers rather than being \"hardcoded\" into proprietary hardware boxes."
+    },
+    {
+      "id": "computer-networks-q171",
+      "originalNumber": 3,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the core characteristic of Network Slicing in a 5G architecture?",
+      "options": {
+        "A": "It allows users to download files faster.",
+        "B": "Creating multiple virtual, isolated networks on a single physical infrastructure, each optimized for different traffic profiles.",
+        "C": "It allows users to connect to two different ISPs at once.",
+        "D": "It is a method to encrypt Wi-Fi traffic."
+      },
+      "correctAnswer": "B",
+      "explanation": "Slicing allows a network to guarantee low latency for an autonomous car (one slice) while simultaneously guaranteeing high bandwidth for a 4K video stream (another slice), all on the same physical infrastructure."
+    },
+    {
+      "id": "computer-networks-q172",
+      "originalNumber": 4,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Comparison",
+      "question": "Compare the MQTT protocol used in IoT with the HTTP protocol used in Web Development.",
+      "options": {
+        "A": "Both are heavy and require large headers.",
+        "B": "MQTT is a lightweight, binary-based \"Publish/Subscribe\" protocol designed for low-power devices; HTTP is text-based and request-response oriented.",
+        "C": "MQTT is only for desktop computers.",
+        "D": "HTTP is faster for sensors."
+      },
+      "correctAnswer": "B",
+      "explanation": "MQTT uses a tiny header (2 bytes) and a broker to push data. It is perfect for sensors that need to sleep most of the time and wake up only to send a few bytes of data."
+    },
+    {
+      "id": "computer-networks-q173",
+      "originalNumber": 5,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Massive MIMO (Multiple Input, Multiple Output) in 5G?",
+      "options": {
+        "A": "Using bigger cables for better data speed.",
+        "B": "Using a large number of antennas at the base station to focus signals on specific users, increasing capacity and signal quality.",
+        "C": "Using multiple SIM cards in one phone.",
+        "D": "A method to compress video files."
+      },
+      "correctAnswer": "B",
+      "explanation": "Massive MIMO uses antenna arrays to perform \"beamforming,\" where the signal is focused into a tight \"beam\" towards the user, instead of broadcasting everywhere."
+    },
+    {
+      "id": "computer-networks-q174",
+      "originalNumber": 6,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Code/Logic",
+      "question": "A network admin is configuring an SDN controller (e.g., OpenFlow). What is the purpose of a Flow Table entry?",
+      "options": {
+        "A": "To block all traffic.",
+        "B": "To encrypt the payload.",
+        "C": "To instruct the data plane (the switch) on how to handle incoming packets that match specific criteria.",
+        "D": "To backup the switch configuration."
+      },
+      "correctAnswer": "C",
+      "explanation": "In SDN, the controller \"programs\" the switches by sending them Flow Table entries. This is the mechanism by which the Control Plane dictates the behavior of the Data Plane."
+    },
+    {
+      "id": "computer-networks-q175",
+      "originalNumber": 7,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Edge Computing ?",
+      "options": {
+        "A": "Computing at the very edge of a table.",
+        "B": "Processing data as close to the data source (the user or the sensor) as possible, rather than in a distant central cloud.",
+        "C": "Running code in a web browser.",
+        "D": "Using high-speed cables to connect servers."
+      },
+      "correctAnswer": "B",
+      "explanation": "Edge computing reduces latency by processing data on local gateways or devices instead of sending it to a cloud server 1,000 miles away. Essential for self-driving cars or industrial robotics."
+    },
+    {
+      "id": "computer-networks-q176",
+      "originalNumber": 8,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An IoT device uses LoRaWAN . What type of network is this? openflow-table Match: { IP: 10.0.0.1, Port: 80 } Action: Forward to Port 3",
+      "options": {
+        "A": "A short-range, high-speed Wi-Fi network.",
+        "B": "A Low Power Wide Area Network (LPWAN) designed for long-range communication at low data rates.",
+        "C": "A satellite-based communication network.",
+        "D": "A high-speed fiber network."
+      },
+      "correctAnswer": "B",
+      "explanation": "LoRaWAN is designed for IoT devices (like water meters or soil sensors) that need to send tiny packets over kilometers using very little battery power."
+    },
+    {
+      "id": "computer-networks-q177",
+      "originalNumber": 9,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Comparison",
+      "question": "What is the difference between 5G Standalone (SA) and Non- Standalone (NSA) ?",
+      "options": {
+        "A": "SA requires a 4G backbone; NSA does not.",
+        "B": "SA is a pure 5G core network; NSA relies on an existing 4G LTE core for control plane signaling.",
+        "C": "SA is slower than NSA.",
+        "D": "NSA is only available for satellites."
+      },
+      "correctAnswer": "B",
+      "explanation": "NSA (Non-Standalone) was the initial 5G rollout, piggybacking on existing 4G infrastructure. 5G SA is the \"real\" 5G with a completely new cloud-native, software-based core."
+    },
+    {
+      "id": "computer-networks-q178",
+      "originalNumber": 10,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Conceptual",
+      "question": "What is an \"Orchestrator\" in the context of NFV?",
+      "options": {
+        "A": "A person who writes network code.",
+        "B": "Software that manages the lifecycle of virtualized network functions (instantiating, scaling, and terminating VMs/containers).",
+        "C": "A hardware switch.",
+        "D": "A diagnostic tool."
+      },
+      "correctAnswer": "B",
+      "explanation": "Without orchestration, managing 500 virtual firewalls would be impossible. The orchestrator automates the deployment and ensures that the right software runs on the right virtual machine."
+    },
+    {
+      "id": "computer-networks-q179",
+      "originalNumber": 11,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are designing a smart-home system where devices need to connect locally without depending on an external cloud for every command. Which protocol is most common in this \"Smart Home Hub\" model?",
+      "options": {
+        "A": "MQTT",
+        "B": "Zigbee (or Z-Wave)",
+        "C": "Fiber Optic",
+        "D": "5G Zigbee is a low-power, mesh-network protocol perfect for smart home devices (sensors,"
+      },
+      "correctAnswer": "B",
+      "explanation": "lightbulbs) that communicate locally to a central smart home hub."
+    },
+    {
+      "id": "computer-networks-q180",
+      "originalNumber": 12,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Network Slicing 's biggest advantage?",
+      "options": {
+        "A": "Lower power consumption.",
+        "B": "Providing differentiated quality of service (QoS) guarantees for vastly different traffic types on the same infrastructure.",
+        "C": "Making internet cheaper.",
+        "D": "Increasing the number of routers."
+      },
+      "correctAnswer": "B",
+      "explanation": "Network slicing allows an operator to carve out a \"private lane\" for a mission-critical service (e.g., remote surgery) so it never competes for bandwidth with a user downloading a movie."
+    },
+    {
+      "id": "computer-networks-q181",
+      "originalNumber": 13,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Comparison",
+      "question": "Compare MQTT and CoAP for IoT.",
+      "options": {
+        "A": "MQTT is UDP-based; CoAP is TCP-based.",
+        "B": "MQTT is TCP-based (pub/sub); CoAP is UDP-based (request/response, REST- like).",
+        "C": "MQTT is only for websites.",
+        "D": "They are the same."
+      },
+      "correctAnswer": "B",
+      "explanation": "MQTT is generally more reliable (TCP) and works well where a broker is present. CoAP is lighter (UDP) and behaves like a miniature version of HTTP for constrained devices."
+    },
+    {
+      "id": "computer-networks-q182",
+      "originalNumber": 14,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Conceptual",
+      "question": "What is \"Programmable Networking\" ?",
+      "options": {
+        "A": "Using a screwdriver to change a router.",
+        "B": "The ability to programmatically change network configuration via APIs rather than manually entering CLI commands on individual devices.",
+        "C": "Replacing routers with servers.",
+        "D": "A tool for website design."
+      },
+      "correctAnswer": "B",
+      "explanation": "This is the heart of SDN. By providing an API, the network becomes \"programmable.\" You can write a script to block a DDoS IP on 1,000 routers simultaneously, rather than logging into each one."
+    },
+    {
+      "id": "computer-networks-q183",
+      "originalNumber": 15,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Conceptual",
+      "question": "What is 5G mmWave ?",
+      "options": {
+        "A": "Underwater networking.",
+        "B": "High-frequency radio bands (30GHz+) that provide massive bandwidth but have very short range and poor obstacle penetration.",
+        "C": "A backup battery.",
+        "D": "A software protocol."
+      },
+      "correctAnswer": "B",
+      "explanation": "mmWave is the \"fast\" part of 5G, but it's physically limited. The waves are easily blocked by trees, rain, or buildings, which is why 5G requires \"Small Cells\" (many tiny antennas) every few hundred meters."
+    },
+    {
+      "id": "computer-networks-q184",
+      "originalNumber": 16,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Scenario-Based",
+      "question": "What is \"Anycast\" routing?",
+      "options": {
+        "A": "Sending to every node.",
+        "B": "Sending to one specific node via IP.",
+        "C": "Using one IP address to represent a group of servers; the network routes the user to the \"closest\" one.",
+        "D": "Using random addresses."
+      },
+      "correctAnswer": "C",
+      "explanation": "Anycast is a networking method where multiple servers share the same IP address. Routers decide which one is \"closest\" (network-wise), and route the packet there."
+    },
+    {
+      "id": "computer-networks-q185",
+      "originalNumber": 17,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Conceptual",
+      "question": "Why is \"Small Cell Architecture\" essential for 5G?",
+      "options": {
+        "A": "To increase physical network security.",
+        "B": "Because mmWave frequencies do not travel far; high-density deployments of small towers are needed to cover a city.",
+        "C": "To allow developers to create apps faster.",
+        "D": "Because small cells are cheaper to power."
+      },
+      "correctAnswer": "B",
+      "explanation": "Because the high-frequency 5G signal dies quickly, you can't have one big tower for miles. You need a \"dense\" grid of small towers (\"Small Cells\") everywhere."
+    },
+    {
+      "id": "computer-networks-q186",
+      "originalNumber": 18,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Next Generation Networks (18 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the main security challenge in IoT ?",
+      "options": {
+        "A": "IoT devices are always encrypted.",
+        "B": "Massive number of devices, low processing power, and long product lifecycles make patching/securing them extremely difficult.",
+        "C": "IoT devices don't have batteries.",
+        "D": "IoT devices don't have IP addresses."
+      },
+      "correctAnswer": "B",
+      "explanation": "Many IoT devices lack the hardware power to run modern encryption, and they are often left unpatched for years, creating massive botnet opportunities."
+    },
+    {
+      "id": "computer-networks-q187",
+      "originalNumber": 10,
+      "subjectId": "computer-networks",
+      "subjectName": "Computer Networks & Cloud Computing",
+      "subtopic": "Subtopic 09: Cloud Computing Service & Deployment Models",
+      "type": "Conceptual",
+      "question": "Which standard metric defines the \"uptime\" reliability guaranteed by a cloud service provider (e.g., 99.99%)?",
+      "options": {
+        "A": "Service Level Agreement (SLA)",
+        "B": "Recovery Time Objective (RTO)",
+        "C": "Mean Time to Repair (MTTR)",
+        "D": "Bandwidth Utilization Rate"
+      },
+      "correctAnswer": "A",
+      "explanation": "A Service Level Agreement (SLA) legally defines the commitment between a cloud service provider and a client, including guaranteed uptime percentage and penalties for downtime."
+    }
+  ]
+}

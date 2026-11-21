@@ -1,0 +1,4044 @@
+{
+  "subject": {
+    "file": "NSCT_File_02_Programming.pdf",
+    "id": "programming",
+    "number": "02",
+    "name": "Programming (C++ / Java / Python)",
+    "weight": 10,
+    "official_topics_count": 16,
+    "icon": "Code",
+    "color": "#f97316"
+  },
+  "totalQuestions": 237,
+  "questions": [
+    {
+      "id": "programming-q001",
+      "originalNumber": 1,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Programming Fundamentals (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In the software build process, which stage is responsible for combining multiple object files and libraries into a single executable file?",
+      "options": {
+        "A": "Lexical Analyzer",
+        "B": "Pre-processor",
+        "C": "Assembler",
+        "D": "Linker The Linker is the final stage. It resolves references between different files and combines them."
+      },
+      "correctAnswer": "D",
+      "explanation": "If you call a function that is declared but not defined anywhere, the Linker will throw an error."
+    },
+    {
+      "id": "programming-q002",
+      "originalNumber": 2,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Programming Fundamentals (15 MCQs)",
+      "type": "Comparison",
+      "question": "A language that requires you to declare int x = 5; and throws an error if you try to assign x = \"Hello\"; later is best described as:",
+      "options": {
+        "A": "Dynamically Typed",
+        "B": "Statically Typed",
+        "C": "Weakly Typed",
+        "D": "Interpreted Static typing means the variable's type is fixed at compile-time and cannot change. Java, C++,"
+      },
+      "correctAnswer": "B",
+      "explanation": "and Swift are statically typed languages."
+    },
+    {
+      "id": "programming-q003",
+      "originalNumber": 3,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Programming Fundamentals (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer is writing a high-performance graphics engine where every millisecond of CPU time matters. Which type of language should they prioritize?",
+      "options": {
+        "A": "A Compiled language like C++ or Rust",
+        "B": "An Interpreted language like Python",
+        "C": "A scripting language like Ruby",
+        "D": "A markup language like HTML Compiled languages are translated directly into machine-specific binary before running. This"
+      },
+      "correctAnswer": "A",
+      "explanation": "avoids the overhead of line-by-line interpretation, offering the highest possible execution speed."
+    },
+    {
+      "id": "programming-q004",
+      "originalNumber": 4,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Programming Fundamentals (15 MCQs)",
+      "type": "Code-Tracing / Logic",
+      "question": "In a Weakly Typed language like JavaScript, what is the likely result of the expression: \"5\" + 2 ?",
+      "options": {
+        "A": "7",
+        "B": "\"52\" (String concatenation)",
+        "C": "Error: Type Mismatch",
+        "D": "5 In weakly typed languages, the engine performs \"Type Coercion.\" Since one operand is a"
+      },
+      "correctAnswer": "B",
+      "explanation": "string, it implicitly converts the integer 2 to a string and joins them. In a Strongly Typed language like Python, this would cause a crash."
+    },
+    {
+      "id": "programming-q005",
+      "originalNumber": 5,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Programming Fundamentals (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which programming paradigm is built around the concept of \"Pure Functions\" that do not have side effects or shared state?",
+      "options": {
+        "A": "Object-Oriented Programming",
+        "B": "Procedural Programming",
+        "C": "Functional Programming",
+        "D": "Low-level Assembly Functional programming (like Haskell or parts of Scala/JS) treats computation as the"
+      },
+      "correctAnswer": "C",
+      "explanation": "evaluation of mathematical functions, avoiding mutable data and changing state."
+    },
+    {
+      "id": "programming-q006",
+      "originalNumber": 6,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Programming Fundamentals (15 MCQs)",
+      "type": "Debugging",
+      "question": "During compilation, the compiler finds a line of code: if (x == 5) { y = 10 } but notices the closing ) is missing. Which phase of the compiler detects this?",
+      "options": {
+        "A": "Lexical Analysis",
+        "B": "Syntax Analysis (Parsing)",
+        "C": "Code Optimization",
+        "D": "Code Generation Syntax analysis (Parsing) checks the structure of the code against the grammar rules of the"
+      },
+      "correctAnswer": "B",
+      "explanation": "language. A missing parenthesis is a grammatical (syntax) error."
+    },
+    {
+      "id": "programming-q007",
+      "originalNumber": 7,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Programming Fundamentals (15 MCQs)",
+      "type": "Comparison",
+      "question": "What is the primary advantage of a Managed Language (like Java or C# with a Virtual Machine/CLR) over an Unmanaged Language (like C++)?",
+      "options": {
+        "A": "Managed languages run directly on the hardware.",
+        "B": "Managed languages provide automatic memory management (Garbage Collection), reducing the risk of memory leaks.",
+        "C": "Managed languages are always faster.",
+        "D": "Managed languages allow direct pointer arithmetic."
+      },
+      "correctAnswer": "B",
+      "explanation": "In managed environments, the runtime handles memory allocation and cleanup (Garbage Collection). In unmanaged languages, the programmer must manually free memory, which often leads to bugs if forgotten."
+    },
+    {
+      "id": "programming-q008",
+      "originalNumber": 8,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Programming Fundamentals (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are creating a small script to automate a file-renaming task that will only be run once. You want to write it quickly without a \"Build/Compile\" step. Which type of language is best?",
+      "options": {
+        "A": "Statically Typed Compiled Language",
+        "B": "Dynamically Typed Interpreted Language",
+        "C": "Assembly Language",
+        "D": "Parallel Language Interpreted languages (like Python or Bash) allow for \"Read-Eval-Print-Loop\" (REPL)"
+      },
+      "correctAnswer": "B",
+      "explanation": "development. You write the code and run it immediately, making them ideal for quick scripts and automation."
+    },
+    {
+      "id": "programming-q009",
+      "originalNumber": 9,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Programming Fundamentals (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the role of a \"Virtual Machine\" (like the JVM) in the execution of a program?",
+      "options": {
+        "A": "To speed up the internet connection.",
+        "B": "To provide a platform-independent environment that executes intermediate \"Bytecode\".",
+        "C": "To convert code into a PDF document.",
+        "D": "To manage the hardware's cooling system."
+      },
+      "correctAnswer": "B",
+      "explanation": "Languages like Java compile to \"Bytecode,\" which is not machine-specific. The JVM then runs this bytecode on any OS (Windows, Mac, Linux), fulfilling the \"Write Once, Run Anywhere\" promise."
+    },
+    {
+      "id": "programming-q010",
+      "originalNumber": 10,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Programming Fundamentals (15 MCQs)",
+      "type": "Code Output / Logic",
+      "question": "Trace the logic in this pseudocode: x = \"100\" y = 50 print(x + y) If the language is Strongly Typed (like Python), what happens?",
+      "options": {
+        "A": "150",
+        "B": "\"10050\"",
+        "C": "TypeError: cannot concatenate 'str' and 'int'",
+        "D": "100 Strong typing prevents the implicit conversion of types. You cannot add a number to a string"
+      },
+      "correctAnswer": "C",
+      "explanation": "without explicitly converting one of them first (e.g., int(x) + y )."
+    },
+    {
+      "id": "programming-q011",
+      "originalNumber": 11,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Programming Fundamentals (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In the context of programming paradigms, \"Encapsulation\" is a core principle of which paradigm?",
+      "options": {
+        "A": "Functional",
+        "B": "Imperative",
+        "C": "Object-Oriented",
+        "D": "Logic-based Encapsulation involves bundling data and the methods that operate on that data into a single"
+      },
+      "correctAnswer": "C",
+      "explanation": "unit (Object), and restricting direct access to some of the object's components."
+    },
+    {
+      "id": "programming-q012",
+      "originalNumber": 12,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Programming Fundamentals (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer is writing code for a microcontroller with very limited RAM (only 2KB). Which language feature should they avoid to prevent crashing?",
+      "options": {
+        "A": "Conditional statements",
+        "B": "Heavy use of Recursion (which fills the stack)",
+        "C": "Global constants",
+        "D": "Integer variables Recursion uses the \"Call Stack\" for every function call. On a memory-constrained device"
+      },
+      "correctAnswer": "B",
+      "explanation": "(microcontroller), a deep recursion will cause a \"Stack Overflow\" almost immediately."
+    },
+    {
+      "id": "programming-q013",
+      "originalNumber": 13,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Programming Fundamentals (15 MCQs)",
+      "type": "Comparison",
+      "question": "What is a Transpiler (Source-to-Source Compiler)?",
+      "options": {
+        "A": "A tool that converts binary to assembly.",
+        "B": "A tool that translates source code from one high-level language to another (e.g., TypeScript to JavaScript).",
+        "C": "A tool that finds bugs in code.",
+        "D": "A tool that compresses code for the web."
+      },
+      "correctAnswer": "B",
+      "explanation": "A transpiler takes code in one language (like TypeScript) and produces equivalent code in another (like JavaScript) so that it can be run in environments (like browsers) that don't support the original language."
+    },
+    {
+      "id": "programming-q014",
+      "originalNumber": 14,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Programming Fundamentals (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is \"Semantic Analysis\" in the compilation process?",
+      "options": {
+        "A": "Checking if the parentheses match.",
+        "B": "Checking if the code makes logical sense (e.g., ensuring a variable is declared before use).",
+        "C": "Converting code into binary zeros and ones.",
+        "D": "Removing white space from the file."
+      },
+      "correctAnswer": "B",
+      "explanation": "While Syntax analysis checks the structure, Semantic analysis checks the meaning . For example, int x = \"hello\"; is syntactically correct (it follows the structure type name = value; ), but semantically wrong because you can't put a string in an integer variable."
+    },
+    {
+      "id": "programming-q015",
+      "originalNumber": 15,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Programming Fundamentals (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are using a language that uses a Just-In-Time (JIT) compiler. When does the actual machine code generation happen?",
+      "options": {
+        "A": "When you save the file.",
+        "B": "Months before the program is run.",
+        "C": "During the execution of the program (at runtime).",
+        "D": "Only when the program crashes."
+      },
+      "correctAnswer": "C",
+      "explanation": "JIT compilers (used in Java, C#, and JavaScript) compile frequently used \"hot\" sections of code into machine code while the program is running, combining the speed of compiled languages with the flexibility of interpreted ones."
+    },
+    {
+      "id": "programming-q016",
+      "originalNumber": 1,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Data Types & Variables (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In memory management, where are Primitive variables usually stored compared to Reference objects?",
+      "options": {
+        "A": "Primitives on the Heap, Objects on the Stack.",
+        "B": "Primitives (local) on the Stack, Objects on the Heap.",
+        "C": "Both are always stored on the Heap.",
+        "D": "Both are always stored on the Stack."
+      },
+      "correctAnswer": "B",
+      "explanation": "Local primitive variables are stored on the Stack for fast access. Reference variables (the pointers) are on the Stack, but the actual Object they point to is stored on the Heap."
+    },
+    {
+      "id": "programming-q017",
+      "originalNumber": 2,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Data Types & Variables (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What is the output of the following C++/Java code? double myValue = 9.99; int result = (int) myValue; print(result);",
+      "options": {
+        "A": "10 (Rounded up)",
+        "B": "9 (Truncated)",
+        "C": "9.99",
+        "D": "Compilation Error Explicit casting from"
+      },
+      "correctAnswer": "B",
+      "explanation": "double to int performs **truncation**, not rounding. The decimal part is simply chopped off, resulting in 9."
+    },
+    {
+      "id": "programming-q018",
+      "originalNumber": 3,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Data Types & Variables (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are designing a system to store the population of the world (approx. 8 billion). Which data type is the most appropriate to prevent overflow?",
+      "options": {
+        "A": "32-bit signed int",
+        "B": "32-bit unsigned int",
+        "C": "64-bit long (int64)",
+        "D": "float A 32-bit signed int maxes at ~2.1 billion. A 32-bit unsigned int maxes at ~4.2 billion. To safely"
+      },
+      "correctAnswer": "C",
+      "explanation": "store 8 billion, a 64-bit long is required."
+    },
+    {
+      "id": "programming-q019",
+      "originalNumber": 4,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Data Types & Variables (15 MCQs)",
+      "type": "Debugging",
+      "question": "A developer writes: float price = 19.99; in Java/C#. The compiler throws an error: \"Incompatible types: possible lossy conversion from double to float.\" Why?",
+      "options": {
+        "A": "Floats cannot hold decimals.",
+        "B": "Floating-point literals are treated as 'double' by default; you must append 'f' (19.99f).",
+        "C": "19.99 is too large for a float.",
+        "D": "Price must be an integer."
+      },
+      "correctAnswer": "B",
+      "explanation": "In Java/C#, decimal literals are double (64-bit). Assigning a 64-bit value to a 32-bit float requires explicit casting or the 'f' suffix to tell the compiler it's a float."
+    },
+    {
+      "id": "programming-q020",
+      "originalNumber": 5,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Data Types & Variables (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the effect of the static keyword on a variable declared inside a class?",
+      "options": {
+        "A": "The variable cannot be changed after initialization.",
+        "B": "The variable is shared across all instances (objects) of that class.",
+        "C": "The variable is only accessible within the same package.",
+        "D": "The variable is stored in the CPU cache for speed."
+      },
+      "correctAnswer": "B",
+      "explanation": "A static variable belongs to the class itself, not any individual object. If one object changes a static variable, the change is reflected in all other objects of that class."
+    },
+    {
+      "id": "programming-q021",
+      "originalNumber": 6,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Data Types & Variables (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace this logic: int a = 127; byte b = (byte) a; b++; print(b); Assuming a standard 8-bit signed byte (-128 to 127):",
+      "options": {
+        "A": "128",
+        "B": "-128",
+        "C": "0",
+        "D": "1 This is an Overflow trap. 127 is the maximum value for a byte ("
+      },
+      "correctAnswer": "B",
+      "explanation": "01111111 ). Adding 1 results in 10000000 , which in two's complement represents -128."
+    },
+    {
+      "id": "programming-q022",
+      "originalNumber": 7,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Data Types & Variables (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An application needs to represent four specific states of an order: PENDING , SHIPPED , DELIVERED , CANCELLED . What is the most type-safe way to represent this?",
+      "options": {
+        "A": "Using four String constants.",
+        "B": "Using integer values 0, 1, 2, 3.",
+        "C": "Using an Enum (Enumerated Type).",
+        "D": "Using a boolean array."
+      },
+      "correctAnswer": "C",
+      "explanation": "Enums provide type safety. They prevent developers from passing invalid values (like 5 or \"ON_WAY\") to a function that expects only those four specific states."
+    },
+    {
+      "id": "programming-q023",
+      "originalNumber": 8,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Data Types & Variables (15 MCQs)",
+      "type": "Comparison",
+      "question": "What is the difference between NULL (C++) and null (Java/C#)?",
+      "options": {
+        "A": "Java's null is an integer 0.",
+        "B": "C++ NULL is usually a macro for 0; Java/C# null is a literal representing an unassigned object reference.",
+        "C": "There is no functional difference.",
+        "D": "null can be used with primitives in Java."
+      },
+      "correctAnswer": "B",
+      "explanation": "In C++, NULL is often just the number 0. In Java, null is a special value that can only be assigned to reference types (objects), not primitives."
+    },
+    {
+      "id": "programming-q024",
+      "originalNumber": 9,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Data Types & Variables (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Why are String objects \"Immutable\" in languages like Java and Python?",
+      "options": {
+        "A": "To make them take up less memory.",
+        "B": "For security, thread-safety, and allowing \"String Pooling\" to save memory.",
+        "C": "Because characters cannot be changed in binary.",
+        "D": "To prevent users from typing long sentences."
+      },
+      "correctAnswer": "B",
+      "explanation": "Immutability means a string cannot be changed after creation. This allows the JVM/Interpreter to cache strings in a \"Pool.\" If two variables hold \"Hello,\" they can both point to the same memory location safely."
+    },
+    {
+      "id": "programming-q025",
+      "originalNumber": 10,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Data Types & Variables (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What is the output of this code? char c = 'A'; print(c + 1); Assuming 'A' has an ASCII value of 65:",
+      "options": {
+        "A": "B",
+        "B": "66",
+        "C": "A1",
+        "D": "Error When you perform arithmetic on a"
+      },
+      "correctAnswer": "B",
+      "explanation": "char , it is implicitly promoted to an int . 65 + 1 = 66. To print 'B', you would need to cast it back: (char)(c + 1) ."
+    },
+    {
+      "id": "programming-q026",
+      "originalNumber": 11,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Data Types & Variables (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are calculating the interest on a bank account with 10 million users. Using float for the balance results in a discrepancy of $50,000 across the whole system. What is the cause?",
+      "options": {
+        "A": "Integer Overflow",
+        "B": "Accumulation of Floating-Point Rounding Errors",
+        "C": "Division by Zero",
+        "D": "Logic error in the loop Binary floating-point types (float/double) cannot represent many decimal fractions (like 0.1)"
+      },
+      "correctAnswer": "B",
+      "explanation": "exactly. Over millions of transactions, these tiny errors add up to significant financial discrepancies."
+    },
+    {
+      "id": "programming-q027",
+      "originalNumber": 12,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Data Types & Variables (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a \"Wrapper Class\" in Java (e.g., Integer for int )?",
+      "options": {
+        "A": "A class used to encrypt integers.",
+        "B": "A class that wraps a primitive type in an object so it can be used in Collections like ArrayList.",
+        "C": "A faster version of the primitive type.",
+        "D": "A class that prevents variables from being changed."
+      },
+      "correctAnswer": "B",
+      "explanation": "Collections (like List ) can only store objects, not primitives. Wrapper classes allow primitives to behave like objects when necessary."
+    },
+    {
+      "id": "programming-q028",
+      "originalNumber": 13,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Data Types & Variables (15 MCQs)",
+      "type": "Comparison",
+      "question": "What is the difference between const and readonly in C#?",
+      "options": {
+        "A": "const is a compile-time constant; readonly can be assigned a value at runtime (inside a constructor).",
+        "B": "const is only for numbers.",
+        "C": "readonly makes the code run faster.",
+        "D": "They are identical."
+      },
+      "correctAnswer": "A",
+      "explanation": "const values must be known when the code is written. readonly allows you to set a value once based on a calculation or input when the object is created."
+    },
+    {
+      "id": "programming-q029",
+      "originalNumber": 14,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Data Types & Variables (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What is the value of result ? int x = 10; float y = 4.0f; auto result = x / y; (Using C++/Java logic where auto or var infers the type)",
+      "options": {
+        "A": "2",
+        "B": "2.0",
+        "C": "2.5",
+        "D": "2.500000 When performing arithmetic between an"
+      },
+      "correctAnswer": "C",
+      "explanation": "int and a float , the int is promoted to a float . 10.0 / 4.0 = 2.5."
+    },
+    {
+      "id": "programming-q030",
+      "originalNumber": 15,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Data Types & Variables (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which of the following is an example of an \"Unsigned\" data type violation?",
+      "options": {
+        "A": "Storing 500 in a byte.",
+        "B": "Assigning -5 to an unsigned integer.",
+        "C": "Adding two large integers.",
+        "D": "Dividing an integer by 2."
+      },
+      "correctAnswer": "B",
+      "explanation": "An unsigned type cannot represent negative numbers. Assigning -5 will result in a very large positive number due to the way binary bits are interpreted (Two's complement wrap)."
+    },
+    {
+      "id": "programming-q031",
+      "originalNumber": 1,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Operators & Expressions (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What is the final value of z ? int x = 5; int y = 2; int z = x / y * y;",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "5.0",
+        "D": "2.5 Operators are left-associative."
+      },
+      "correctAnswer": "B",
+      "explanation": "Step 1: 5 / 2 (Integer division) = 2 . Step 2: 2 * 2 = 4 ."
+    },
+    {
+      "id": "programming-q032",
+      "originalNumber": 2,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Operators & Expressions (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the value of x and y : int x = 10; int y = x++;",
+      "options": {
+        "A": "x=11, y=11",
+        "B": "x=11, y=10",
+        "C": "x=10, y=11",
+        "D": "x=10, y=10 This is Postfix increment."
+      },
+      "correctAnswer": "B",
+      "explanation": "y is assigned the current value of x (10), and then x is incremented to 11."
+    },
+    {
+      "id": "programming-q033",
+      "originalNumber": 3,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Operators & Expressions (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "Which operator is best used to check if a specific number N is a multiple of 10?",
+      "options": {
+        "A": "N / 10 == 0",
+        "B": "N % 10 == 0",
+        "C": "N & 10 == 0",
+        "D": "N || 10 The modulo operator ( %"
+      },
+      "correctAnswer": "B",
+      "explanation": ") returns the remainder. If a number is a multiple of 10, the remainder when divided by 10 will be exactly 0."
+    },
+    {
+      "id": "programming-q034",
+      "originalNumber": 4,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Operators & Expressions (15 MCQs)",
+      "type": "Debugging",
+      "question": "Trace the following logic: int count = 0; if (true || (++count > 0)) { print(count); }",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "true",
+        "D": "Error This is Short-Circuit Evaluation"
+      },
+      "correctAnswer": "B",
+      "explanation": ". Because the first part of the OR (||) is true , the second part (++count > 0) is never even looked at by the computer. Therefore, count remains 0."
+    },
+    {
+      "id": "programming-q035",
+      "originalNumber": 5,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Operators & Expressions (15 MCQs)",
+      "type": "Calculation",
+      "question": "What is the result of the bitwise XOR (^) operation on 5 and 3 ?",
+      "options": {
+        "A": "8",
+        "B": "2",
+        "C": "6",
+        "D": "7 5 in binary: 101 3 in binary:"
+      },
+      "correctAnswer": "C",
+      "explanation": "011 XOR result: 110 (which is 6 in decimal). XOR is 1 if bits are different, 0 if they are same."
+    },
+    {
+      "id": "programming-q036",
+      "originalNumber": 6,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Operators & Expressions (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What will be printed? int x = 10; int y = 20; print(x > 5 && y < 15 ? \"Alpha\" : \"Beta\");",
+      "options": {
+        "A": "Alpha",
+        "B": "Beta",
+        "C": "True",
+        "D": "10 Condition: (10 > 5) is True AND"
+      },
+      "correctAnswer": "B",
+      "explanation": "(20 < 15) is False. True && False results in False. The ternary operator returns the second option: \"Beta\"."
+    },
+    {
+      "id": "programming-q037",
+      "originalNumber": 7,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Operators & Expressions (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What does performing a Bitwise Left Shift (<<) by 2 positions do to an integer?",
+      "options": {
+        "A": "Divides it by 4.",
+        "B": "Multiplies it by 2.",
+        "C": "Multiplies it by 4.",
+        "D": "Adds 2 to it."
+      },
+      "correctAnswer": "C",
+      "explanation": "Each left shift by 1 position effectively multiplies the number by 2. Shifting by 2 positions multiplies it by 2^2 = 4."
+    },
+    {
+      "id": "programming-q038",
+      "originalNumber": 8,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Operators & Expressions (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the value of val : int val = 8; val >>= 2;",
+      "options": {
+        "A": "16",
+        "B": "4",
+        "C": "2",
+        "D": "1 >>= 2 is Right Shift by 2. 8 in binary is"
+      },
+      "correctAnswer": "C",
+      "explanation": "1000 . Shift right once: 0100 (4). Shift right twice: 0010 (2)."
+    },
+    {
+      "id": "programming-q039",
+      "originalNumber": 9,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Operators & Expressions (15 MCQs)",
+      "type": "Comparison",
+      "question": "What is the difference between & and && in Java/C#?",
+      "options": {
+        "A": "There is no difference.",
+        "B": "& is for booleans, && is for integers.",
+        "C": "&& is a logical operator with short-circuiting; & is a bitwise operator that always evaluates both sides.",
+        "D": "& is faster than && ."
+      },
+      "correctAnswer": "C",
+      "explanation": "If you use & with booleans, it will check the second condition even if the first is already false. && will stop immediately if the first is false."
+    },
+    {
+      "id": "programming-q040",
+      "originalNumber": 10,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Operators & Expressions (15 MCQs)",
+      "type": "Calculation",
+      "question": "Evaluate the expression: 10 + 5 * 2 == 20",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "30",
+        "D": "Error Precedence: * is higher than"
+      },
+      "correctAnswer": "A",
+      "explanation": "+ . Step 1: 5 * 2 = 10 . Step 2: 10 + 10 = 20 . Step 3: 20 == 20 is True."
+    },
+    {
+      "id": "programming-q041",
+      "originalNumber": 11,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Operators & Expressions (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer needs to swap two integers a and b without using a third temporary variable. Which bitwise operator can achieve this?",
+      "options": {
+        "A": "AND (&)",
+        "B": "OR (|)",
+        "C": "XOR (^)",
+        "D": "NOT (~) The \"XOR Swap Algorithm\" uses"
+      },
+      "correctAnswer": "C",
+      "explanation": "a = a ^ b; b = a ^ b; a = a ^ b; to swap values without extra memory."
+    },
+    {
+      "id": "programming-q042",
+      "originalNumber": 12,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Operators & Expressions (15 MCQs)",
+      "type": "Debugging",
+      "question": "Trace this code snippet: int x = 5; if (x = 0) { print(\"Zero\"); } else { print(\"Non-Zero\"); } In C/C++ , what is the output?",
+      "options": {
+        "A": "Zero",
+        "B": "Non-Zero",
+        "C": "Error",
+        "D": "5 In C++, x = 0 is an assignment"
+      },
+      "correctAnswer": "B",
+      "explanation": ", not a comparison. It sets x to 0 and returns the value 0. In C++, 0 is treated as false . Therefore, it executes the else block."
+    },
+    {
+      "id": "programming-q043",
+      "originalNumber": 13,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Operators & Expressions (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the output: int i = 5; int j = ++i + i++; print(j);",
+      "options": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "13 Step 1: ++i increments i to 6 and returns 6."
+      },
+      "correctAnswer": "C",
+      "explanation": "Step 2: i++ uses the current value of i (which is now 6) and then increments it to 7. Step 3: 6 + 6 = 12 ."
+    },
+    {
+      "id": "programming-q044",
+      "originalNumber": 14,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Operators & Expressions (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which operator has the lowest precedence in most programming languages?",
+      "options": {
+        "A": "+ (Addition)",
+        "B": "&& (Logical AND)",
+        "C": "== (Equality)",
+        "D": "= (Assignment) Assignment is almost always the last thing to happen in an expression so that the entire right-"
+      },
+      "correctAnswer": "D",
+      "explanation": "hand side can be calculated first."
+    },
+    {
+      "id": "programming-q045",
+      "originalNumber": 15,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Operators & Expressions (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the value of ans : int ans = 10 % 3 + 4 << 1;",
+      "options": {
+        "A": "10",
+        "B": "4",
+        "C": "2",
+        "D": "12 Precedence: % > + > << ."
+      },
+      "correctAnswer": "B",
+      "explanation": "Step 1: 10 % 3 = 1 . Step 2: 1 + 4 = 5 . (Wait, check precedence: + is higher than << ). Step 3: 5 << 1 = 10 . Wait, Correction: Modulo (1) + 4 = 5. Left shift 1 = 10. Correction on common implementation: In C++/Java, + is higher than << . 10 % 3 (1) + 4 = 5. 5 << 1 = 10 . (Note: Always check language-specific tables, but + is usually higher than bit-shifts)."
+    },
+    {
+      "id": "programming-q046",
+      "originalNumber": 1,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What is the output of the following C++/Java code? int x = 2; switch (x) { case 1: print(\"A\"); case 2: print(\"B\"); case 3: print(\"C\"); default: print(\"D\"); }",
+      "options": {
+        "A": "B",
+        "B": "BCD",
+        "C": "BCD (due to missing break statements)",
+        "D": "Error Because there are no break"
+      },
+      "correctAnswer": "C",
+      "explanation": "statements, once the program matches case 2 , it \"falls through\" and executes every subsequent case, including the default ."
+    },
+    {
+      "id": "programming-q047",
+      "originalNumber": 2,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Debugging",
+      "question": "A developer wants a loop that runs exactly 10 times. Which of the following contains a logical error ?",
+      "options": {
+        "A": "for (int i = 0; i < 10; i++)",
+        "B": "for (int i = 1; i <= 10; i++)",
+        "C": "int i = 0; while (i < 10) { i++; }",
+        "D": "None of the above (all are correct)."
+      },
+      "correctAnswer": "D",
+      "explanation": "All four structures will iterate exactly 10 times. A: 0-9. B: 1-10. C: 0-9. D: 10-1. This is a common test of \"Off-By-One\" awareness."
+    },
+    {
+      "id": "programming-q048",
+      "originalNumber": 3,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "How many times will \"Hello\" be printed? for (int i = 0; i < 3; i++) { for (int j = 0; j < 2; j++) { if (i == j) continue; print(\"Hello\"); } }",
+      "options": {
+        "A": "6",
+        "B": "4",
+        "C": "3",
+        "D": "2 Outer i: 0, 1, 2. Inner j: 0, 1."
+      },
+      "correctAnswer": "B",
+      "explanation": "(0,0): i==j skip. (0,1): Hello (1). (1,0): Hello (2). (1,1): i==j skip. (2,0): Hello (3). (2,1): Hello (4). Total = 4."
+    },
+    {
+      "id": "programming-q049",
+      "originalNumber": 4,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Conceptual",
+      "question": "Why is a do-while loop generally preferred over a while loop for displaying a user menu?",
+      "options": {
+        "A": "It runs faster on the CPU.",
+        "B": "It uses less memory.",
+        "C": "It ensures the menu is displayed at least once before checking if the user wants to exit.",
+        "D": "It prevents infinite loops."
+      },
+      "correctAnswer": "C",
+      "explanation": "In a menu system, you must show the options at least once. A while loop checks the condition first , which might prevent the menu from ever appearing if the exit condition is somehow met initially."
+    },
+    {
+      "id": "programming-q050",
+      "originalNumber": 5,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An algorithm's performance is O(N). This is most likely caused by which control structure?",
+      "options": {
+        "A": "A single for loop running N times.",
+        "B": "Two nested for loops, both running N times.",
+        "C": "A switch statement with N cases.",
+        "D": "An if-else chain with N conditions."
+      },
+      "correctAnswer": "B",
+      "explanation": "In nested loops, the total iterations are N * N. This quadratic growth (O(N)) is the \"fingerprint\" of many inefficient algorithms (like Bubble Sort)."
+    },
+    {
+      "id": "programming-q051",
+      "originalNumber": 6,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the value of sum : int sum = 0; for (int i = 0; i < 5; i++) { if (i % 2 == 0) sum += i; else if (i == 3) break; else sum -= 1; }",
+      "options": {
+        "A": "6",
+        "B": "2",
+        "C": "1",
+        "D": "0 i=0: sum = 0+0 = 0."
+      },
+      "correctAnswer": "C",
+      "explanation": "i=1: sum = 0-1 = -1. i=2: sum = -1+2 = 1. i=3: i==3 BREAK. Final sum = 1."
+    },
+    {
+      "id": "programming-q052",
+      "originalNumber": 7,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What happens when a break statement is executed inside the inner loop of two nested loops?",
+      "options": {
+        "A": "Both loops terminate immediately.",
+        "B": "Only the inner loop terminates; the outer loop continues to its next iteration.",
+        "C": "The entire program terminates.",
+        "D": "The inner loop skips the current iteration but continues the next one."
+      },
+      "correctAnswer": "B",
+      "explanation": "A break only affects the innermost loop that contains it. To break out of both, you would need a \"Labelled Break\" (in Java/JS) or a boolean flag."
+    },
+    {
+      "id": "programming-q053",
+      "originalNumber": 8,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Debugging",
+      "question": "Look at this loop carefully. What is the outcome? for (double i = 0.0; i != 1.0; i += 0.1) { print(i); }",
+      "options": {
+        "A": "It prints 0.0 to 0.9 and stops.",
+        "B": "It likely results in an infinite loop due to floating-point precision.",
+        "C": "It prints 0.0 to 1.0 and stops.",
+        "D": "It throws a compilation error."
+      },
+      "correctAnswer": "B",
+      "explanation": "0.1 cannot be represented exactly in binary. The sum i += 0.1 will eventually be 0.999999999... or 1.000000001... , meaning i != 1.0 will stay true forever."
+    },
+    {
+      "id": "programming-q054",
+      "originalNumber": 9,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What is the final value of x ? int x = 0; while (x < 10) { if (x < 5) x += 2; else x += 5; }",
+      "options": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "15 Start: x=0."
+      },
+      "correctAnswer": "B",
+      "explanation": "Loop 1: x=2. Loop 2: x=4. Loop 3: x=6. Loop 4: (x is not < 5), x = 6 + 5 = 11. Loop 5: (11 < 10) is False. Exit. Final x=11."
+    },
+    {
+      "id": "programming-q055",
+      "originalNumber": 10,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Conceptual",
+      "question": "Which control structure is best suited for implementing a \"State Machine\" where a variable can be in one of many discrete states?",
+      "options": {
+        "A": "Nested for loops",
+        "B": "if-else chain",
+        "C": "switch-case",
+        "D": "do-while State machines transition between named states (e.g., IDLE, RUNNING, ERROR). A"
+      },
+      "correctAnswer": "C",
+      "explanation": "switch statement is the most readable and efficient way to map these discrete integer or enum-based states."
+    },
+    {
+      "id": "programming-q056",
+      "originalNumber": 11,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What will be printed? int i = 0; for (; i < 3; i++); print(i);",
+      "options": {
+        "A": "0 1 2",
+        "B": "2",
+        "C": "3",
+        "D": "Nothing (Infinite loop) There is a semicolon"
+      },
+      "correctAnswer": "C",
+      "explanation": "; immediately after the for loop header. This means the loop body is empty. The loop runs 3 times (i becomes 0, 1, 2, then 3). When i=3, the loop ends, and 3 is printed."
+    },
+    {
+      "id": "programming-q057",
+      "originalNumber": 12,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Comparison",
+      "question": "What is the \"Dangling Else\" problem?",
+      "options": {
+        "A": "An else statement with no if .",
+        "B": "An if statement that never executes.",
+        "C": "Ambiguity in nested if-else statements regarding which if the else belongs to.",
+        "D": "A memory leak caused by conditional branches."
+      },
+      "correctAnswer": "C",
+      "explanation": "Without braces {} , its unclear if an else belongs to the outer or inner if . Compilers solve this by attaching it to the closest if , but it can cause major logic bugs for the developer."
+    },
+    {
+      "id": "programming-q058",
+      "originalNumber": 13,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "In a video game, you want a \"Gravity\" function to run every frame unless the game is \"Paused.\" Which structure is most logical?",
+      "options": {
+        "A": "switch (paused)",
+        "B": "if (!paused) { applyGravity(); } inside the game loop.",
+        "C": "A while (!paused) loop inside the gravity function.",
+        "D": "do { applyGravity(); } while (!paused);"
+      },
+      "correctAnswer": "B",
+      "explanation": "Game logic typically uses a main game loop. You check the state (paused) using an if in each frame to decide whether to execute specific logic."
+    },
+    {
+      "id": "programming-q059",
+      "originalNumber": 14,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Calculation",
+      "question": "How many times will the condition in this while loop be evaluated? int x = 0; while (x < 5) { x++; }",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "0 The condition is checked 5 times where it is True (x=0,1,2,3,4). It is checked 1 final time"
+      },
+      "correctAnswer": "C",
+      "explanation": "where it is False (x=5) to terminate the loop. Total = 6 checks."
+    },
+    {
+      "id": "programming-q060",
+      "originalNumber": 15,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the output of this C++ snippet: int n = 1; label: print(n); n++; if (n <= 3) goto label;",
+      "options": {
+        "A": "1",
+        "B": "1 2 3",
+        "C": "1 2",
+        "D": "Error A goto statement combined with a label can create a loop. This is functionally equivalent to a"
+      },
+      "correctAnswer": "B",
+      "explanation": "do-while loop, printing 1, 2, and 3. (Note: goto is discouraged in professional code but valid syntax)."
+    },
+    {
+      "id": "programming-q061",
+      "originalNumber": 16,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the \"Short-Circuit\" effect in the context of an if statement condition?",
+      "options": {
+        "A": "The program crashes to prevent damage.",
+        "B": "The second half of a logical expression is skipped if the result is already determined by the first half.",
+        "C": "All loops are skipped.",
+        "D": "Variables are reset to zero."
+      },
+      "correctAnswer": "B",
+      "explanation": "In if (A || B) , if A is true, B is not checked. In if (A && B) , if A is false, B is not checked. This is efficient and prevents errors (like null checks)."
+    },
+    {
+      "id": "programming-q062",
+      "originalNumber": 17,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the output: for (int i = 0; i < 10; i++) { if (i % 3 == 0) continue; if (i > 5) break; print(i); }",
+      "options": {
+        "A": "0 1 2 3 4 5",
+        "B": "1 2 4 5",
+        "C": "1 2 3 4 5",
+        "D": "0 1 2 4 5 i=0: 0%3==0 continue."
+      },
+      "correctAnswer": "B",
+      "explanation": "i=1: print 1. i=2: print 2. i=3: 3%3==0 continue. i=4: print 4. i=5: print 5. i=6: i>5 BREAK. Final: 1 2 4 5."
+    },
+    {
+      "id": "programming-q063",
+      "originalNumber": 18,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Debugging",
+      "question": "Why is while(true) without a break inside usually a critical bug in a standard desktop application?",
+      "options": {
+        "A": "It makes the code file larger.",
+        "B": "It causes \"Application Hang\" (UI Unresponsiveness) by blocking the main thread.",
+        "C": "It deletes temporary files.",
+        "D": "It is only allowed in Linux."
+      },
+      "correctAnswer": "B",
+      "explanation": "The UI runs on a main thread. If that thread enters an infinite loop, it can no longer process user clicks or window repaints, making the app appear \"frozen.\""
+    },
+    {
+      "id": "programming-q064",
+      "originalNumber": 19,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Comparison",
+      "question": "When is an if-else if chain more efficient than multiple if statements?",
+      "options": {
+        "A": "Always.",
+        "B": "When the conditions are mutually exclusive (only one can be true).",
+        "C": "When you need to check multiple independent flags.",
+        "D": "When the variables are strings."
+      },
+      "correctAnswer": "B",
+      "explanation": "With else if , once a condition is met, all subsequent conditions are skipped. With multiple if statements, the computer must check every single one, even if the first one was already true."
+    },
+    {
+      "id": "programming-q065",
+      "originalNumber": 20,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Control Structures (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What is the output? int a = 10, b = 20; int result = (a > b) ? (a + b) : (b - a); print(result);",
+      "options": {
+        "A": "30",
+        "B": "10",
+        "C": "-10",
+        "D": "0 The condition (10 > 20) is False. The ternary operator returns the value after the colon:"
+      },
+      "correctAnswer": "B",
+      "explanation": "b - a , which is 20 - 10 = 10 ."
+    },
+    {
+      "id": "programming-q066",
+      "originalNumber": 1,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What happens to a function's local variables when the function finishes executing?",
+      "options": {
+        "A": "They are moved to the Heap for storage.",
+        "B": "They remain in memory until the program ends.",
+        "C": "Their stack frame is popped, and the memory is reclaimed.",
+        "D": "They are automatically converted to global variables."
+      },
+      "correctAnswer": "C",
+      "explanation": "Local variables live on the Stack. When a function returns, its \"Frame\" is removed (popped) from the stack, and that memory is immediately available for the next function call."
+    },
+    {
+      "id": "programming-q067",
+      "originalNumber": 2,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the value of n in this \"Pass-by-Value\" example: void doubleVal(int x) { x = x * 2; } int n = 10; doubleVal(n); print(n);",
+      "options": {
+        "A": "20",
+        "B": "10",
+        "C": "0",
+        "D": "Error Because n is a primitive passed by value, the function receives a copy. The calculation"
+      },
+      "correctAnswer": "B",
+      "explanation": "x = 20 only changes the copy inside the function. The original n remains 10."
+    },
+    {
+      "id": "programming-q068",
+      "originalNumber": 3,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are writing a recursive function to calculate a factorial. What is the most important component to prevent the program from crashing?",
+      "options": {
+        "A": "A large integer return type.",
+        "B": "A for loop inside the function.",
+        "C": "A Base Case (e.g., if n <= 1 return 1).",
+        "D": "A global counter."
+      },
+      "correctAnswer": "C",
+      "explanation": "Without a base case, the function will call itself infinitely, creating new stack frames until the program runs out of stack memory (Stack Overflow)."
+    },
+    {
+      "id": "programming-q069",
+      "originalNumber": 4,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Code-Tracing / Java Logic",
+      "question": "What is the output of this snippet? void changeList(List list) { list.add(\"B\"); } List myL = new ArrayList(); myL.add(\"A\"); changeList(myL); print(myL.size());",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "0",
+        "D": "Error In Java, objects are passed by value of the reference. The function receives a copy of the"
+      },
+      "correctAnswer": "B",
+      "explanation": "\"remote control\" to the list. Using that control to .add() modifies the actual object on the heap."
+    },
+    {
+      "id": "programming-q070",
+      "originalNumber": 5,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Conceptual",
+      "question": "Function **Overloading** is an example of which type of polymorphism?",
+      "options": {
+        "A": "Compile-time (Static) Polymorphism",
+        "B": "Runtime (Dynamic) Polymorphism",
+        "C": "Recursive Polymorphism",
+        "D": "Inline Polymorphism Overloading is resolved by the compiler based on the function signature (name + parameters)."
+      },
+      "correctAnswer": "A",
+      "explanation": "It decides which version to call before the program ever runs."
+    },
+    {
+      "id": "programming-q071",
+      "originalNumber": 6,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Debugging",
+      "question": "Why will the following recursive function crash for sum(3) ? int sum(int n) { return n + sum(n - 1); }",
+      "options": {
+        "A": "It uses too much CPU.",
+        "B": "You cannot add n to a function.",
+        "C": "It lacks a base case, causing infinite recursion.",
+        "D": "It should be sum(n + 1) ."
+      },
+      "correctAnswer": "C",
+      "explanation": "It will call sum(3) sum(2) sum(1) sum(0) sum(-1) and so on forever until a Stack Overflow occurs."
+    },
+    {
+      "id": "programming-q072",
+      "originalNumber": 7,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer wants to return two different values (a result and an error code) from a single function in C++. What is the best modern approach?",
+      "options": {
+        "A": "Use two return statements.",
+        "B": "Use a global variable for the error code.",
+        "C": "Return a struct or pair containing both values.",
+        "D": "Print the error code instead of returning it."
+      },
+      "correctAnswer": "C",
+      "explanation": "Functions can only return one \"thing.\" To return multiple data points, you must bundle them into a single Object or Structure."
+    },
+    {
+      "id": "programming-q073",
+      "originalNumber": 8,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the value of result : int calculate(int a, int b = 5) { return a + b; } int result = calculate(10);",
+      "options": {
+        "A": "10",
+        "B": "15",
+        "C": "Error: Missing parameter",
+        "D": "5 This uses a **Default Parameter**. If the second argument is not provided, the function uses"
+      },
+      "correctAnswer": "B",
+      "explanation": "the default value of 5. 10 + 5 = 15 ."
+    },
+    {
+      "id": "programming-q074",
+      "originalNumber": 9,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a \"Pure Function\" in the context of functional programming?",
+      "options": {
+        "A": "A function that doesn't use any variables.",
+        "B": "A function that always returns the same output for the same input and has no side effects.",
+        "C": "A function that is written in assembly.",
+        "D": "A function that only handles integer data."
+      },
+      "correctAnswer": "B",
+      "explanation": "Pure functions do not change global variables, write to files, or modify their inputs. They are predictable and easy to test."
+    },
+    {
+      "id": "programming-q075",
+      "originalNumber": 10,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What will be printed? int x = 50; void doSomething() { int x = 100; } doSomething(); print(x);",
+      "options": {
+        "A": "100",
+        "B": "50",
+        "C": "Error",
+        "D": "Null The x inside the function is a"
+      },
+      "correctAnswer": "B",
+      "explanation": "Local Variable . It \"shadows\" the global x , but only within that function's scope. The global x remains unchanged at 50."
+    },
+    {
+      "id": "programming-q076",
+      "originalNumber": 11,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Comparison",
+      "question": "What is the difference between a \"Parameter\" and an \"Argument\"?",
+      "options": {
+        "A": "They are the same thing.",
+        "B": "Parameters are variables in the function definition; Arguments are the actual values passed during the call.",
+        "C": "Arguments are for math; Parameters are for strings.",
+        "D": "Parameters are global; Arguments are local."
+      },
+      "correctAnswer": "B",
+      "explanation": "Definition: void fun(int p) p is a parameter. Call: fun(10) 10 is the argument."
+    },
+    {
+      "id": "programming-q077",
+      "originalNumber": 12,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Calculation",
+      "question": "Trace this recursive function: f(n) = f(n-1) + f(n-2) . Given f(0)=0, f(1)=1 , what is f(4) ?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5 f(2) = 1+0 = 1."
+      },
+      "correctAnswer": "B",
+      "explanation": "f(3) = 1+1 = 2. f(4) = 2+1 = 3. (This is the Fibonacci sequence)."
+    },
+    {
+      "id": "programming-q078",
+      "originalNumber": 13,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What does the void keyword indicate in a function signature?",
+      "options": {
+        "A": "The function can take any type of input.",
+        "B": "The function does not return any value to the caller.",
+        "C": "The function is empty and has no code.",
+        "D": "The function is private to the class."
+      },
+      "correctAnswer": "B",
+      "explanation": "void means the function performs an action (like printing) but does not send data back via a return statement."
+    },
+    {
+      "id": "programming-q079",
+      "originalNumber": 14,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer wants to pass a massive 1GB object to a function in C++. Which method should they use to avoid slowing down the program?",
+      "options": {
+        "A": "Pass by Value",
+        "B": "Pass by Reference (or Pointer)",
+        "C": "Pass as a String",
+        "D": "Pass by Global Variable Pass-by-value would create a 1GB copy of the object in memory, which is slow and wasteful."
+      },
+      "correctAnswer": "B",
+      "explanation": "Pass-by-reference only passes a 64-bit memory address, which is near-instant."
+    },
+    {
+      "id": "programming-q080",
+      "originalNumber": 15,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Debugging",
+      "question": "What is wrong with this C++ function? int* getPointer() { int val = 10; return &val; }",
+      "options": {
+        "A": "Nothing, it returns the address of 10.",
+        "B": "It returns a reference to a local variable that will be destroyed when the function exits (Dangling Pointer).",
+        "C": "&val should be *val .",
+        "D": "You cannot return pointers from functions."
+      },
+      "correctAnswer": "B",
+      "explanation": "val lives on the stack frame of getPointer . As soon as the function returns, that frame is destroyed. The returned pointer now points to \"garbage\" memory."
+    },
+    {
+      "id": "programming-q081",
+      "originalNumber": 16,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What is the output of this Python-like snippet? def multiply(a, b): return a * b print(multiply(b=3, a=2))",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "6",
+        "D": "Error This uses **Keyword Arguments**. The order doesn't matter as long as the parameters are"
+      },
+      "correctAnswer": "C",
+      "explanation": "explicitly named. 2 * 3 = 6 ."
+    },
+    {
+      "id": "programming-q082",
+      "originalNumber": 17,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Conceptual",
+      "question": "In modern languages, what is a \"Lambda\" function?",
+      "options": {
+        "A": "A function that only works with Greek characters.",
+        "B": "An anonymous, short function that can be treated as a variable.",
+        "C": "A function that runs on a separate server.",
+        "D": "A function that cannot be overloaded."
+      },
+      "correctAnswer": "B",
+      "explanation": "Lambdas (or Arrow functions) are used for quick, one-line logic, often passed as arguments to other functions like map or filter ."
+    },
+    {
+      "id": "programming-q083",
+      "originalNumber": 18,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You have a function saveData() that is called 1 million times. You notice that the \"overhead\" of calling the function is slowing down the program. Which optimization might help?",
+      "options": {
+        "A": "Make the function recursive.",
+        "B": "Use \"Inlining\" (requesting the compiler to replace the call with the actual code).",
+        "C": "Make the function static.",
+        "D": "Add more parameters."
+      },
+      "correctAnswer": "B",
+      "explanation": "Function calls involve jumping to a new memory address and setting up a stack frame. For tiny, frequent functions, \"Inlining\" removes this overhead by pasting the code directly at the call site."
+    },
+    {
+      "id": "programming-q084",
+      "originalNumber": 19,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What is the output? int x = 10; void update() { x = 20; } update(); print(x);",
+      "options": {
+        "A": "10",
+        "B": "20",
+        "C": "Error",
+        "D": "0 Since x is not declared inside the function, it refers to the"
+      },
+      "correctAnswer": "B",
+      "explanation": "Global Variable . Calling update() changes the global value to 20."
+    },
+    {
+      "id": "programming-q085",
+      "originalNumber": 20,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Functions / Methods (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the \"Call Stack\"?",
+      "options": {
+        "A": "A list of all variables in a database.",
+        "B": "A LIFO data structure that stores information about the active functions of a computer program.",
+        "C": "A backup of the program on the hard drive.",
+        "D": "A way to sort functions alphabetically."
+      },
+      "correctAnswer": "B",
+      "explanation": "When you call a function, it is \"pushed\" onto the stack. When it returns, it is \"popped.\" This allows the computer to keep track of where to go back to when a function finishes."
+    },
+    {
+      "id": "programming-q086",
+      "originalNumber": 1,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Input / Output Handling (10 MCQs)",
+      "type": "Conceptual",
+      "question": "When a program needs to report a critical error that should not be mixed with the regular program output, which standard stream should it use?",
+      "options": {
+        "A": "stdin",
+        "B": "stdout",
+        "C": "stderr",
+        "D": "stdlog stderr is the standard error stream. It is unbuffered in many environments and is specifically"
+      },
+      "correctAnswer": "C",
+      "explanation": "designed to keep error messages separate from the standard output (stdout), which might be piped to another process or file."
+    },
+    {
+      "id": "programming-q087",
+      "originalNumber": 2,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Input / Output Handling (10 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the file handling logic in this pseudocode: file = open(\"data.txt\", \"w\") file.write(\"Hello\") # System crashes here file.close() What is a likely real-world risk if the close() method is never reached?",
+      "options": {
+        "A": "The file will be deleted automatically.",
+        "B": "The data \"Hello\" may not actually be saved to the disk due to buffering.",
+        "C": "The hard drive will experience physical damage.",
+        "D": "The text \"Hello\" will be converted to binary."
+      },
+      "correctAnswer": "B",
+      "explanation": "I/O is usually buffered in RAM. Data is only physically written to the disk when the buffer is full or the file is closed. A crash before close() or flush() often results in data loss."
+    },
+    {
+      "id": "programming-q088",
+      "originalNumber": 3,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Input / Output Handling (10 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer opens a log file using the mode \"w\" (write). The file already contains 100 lines of logs. What happens to those 100 lines after the file is opened?",
+      "options": {
+        "A": "The new logs are added to the end.",
+        "B": "The existing 100 lines are deleted (overwritten).",
+        "C": "The computer throws an error because the file isn't empty.",
+        "D": "The file becomes read-only."
+      },
+      "correctAnswer": "B",
+      "explanation": "In standard I/O (C, Python, Java), the \"w\" mode truncates the file to zero length if it exists. To keep existing data, the \"a\" (append) mode must be used."
+    },
+    {
+      "id": "programming-q089",
+      "originalNumber": 4,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Input / Output Handling (10 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the main difference between reading a file in \"Text\" mode versus \"Binary\" mode?",
+      "options": {
+        "A": "Text mode is faster.",
+        "B": "Binary mode can only be used for images.",
+        "C": "Text mode may automatically translate end-of-line characters (like \\r\\n to \\n); Binary mode reads bytes exactly as they are.",
+        "D": "Text mode does not require the file to be closed."
+      },
+      "correctAnswer": "C",
+      "explanation": "Text mode is aware of character encodings and OS-specific line endings. Binary mode is \"raw\"it returns the exact bits from the drive without any interpretation."
+    },
+    {
+      "id": "programming-q090",
+      "originalNumber": 5,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Input / Output Handling (10 MCQs)",
+      "type": "Debugging",
+      "question": "Look at this C-style code: printf(user_input); . Why is this considered a high-severity security vulnerability?",
+      "options": {
+        "A": "It uses too much memory.",
+        "B": "It is a \"Format String Attack\" vulnerability; if the user inputs \"%s\" or \"%n\", they can read/write to the program's memory.",
+        "C": "It is slow because it prints to the console.",
+        "D": "It only works with strings, not integers."
+      },
+      "correctAnswer": "B",
+      "explanation": "The first argument of printf should be a fixed format string (e.g., printf(\"%s\", user_input); ). Passing user input directly allows a malicious user to inject format specifiers and manipulate the stack."
+    },
+    {
+      "id": "programming-q091",
+      "originalNumber": 6,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Input / Output Handling (10 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are processing a 10GB log file on a machine with only 4GB of RAM. What is the correct way to handle the I/O?",
+      "options": {
+        "A": "Read the entire file into a String variable.",
+        "B": "Use a BinarySearch on the file directly.",
+        "C": "Stream the file line-by-line (using a Buffer).",
+        "D": "Increase the virtual memory of the OS."
+      },
+      "correctAnswer": "C",
+      "explanation": "Streaming (using readLine() or a generator) only keeps a small chunk of data in RAM at any time. This allows you to process files of any size without running out of memory."
+    },
+    {
+      "id": "programming-q092",
+      "originalNumber": 7,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Input / Output Handling (10 MCQs)",
+      "type": "Conceptual",
+      "question": "What does the \"Flush\" operation do in an I/O stream?",
+      "options": {
+        "A": "Deletes the contents of the file.",
+        "B": "Forces any data currently sitting in the RAM buffer to be written to the underlying stream/disk immediately.",
+        "C": "Closes the file connection.",
+        "D": "Checks the file for viruses."
+      },
+      "correctAnswer": "B",
+      "explanation": "Flushing is the manual way to ensure data integrity without closing the file. It is often used in logging or network sockets to ensure the recipient gets the data immediately."
+    },
+    {
+      "id": "programming-q093",
+      "originalNumber": 8,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Input / Output Handling (10 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the output in a language like Java or Python: print(\"Apple\", end=\"-\") print(\"Orange\")",
+      "options": {
+        "A": "Apple Orange",
+        "B": "AppleOrange",
+        "C": "Apple-Orange",
+        "D": "Apple - Orange By default, print"
+      },
+      "correctAnswer": "C",
+      "explanation": "adds a newline ( \\n ). Overriding the end parameter replaces the newline with the specified string, joining the two outputs on one line."
+    },
+    {
+      "id": "programming-q094",
+      "originalNumber": 9,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Input / Output Handling (10 MCQs)",
+      "type": "Conceptual",
+      "question": "What is \"Object Serialization\"?",
+      "options": {
+        "A": "Sorting a list of objects alphabetically.",
+        "B": "Converting an object's state into a byte stream to be stored or transmitted.",
+        "C": "Creating multiple instances of the same class.",
+        "D": "Deleting an object from the heap."
+      },
+      "correctAnswer": "B",
+      "explanation": "Serialization allows you to \"freeze\" an object and save it to a file, then \"thaw\" it (deserialization) later to restore the exact same object state."
+    },
+    {
+      "id": "programming-q095",
+      "originalNumber": 10,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Input / Output Handling (10 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A program is stuck in a while loop reading from a network socket because no data is arriving. This state is known as:",
+      "options": {
+        "A": "Deadlock",
+        "B": "Blocking I/O",
+        "C": "Infinite Recursion",
+        "D": "Segmentation Fault In \"Blocking\" I/O, the program execution stops at the read command and waits until data is"
+      },
+      "correctAnswer": "B",
+      "explanation": "available. To prevent this, developers use \"Non-blocking I/O\" or \"Asynchronous\" programming."
+    },
+    {
+      "id": "programming-q096",
+      "originalNumber": 1,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Strings & Text Processing (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the primary reason why Strings are designed to be Immutable in many high-level languages?",
+      "options": {
+        "A": "To make them run faster in loops.",
+        "B": "Because computers cannot change binary text.",
+        "C": "To allow String Pooling, improve security, and ensure thread-safety.",
+        "D": "To prevent users from editing their usernames."
+      },
+      "correctAnswer": "C",
+      "explanation": "Because strings are immutable, the system knows they won't change. This makes them safe to share across multiple threads and safe to use as keys in a Hash Map without the risk of the \"key\" changing its value."
+    },
+    {
+      "id": "programming-q097",
+      "originalNumber": 2,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Strings & Text Processing (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the value of s1 and s2 in this Java/C# snippet: String s1 = \"Hello\"; String s2 = s1; s1 = s1 + \" World\"; print(s2);",
+      "options": {
+        "A": "Hello World",
+        "B": "Hello",
+        "C": "Error",
+        "D": "World Strings are immutable."
+      },
+      "correctAnswer": "B",
+      "explanation": "s1 + \" World\" creates a new string. s1 now points to that new object, but s2 still points to the original \"Hello\" object."
+    },
+    {
+      "id": "programming-q098",
+      "originalNumber": 3,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Strings & Text Processing (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You need to build a long HTML report by joining 10,000 small strings together in a loop. Which approach is the most efficient?",
+      "options": {
+        "A": "Use the + operator.",
+        "B": "Use String.concat() .",
+        "C": "Use a StringBuilder or StringBuffer .",
+        "D": "Store the strings in a database first."
+      },
+      "correctAnswer": "C",
+      "explanation": "The + operator creates a new object and copies the old content in every iteration (O(N^2)). StringBuilder uses a resizable internal array, making the total operation O(N), which is thousands of times faster for large loops."
+    },
+    {
+      "id": "programming-q099",
+      "originalNumber": 4,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Strings & Text Processing (15 MCQs)",
+      "type": "Debugging",
+      "question": "A developer is checking if a user entered the correct password: if (input_pass == \"admin123\") { ... } Why is this logic flawed in languages like Java?",
+      "options": {
+        "A": "Password strings must be in double quotes.",
+        "B": "== compares memory addresses; if the input was dynamically generated, the addresses won't match even if the text is identical.",
+        "C": "\"admin123\" is too short for a string comparison.",
+        "D": "Strings cannot be checked inside an"
+      },
+      "correctAnswer": "B",
+      "explanation": "if statement. In Java, == checks for \"Reference Equality\" (are they the same object?). To check \"Value Equality\" (is the text the same?), you must use input_pass.equals(\"admin123\") ."
+    },
+    {
+      "id": "programming-q100",
+      "originalNumber": 5,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Strings & Text Processing (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In UTF-8 encoding, how many bytes are typically used to represent a standard English character versus an Emoji?",
+      "options": {
+        "A": "1 byte for both.",
+        "B": "2 bytes for both.",
+        "C": "1 byte for English; up to 4 bytes for Emoji.",
+        "D": "English characters cannot be stored in UTF-8."
+      },
+      "correctAnswer": "C",
+      "explanation": "UTF-8 is a variable-width encoding. It is backward compatible with ASCII (1 byte), but uses more bytes (up to 4) for complex characters and symbols from the Unicode set."
+    },
+    {
+      "id": "programming-q101",
+      "originalNumber": 6,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Strings & Text Processing (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the output of this Python-style snippet: text = \"Graduate\" print(text[1:4])",
+      "options": {
+        "A": "Grad",
+        "B": "rad",
+        "C": "adu",
+        "D": "Gra Slicing [1:4] starts at index 1 ('r') and goes"
+      },
+      "correctAnswer": "B",
+      "explanation": "up to but not including index 4 ('u'). The characters are index 1('r'), 2('a'), 3('d'). Result: \"rad\"."
+    },
+    {
+      "id": "programming-q102",
+      "originalNumber": 7,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Strings & Text Processing (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You need to validate if a string is a valid email address. Which tool is best for this pattern matching task?",
+      "options": {
+        "A": "String Tokenizer",
+        "B": "Regular Expressions (Regex)",
+        "C": "substring() and indexOf()",
+        "D": "A for loop checking every character"
+      },
+      "correctAnswer": "B",
+      "explanation": "Regex is the standard industry tool for complex pattern matching. A single regex can check for the presence of @ , a domain name, and a valid TLD (like .com)."
+    },
+    {
+      "id": "programming-q103",
+      "originalNumber": 8,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Strings & Text Processing (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the result of the \"Interning\" process in string management?",
+      "options": {
+        "A": "All strings are converted to lowercase.",
+        "B": "Strings are encrypted for safety.",
+        "C": "Identical string literals share a single memory location in the String Pool.",
+        "D": "Strings are deleted when they are not in use."
+      },
+      "correctAnswer": "C",
+      "explanation": "Interning ensures that if you use the word \"System\" 1,000 times in your code, only one copy of that word exists in a special memory area, saving RAM."
+    },
+    {
+      "id": "programming-q104",
+      "originalNumber": 9,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Strings & Text Processing (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What is the output? String val = \"10\"; val += 20; print(val);",
+      "options": {
+        "A": "30",
+        "B": "1020",
+        "C": "Error",
+        "D": "10 Because val is a string, the"
+      },
+      "correctAnswer": "B",
+      "explanation": "+ operator performs Concatenation , not addition. The integer 20 is converted to the string \"20\" and joined."
+    },
+    {
+      "id": "programming-q105",
+      "originalNumber": 10,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Strings & Text Processing (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer is processing a CSV file. For each line, they need to extract the \"Name\" which is between the first and second comma. Which function combination is most logical?",
+      "options": {
+        "A": "reverse() and sort()",
+        "B": "split(\",\") or indexOf() with substring()",
+        "C": "toUpperCase() and trim()",
+        "D": "replace() and append() split(\",\")"
+      },
+      "correctAnswer": "B",
+      "explanation": "creates an array of all items, making the name easy to access by index. substring() allows you to cut a specific portion of the string based on index positions found by indexOf() ."
+    },
+    {
+      "id": "programming-q106",
+      "originalNumber": 11,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Strings & Text Processing (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which of the following is true about a \"Null\" string versus an \"Empty\" string?",
+      "options": {
+        "A": "They are exactly the same.",
+        "B": "A Null string points to no object; an Empty string is a valid object with length 0.",
+        "C": "An Empty string causes a NullPointerException.",
+        "D": "Null strings take up more memory."
+      },
+      "correctAnswer": "B",
+      "explanation": "String s = null; means the variable doesn't point to any object. String s = \"\"; means the variable points to a real string object that just happens to contain zero characters."
+    },
+    {
+      "id": "programming-q107",
+      "originalNumber": 12,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Strings & Text Processing (15 MCQs)",
+      "type": "Calculation",
+      "question": "If an algorithm to reverse a string of length N uses a simple loop to swap characters, what is its Time Complexity ?",
+      "options": {
+        "A": "O(1)",
+        "B": "O(log N)",
+        "C": "O(N)",
+        "D": "O(N) To reverse a string, you must visit every character at least once (or half of them). This results"
+      },
+      "correctAnswer": "C",
+      "explanation": "in a Linear growth rate relative to the string's length."
+    },
+    {
+      "id": "programming-q108",
+      "originalNumber": 13,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Strings & Text Processing (15 MCQs)",
+      "type": "Debugging",
+      "question": "Look at this Regex: ^\\d{5}$ . Which string will it match?",
+      "options": {
+        "A": "ABCDE",
+        "B": "1234",
+        "C": "54321",
+        "D": "123456 Regex breakdown: ^ (start),"
+      },
+      "correctAnswer": "C",
+      "explanation": "\\d (digit), {5} (exactly five times), $ (end). Only a string of exactly five digits will match."
+    },
+    {
+      "id": "programming-q109",
+      "originalNumber": 14,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Strings & Text Processing (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the purpose of the trim() function in string processing?",
+      "options": {
+        "A": "To cut the string to a specific length.",
+        "B": "To remove leading and trailing whitespace (spaces, tabs, newlines).",
+        "C": "To delete vowels from the string.",
+        "D": "To convert a string to a number."
+      },
+      "correctAnswer": "B",
+      "explanation": "trim() is essential for sanitizing user input (e.g., if a user accidentally types a space after their username)."
+    },
+    {
+      "id": "programming-q110",
+      "originalNumber": 15,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Strings & Text Processing (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You have a multithreaded application where 10 threads are all appending data to a shared log string simultaneously. Which class should you use in Java to ensure no data is corrupted?",
+      "options": {
+        "A": "StringBuilder",
+        "B": "StringBuffer",
+        "C": "String",
+        "D": "char[] StringBuilder is faster but"
+      },
+      "correctAnswer": "B",
+      "explanation": "not thread-safe. StringBuffer is synchronized, meaning it includes internal locks to prevent multiple threads from corrupting the string data during simultaneous access."
+    },
+    {
+      "id": "programming-q111",
+      "originalNumber": 1,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Conceptual",
+      "question": "Why is accessing an element in a standard Array by its index considered a Constant Time O(1) operation?",
+      "options": {
+        "A": "The computer searches through the array until it finds the index.",
+        "B": "Because memory is contiguous, the address of any element can be calculated directly using a mathematical formula (Base + Index * Size).",
+        "C": "Arrays use a hashing algorithm to find elements.",
+        "D": "Arrays are always stored in the CPU cache."
+      },
+      "correctAnswer": "B",
+      "explanation": "Since arrays are stored in a continuous block of memory, the CPU doesn't \"search.\" It simply calculates: Start_Address + (Index * Data_Type_Size) and jumps straight to that byte."
+    },
+    {
+      "id": "programming-q112",
+      "originalNumber": 2,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are given a list of 1 million student IDs, and you need to find all the unique IDs in the list. Which data structure is the most efficient choice for this task?",
+      "options": {
+        "A": "ArrayList",
+        "B": "Linked List",
+        "C": "HashSet",
+        "D": "Stack A HashSet automatically ignores duplicates. Because its lookup and insertion time is"
+      },
+      "correctAnswer": "C",
+      "explanation": "O(1) , it can process the million IDs much faster than a list, which would require O(N^2) to check every element against every other element."
+    },
+    {
+      "id": "programming-q113",
+      "originalNumber": 3,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the output of this logic involving a Dynamic Array (ArrayList): list = [10, 20, 30] list.add(1, 15) list.remove(2) print(list)",
+      "options": {
+        "A": "[10, 15, 30]",
+        "B": "[10, 15, 30]",
+        "C": "[15, 20, 30]",
+        "D": "[10, 20, 15] 1. Start: [10, 20, 30]"
+      },
+      "correctAnswer": "B",
+      "explanation": ". 2. add(1, 15) : Inserts 15 at index 1, shifting others [10, 15, 20, 30] . 3. remove(2) : Removes the item at index 2 (which is 20) [10, 15, 30] ."
+    },
+    {
+      "id": "programming-q114",
+      "originalNumber": 4,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Calculation",
+      "question": "In a 2D integer array matrix[5][10] , how many total elements are stored in memory, and what is the index of the very last element?",
+      "options": {
+        "A": "50 elements, index [5][10]",
+        "B": "15 elements, index [4][9]",
+        "C": "50 elements, index [4][9]",
+        "D": "50 elements, index [5][9] Total elements = 5 * 10 = 50. Since indices are 0-based, the rows go from 0-4 and the"
+      },
+      "correctAnswer": "C",
+      "explanation": "columns go from 0-9. The last element is [4][9] ."
+    },
+    {
+      "id": "programming-q115",
+      "originalNumber": 5,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Comparison",
+      "question": "What is a major performance disadvantage of a Linked List compared to an Array ?",
+      "options": {
+        "A": "Insertions at the beginning are slow.",
+        "B": "It uses less memory.",
+        "C": "It does not support random access; you must traverse nodes one by one to find an element.",
+        "D": "It cannot store objects."
+      },
+      "correctAnswer": "C",
+      "explanation": "In an array, you can jump to arr[500] instantly. In a Linked List, you must start at the \"Head\" and follow 500 pointers to reach that element, making search O(N) ."
+    },
+    {
+      "id": "programming-q116",
+      "originalNumber": 6,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Debugging",
+      "question": "A developer is iterating through a List and removing items that meet a condition: for (Item x : myList) { if (x.isExpired()) myList.remove(x); } What is the likely outcome in Java or C#?",
+      "options": {
+        "A": "The expired items are removed correctly.",
+        "B": "A ConcurrentModificationException is thrown.",
+        "C": "The loop skips every second item.",
+        "D": "The program enters an infinite loop."
+      },
+      "correctAnswer": "B",
+      "explanation": "You cannot modify a collection directly while using a fail-fast iterator (the hidden mechanism behind the for-each loop). To remove items during iteration, you must use an explicit Iterator and call it.remove() ."
+    },
+    {
+      "id": "programming-q117",
+      "originalNumber": 7,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Conceptual",
+      "question": "Which data structure follows the LIFO (Last-In-First-Out) principle?",
+      "options": {
+        "A": "Queue",
+        "B": "Stack",
+        "C": "Array",
+        "D": "Map A Stack works like a pile of plates. The last one you put on top is the first one you take off."
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": "programming-q118",
+      "originalNumber": 8,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are building an \"Undo\" feature for a text editor. Every time the user types, the change is saved. When they press \"Undo,\" the most recent change is reversed. Which collection is most appropriate?",
+      "options": {
+        "A": "Queue",
+        "B": "Set",
+        "C": "Stack",
+        "D": "HashMap \"Undo\" requires getting the most recent action back first. This is exactly what a Stack's"
+      },
+      "correctAnswer": "C",
+      "explanation": "pop() operation does."
+    },
+    {
+      "id": "programming-q119",
+      "originalNumber": 9,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What is the output? int[] arr = new int[3]; print(arr[0]); (In a language like Java where arrays are zero-initialized)",
+      "options": {
+        "A": "Garbage Value",
+        "B": "Null",
+        "C": "0",
+        "D": "Error In Java and C#, numeric arrays are automatically initialized with 0 for all elements upon"
+      },
+      "correctAnswer": "C",
+      "explanation": "creation. In C++, this would result in a \"Garbage Value\" (whatever was previously in that memory)."
+    },
+    {
+      "id": "programming-q120",
+      "originalNumber": 10,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Comparison",
+      "question": "What is the Time Complexity of looking up a value by its Key in a HashMap (on average)?",
+      "options": {
+        "A": "O(N)",
+        "B": "O(log N)",
+        "C": "O(1)",
+        "D": "O(N log N) A HashMap uses a hash function to compute an index for the key. This allows the computer to"
+      },
+      "correctAnswer": "C",
+      "explanation": "go directly to the value's location, making it near-instant regardless of how many items are in the map."
+    },
+    {
+      "id": "programming-q121",
+      "originalNumber": 11,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are managing a printer queue where the first document sent must be the first one printed. Which data structure is best?",
+      "options": {
+        "A": "Stack",
+        "B": "Queue",
+        "C": "HashSet",
+        "D": "Array A Queue follows FIFO (First-In-First-Out), making it perfect for scheduling tasks in the order"
+      },
+      "correctAnswer": "B",
+      "explanation": "they arrived."
+    },
+    {
+      "id": "programming-q122",
+      "originalNumber": 12,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What happens when a Hash Collision occurs in a HashMap?",
+      "options": {
+        "A": "The program crashes.",
+        "B": "The old value is overwritten.",
+        "C": "Multiple keys result in the same hash index, and the Map must handle them (e.g., using a linked list at that index).",
+        "D": "The HashMap automatically doubles its size."
+      },
+      "correctAnswer": "C",
+      "explanation": "Collisions are inevitable. When two different keys produce the same hash, the map typically stores them in a \"bucket\" (using a list or tree) and then differentiates them using the .equals() method."
+    },
+    {
+      "id": "programming-q123",
+      "originalNumber": 13,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the value of result : Stack s = new Stack(); s.push(10); s.push(20); s.pop(); s.push(30); result = s.peek();",
+      "options": {
+        "A": "10",
+        "B": "20",
+        "C": "30",
+        "D": "60 1. Push 10 [10] 2. Push 20 [10, 20]"
+      },
+      "correctAnswer": "C",
+      "explanation": "3. Pop [10] (20 removed) 4. Push 30 [10, 30] 5. Peek returns the top element without removing it: 30."
+    },
+    {
+      "id": "programming-q124",
+      "originalNumber": 14,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Calculation",
+      "question": "What is the Time Complexity of inserting a new element at the **index 0** of an ArrayList of size N ?",
+      "options": {
+        "A": "O(1)",
+        "B": "O(N)",
+        "C": "O(log N)",
+        "D": "O(N^2) To put something at the very beginning of an array, every single existing element must be"
+      },
+      "correctAnswer": "B",
+      "explanation": "shifted one position to the right to make room. If there are N elements, this takes N operations."
+    },
+    {
+      "id": "programming-q125",
+      "originalNumber": 15,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer needs to store pairs of \"Country Name\" and \"Capital City.\" They need to be able to quickly find the capital given a country name. Which collection is best?",
+      "options": {
+        "A": "List",
+        "B": "Set",
+        "C": "Map",
+        "D": "Queue A Map is designed for Key-Value pairs. The Country Name would be the Key, and the Capital"
+      },
+      "correctAnswer": "C",
+      "explanation": "would be the Value."
+    },
+    {
+      "id": "programming-q126",
+      "originalNumber": 16,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the difference between a Capacity and Size in a dynamic array like ArrayList ?",
+      "options": {
+        "A": "They are the same.",
+        "B": "Capacity is how much memory is allocated; Size is how many elements are currently in it.",
+        "C": "Size is measured in bits; Capacity is in bytes.",
+        "D": "Capacity is for primitives; Size is for objects."
+      },
+      "correctAnswer": "B",
+      "explanation": "An ArrayList might allocate space for 10 items (Capacity) but only contain 3 actual items (Size). Once Size reaches Capacity, the array is resized."
+    },
+    {
+      "id": "programming-q127",
+      "originalNumber": 17,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Debugging",
+      "question": "Why is using an Array usually safer for performance-critical code than an ArrayList of Objects?",
+      "options": {
+        "A": "Arrays cannot have bugs.",
+        "B": "Arrays of primitives avoid \"Boxing/Unboxing\" overhead and provide better \"Cache Locality.\"",
+        "C": "Arrays are easier to read.",
+        "D": "ArrayLists do not support loops."
+      },
+      "correctAnswer": "B",
+      "explanation": "ArrayLists store Objects. Storing an int in a list requires \"Auto-boxing\" it into an Integer object, which consumes more memory and CPU. Primitives in a raw array are packed tightly together, which the CPU can process extremely fast."
+    },
+    {
+      "id": "programming-q128",
+      "originalNumber": 18,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You need to implement a \"Priority Task List\" where the task with the highest importance is always finished first, regardless of when it was added. Which structure is best?",
+      "options": {
+        "A": "Simple Queue",
+        "B": "Stack",
+        "C": "PriorityQueue (Heap)",
+        "D": "LinkedList A PriorityQueue doesn't follow the order of arrival. Instead, it uses a sorting criteria (like a"
+      },
+      "correctAnswer": "C",
+      "explanation": "Heap) to ensure the \"most important\" item is always at the head of the queue."
+    },
+    {
+      "id": "programming-q129",
+      "originalNumber": 19,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the output: set = new HashSet(); set.add(\"A\"); set.add(\"B\"); set.add(\"A\"); print(set.size());",
+      "options": {
+        "A": "3",
+        "B": "2",
+        "C": "1",
+        "D": "Error A Set cannot contain duplicate values. Adding \"A\" a second time does nothing. The set only"
+      },
+      "correctAnswer": "B",
+      "explanation": "contains {\"A\", \"B\"} , so the size is 2."
+    },
+    {
+      "id": "programming-q130",
+      "originalNumber": 20,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Arrays & Collections (20 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the \"Load Factor\" of a HashMap?",
+      "options": {
+        "A": "The weight of the hash function.",
+        "B": "The threshold (e.g., 0.75) at which the Map will automatically increase its capacity to avoid collisions.",
+        "C": "The number of collisions that have occurred.",
+        "D": "The time it takes to hash a key."
+      },
+      "correctAnswer": "B",
+      "explanation": "If the load factor is 0.75, the HashMap will resize and rehash all elements once it is 75% full. This keeps the Map sparse enough to maintain O(1) performance."
+    },
+    {
+      "id": "programming-q131",
+      "originalNumber": 1,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which OOP principle is primarily concerned with reducing \"Tight Coupling\" between different parts of a system?",
+      "options": {
+        "A": "Inheritance",
+        "B": "Overloading",
+        "C": "Encapsulation",
+        "D": "Instantiation Encapsulation hides the internal implementation of a class. By exposing only a public API"
+      },
+      "correctAnswer": "C",
+      "explanation": "(methods), other classes don't depend on how data is stored, only on the methods provided, which reduces coupling."
+    },
+    {
+      "id": "programming-q132",
+      "originalNumber": 2,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You have a class Shape with a method draw() . You have subclasses Circle and Square that provide their own versions of draw() . At runtime, the program decides which draw() to call based on the object type. This is:",
+      "options": {
+        "A": "Static Binding",
+        "B": "Dynamic (Late) Binding",
+        "C": "Encapsulation",
+        "D": "Method Overloading This is a core part of Polymorphism. Because the decision of which method to execute"
+      },
+      "correctAnswer": "B",
+      "explanation": "happens at Runtime (based on the actual object on the heap), it is called Dynamic or Late Binding."
+    },
+    {
+      "id": "programming-q133",
+      "originalNumber": 3,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Look at this Java/C# snippet. What is the output? class Parent { void show() { print(\"Parent\"); } } class Child extends Parent { void show() { print(\"Child\"); } } Parent obj = new Child(); obj.show();",
+      "options": {
+        "A": "Parent",
+        "B": "Child",
+        "C": "ParentChild",
+        "D": "Compilation Error Even though the"
+      },
+      "correctAnswer": "B",
+      "explanation": "Reference is of type Parent, the Object is a Child. In method overriding, the version in the actual object type (Child) always takes priority at runtime."
+    },
+    {
+      "id": "programming-q134",
+      "originalNumber": 4,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the \"Diamond Problem\" in Object-Oriented Programming?",
+      "options": {
+        "A": "When a class has too many attributes.",
+        "B": "When an object is deleted twice from memory.",
+        "C": "Ambiguity arising when a class inherits from two classes that both inherit from a single superclass.",
+        "D": "A syntax error caused by using too many interfaces."
+      },
+      "correctAnswer": "C",
+      "explanation": "If Class D inherits from B and C, and both B and C inherit from A, D might receive two conflicting versions of a method from A. This is why Java and C# do not support multiple inheritance of classes."
+    },
+    {
+      "id": "programming-q135",
+      "originalNumber": 5,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer wants to create a class Vehicle that can never be instantiated on its own but provides a common startEngine() method for Car and Truck . What should Vehicle be?",
+      "options": {
+        "A": "A Private Class",
+        "B": "A Static Class",
+        "C": "An Abstract Class",
+        "D": "An Interface Abstract classes are meant to be base classes. They cannot be turned into objects"
+      },
+      "correctAnswer": "C",
+      "explanation": "(instantiated) using the new keyword, forcing developers to inherit from them instead."
+    },
+    {
+      "id": "programming-q136",
+      "originalNumber": 6,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the value of count : class Counter { static int count = 0; Counter() { count++; } } Counter c1 = new Counter(); Counter c2 = new Counter(); Counter c3 = new Counter(); print(Counter.count);",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "3",
+        "D": "Error The static keyword means count"
+      },
+      "correctAnswer": "C",
+      "explanation": "is shared by all instances. Every time the constructor runs (3 times), it increments the same shared variable."
+    },
+    {
+      "id": "programming-q137",
+      "originalNumber": 7,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Comparison",
+      "question": "What is a key difference between an Interface and an Abstract Class in modern Java (post-Java 8)?",
+      "options": {
+        "A": "Abstract classes can have methods; interfaces cannot.",
+        "B": "A class can implement multiple Interfaces but can only extend one Abstract Class.",
+        "C": "Interfaces cannot have any logic.",
+        "D": "Abstract classes are faster than interfaces."
+      },
+      "correctAnswer": "B",
+      "explanation": "This is the primary architectural difference. Inheritance is limited to one parent (Single Inheritance), but a class can satisfy multiple \"contracts\" by implementing many interfaces."
+    },
+    {
+      "id": "programming-q138",
+      "originalNumber": 8,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Conceptual",
+      "question": "Which of the following best describes Composition over Inheritance?",
+      "options": {
+        "A": "Using a child class to access parent methods.",
+        "B": "Building complex objects by combining simpler objects as attributes (Has-A).",
+        "C": "Copying the code from one class to another.",
+        "D": "Deleting a class to save memory."
+      },
+      "correctAnswer": "B",
+      "explanation": "Composition (e.g., a Car class having an Engine object as a field) is often more flexible than inheritance because it allows you to change behavior at runtime by swapping objects."
+    },
+    {
+      "id": "programming-q139",
+      "originalNumber": 9,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Debugging",
+      "question": "Why will the following code fail to compile? class Test { int x = 10; static void display() { print(x); } }",
+      "options": {
+        "A": "x must be private.",
+        "B": "A static method cannot access a non-static (instance) variable.",
+        "C": "display() must return an int.",
+        "D": "print is not a valid keyword."
+      },
+      "correctAnswer": "B",
+      "explanation": "Static methods exist at the class level. They don't know which specific object's x they should print, because they can be called even if zero objects of Test have been created."
+    },
+    {
+      "id": "programming-q140",
+      "originalNumber": 10,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the purpose of a Constructor ?",
+      "options": {
+        "A": "To delete an object from memory.",
+        "B": "To initialize the state (attributes) of an object when it is created.",
+        "C": "To make the class run faster.",
+        "D": "To convert a class into an interface."
+      },
+      "correctAnswer": "B",
+      "explanation": "Constructors are called automatically when new is used. Their job is to set the initial values of the object's variables."
+    },
+    {
+      "id": "programming-q141",
+      "originalNumber": 11,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are designing a PaymentSystem . You have different types of payments: CreditCard , PayPal , and Crypto . They all must have a process() method. What is the best way to enforce this?",
+      "options": {
+        "A": "Copy the process() method into each class.",
+        "B": "Create an interface IPayment with a process() method and make all classes implement it.",
+        "C": "Use a global function that checks the payment type with if-else .",
+        "D": "Make all payment types inherit from"
+      },
+      "correctAnswer": "B",
+      "explanation": "CreditCard . An Interface acts as a contract. It guarantees that any class claiming to be a \"Payment\" must have a process() method, allowing you to handle them all uniformly."
+    },
+    {
+      "id": "programming-q142",
+      "originalNumber": 12,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What is Method Overloading ?",
+      "options": {
+        "A": "Changing the logic of a parent method in a child class.",
+        "B": "Defining multiple methods in the same class with the same name but different parameters.",
+        "C": "Calling a method too many times in a loop.",
+        "D": "Deleting a method."
+      },
+      "correctAnswer": "B",
+      "explanation": "Overloading allows a class to have, for example, add(int a, int b) and add(double a, double b) . The compiler picks the right one based on the arguments you pass."
+    },
+    {
+      "id": "programming-q143",
+      "originalNumber": 13,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the meaning of the final keyword (or sealed in C#) when applied to a **Class**?",
+      "options": {
+        "A": "The class cannot be instantiated.",
+        "B": "The class cannot be inherited from (it cannot have children).",
+        "C": "All methods in the class are static.",
+        "D": "The class is deleted when the program ends."
+      },
+      "correctAnswer": "B",
+      "explanation": "Marking a class final prevents other developers from extending it. This is often done for security or to ensure the class's behavior isn't modified (e.g., the String class in Java is final)."
+    },
+    {
+      "id": "programming-q144",
+      "originalNumber": 14,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "In a User class, the password field is set to private and can only be changed via a setPassword() method that checks for a minimum length. Which OOP principle is being applied?",
+      "options": {
+        "A": "Inheritance",
+        "B": "Encapsulation",
+        "C": "Diversity",
+        "D": "Runtime Polymorphism This is \"Data Hiding.\" By making the field private and providing a public method, you control"
+      },
+      "correctAnswer": "B",
+      "explanation": "how the data is accessed and validated, protecting the integrity of the object."
+    },
+    {
+      "id": "programming-q145",
+      "originalNumber": 15,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What will happen if a class does not define a constructor?",
+      "options": {
+        "A": "The program will not compile.",
+        "B": "No objects of that class can be created.",
+        "C": "The compiler provides a hidden \"Default Constructor\" with no parameters.",
+        "D": "The object will have no memory."
+      },
+      "correctAnswer": "C",
+      "explanation": "Most OOP languages provide a default constructor automatically so you can still do new MyClass() . However, if you define any custom constructor, the default one is removed."
+    },
+    {
+      "id": "programming-q146",
+      "originalNumber": 16,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What does the super (or base ) keyword do inside a child class constructor?",
+      "options": {
+        "A": "It makes the child class run faster.",
+        "B": "It calls the constructor of the Parent class.",
+        "C": "It deletes the parent class.",
+        "D": "It converts the class to an interface."
+      },
+      "correctAnswer": "B",
+      "explanation": "Before a child object is fully created, its parent \"part\" must be initialized. super() ensures the parent's constructor runs first."
+    },
+    {
+      "id": "programming-q147",
+      "originalNumber": 17,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You have a list of Employee objects. Some are Managers , some are Developers . You want to calculate the total salary by calling emp.getSalary() on every item in the list. This is possible because of:",
+      "options": {
+        "A": "Encapsulation",
+        "B": "Data Hiding",
+        "C": "Polymorphism",
+        "D": "Multiple Inheritance Polymorphism allows you to treat a group of different objects (Managers, Developers) as their"
+      },
+      "correctAnswer": "C",
+      "explanation": "common type (Employee) and call the same method name, while getting the specific behavior for each."
+    },
+    {
+      "id": "programming-q148",
+      "originalNumber": 18,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Comparison",
+      "question": "What is the difference between Aggregation and Composition ?",
+      "options": {
+        "A": "There is no difference.",
+        "B": "Composition is \"Is-A\"; Aggregation is \"Has-A\".",
+        "C": "In Composition, the child object cannot exist without the parent; in Aggregation, the child can exist independently.",
+        "D": "Aggregation is faster."
+      },
+      "correctAnswer": "C",
+      "explanation": "Example: A Room is part of a House (Composition - if house is deleted, room is gone). A Teacher is part of a Department (Aggregation - if department is deleted, teacher still exists)."
+    },
+    {
+      "id": "programming-q149",
+      "originalNumber": 19,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Debugging",
+      "question": "What is a Memory Leak in an OOP language like C++?",
+      "options": {
+        "A": "When an object takes too much RAM.",
+        "B": "When an object is created on the heap using 'new' but is never 'deleted', leaving unreachable memory.",
+        "C": "When a variable is used twice.",
+        "D": "When the constructor fails."
+      },
+      "correctAnswer": "B",
+      "explanation": "In unmanaged languages, if you lose the pointer to an object on the heap without freeing it, that memory is \"lost\" to the system until the program restarts."
+    },
+    {
+      "id": "programming-q150",
+      "originalNumber": 20,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a Virtual Method Table (V-Table) used for?",
+      "options": {
+        "A": "To sort objects in a list.",
+        "B": "To support Dynamic Dispatch/Polymorphism by looking up the correct method address at runtime.",
+        "C": "To store private variables.",
+        "D": "To speed up the compilation process."
+      },
+      "correctAnswer": "B",
+      "explanation": "V-Tables are the internal mechanism that makes polymorphism work. Every object with overridden methods has a hidden table of pointers to the correct versions of those methods."
+    },
+    {
+      "id": "programming-q151",
+      "originalNumber": 21,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "If a class A has a protected member x , who can access it?",
+      "options": {
+        "A": "Only class A.",
+        "B": "Everyone.",
+        "C": "Class A, its subclasses, and classes in the same package.",
+        "D": "Only classes in different packages."
+      },
+      "correctAnswer": "C",
+      "explanation": "protected is less restrictive than private but more restrictive than public . Its main purpose is to allow child classes to access parent data."
+    },
+    {
+      "id": "programming-q152",
+      "originalNumber": 22,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the Single Responsibility Principle (the S in SOLID)?",
+      "options": {
+        "A": "A class should only have one object.",
+        "B": "A class should only have one method.",
+        "C": "A class should have only one reason to change (it should only do one job).",
+        "D": "A class should only be written by one developer."
+      },
+      "correctAnswer": "C",
+      "explanation": "If a class handles both \"Database Logic\" and \"UI Printing,\" it has two responsibilities. Changing the UI could accidentally break the Database part. SOLID design says they should be separate."
+    },
+    {
+      "id": "programming-q153",
+      "originalNumber": 23,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You want to prevent a method in a parent class from being overridden by any child class. What keyword should you use?",
+      "options": {
+        "A": "static",
+        "B": "abstract",
+        "C": "final (or sealed)",
+        "D": "private Marking a method final ensures that its implementation is \"final\" and cannot be changed by"
+      },
+      "correctAnswer": "C",
+      "explanation": "subclasses. (Note: private methods are also effectively final)."
+    },
+    {
+      "id": "programming-q154",
+      "originalNumber": 24,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a Copy Constructor ?",
+      "options": {
+        "A": "A constructor that copies a class file.",
+        "B": "A constructor that creates a new object as a copy of an existing object.",
+        "C": "A constructor that uses the 'super' keyword.",
+        "D": "A constructor that returns a string."
+      },
+      "correctAnswer": "B",
+      "explanation": "Copy constructors (common in C++) allow you to create Object B using Object A 's data, ensuring a \"deep copy\" where all values are duplicated."
+    },
+    {
+      "id": "programming-q155",
+      "originalNumber": 25,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Object-Oriented Programming (25 MCQs)",
+      "type": "Code-Tracing",
+      "question": "In a language like Python, what is the purpose of the self (or this in Java) keyword?",
+      "options": {
+        "A": "To refer to the parent class.",
+        "B": "To refer to the current instance of the object.",
+        "C": "To create a new object.",
+        "D": "To make the code run faster."
+      },
+      "correctAnswer": "B",
+      "explanation": "When a method is called, the computer needs to know which object's data to use. this or self acts as a pointer to the specific object that called the method."
+    },
+    {
+      "id": "programming-q156",
+      "originalNumber": 1,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Memory Management Concepts (10 MCQs)",
+      "type": "Conceptual",
+      "question": "In the standard memory layout of a C/C++ program, which segment grows downward (towards lower addresses) during function calls?",
+      "options": {
+        "A": "Heap",
+        "B": "Data Segment",
+        "C": "Stack",
+        "D": "Text Segment In most architectures, the Stack grows downward from high memory addresses, while the"
+      },
+      "correctAnswer": "C",
+      "explanation": "Heap grows upward from low addresses. This \"growing towards each other\" design maximizes the use of available space."
+    },
+    {
+      "id": "programming-q157",
+      "originalNumber": 2,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Memory Management Concepts (10 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A Java application is running, and the RAM usage is steadily increasing. Suddenly, the usage drops by 500MB without any user action. What most likely occurred?",
+      "options": {
+        "A": "The CPU became faster.",
+        "B": "A Memory Leak was fixed automatically.",
+        "C": "The Garbage Collector (GC) triggered a \"Major Collection\" cycle.",
+        "D": "The program moved variables from the Heap to the Stack."
+      },
+      "correctAnswer": "C",
+      "explanation": "Garbage Collection is non-deterministic; it runs when the JVM decides memory is low. A sudden drop in RAM usage indicates that the GC has successfully reclaimed memory from unreachable objects."
+    },
+    {
+      "id": "programming-q158",
+      "originalNumber": 3,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Memory Management Concepts (10 MCQs)",
+      "type": "Code-Tracing / C++",
+      "question": "What is the danger in the following code snippet? int* ptr = new int(10); ptr = new int(20);",
+      "options": {
+        "A": "Dangling Pointer",
+        "B": "Memory Leak",
+        "C": "Segmentation Fault",
+        "D": "Stack Overflow The first line allocates memory for an integer (10) on the heap. The second line makes"
+      },
+      "correctAnswer": "B",
+      "explanation": "ptr point to a new integer (20). The memory for \"10\" is still allocated, but we no longer have a pointer to it, so it can never be deleted. This is a memory leak."
+    },
+    {
+      "id": "programming-q159",
+      "originalNumber": 4,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Memory Management Concepts (10 MCQs)",
+      "type": "Comparison",
+      "question": "What is the primary functional difference between malloc() in C and new in C++?",
+      "options": {
+        "A": "malloc() is faster.",
+        "B": "new allocates memory AND calls the object's constructor; malloc() only allocates raw bytes.",
+        "C": "malloc() handles objects; new handles primitives.",
+        "D": "There is no difference."
+      },
+      "correctAnswer": "B",
+      "explanation": "new is an operator that is \"object-aware.\" It calculates the size needed and automatically initializes the object. malloc() is a function that returns a void* and knows nothing about the data type being stored."
+    },
+    {
+      "id": "programming-q160",
+      "originalNumber": 5,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Memory Management Concepts (10 MCQs)",
+      "type": "Conceptual",
+      "question": "Which Garbage Collection algorithm works by keeping a count of how many pointers refer to an object, and deleting the object when the count reaches zero?",
+      "options": {
+        "A": "Mark-and-Sweep",
+        "B": "Reference Counting",
+        "C": "Generational Collection",
+        "D": "Stop-the-world Reference Counting is simple but has a major flaw: it cannot handle \"Circular References\""
+      },
+      "correctAnswer": "B",
+      "explanation": "(where Object A points to B, and B points to A, keeping both counts at 1 even if the rest of the program has forgotten them)."
+    },
+    {
+      "id": "programming-q161",
+      "originalNumber": 6,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Memory Management Concepts (10 MCQs)",
+      "type": "Debugging",
+      "question": "What typically causes a Segmentation Fault (SIGSEGV)?",
+      "options": {
+        "A": "Running out of RAM.",
+        "B": "A logical error in a math formula.",
+        "C": "Attempting to access a memory address that the program does not have permission to access (e.g., dereferencing a NULL pointer).",
+        "D": "Using too many global variables."
+      },
+      "correctAnswer": "C",
+      "explanation": "The OS protects memory. If your program tries to read or write to an address that hasn't been assigned to it (like address 0x0 ), the OS kills the process with a Segmentation Fault to prevent system corruption."
+    },
+    {
+      "id": "programming-q162",
+      "originalNumber": 7,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Memory Management Concepts (10 MCQs)",
+      "type": "Conceptual",
+      "question": "In modern Garbage Collectors, what is the \"Generational Hypothesis\"?",
+      "options": {
+        "A": "Older objects are more likely to be deleted.",
+        "B": "Most objects \"die young\" (become unreachable quickly after creation).",
+        "C": "Memory should be divided by the generation of the CPU.",
+        "D": "Objects created by loops are permanent."
+      },
+      "correctAnswer": "B",
+      "explanation": "Observation shows that most objects are temporary (local variables, temporary strings). GCs use this by dividing the heap into \"Young\" and \"Old\" generations, scanning the \"Young\" area much more frequently to improve performance."
+    },
+    {
+      "id": "programming-q163",
+      "originalNumber": 8,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Memory Management Concepts (10 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A C++ developer uses std::unique_ptr instead of raw pointers. This is an application of which memory management philosophy?",
+      "options": {
+        "A": "Manual Garbage Collection",
+        "B": "Pointer Arithmetic",
+        "C": "RAII (Resource Acquisition Is Initialization)",
+        "D": "Static Allocation Smart pointers like"
+      },
+      "correctAnswer": "C",
+      "explanation": "unique_ptr use RAII. When the smart pointer object goes out of scope (e.g., a function ends), its destructor is called, which automatically deletes the heap memory it was managing."
+    },
+    {
+      "id": "programming-q164",
+      "originalNumber": 9,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Memory Management Concepts (10 MCQs)",
+      "type": "Calculation",
+      "question": "If a 32-bit system has a maximum of 4GB of addressable memory, how many bits are used for each memory address?",
+      "options": {
+        "A": "16 bits",
+        "B": "32 bits",
+        "C": "64 bits",
+        "D": "8 bits 2^32 equals approximately 4.29 billion. Therefore, a 32-bit address can uniquely identify 4.29"
+      },
+      "correctAnswer": "B",
+      "explanation": "billion individual bytes (4GB). This is why 32-bit operating systems cannot use more than 4GB of RAM."
+    },
+    {
+      "id": "programming-q165",
+      "originalNumber": 10,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Memory Management Concepts (10 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Memory Fragmentation ?",
+      "options": {
+        "A": "When memory is physically cracked.",
+        "B": "When the CPU cache is full.",
+        "C": "When free memory is broken into small, non-contiguous blocks, making it impossible to allocate a large continuous object even if total free space is sufficient.",
+        "D": "When the Stack and Heap collide."
+      },
+      "correctAnswer": "C",
+      "explanation": "Fragmentation occurs over time as objects of different sizes are allocated and deleted. \"Compaction\" is the process where a Garbage Collector moves objects around to group free space back into one large block."
+    },
+    {
+      "id": "programming-q166",
+      "originalNumber": 1,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Exception & Error Handling (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In the Java/C# exception hierarchy, which type of exception usually represents a programmer's logic error and does not need to be explicitly declared in the method signature?",
+      "options": {
+        "A": "Checked Exception",
+        "B": "Unchecked (Runtime) Exception",
+        "C": "System Error",
+        "D": "Interrupted Exception Unchecked exceptions (like"
+      },
+      "correctAnswer": "B",
+      "explanation": "NullPointerException or ArithmeticException ) are typically the result of bad logic. Since they can happen anywhere, the language doesn't force you to declare them, unlike Checked exceptions (I/O, SQL)."
+    },
+    {
+      "id": "programming-q167",
+      "originalNumber": 2,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Exception & Error Handling (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "What is the output of the following pseudocode? function check(): try: print(\"A\") return 1 catch: print(\"B\") finally: print(\"C\")",
+      "options": {
+        "A": "A, 1",
+        "B": "A, B, C",
+        "C": "A, C (followed by return 1)",
+        "D": "A, B The finally block is guaranteed to run. Even if the"
+      },
+      "correctAnswer": "C",
+      "explanation": "try block encounters a return , the execution \"pauses,\" runs the finally code, and then completes the return."
+    },
+    {
+      "id": "programming-q168",
+      "originalNumber": 3,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Exception & Error Handling (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer writes a catch (Exception e) { } block with no code inside. Why is this considered \"Dangerous\" in professional software development?",
+      "options": {
+        "A": "It makes the program run slower.",
+        "B": "It \"swallows\" the exception, hiding the fact that an error occurred and making debugging impossible.",
+        "C": "It causes a memory leak.",
+        "D": "It prevents the finally block from running."
+      },
+      "correctAnswer": "B",
+      "explanation": "Ignoring an exception means the program may continue in an unstable or corrupted state without any log or error message to help the developer find the root cause."
+    },
+    {
+      "id": "programming-q169",
+      "originalNumber": 4,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Exception & Error Handling (15 MCQs)",
+      "type": "Comparison",
+      "question": "What is the primary difference between throw and throws ?",
+      "options": {
+        "A": "They are identical.",
+        "B": "throw is used to actually trigger an exception; throws is used in the method header to declare potential exceptions.",
+        "C": "throws is for errors; throw is for exceptions.",
+        "D": "throw is used in Python; throws"
+      },
+      "correctAnswer": "B",
+      "explanation": "is used in Java. throw new Exception() is an action. void myMethod() throws IOException is a declaration (a warning to the caller)."
+    },
+    {
+      "id": "programming-q170",
+      "originalNumber": 5,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Exception & Error Handling (15 MCQs)",
+      "type": "Debugging",
+      "question": "Look at this C++ catch sequence. Why is it problematic? try { ... } catch (std::exception& e) { ... } catch (std::runtime_error& e) { ... }",
+      "options": {
+        "A": "You cannot have two catch blocks.",
+        "B": "The second block is unreachable because runtime_error is a child of exception .",
+        "C": "C++ doesn't support std::exception .",
+        "D": "It will cause a compiler crash."
+      },
+      "correctAnswer": "B",
+      "explanation": "Exceptions must be caught from \"Most Specific\" to \"Most General.\" Since runtime_error is a type of exception , the first block will catch everything, leaving the second block useless."
+    },
+    {
+      "id": "programming-q171",
+      "originalNumber": 6,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Exception & Error Handling (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What happens if an exception is thrown inside a function, but there is no try-catch block to handle it in that function?",
+      "options": {
+        "A": "The program crashes immediately.",
+        "B": "The exception \"bubbles up\" (propagates) to the calling function in the stack.",
+        "C": "The exception is automatically ignored.",
+        "D": "The computer restarts."
+      },
+      "correctAnswer": "B",
+      "explanation": "This is \"Exception Propagation.\" The runtime searches down the call stack for a handler. If it reaches the main() method and still finds no handler, only then does the program terminate."
+    },
+    {
+      "id": "programming-q172",
+      "originalNumber": 7,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Exception & Error Handling (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are writing a banking app. A user tries to withdraw $100 but only has $50. Which is the most appropriate way to handle this?",
+      "options": {
+        "A": "Print \"Error\" and exit the program.",
+        "B": "Return 0.",
+        "C": "Throw a custom InsufficientFundsException .",
+        "D": "Use a while loop to wait for more money."
+      },
+      "correctAnswer": "C",
+      "explanation": "Custom exceptions make code more readable and allow the calling logic to specifically handle \"Business Rule\" violations differently than \"Technical Errors.\""
+    },
+    {
+      "id": "programming-q173",
+      "originalNumber": 8,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Exception & Error Handling (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the result of this Java-style math logic: try: int x = 10 / 0 catch (ArithmeticException e): x = 0 print(x)",
+      "options": {
+        "A": "10",
+        "B": "0",
+        "C": "Compilation Error (Variable scope)",
+        "D": "Error: Division by zero In many languages (like Java/C#), variables declared inside a"
+      },
+      "correctAnswer": "C",
+      "explanation": "try block are local to that block. x cannot be accessed in the catch block or the print statement unless it was declared before the try block."
+    },
+    {
+      "id": "programming-q174",
+      "originalNumber": 9,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Exception & Error Handling (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Which of the following is true regarding Errors (like java.lang.Error )?",
+      "options": {
+        "A": "They should be caught using a try-catch block.",
+        "B": "They are the same as Runtime Exceptions.",
+        "C": "They represent serious problems that an application should usually not try to catch.",
+        "D": "They are caused by user input."
+      },
+      "correctAnswer": "C",
+      "explanation": "Errors (like VirtualMachineError ) indicate that the environment is broken. Trying to \"catch\" and continue from these is usually futile and dangerous."
+    },
+    {
+      "id": "programming-q175",
+      "originalNumber": 10,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Exception & Error Handling (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer needs to ensure a Database connection is closed even if an SQL error occurs. Which block is dedicated to this \"cleanup\" logic?",
+      "options": {
+        "A": "try",
+        "B": "catch",
+        "C": "finally",
+        "D": "throw The finally block is the \"Cleanup\" zone. Whether the operation succeeded or failed, you"
+      },
+      "correctAnswer": "C",
+      "explanation": "must release external resources like DB connections, File handles, or Network sockets."
+    },
+    {
+      "id": "programming-q176",
+      "originalNumber": 11,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Exception & Error Handling (15 MCQs)",
+      "type": "Conceptual",
+      "question": "Why is it generally considered bad practice to use Exceptions for standard \"Control Flow\" (e.g., using an exception to break out of a loop)?",
+      "options": {
+        "A": "It is illegal syntax.",
+        "B": "Generating an exception is computationally expensive because it requires capturing the entire stack trace.",
+        "C": "Exceptions only work for mathematical errors.",
+        "D": "It makes the code run too fast for the user."
+      },
+      "correctAnswer": "B",
+      "explanation": "Exceptions are for \"Exceptional\" (unusual) cases. Creating an exception object involves \"Stack Walking\" to fill the stack trace, which is a very heavy CPU operation. Standard logic should use if-else or break ."
+    },
+    {
+      "id": "programming-q177",
+      "originalNumber": 12,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Exception & Error Handling (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "In a language like Python, what is the equivalent of the catch block?",
+      "options": {
+        "A": "handle",
+        "B": "rescue",
+        "C": "except",
+        "D": "error Python uses try...except...finally"
+      },
+      "correctAnswer": "C",
+      "explanation": ". Ruby uses begin...rescue...ensure . Though keywords vary, the logic remains identical across OOP languages."
+    },
+    {
+      "id": "programming-q178",
+      "originalNumber": 13,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Exception & Error Handling (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are using a try-with-resources block (Java) to read a file. When does the file.close() method get called?",
+      "options": {
+        "A": "Only if an exception occurs.",
+        "B": "Only if the file is read successfully.",
+        "C": "Automatically at the end of the block, regardless of success or failure.",
+        "D": "Never; you must call it manually."
+      },
+      "correctAnswer": "C",
+      "explanation": "try-with-resources is \"Syntactic Sugar\" that ensures any object implementing AutoCloseable is closed automatically, preventing resource leaks."
+    },
+    {
+      "id": "programming-q179",
+      "originalNumber": 14,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Exception & Error Handling (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a \"Nested\" try-catch block?",
+      "options": {
+        "A": "A try-catch inside a loop.",
+        "B": "A try-catch block placed inside another try or catch block.",
+        "C": "A try-catch block that handles two different types of exceptions.",
+        "D": "A try-catch block written in a child class."
+      },
+      "correctAnswer": "B",
+      "explanation": "Nesting is used when a recovery step (inside a catch block) might itself cause an error (e.g., trying to log an error to a database, but the database is also down)."
+    },
+    {
+      "id": "programming-q180",
+      "originalNumber": 15,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Exception & Error Handling (15 MCQs)",
+      "type": "Debugging",
+      "question": "A program crashes with a \"Stack Overflow Error.\" This is most likely caused by:",
+      "options": {
+        "A": "Dividing a number by zero.",
+        "B": "Trying to access index 10 of a size-5 array.",
+        "C": "A recursive function that never hits its base case.",
+        "D": "Creating an object that is too large for the Heap."
+      },
+      "correctAnswer": "C",
+      "explanation": "Every function call takes up space on the Stack. Infinite recursion fills this space until the system throws a StackOverflowError ."
+    },
+    {
+      "id": "programming-q181",
+      "originalNumber": 1,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Modules, Packages & Libraries (10 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the primary purpose of a Namespace in languages like C++, C#, or PHP?",
+      "options": {
+        "A": "To make the code run faster.",
+        "B": "To prevent naming conflicts by grouping related identifiers under a unique name.",
+        "C": "To encrypt the source code.",
+        "D": "To manage the hardware's memory allocation."
+      },
+      "correctAnswer": "B",
+      "explanation": "Namespaces allow you to have a Database.Connect() and a Network.Connect() in the same project. Without namespaces, the compiler wouldn't know which Connect() function you are referring to."
+    },
+    {
+      "id": "programming-q182",
+      "originalNumber": 2,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Modules, Packages & Libraries (10 MCQs)",
+      "type": "Comparison",
+      "question": "What is a major disadvantage of using a Static Library compared to a Dynamic Library ?",
+      "options": {
+        "A": "It is slower at runtime.",
+        "B": "It requires a separate file to be present during execution.",
+        "C": "It increases the size of the executable file and requires a full re-compile to update the library code.",
+        "D": "It is less secure."
+      },
+      "correctAnswer": "C",
+      "explanation": "Because static libraries are physically \"baked into\" your .exe , any update to the library means you must rebuild your entire app. Dynamic libraries (DLLs) can be updated independently without touching the main executable."
+    },
+    {
+      "id": "programming-q183",
+      "originalNumber": 3,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Modules, Packages & Libraries (10 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer is using npm for a JavaScript project and pip for a Python project. These tools are best classified as:",
+      "options": {
+        "A": "Compilers",
+        "B": "Operating Systems",
+        "C": "Package Managers (Dependency Management)",
+        "D": "Text Editors Package managers automate the process of installing, upgrading, configuring, and removing"
+      },
+      "correctAnswer": "C",
+      "explanation": "software libraries (dependencies) that your project needs to function."
+    },
+    {
+      "id": "programming-q184",
+      "originalNumber": 4,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Modules, Packages & Libraries (10 MCQs)",
+      "type": "Conceptual",
+      "question": "In software architecture, \"Inversion of Control\" (IoC) is the technical distinction between:",
+      "options": {
+        "A": "A Class and an Object.",
+        "B": "A Library and a Framework.",
+        "C": "A Compiler and an Interpreter.",
+        "D": "Static and Dynamic typing."
+      },
+      "correctAnswer": "B",
+      "explanation": "When you use a Library, you call its functions. When you use a Framework, you plug your code into its \"slots,\" and the framework decides when to call your code. This reversal of the calling flow is called IoC."
+    },
+    {
+      "id": "programming-q185",
+      "originalNumber": 5,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Modules, Packages & Libraries (10 MCQs)",
+      "type": "Debugging",
+      "question": "You are trying to compile a project, but the compiler says \"Module not found\" or \"Include file missing,\" even though the code is perfect. What is the most likely cause?",
+      "options": {
+        "A": "A syntax error in the main function.",
+        "B": "A logical error in a loop.",
+        "C": "The \"Library Path\" or \"Search Path\" is not correctly configured in the build settings.",
+        "D": "The computer has run out of RAM."
+      },
+      "correctAnswer": "C",
+      "explanation": "Compilers don't search the whole computer for files. You must explicitly tell the compiler which folders contain the external modules or header files your code depends on."
+    },
+    {
+      "id": "programming-q186",
+      "originalNumber": 6,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Modules, Packages & Libraries (10 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Look at this Java import: import java.util.*; . What does the * signify?",
+      "options": {
+        "A": "Import only the classes that contain math.",
+        "B": "Import every class in the entire Java language.",
+        "C": "Import all public classes within the java.util package.",
+        "D": "Import only the static methods of the package."
+      },
+      "correctAnswer": "C",
+      "explanation": "The wildcard * tells the compiler to make every class in that specific package available for use in the current file."
+    },
+    {
+      "id": "programming-q187",
+      "originalNumber": 7,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Modules, Packages & Libraries (10 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a Circular Dependency ?",
+      "options": {
+        "A": "A loop that runs infinitely.",
+        "B": "When two or more modules depend on each other directly or indirectly, creating a cycle.",
+        "C": "When an object inherits from its own child.",
+        "D": "When a function calls itself."
+      },
+      "correctAnswer": "B",
+      "explanation": "Circular dependencies make systems \"brittle.\" If Module A needs B to compile, but B needs A to compile, the compiler cannot decide which one to build first, leading to a \"chicken and egg\" problem."
+    },
+    {
+      "id": "programming-q188",
+      "originalNumber": 8,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Modules, Packages & Libraries (10 MCQs)",
+      "type": "Comparison",
+      "question": "In C/C++, what is the role of a Header File (.h) compared to a Source File (.cpp) ?",
+      "options": {
+        "A": "Header files contain the actual logic; Source files contain only comments.",
+        "B": "Header files contain declarations (signatures); Source files contain definitions (implementations).",
+        "C": "Header files are only for global variables.",
+        "D": "Source files are used at runtime; Header files are for compilation."
+      },
+      "correctAnswer": "B",
+      "explanation": "Header files act as the \"Public Interface.\" They tell other modules \"These functions exist,\" while the source files contain the secret \"How it works\" code."
+    },
+    {
+      "id": "programming-q189",
+      "originalNumber": 9,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Modules, Packages & Libraries (10 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You want to share your code so that other developers can use it, but you don't want them to see your actual source code. How should you distribute your logic?",
+      "options": {
+        "A": "As a set of .txt files.",
+        "B": "As a pre-compiled Library (e.g., .jar, .dll, or .a file).",
+        "C": "As a screenshots of your IDE.",
+        "D": "You cannot share code without sharing the source."
+      },
+      "correctAnswer": "B",
+      "explanation": "Libraries allow you to distribute code in its compiled (binary) form. Other developers can link their programs against your library and use your functions without ever seeing your original logic."
+    },
+    {
+      "id": "programming-q190",
+      "originalNumber": 10,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Modules, Packages & Libraries (10 MCQs)",
+      "type": "Conceptual",
+      "question": "Which of the following is an example of Semantic Versioning (SemVer)?",
+      "options": {
+        "A": "Version \"Final_Revised_v2\"",
+        "B": "Version \"2023-October\"",
+        "C": "Version \"2.4.1\" (Major.Minor.Patch)",
+        "D": "Version \"Alpha-Test-01\" SemVer is the industry standard for libraries."
+      },
+      "correctAnswer": "C",
+      "explanation": "Major (breaking changes), Minor (new features, no breaks), and Patch (bug fixes). This allows developers to safely automate updates."
+    },
+    {
+      "id": "programming-q191",
+      "originalNumber": 1,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Advanced Programming Concepts (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the primary advantage of using Generics over using the Object class to store items in a collection?",
+      "options": {
+        "A": "It makes the collection take up less RAM.",
+        "B": "It provides compile-time type safety, eliminating the need for manual type casting and preventing runtime ClassCastExceptions.",
+        "C": "It allows the collection to store both primitives and objects simultaneously.",
+        "D": "It automatically encrypts the data inside the collection."
+      },
+      "correctAnswer": "B",
+      "explanation": "With List<String> , the compiler guarantees only Strings enter the list. Without generics (using Object ), you could accidentally put an Integer in, and the program would crash only when you try to read it later."
+    },
+    {
+      "id": "programming-q192",
+      "originalNumber": 2,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Advanced Programming Concepts (15 MCQs)",
+      "type": "Code-Tracing / Java",
+      "question": "In Java, what is the result of Type Erasure on a List<Integer> after the code is compiled into bytecode?",
+      "options": {
+        "A": "It remains List<Integer> .",
+        "B": "It becomes a raw List (equivalent to List<Object> ).",
+        "C": "It is converted into an int[] array.",
+        "D": "The list is deleted to save space."
+      },
+      "correctAnswer": "B",
+      "explanation": "Java uses Type Erasure for backward compatibility. The JVM doesn't actually know about the \"Integer\" part; the compiler just inserts hidden casts everywhere you access the list."
+    },
+    {
+      "id": "programming-q193",
+      "originalNumber": 3,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Advanced Programming Concepts (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are using a modern Web Framework that automatically creates a database table based on your class name and variable names. Which advanced concept is the framework using to \"read\" your code?",
+      "options": {
+        "A": "Multi-threading",
+        "B": "Recursion",
+        "C": "Reflection",
+        "D": "Type Casting Reflection allows a framework (like Spring, Hibernate, or Entity Framework) to \"look\" at your"
+      },
+      "correctAnswer": "C",
+      "explanation": "class at runtime, see that you named a variable userName , and then generate the SQL CREATE TABLE command automatically."
+    },
+    {
+      "id": "programming-q194",
+      "originalNumber": 4,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Advanced Programming Concepts (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the result of this Higher-Order logic: list = [1, 2, 3, 4] result = list.filter(x -> x > 2).map(x -> x * 2) print(result)",
+      "options": {
+        "A": "[2, 4, 6, 8]",
+        "B": "[3, 4]",
+        "C": "[6, 8]",
+        "D": "[1, 2, 6, 8] 1."
+      },
+      "correctAnswer": "C",
+      "explanation": "filter(x > 2) keeps only [3, 4] . 2. map(x * 2) multiplies those values [6, 8] ."
+    },
+    {
+      "id": "programming-q195",
+      "originalNumber": 5,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Advanced Programming Concepts (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a Closure in programming?",
+      "options": {
+        "A": "A function that closes a file handle automatically.",
+        "B": "A function (usually a lambda) that carries with it the environment (variables) of the scope in which it was created.",
+        "C": "The final line of a program.",
+        "D": "A class that cannot be inherited."
+      },
+      "correctAnswer": "B",
+      "explanation": "A closure \"closes over\" the local variables. Even after the outer function finishes, the inner lambda can still access those variables because it has \"captured\" them."
+    },
+    {
+      "id": "programming-q196",
+      "originalNumber": 6,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Advanced Programming Concepts (15 MCQs)",
+      "type": "Debugging",
+      "question": "Why is Reflection often discouraged in performance-critical sections of an application (like the inner loop of a game engine)?",
+      "options": {
+        "A": "It is insecure.",
+        "B": "It involves significant CPU overhead due to metadata lookups and dynamic type checking that cannot be optimized by the compiler.",
+        "C": "It cannot handle integers.",
+        "D": "It requires an internet connection."
+      },
+      "correctAnswer": "B",
+      "explanation": "Standard method calls are mapped to direct memory addresses during compilation. Reflection requires the CPU to search through string tables of method names at runtime, which is much slower."
+    },
+    {
+      "id": "programming-q197",
+      "originalNumber": 7,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Advanced Programming Concepts (15 MCQs)",
+      "type": "Comparison",
+      "question": "What is the difference between C++ Templates and Java Generics ?",
+      "options": {
+        "A": "C++ Templates generate a new copy of the code for every type used (Monomorphization); Java uses a single copy of code and erases types.",
+        "B": "Java Generics are faster.",
+        "C": "C++ Templates only work with integers.",
+        "D": "There is no difference."
+      },
+      "correctAnswer": "A",
+      "explanation": "C++ creates a vector_int and a vector_double internally. This makes the binary larger but very fast. Java uses one List and treats everything as Object , which is slower but keeps the file size smaller."
+    },
+    {
+      "id": "programming-q198",
+      "originalNumber": 8,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Advanced Programming Concepts (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer adds @Deprecated to a method in Java or [Obsolete] in C#. What is the purpose of this metadata?",
+      "options": {
+        "A": "To make the method run faster.",
+        "B": "To warn other developers that the method is outdated and should no longer be used.",
+        "C": "To hide the method from the public API.",
+        "D": "To automatically delete the method during the next build."
+      },
+      "correctAnswer": "B",
+      "explanation": "These are Annotations/Attributes. They don't change the logic, but they provide info to the compiler to generate warnings and to IDEs to cross out the method name for the user."
+    },
+    {
+      "id": "programming-q199",
+      "originalNumber": 9,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Advanced Programming Concepts (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Look at this C++ Template snippet: template <typename T> T add(T a, T b) { return a + b; } print(add(5, 10)); print(add(2.5, 1.5)); What is the output?",
+      "options": {
+        "A": "15, 3",
+        "B": "15, 4.0",
+        "C": "Error: Type mismatch",
+        "D": "15, 4 The template generates an"
+      },
+      "correctAnswer": "B",
+      "explanation": "int version for the first call (15) and a double version for the second call (4.0). Templates provide powerful type-specific logic."
+    },
+    {
+      "id": "programming-q200",
+      "originalNumber": 10,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Advanced Programming Concepts (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In functional programming, what does the Reduce (or Fold) operation do?",
+      "options": {
+        "A": "It removes elements from a list.",
+        "B": "It combines all elements of a collection into a single value (e.g., calculating a sum) using a specific accumulator function.",
+        "C": "It makes the code file smaller.",
+        "D": "It converts a list into a set."
+      },
+      "correctAnswer": "B",
+      "explanation": "Reduce takes a list [1, 2, 3] and a function (a, b) -> a + b and returns 6 . It \"reduces\" the collection to a single result."
+    },
+    {
+      "id": "programming-q201",
+      "originalNumber": 11,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Advanced Programming Concepts (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You want to write a function that can accept any List, but you want to ensure the items in the list are at least a type of Animal (e.g., Dog or Cat ). Which concept should you use?",
+      "options": {
+        "A": "Reflection",
+        "B": "Bounded Wildcards / Generic Constraints (e.g., <T extends Animal>)",
+        "C": "Lambdas",
+        "D": "Type Erasure Bounded generics (Constraints) allow you to restrict the types that can be used with a generic"
+      },
+      "correctAnswer": "B",
+      "explanation": "class, ensuring that they share a specific parent or interface."
+    },
+    {
+      "id": "programming-q202",
+      "originalNumber": 12,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Advanced Programming Concepts (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Introspection in the context of advanced programming?",
+      "options": {
+        "A": "When a developer reviews their own code.",
+        "B": "The specific part of Reflection that allows a program to examine its own properties (like checking if a class has a certain method).",
+        "C": "When a program predicts its own crash.",
+        "D": "A tool for measuring CPU temperature."
+      },
+      "correctAnswer": "B",
+      "explanation": "Introspection is the \"read-only\" part of Reflection. It's used to discover the capabilities of an object at runtime without changing them."
+    },
+    {
+      "id": "programming-q203",
+      "originalNumber": 13,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Advanced Programming Concepts (15 MCQs)",
+      "type": "Code-Tracing",
+      "question": "Trace the value of result : def multiplier(factor): return lambda x : x * factor triple = multiplier(3) result = triple(10)",
+      "options": {
+        "A": "3",
+        "B": "10",
+        "C": "30",
+        "D": "Error multiplier(3) returns a closure where"
+      },
+      "correctAnswer": "C",
+      "explanation": "factor is 3. When triple(10) is called, it executes 10 * 3 , resulting in 30."
+    },
+    {
+      "id": "programming-q204",
+      "originalNumber": 14,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Advanced Programming Concepts (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the main purpose of Fluent Interfaces (Method Chaining), often seen in advanced libraries?",
+      "options": {
+        "A": "To make the code run faster.",
+        "B": "To improve code readability by allowing multiple method calls to be linked in a single \"sentence-like\" instruction.",
+        "C": "To prevent memory leaks.",
+        "D": "To use only one variable for the whole program."
+      },
+      "correctAnswer": "B",
+      "explanation": "Method chaining (e.g., object.setName(\"A\").setAge(20).save(); ) creates a \"Fluent API\" that is very popular in modern Java and JavaScript libraries for configuration."
+    },
+    {
+      "id": "programming-q205",
+      "originalNumber": 15,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Advanced Programming Concepts (15 MCQs)",
+      "type": "Debugging",
+      "question": "Why might a Closure cause a memory leak in a language with Garbage Collection?",
+      "options": {
+        "A": "Closures cannot be deleted.",
+        "B": "A long-lived closure might hold a reference to a large object from its outer scope, preventing that object from being garbage collected.",
+        "C": "Closures use the hard drive instead of RAM.",
+        "D": "Closures are only stored in the CPU cache."
+      },
+      "correctAnswer": "B",
+      "explanation": "Because a closure \"captures\" variables, those variables stay alive as long as the closure exists. If you store a small lambda in a global list but it captures a 1GB object, that 1GB stays in RAM forever."
+    },
+    {
+      "id": "programming-q206",
+      "originalNumber": 1,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Concurrency & Parallelism (10 MCQs)",
+      "type": "Conceptual",
+      "question": "Which of the following best describes the difference between a Process and a Thread?",
+      "options": {
+        "A": "Processes share the same memory; threads do not.",
+        "B": "Threads of the same process share the Heap memory but have individual Stacks; Processes have isolated memory.",
+        "C": "Threads are managed by the hardware; processes are managed by the programmer.",
+        "D": "A process can only have one thread."
+      },
+      "correctAnswer": "B",
+      "explanation": "Threads are \"lightweight processes.\" Because they share the same heap, they can communicate very quickly, but they risk corrupting shared data. Processes are isolated by the OS for security and stability."
+    },
+    {
+      "id": "programming-q207",
+      "originalNumber": 2,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Concurrency & Parallelism (10 MCQs)",
+      "type": "Scenario-Based",
+      "question": "Two threads both execute count = count + 1 at the exact same time. The initial value is 0. After both finish, the value is 1 instead of 2. This is a classic example of:",
+      "options": {
+        "A": "Deadlock",
+        "B": "Race Condition",
+        "C": "Memory Leak",
+        "D": "Livelock Both threads read 0, incremented it to 1, and wrote it back. Because the operation was not"
+      },
+      "correctAnswer": "B",
+      "explanation": "Atomic or Synchronized , one increment was lost."
+    },
+    {
+      "id": "programming-q208",
+      "originalNumber": 3,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Concurrency & Parallelism (10 MCQs)",
+      "type": "Code-Tracing / Logic",
+      "question": "Trace the result of using a Mutex (Lock) in this pseudocode: Thread A: Lock(m); x = x + 1; Unlock(m); Thread B: Lock(m); x = x + 1; Unlock(m); If x starts at 0, what is the guaranteed result?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "0",
+        "D": "Error The Mutex ensures that only one thread can be in the \"Critical Section\" (x = x + 1) at a time. If"
+      },
+      "correctAnswer": "B",
+      "explanation": "Thread A has the lock, Thread B must wait until A unlocks it. This guarantees a correct sum of 2."
+    },
+    {
+      "id": "programming-q209",
+      "originalNumber": 4,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Concurrency & Parallelism (10 MCQs)",
+      "type": "Conceptual",
+      "question": "What are the four necessary conditions for a Deadlock to occur (Coffman conditions)?",
+      "options": {
+        "A": "Speed, Memory, CPU, Disk.",
+        "B": "Loops, If-statements, Recursion, Return.",
+        "C": "Mutual Exclusion, Hold and Wait, No Preemption, Circular Wait.",
+        "D": "Input, Output, Storage, Processing."
+      },
+      "correctAnswer": "C",
+      "explanation": "If you break any one of these four conditions (e.g., by allowing resources to be taken away/ preempted), a Deadlock becomes mathematically impossible."
+    },
+    {
+      "id": "programming-q210",
+      "originalNumber": 5,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Concurrency & Parallelism (10 MCQs)",
+      "type": "Comparison",
+      "question": "What is the difference between a Mutex and a Semaphore ?",
+      "options": {
+        "A": "Mutex is for integers; Semaphore is for strings.",
+        "B": "A Mutex is a binary lock (only 1 thread); a Semaphore is a counter that can allow a specific number (N) of threads to access a resource.",
+        "C": "Semaphores are only used in Python.",
+        "D": "Mutex is faster than Semaphore."
+      },
+      "correctAnswer": "B",
+      "explanation": "Think of a Mutex as a bathroom key (1 person). Think of a Semaphore as a restaurant with 10 tables (10 people can enter; the 11th must wait)."
+    },
+    {
+      "id": "programming-q211",
+      "originalNumber": 6,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Concurrency & Parallelism (10 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An application is designed to use 100 threads on a 4-core CPU. The developer notices the app is actually slower than the single-threaded version. What is the most likely cause?",
+      "options": {
+        "A": "The CPU is broken.",
+        "B": "High Context Switching overhead and Thread Contention.",
+        "C": "100 is not a multiple of 4.",
+        "D": "Threads do not work on 4-core CPUs."
+      },
+      "correctAnswer": "B",
+      "explanation": "The CPU has to constantly save and load the state of 100 threads. If the tasks are very short, the \"management time\" (Context Switching) exceeds the \"work time,\" leading to poor performance."
+    },
+    {
+      "id": "programming-q212",
+      "originalNumber": 7,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Concurrency & Parallelism (10 MCQs)",
+      "type": "Conceptual",
+      "question": "What does it mean for a function or class to be \"Thread-Safe\" ?",
+      "options": {
+        "A": "It runs only on one thread.",
+        "B": "It functions correctly during simultaneous execution by multiple threads without data corruption.",
+        "C": "It cannot be deleted by the OS.",
+        "D": "It uses the safe keyword in C++."
+      },
+      "correctAnswer": "B",
+      "explanation": "Thread-safety is achieved through synchronization (locks), using immutable data, or using \"Atomic\" variables that handle concurrency at the hardware level."
+    },
+    {
+      "id": "programming-q213",
+      "originalNumber": 8,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Concurrency & Parallelism (10 MCQs)",
+      "type": "Code-Tracing",
+      "question": "In Java/C#, what is the effect of calling thread.join() ?",
+      "options": {
+        "A": "It starts the thread.",
+        "B": "It makes two threads run in parallel.",
+        "C": "The calling thread pauses execution until the thread being \"joined\" has finished its work.",
+        "D": "It merges two threads into one."
+      },
+      "correctAnswer": "C",
+      "explanation": "Join is used for synchronization. If the Main thread calls Worker.join() , the Main thread will wait at that line until the Worker thread terminates."
+    },
+    {
+      "id": "programming-q214",
+      "originalNumber": 9,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Concurrency & Parallelism (10 MCQs)",
+      "type": "Conceptual",
+      "question": "What is Amdahl's Law used to predict?",
+      "options": {
+        "A": "The amount of RAM needed for a thread.",
+        "B": "The theoretical maximum speedup of a program when using multiple processors, limited by the portion of the program that is strictly sequential.",
+        "C": "The probability of a deadlock.",
+        "D": "The lifespan of a CPU."
+      },
+      "correctAnswer": "B",
+      "explanation": "If 50% of your code must run in a specific order (sequential), then even with an infinite number of processors, you can never speed up the program by more than 2x."
+    },
+    {
+      "id": "programming-q215",
+      "originalNumber": 10,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Concurrency & Parallelism (10 MCQs)",
+      "type": "Debugging",
+      "question": "You have two threads that are constantly changing their state in response to each other, but neither is making any progress toward finishing. This is called:",
+      "options": {
+        "A": "Deadlock",
+        "B": "Livelock",
+        "C": "Race Condition",
+        "D": "Success In a Livelock, threads are not \"blocked\" (waiting), but they are stuck in a loop of reacting to"
+      },
+      "correctAnswer": "B",
+      "explanation": "each other (like two people in a hallway trying to step out of each other's way but moving in the same direction repeatedly)."
+    },
+    {
+      "id": "programming-q216",
+      "originalNumber": 1,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Debugging, Testing & Optimization (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In the \"Red-Green-Refactor\" cycle of Test-Driven Development (TDD), what does the \"Red\" stage represent?",
+      "options": {
+        "A": "The program has a syntax error.",
+        "B": "The code is being deleted.",
+        "C": "Writing a test for a new feature that fails because the feature hasn't been implemented yet.",
+        "D": "The server is down."
+      },
+      "correctAnswer": "C",
+      "explanation": "In TDD, you write the test first. Since the functionality doesn't exist yet, the test must fail (Red). This ensures the test is actually checking the right thing once the code is written."
+    },
+    {
+      "id": "programming-q217",
+      "originalNumber": 2,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Debugging, Testing & Optimization (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A developer makes a small change to the \"Login\" logic. Suddenly, the \"Checkout\" page stops working. Which type of testing would have caught this?",
+      "options": {
+        "A": "Unit Testing",
+        "B": "Alpha Testing",
+        "C": "Regression Testing",
+        "D": "Stress Testing Regression testing involves running all existing test cases after a change to ensure that new"
+      },
+      "correctAnswer": "C",
+      "explanation": "code hasn't \"regressed\" or broken old, working functionality."
+    },
+    {
+      "id": "programming-q218",
+      "originalNumber": 3,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Debugging, Testing & Optimization (15 MCQs)",
+      "type": "Comparison",
+      "question": "What is the primary difference between a Breakpoint and a Watchpoint during debugging?",
+      "options": {
+        "A": "Breakpoints are for Java; Watchpoints are for C++.",
+        "B": "A Breakpoint pauses execution at a specific line of code; a Watchpoint pauses execution when a specific variable's value changes.",
+        "C": "Watchpoints make the code run faster.",
+        "D": "Breakpoints are only used for syntax errors."
+      },
+      "correctAnswer": "B",
+      "explanation": "Use a Breakpoint when you know where the error is. Use a Watchpoint when you know which variable is being corrupted but don't know which line of code is changing it."
+    },
+    {
+      "id": "programming-q219",
+      "originalNumber": 4,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Debugging, Testing & Optimization (15 MCQs)",
+      "type": "Conceptual",
+      "question": "In software testing, what is Boundary Value Analysis ?",
+      "options": {
+        "A": "Testing the program on different operating systems.",
+        "B": "Testing the speed of the database.",
+        "C": "Testing inputs at the extreme ends of their allowable range (e.g., testing 0, 1, 99, and 100 for a range of 1-100).",
+        "D": "Checking the code for comments."
+      },
+      "correctAnswer": "C",
+      "explanation": "Most logical errors (like off-by-one errors) happen at the boundaries of ranges. Testing the minimum, maximum, and values just outside them is a highly effective testing strategy."
+    },
+    {
+      "id": "programming-q220",
+      "originalNumber": 5,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Debugging, Testing & Optimization (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You are optimizing a function that calculates prime numbers. You decide to store previously calculated results in a Hash Map to avoid recalculating them. This optimization is known as:",
+      "options": {
+        "A": "Refactoring",
+        "B": "Memoization (Caching)",
+        "C": "Multi-threading",
+        "D": "Dead-code elimination Memoization is a specific form of caching used in dynamic programming. It trades memory"
+      },
+      "correctAnswer": "B",
+      "explanation": "(Space) for speed (Time) by storing the results of expensive function calls."
+    },
+    {
+      "id": "programming-q221",
+      "originalNumber": 6,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Debugging, Testing & Optimization (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What does Cyclomatic Complexity measure in a piece of code?",
+      "options": {
+        "A": "The number of lines of code.",
+        "B": "The memory usage of the function.",
+        "C": "The number of independent logical paths through the code (IFs, Loops, Cases).",
+        "D": "How many developers worked on the file."
+      },
+      "correctAnswer": "C",
+      "explanation": "Higher cyclomatic complexity means the code has many branches and is harder to test and maintain. A complexity score of over 10 is usually considered a \"Code Smell.\""
+    },
+    {
+      "id": "programming-q222",
+      "originalNumber": 7,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Debugging, Testing & Optimization (15 MCQs)",
+      "type": "Debugging",
+      "question": "What is a \"Heisenbug\" ?",
+      "options": {
+        "A": "A bug that only happens in Python.",
+        "B": "A bug that seems to disappear or change its behavior when you attempt to study or debug it.",
+        "C": "A bug caused by a hardware failure.",
+        "D": "A bug that is found by an end-user."
+      },
+      "correctAnswer": "B",
+      "explanation": "These often occur in multi-threaded code or timing-sensitive logic. The act of adding a print statement or using a debugger changes the timing of the system, making the bug vanish."
+    },
+    {
+      "id": "programming-q223",
+      "originalNumber": 8,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Debugging, Testing & Optimization (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "An application works perfectly for 1 user, but the response time becomes 30 seconds when 1,000 users log in. Which tool should the developer use to find the cause?",
+      "options": {
+        "A": "A Linter",
+        "B": "A Compiler",
+        "C": "A Profiler",
+        "D": "A Text Editor A Profiler tracks execution time and memory usage per function. It would reveal which specific"
+      },
+      "correctAnswer": "C",
+      "explanation": "part of the code (e.g., a slow DB query) is causing the bottleneck under high load."
+    },
+    {
+      "id": "programming-q224",
+      "originalNumber": 9,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Debugging, Testing & Optimization (15 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the purpose of an Assertion (e.g., assert x > 0 ) in programming?",
+      "options": {
+        "A": "To print data to the user.",
+        "B": "To state a condition that must be true at a specific point in the code; if false, the program terminates immediately to signal a bug.",
+        "C": "To handle user input errors.",
+        "D": "To speed up the compilation."
+      },
+      "correctAnswer": "B",
+      "explanation": "Assertions are \"Internal checks\" for developers. They are used to catch \"impossible\" states during development. They are often disabled in the final production release."
+    },
+    {
+      "id": "programming-q225",
+      "originalNumber": 10,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Debugging, Testing & Optimization (15 MCQs)",
+      "type": "Comparison",
+      "question": "What is the difference between Alpha Testing and Beta Testing ?",
+      "options": {
+        "A": "Alpha is done by internal employees; Beta is done by a group of real external users.",
+        "B": "Alpha is for mobile; Beta is for web.",
+        "C": "Beta testing is done before Alpha testing.",
+        "D": "Alpha testing checks for security; Beta checks for speed."
+      },
+      "correctAnswer": "A",
+      "explanation": "Alpha testing is the final internal check. Beta testing is a \"Field Test\" where the software is released to a limited audience of real users to find bugs in real-world environments."
+    },
+    {
+      "id": "programming-q226",
+      "originalNumber": 15,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Debugging, Testing & Optimization (15 MCQs)",
+      "type": "Scenario-Based",
+      "question": "A linter flags a \"Dead Code\" warning. What does this mean?",
+      "options": {
+        "A": "The code contains a virus.",
+        "B": "The code is written in an old language.",
+        "C": "The code can never be reached or executed during the program's run (e.g., code after a return ).",
+        "D": "The computer's hardware is failing."
+      },
+      "correctAnswer": "C",
+      "explanation": "Dead code (unreachable code) litters the codebase, increases file size, and confuses other developers. It should be removed."
+    },
+    {
+      "id": "programming-q227",
+      "originalNumber": 1,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Software Development Practices (10 MCQs)",
+      "type": "Conceptual",
+      "question": "In Git, what is the state of a newly created file that has not yet been added to the staging area?",
+      "options": {
+        "A": "Staged",
+        "B": "Modified",
+        "C": "Untracked",
+        "D": "Committed A new file is \"Untracked\" by Git until you run"
+      },
+      "correctAnswer": "C",
+      "explanation": "git add . Once added, it becomes \"Staged.\" After git commit , it is stored in the local repository."
+    },
+    {
+      "id": "programming-q228",
+      "originalNumber": 2,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Software Development Practices (10 MCQs)",
+      "type": "Scenario-Based",
+      "question": "Two developers edit the exact same line of the same file and try to merge their changes. Git stops the process and asks for help. This situation is called a:",
+      "options": {
+        "A": "Syntax Error",
+        "B": "Runtime Exception",
+        "C": "Merge Conflict",
+        "D": "Pull Request Denial Git is smart, but it cannot decide which version of a specific line is \"correct.\" A human must"
+      },
+      "correctAnswer": "C",
+      "explanation": "manually resolve the conflict by picking the right code and committing the result."
+    },
+    {
+      "id": "programming-q229",
+      "originalNumber": 3,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Software Development Practices (10 MCQs)",
+      "type": "Conceptual",
+      "question": "What is the primary goal of Continuous Integration (CI) ?",
+      "options": {
+        "A": "To deploy code to the user as fast as possible.",
+        "B": "To detect bugs early by automatically building and testing the code every time a developer commits a change.",
+        "C": "To prevent developers from working on the same file.",
+        "D": "To encrypt the source code repository."
+      },
+      "correctAnswer": "B",
+      "explanation": "CI ensures that the \"Main\" branch is always healthy. If a developer pushes code that breaks a test, the CI server flags it immediately before the bug can reach production."
+    },
+    {
+      "id": "programming-q230",
+      "originalNumber": 4,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Software Development Practices (10 MCQs)",
+      "type": "Scenario-Based",
+      "question": "In a Scrum team, the developers meet for 15 minutes every morning to discuss: 1) What they did yesterday, 2) What they will do today, and 3) Any blockers. This is called:",
+      "options": {
+        "A": "Sprint Planning",
+        "B": "Retrospective",
+        "C": "Daily Standup",
+        "D": "Code Review The Daily Standup is a \"sync\" meeting designed to keep the team aligned and identify"
+      },
+      "correctAnswer": "C",
+      "explanation": "obstacles quickly."
+    },
+    {
+      "id": "programming-q231",
+      "originalNumber": 5,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Software Development Practices (10 MCQs)",
+      "type": "Comparison",
+      "question": "What is a major advantage of Distributed Version Control (like Git) over Centralized Version Control (like SVN)?",
+      "options": {
+        "A": "It uses less disk space.",
+        "B": "Developers can work, commit, and view history offline because they have a full copy of the repository on their own machine.",
+        "C": "It is only compatible with Linux.",
+        "D": "It prevents merge conflicts from happening."
+      },
+      "correctAnswer": "B",
+      "explanation": "In a distributed system, you don't need a constant internet connection to the server to check the history or save your progress. You only need the server when you want to push or pull ."
+    },
+    {
+      "id": "programming-q232",
+      "originalNumber": 6,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Software Development Practices (10 MCQs)",
+      "type": "Conceptual",
+      "question": "What is a \"Pull Request\" (or Merge Request)?",
+      "options": {
+        "A": "A request for a salary increase.",
+        "B": "A command to download code from a server.",
+        "C": "A formal request to merge changes from one branch into another, usually involving a code review process.",
+        "D": "A request to restart the server."
+      },
+      "correctAnswer": "C",
+      "explanation": "Pull Requests are the heart of professional collaboration. They allow other team members to review your code, suggest changes, and ensure quality before the code is officially merged."
+    },
+    {
+      "id": "programming-q233",
+      "originalNumber": 7,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Software Development Practices (10 MCQs)",
+      "type": "Scenario-Based",
+      "question": "You accidentally committed a sensitive API key to a public GitHub repository. What is the safest way to fix this?",
+      "options": {
+        "A": "Delete the file and commit again.",
+        "B": "Change the file and commit again.",
+        "C": "Invalidate/Rotate the API key immediately and then use a tool to scrub the history of the repository.",
+        "D": "Do nothing; Git is secure."
+      },
+      "correctAnswer": "C",
+      "explanation": "Simply deleting the key in a new commit is not enough because the key remains visible in the previous commits in the history. You must rotate the key (make it useless) and then clean the history."
+    },
+    {
+      "id": "programming-q234",
+      "originalNumber": 8,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Software Development Practices (10 MCQs)",
+      "type": "Conceptual",
+      "question": "In software maintenance, what is **\"Perfective Maintenance\"**?",
+      "options": {
+        "A": "Fixing a crash reported by a user.",
+        "B": "Improving the performance or maintainability of the software without changing its functionality (e.g., refactoring).",
+        "C": "Updating the software to work on a new OS.",
+        "D": "Adding a new feature requested by a client."
+      },
+      "correctAnswer": "B",
+      "explanation": "Perfective maintenance is about making the software \"better\" internallyoptimizing speed, cleaning code, or improving the UIto provide a better experience."
+    },
+    {
+      "id": "programming-q235",
+      "originalNumber": 9,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Software Development Practices (10 MCQs)",
+      "type": "Comparison",
+      "question": "What is the difference between Git Revert and Git Reset --hard ?",
+      "options": {
+        "A": "There is no difference.",
+        "B": "Revert creates a new \"undo\" commit; Reset deletes commits and changes the actual history.",
+        "C": "Reset is safer for shared branches.",
+        "D": "Revert is only for single files."
+      },
+      "correctAnswer": "B",
+      "explanation": "Revert is the \"Professional\" way to undo. It keeps the history intact. Reset is the \"Destructive\" way; if you reset a branch that others have already downloaded, you will break their local versions."
+    },
+    {
+      "id": "programming-q236",
+      "originalNumber": 10,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Software Development Practices (10 MCQs)",
+      "type": "Conceptual",
+      "question": "What does the term \"Definition of Done\" (DoD) mean in professional software development?",
+      "options": {
+        "A": "The developer finished typing the code.",
+        "B": "The code was pushed to GitHub.",
+        "C": "A checklist of requirements (e.g., code reviewed, tests passed, documented) that must be met before a task is considered finished.",
+        "D": "The project is sold to a customer."
+      },
+      "correctAnswer": "C",
+      "explanation": "DoD prevents \"it works on my machine\" syndrome. It ensures that quality standards are met for every single feature before it is officially called \"done.\""
+    },
+    {
+      "id": "programming-q237",
+      "originalNumber": 11,
+      "subjectId": "programming",
+      "subjectName": "Programming (C++ / Java / Python)",
+      "subtopic": "Subtopic 15: Debugging, Testing & Optimization",
+      "type": "Conceptual",
+      "question": "Which optimization technique involves replacing a function call with the actual body of the function during compilation?",
+      "options": {
+        "A": "Function Inlining",
+        "B": "Loop Unrolling",
+        "C": "Dead Code Elimination",
+        "D": "Constant Folding"
+      },
+      "correctAnswer": "A",
+      "explanation": "Function inlining eliminates function-call overhead (stack frame creation, argument passing) by expanding the function body directly at the call site."
+    }
+  ]
+}

@@ -1,0 +1,4064 @@
+[
+  {
+    "id": "edge-contains-subj-problem-solving-domain-problem-solving-01",
+    "source": "subj-problem-solving",
+    "target": "domain-problem-solving-01",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-contains-subj-problem-solving-domain-problem-solving-02",
+    "source": "subj-problem-solving",
+    "target": "domain-problem-solving-02",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-problem-solving-01-domain-problem-solving-02",
+    "source": "domain-problem-solving-01",
+    "target": "domain-problem-solving-02",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-problem-solving-domain-problem-solving-03",
+    "source": "subj-problem-solving",
+    "target": "domain-problem-solving-03",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-problem-solving-02-domain-problem-solving-03",
+    "source": "domain-problem-solving-02",
+    "target": "domain-problem-solving-03",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-problem-solving-domain-problem-solving-04",
+    "source": "subj-problem-solving",
+    "target": "domain-problem-solving-04",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-problem-solving-03-domain-problem-solving-04",
+    "source": "domain-problem-solving-03",
+    "target": "domain-problem-solving-04",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-problem-solving-domain-problem-solving-05",
+    "source": "subj-problem-solving",
+    "target": "domain-problem-solving-05",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-problem-solving-04-domain-problem-solving-05",
+    "source": "domain-problem-solving-04",
+    "target": "domain-problem-solving-05",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-problem-solving-domain-problem-solving-06",
+    "source": "subj-problem-solving",
+    "target": "domain-problem-solving-06",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-problem-solving-05-domain-problem-solving-06",
+    "source": "domain-problem-solving-05",
+    "target": "domain-problem-solving-06",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-problem-solving-domain-problem-solving-07",
+    "source": "subj-problem-solving",
+    "target": "domain-problem-solving-07",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-problem-solving-06-domain-problem-solving-07",
+    "source": "domain-problem-solving-06",
+    "target": "domain-problem-solving-07",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-problem-solving-domain-problem-solving-08",
+    "source": "subj-problem-solving",
+    "target": "domain-problem-solving-08",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-problem-solving-07-domain-problem-solving-08",
+    "source": "domain-problem-solving-07",
+    "target": "domain-problem-solving-08",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-problem-solving-domain-problem-solving-09",
+    "source": "subj-problem-solving",
+    "target": "domain-problem-solving-09",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-problem-solving-08-domain-problem-solving-09",
+    "source": "domain-problem-solving-08",
+    "target": "domain-problem-solving-09",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-problem-solving-domain-problem-solving-10",
+    "source": "subj-problem-solving",
+    "target": "domain-problem-solving-10",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-problem-solving-09-domain-problem-solving-10",
+    "source": "domain-problem-solving-09",
+    "target": "domain-problem-solving-10",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-problem-solving-domain-problem-solving-11",
+    "source": "subj-problem-solving",
+    "target": "domain-problem-solving-11",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-problem-solving-10-domain-problem-solving-11",
+    "source": "domain-problem-solving-10",
+    "target": "domain-problem-solving-11",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-problem-solving-domain-problem-solving-12",
+    "source": "subj-problem-solving",
+    "target": "domain-problem-solving-12",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-problem-solving-11-domain-problem-solving-12",
+    "source": "domain-problem-solving-11",
+    "target": "domain-problem-solving-12",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-problem-solving-domain-problem-solving-13",
+    "source": "subj-problem-solving",
+    "target": "domain-problem-solving-13",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-problem-solving-12-domain-problem-solving-13",
+    "source": "domain-problem-solving-12",
+    "target": "domain-problem-solving-13",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-problem-solving-domain-problem-solving-14",
+    "source": "subj-problem-solving",
+    "target": "domain-problem-solving-14",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-problem-solving-13-domain-problem-solving-14",
+    "source": "domain-problem-solving-13",
+    "target": "domain-problem-solving-14",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-problem-solving-domain-problem-solving-15",
+    "source": "subj-problem-solving",
+    "target": "domain-problem-solving-15",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-problem-solving-14-domain-problem-solving-15",
+    "source": "domain-problem-solving-14",
+    "target": "domain-problem-solving-15",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-problem-solving-domain-problem-solving-16",
+    "source": "subj-problem-solving",
+    "target": "domain-problem-solving-16",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-problem-solving-15-domain-problem-solving-16",
+    "source": "domain-problem-solving-15",
+    "target": "domain-problem-solving-16",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-programming-domain-programming-01",
+    "source": "subj-programming",
+    "target": "domain-programming-01",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-contains-subj-programming-domain-programming-02",
+    "source": "subj-programming",
+    "target": "domain-programming-02",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-programming-01-domain-programming-02",
+    "source": "domain-programming-01",
+    "target": "domain-programming-02",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-programming-domain-programming-03",
+    "source": "subj-programming",
+    "target": "domain-programming-03",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-programming-02-domain-programming-03",
+    "source": "domain-programming-02",
+    "target": "domain-programming-03",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-programming-domain-programming-04",
+    "source": "subj-programming",
+    "target": "domain-programming-04",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-programming-03-domain-programming-04",
+    "source": "domain-programming-03",
+    "target": "domain-programming-04",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-programming-domain-programming-05",
+    "source": "subj-programming",
+    "target": "domain-programming-05",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-programming-04-domain-programming-05",
+    "source": "domain-programming-04",
+    "target": "domain-programming-05",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-programming-domain-programming-06",
+    "source": "subj-programming",
+    "target": "domain-programming-06",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-programming-05-domain-programming-06",
+    "source": "domain-programming-05",
+    "target": "domain-programming-06",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-programming-domain-programming-07",
+    "source": "subj-programming",
+    "target": "domain-programming-07",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-programming-06-domain-programming-07",
+    "source": "domain-programming-06",
+    "target": "domain-programming-07",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-programming-domain-programming-08",
+    "source": "subj-programming",
+    "target": "domain-programming-08",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-programming-07-domain-programming-08",
+    "source": "domain-programming-07",
+    "target": "domain-programming-08",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-programming-domain-programming-09",
+    "source": "subj-programming",
+    "target": "domain-programming-09",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-programming-08-domain-programming-09",
+    "source": "domain-programming-08",
+    "target": "domain-programming-09",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-programming-domain-programming-10",
+    "source": "subj-programming",
+    "target": "domain-programming-10",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-programming-09-domain-programming-10",
+    "source": "domain-programming-09",
+    "target": "domain-programming-10",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-programming-domain-programming-11",
+    "source": "subj-programming",
+    "target": "domain-programming-11",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-programming-10-domain-programming-11",
+    "source": "domain-programming-10",
+    "target": "domain-programming-11",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-programming-domain-programming-12",
+    "source": "subj-programming",
+    "target": "domain-programming-12",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-programming-11-domain-programming-12",
+    "source": "domain-programming-11",
+    "target": "domain-programming-12",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-programming-domain-programming-13",
+    "source": "subj-programming",
+    "target": "domain-programming-13",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-programming-12-domain-programming-13",
+    "source": "domain-programming-12",
+    "target": "domain-programming-13",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-programming-domain-programming-14",
+    "source": "subj-programming",
+    "target": "domain-programming-14",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-programming-13-domain-programming-14",
+    "source": "domain-programming-13",
+    "target": "domain-programming-14",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-programming-domain-programming-15",
+    "source": "subj-programming",
+    "target": "domain-programming-15",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-programming-14-domain-programming-15",
+    "source": "domain-programming-14",
+    "target": "domain-programming-15",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-programming-domain-programming-16",
+    "source": "subj-programming",
+    "target": "domain-programming-16",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-programming-15-domain-programming-16",
+    "source": "domain-programming-15",
+    "target": "domain-programming-16",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-dsa-domain-dsa-01",
+    "source": "subj-dsa",
+    "target": "domain-dsa-01",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-contains-subj-dsa-domain-dsa-02",
+    "source": "subj-dsa",
+    "target": "domain-dsa-02",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-dsa-01-domain-dsa-02",
+    "source": "domain-dsa-01",
+    "target": "domain-dsa-02",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-dsa-domain-dsa-03",
+    "source": "subj-dsa",
+    "target": "domain-dsa-03",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-dsa-02-domain-dsa-03",
+    "source": "domain-dsa-02",
+    "target": "domain-dsa-03",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-dsa-domain-dsa-04",
+    "source": "subj-dsa",
+    "target": "domain-dsa-04",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-dsa-03-domain-dsa-04",
+    "source": "domain-dsa-03",
+    "target": "domain-dsa-04",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-dsa-domain-dsa-05",
+    "source": "subj-dsa",
+    "target": "domain-dsa-05",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-dsa-04-domain-dsa-05",
+    "source": "domain-dsa-04",
+    "target": "domain-dsa-05",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-dsa-domain-dsa-06",
+    "source": "subj-dsa",
+    "target": "domain-dsa-06",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-dsa-05-domain-dsa-06",
+    "source": "domain-dsa-05",
+    "target": "domain-dsa-06",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-dsa-domain-dsa-07",
+    "source": "subj-dsa",
+    "target": "domain-dsa-07",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-dsa-06-domain-dsa-07",
+    "source": "domain-dsa-06",
+    "target": "domain-dsa-07",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-dsa-domain-dsa-08",
+    "source": "subj-dsa",
+    "target": "domain-dsa-08",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-dsa-07-domain-dsa-08",
+    "source": "domain-dsa-07",
+    "target": "domain-dsa-08",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-dsa-domain-dsa-09",
+    "source": "subj-dsa",
+    "target": "domain-dsa-09",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-dsa-08-domain-dsa-09",
+    "source": "domain-dsa-08",
+    "target": "domain-dsa-09",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-dsa-domain-dsa-10",
+    "source": "subj-dsa",
+    "target": "domain-dsa-10",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-dsa-09-domain-dsa-10",
+    "source": "domain-dsa-09",
+    "target": "domain-dsa-10",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-dsa-domain-dsa-11",
+    "source": "subj-dsa",
+    "target": "domain-dsa-11",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-dsa-10-domain-dsa-11",
+    "source": "domain-dsa-10",
+    "target": "domain-dsa-11",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-databases-domain-databases-01",
+    "source": "subj-databases",
+    "target": "domain-databases-01",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-contains-subj-databases-domain-databases-02",
+    "source": "subj-databases",
+    "target": "domain-databases-02",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-databases-01-domain-databases-02",
+    "source": "domain-databases-01",
+    "target": "domain-databases-02",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-databases-domain-databases-03",
+    "source": "subj-databases",
+    "target": "domain-databases-03",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-databases-02-domain-databases-03",
+    "source": "domain-databases-02",
+    "target": "domain-databases-03",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-databases-domain-databases-04",
+    "source": "subj-databases",
+    "target": "domain-databases-04",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-databases-03-domain-databases-04",
+    "source": "domain-databases-03",
+    "target": "domain-databases-04",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-databases-domain-databases-05",
+    "source": "subj-databases",
+    "target": "domain-databases-05",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-databases-04-domain-databases-05",
+    "source": "domain-databases-04",
+    "target": "domain-databases-05",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-databases-domain-databases-06",
+    "source": "subj-databases",
+    "target": "domain-databases-06",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-databases-05-domain-databases-06",
+    "source": "domain-databases-05",
+    "target": "domain-databases-06",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-databases-domain-databases-07",
+    "source": "subj-databases",
+    "target": "domain-databases-07",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-databases-06-domain-databases-07",
+    "source": "domain-databases-06",
+    "target": "domain-databases-07",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-databases-domain-databases-08",
+    "source": "subj-databases",
+    "target": "domain-databases-08",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-databases-07-domain-databases-08",
+    "source": "domain-databases-07",
+    "target": "domain-databases-08",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-databases-domain-databases-09",
+    "source": "subj-databases",
+    "target": "domain-databases-09",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-databases-08-domain-databases-09",
+    "source": "domain-databases-08",
+    "target": "domain-databases-09",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-databases-domain-databases-10",
+    "source": "subj-databases",
+    "target": "domain-databases-10",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-databases-09-domain-databases-10",
+    "source": "domain-databases-09",
+    "target": "domain-databases-10",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-databases-domain-databases-11",
+    "source": "subj-databases",
+    "target": "domain-databases-11",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-databases-10-domain-databases-11",
+    "source": "domain-databases-10",
+    "target": "domain-databases-11",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-databases-domain-databases-12",
+    "source": "subj-databases",
+    "target": "domain-databases-12",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-databases-11-domain-databases-12",
+    "source": "domain-databases-11",
+    "target": "domain-databases-12",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-databases-domain-databases-13",
+    "source": "subj-databases",
+    "target": "domain-databases-13",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-databases-12-domain-databases-13",
+    "source": "domain-databases-12",
+    "target": "domain-databases-13",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-databases-domain-databases-14",
+    "source": "subj-databases",
+    "target": "domain-databases-14",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-databases-13-domain-databases-14",
+    "source": "domain-databases-13",
+    "target": "domain-databases-14",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-databases-domain-databases-15",
+    "source": "subj-databases",
+    "target": "domain-databases-15",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-databases-14-domain-databases-15",
+    "source": "domain-databases-14",
+    "target": "domain-databases-15",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-software-engineering-domain-software-engineering-01",
+    "source": "subj-software-engineering",
+    "target": "domain-software-engineering-01",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-contains-subj-software-engineering-domain-software-engineering-02",
+    "source": "subj-software-engineering",
+    "target": "domain-software-engineering-02",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-software-engineering-01-domain-software-engineering-02",
+    "source": "domain-software-engineering-01",
+    "target": "domain-software-engineering-02",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-software-engineering-domain-software-engineering-03",
+    "source": "subj-software-engineering",
+    "target": "domain-software-engineering-03",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-software-engineering-02-domain-software-engineering-03",
+    "source": "domain-software-engineering-02",
+    "target": "domain-software-engineering-03",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-software-engineering-domain-software-engineering-04",
+    "source": "subj-software-engineering",
+    "target": "domain-software-engineering-04",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-software-engineering-03-domain-software-engineering-04",
+    "source": "domain-software-engineering-03",
+    "target": "domain-software-engineering-04",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-software-engineering-domain-software-engineering-05",
+    "source": "subj-software-engineering",
+    "target": "domain-software-engineering-05",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-software-engineering-04-domain-software-engineering-05",
+    "source": "domain-software-engineering-04",
+    "target": "domain-software-engineering-05",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-software-engineering-domain-software-engineering-06",
+    "source": "subj-software-engineering",
+    "target": "domain-software-engineering-06",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-software-engineering-05-domain-software-engineering-06",
+    "source": "domain-software-engineering-05",
+    "target": "domain-software-engineering-06",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-software-engineering-domain-software-engineering-07",
+    "source": "subj-software-engineering",
+    "target": "domain-software-engineering-07",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-software-engineering-06-domain-software-engineering-07",
+    "source": "domain-software-engineering-06",
+    "target": "domain-software-engineering-07",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-software-engineering-domain-software-engineering-08",
+    "source": "subj-software-engineering",
+    "target": "domain-software-engineering-08",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-software-engineering-07-domain-software-engineering-08",
+    "source": "domain-software-engineering-07",
+    "target": "domain-software-engineering-08",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-software-engineering-domain-software-engineering-09",
+    "source": "subj-software-engineering",
+    "target": "domain-software-engineering-09",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-software-engineering-08-domain-software-engineering-09",
+    "source": "domain-software-engineering-08",
+    "target": "domain-software-engineering-09",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-software-engineering-domain-software-engineering-10",
+    "source": "subj-software-engineering",
+    "target": "domain-software-engineering-10",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-software-engineering-09-domain-software-engineering-10",
+    "source": "domain-software-engineering-09",
+    "target": "domain-software-engineering-10",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-software-engineering-domain-software-engineering-11",
+    "source": "subj-software-engineering",
+    "target": "domain-software-engineering-11",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-software-engineering-10-domain-software-engineering-11",
+    "source": "domain-software-engineering-10",
+    "target": "domain-software-engineering-11",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-software-engineering-domain-software-engineering-12",
+    "source": "subj-software-engineering",
+    "target": "domain-software-engineering-12",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-software-engineering-11-domain-software-engineering-12",
+    "source": "domain-software-engineering-11",
+    "target": "domain-software-engineering-12",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-software-engineering-domain-software-engineering-13",
+    "source": "subj-software-engineering",
+    "target": "domain-software-engineering-13",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-software-engineering-12-domain-software-engineering-13",
+    "source": "domain-software-engineering-12",
+    "target": "domain-software-engineering-13",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-software-engineering-domain-software-engineering-14",
+    "source": "subj-software-engineering",
+    "target": "domain-software-engineering-14",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-software-engineering-13-domain-software-engineering-14",
+    "source": "domain-software-engineering-13",
+    "target": "domain-software-engineering-14",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-software-engineering-domain-software-engineering-15",
+    "source": "subj-software-engineering",
+    "target": "domain-software-engineering-15",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-software-engineering-14-domain-software-engineering-15",
+    "source": "domain-software-engineering-14",
+    "target": "domain-software-engineering-15",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-web-development-domain-web-development-01",
+    "source": "subj-web-development",
+    "target": "domain-web-development-01",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-contains-subj-web-development-domain-web-development-02",
+    "source": "subj-web-development",
+    "target": "domain-web-development-02",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-web-development-01-domain-web-development-02",
+    "source": "domain-web-development-01",
+    "target": "domain-web-development-02",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-web-development-domain-web-development-03",
+    "source": "subj-web-development",
+    "target": "domain-web-development-03",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-web-development-02-domain-web-development-03",
+    "source": "domain-web-development-02",
+    "target": "domain-web-development-03",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-web-development-domain-web-development-04",
+    "source": "subj-web-development",
+    "target": "domain-web-development-04",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-web-development-03-domain-web-development-04",
+    "source": "domain-web-development-03",
+    "target": "domain-web-development-04",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-web-development-domain-web-development-05",
+    "source": "subj-web-development",
+    "target": "domain-web-development-05",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-web-development-04-domain-web-development-05",
+    "source": "domain-web-development-04",
+    "target": "domain-web-development-05",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-web-development-domain-web-development-06",
+    "source": "subj-web-development",
+    "target": "domain-web-development-06",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-web-development-05-domain-web-development-06",
+    "source": "domain-web-development-05",
+    "target": "domain-web-development-06",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-web-development-domain-web-development-07",
+    "source": "subj-web-development",
+    "target": "domain-web-development-07",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-web-development-06-domain-web-development-07",
+    "source": "domain-web-development-06",
+    "target": "domain-web-development-07",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-web-development-domain-web-development-08",
+    "source": "subj-web-development",
+    "target": "domain-web-development-08",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-web-development-07-domain-web-development-08",
+    "source": "domain-web-development-07",
+    "target": "domain-web-development-08",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-web-development-domain-web-development-09",
+    "source": "subj-web-development",
+    "target": "domain-web-development-09",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-web-development-08-domain-web-development-09",
+    "source": "domain-web-development-08",
+    "target": "domain-web-development-09",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-web-development-domain-web-development-10",
+    "source": "subj-web-development",
+    "target": "domain-web-development-10",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-web-development-09-domain-web-development-10",
+    "source": "domain-web-development-09",
+    "target": "domain-web-development-10",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-web-development-domain-web-development-11",
+    "source": "subj-web-development",
+    "target": "domain-web-development-11",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-web-development-10-domain-web-development-11",
+    "source": "domain-web-development-10",
+    "target": "domain-web-development-11",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-web-development-domain-web-development-12",
+    "source": "subj-web-development",
+    "target": "domain-web-development-12",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-web-development-11-domain-web-development-12",
+    "source": "domain-web-development-11",
+    "target": "domain-web-development-12",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-web-development-domain-web-development-13",
+    "source": "subj-web-development",
+    "target": "domain-web-development-13",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-web-development-12-domain-web-development-13",
+    "source": "domain-web-development-12",
+    "target": "domain-web-development-13",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-web-development-domain-web-development-14",
+    "source": "subj-web-development",
+    "target": "domain-web-development-14",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-web-development-13-domain-web-development-14",
+    "source": "domain-web-development-13",
+    "target": "domain-web-development-14",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-computer-networks-domain-computer-networks-01",
+    "source": "subj-computer-networks",
+    "target": "domain-computer-networks-01",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-contains-subj-computer-networks-domain-computer-networks-02",
+    "source": "subj-computer-networks",
+    "target": "domain-computer-networks-02",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-computer-networks-01-domain-computer-networks-02",
+    "source": "domain-computer-networks-01",
+    "target": "domain-computer-networks-02",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-computer-networks-domain-computer-networks-03",
+    "source": "subj-computer-networks",
+    "target": "domain-computer-networks-03",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-computer-networks-02-domain-computer-networks-03",
+    "source": "domain-computer-networks-02",
+    "target": "domain-computer-networks-03",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-computer-networks-domain-computer-networks-04",
+    "source": "subj-computer-networks",
+    "target": "domain-computer-networks-04",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-computer-networks-03-domain-computer-networks-04",
+    "source": "domain-computer-networks-03",
+    "target": "domain-computer-networks-04",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-computer-networks-domain-computer-networks-05",
+    "source": "subj-computer-networks",
+    "target": "domain-computer-networks-05",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-computer-networks-04-domain-computer-networks-05",
+    "source": "domain-computer-networks-04",
+    "target": "domain-computer-networks-05",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-computer-networks-domain-computer-networks-06",
+    "source": "subj-computer-networks",
+    "target": "domain-computer-networks-06",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-computer-networks-05-domain-computer-networks-06",
+    "source": "domain-computer-networks-05",
+    "target": "domain-computer-networks-06",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-computer-networks-domain-computer-networks-07",
+    "source": "subj-computer-networks",
+    "target": "domain-computer-networks-07",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-computer-networks-06-domain-computer-networks-07",
+    "source": "domain-computer-networks-06",
+    "target": "domain-computer-networks-07",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-ai-ml-domain-ai-ml-01",
+    "source": "subj-ai-ml",
+    "target": "domain-ai-ml-01",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-contains-subj-ai-ml-domain-ai-ml-02",
+    "source": "subj-ai-ml",
+    "target": "domain-ai-ml-02",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-ai-ml-01-domain-ai-ml-02",
+    "source": "domain-ai-ml-01",
+    "target": "domain-ai-ml-02",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-ai-ml-domain-ai-ml-03",
+    "source": "subj-ai-ml",
+    "target": "domain-ai-ml-03",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-ai-ml-02-domain-ai-ml-03",
+    "source": "domain-ai-ml-02",
+    "target": "domain-ai-ml-03",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-ai-ml-domain-ai-ml-04",
+    "source": "subj-ai-ml",
+    "target": "domain-ai-ml-04",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-ai-ml-03-domain-ai-ml-04",
+    "source": "domain-ai-ml-03",
+    "target": "domain-ai-ml-04",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-ai-ml-domain-ai-ml-05",
+    "source": "subj-ai-ml",
+    "target": "domain-ai-ml-05",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-ai-ml-04-domain-ai-ml-05",
+    "source": "domain-ai-ml-04",
+    "target": "domain-ai-ml-05",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-ai-ml-domain-ai-ml-06",
+    "source": "subj-ai-ml",
+    "target": "domain-ai-ml-06",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-ai-ml-05-domain-ai-ml-06",
+    "source": "domain-ai-ml-05",
+    "target": "domain-ai-ml-06",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-ai-ml-domain-ai-ml-07",
+    "source": "subj-ai-ml",
+    "target": "domain-ai-ml-07",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-ai-ml-06-domain-ai-ml-07",
+    "source": "domain-ai-ml-06",
+    "target": "domain-ai-ml-07",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-ai-ml-domain-ai-ml-08",
+    "source": "subj-ai-ml",
+    "target": "domain-ai-ml-08",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-ai-ml-07-domain-ai-ml-08",
+    "source": "domain-ai-ml-07",
+    "target": "domain-ai-ml-08",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-ai-ml-domain-ai-ml-09",
+    "source": "subj-ai-ml",
+    "target": "domain-ai-ml-09",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-ai-ml-08-domain-ai-ml-09",
+    "source": "domain-ai-ml-08",
+    "target": "domain-ai-ml-09",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-ai-ml-domain-ai-ml-10",
+    "source": "subj-ai-ml",
+    "target": "domain-ai-ml-10",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-ai-ml-09-domain-ai-ml-10",
+    "source": "domain-ai-ml-09",
+    "target": "domain-ai-ml-10",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-ai-ml-domain-ai-ml-11",
+    "source": "subj-ai-ml",
+    "target": "domain-ai-ml-11",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-ai-ml-10-domain-ai-ml-11",
+    "source": "domain-ai-ml-10",
+    "target": "domain-ai-ml-11",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-ai-ml-domain-ai-ml-12",
+    "source": "subj-ai-ml",
+    "target": "domain-ai-ml-12",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-ai-ml-11-domain-ai-ml-12",
+    "source": "domain-ai-ml-11",
+    "target": "domain-ai-ml-12",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-ai-ml-domain-ai-ml-13",
+    "source": "subj-ai-ml",
+    "target": "domain-ai-ml-13",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-ai-ml-12-domain-ai-ml-13",
+    "source": "domain-ai-ml-12",
+    "target": "domain-ai-ml-13",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-ai-ml-domain-ai-ml-14",
+    "source": "subj-ai-ml",
+    "target": "domain-ai-ml-14",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-ai-ml-13-domain-ai-ml-14",
+    "source": "domain-ai-ml-13",
+    "target": "domain-ai-ml-14",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-ai-ml-domain-ai-ml-15",
+    "source": "subj-ai-ml",
+    "target": "domain-ai-ml-15",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-ai-ml-14-domain-ai-ml-15",
+    "source": "domain-ai-ml-14",
+    "target": "domain-ai-ml-15",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-ai-ml-domain-ai-ml-16",
+    "source": "subj-ai-ml",
+    "target": "domain-ai-ml-16",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-ai-ml-15-domain-ai-ml-16",
+    "source": "domain-ai-ml-15",
+    "target": "domain-ai-ml-16",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-operating-systems-domain-operating-systems-01",
+    "source": "subj-operating-systems",
+    "target": "domain-operating-systems-01",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-contains-subj-operating-systems-domain-operating-systems-02",
+    "source": "subj-operating-systems",
+    "target": "domain-operating-systems-02",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-operating-systems-01-domain-operating-systems-02",
+    "source": "domain-operating-systems-01",
+    "target": "domain-operating-systems-02",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-operating-systems-domain-operating-systems-03",
+    "source": "subj-operating-systems",
+    "target": "domain-operating-systems-03",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-operating-systems-02-domain-operating-systems-03",
+    "source": "domain-operating-systems-02",
+    "target": "domain-operating-systems-03",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-operating-systems-domain-operating-systems-04",
+    "source": "subj-operating-systems",
+    "target": "domain-operating-systems-04",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-operating-systems-03-domain-operating-systems-04",
+    "source": "domain-operating-systems-03",
+    "target": "domain-operating-systems-04",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-operating-systems-domain-operating-systems-05",
+    "source": "subj-operating-systems",
+    "target": "domain-operating-systems-05",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-operating-systems-04-domain-operating-systems-05",
+    "source": "domain-operating-systems-04",
+    "target": "domain-operating-systems-05",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-operating-systems-domain-operating-systems-06",
+    "source": "subj-operating-systems",
+    "target": "domain-operating-systems-06",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-operating-systems-05-domain-operating-systems-06",
+    "source": "domain-operating-systems-05",
+    "target": "domain-operating-systems-06",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-operating-systems-domain-operating-systems-07",
+    "source": "subj-operating-systems",
+    "target": "domain-operating-systems-07",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-operating-systems-06-domain-operating-systems-07",
+    "source": "domain-operating-systems-06",
+    "target": "domain-operating-systems-07",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-operating-systems-domain-operating-systems-08",
+    "source": "subj-operating-systems",
+    "target": "domain-operating-systems-08",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-operating-systems-07-domain-operating-systems-08",
+    "source": "domain-operating-systems-07",
+    "target": "domain-operating-systems-08",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-operating-systems-domain-operating-systems-09",
+    "source": "subj-operating-systems",
+    "target": "domain-operating-systems-09",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-operating-systems-08-domain-operating-systems-09",
+    "source": "domain-operating-systems-08",
+    "target": "domain-operating-systems-09",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-operating-systems-domain-operating-systems-10",
+    "source": "subj-operating-systems",
+    "target": "domain-operating-systems-10",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-operating-systems-09-domain-operating-systems-10",
+    "source": "domain-operating-systems-09",
+    "target": "domain-operating-systems-10",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-operating-systems-domain-operating-systems-11",
+    "source": "subj-operating-systems",
+    "target": "domain-operating-systems-11",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-operating-systems-10-domain-operating-systems-11",
+    "source": "domain-operating-systems-10",
+    "target": "domain-operating-systems-11",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-cyber-security-domain-cyber-security-01",
+    "source": "subj-cyber-security",
+    "target": "domain-cyber-security-01",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-contains-subj-cyber-security-domain-cyber-security-02",
+    "source": "subj-cyber-security",
+    "target": "domain-cyber-security-02",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-cyber-security-01-domain-cyber-security-02",
+    "source": "domain-cyber-security-01",
+    "target": "domain-cyber-security-02",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-cyber-security-domain-cyber-security-03",
+    "source": "subj-cyber-security",
+    "target": "domain-cyber-security-03",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-cyber-security-02-domain-cyber-security-03",
+    "source": "domain-cyber-security-02",
+    "target": "domain-cyber-security-03",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-cyber-security-domain-cyber-security-04",
+    "source": "subj-cyber-security",
+    "target": "domain-cyber-security-04",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-cyber-security-03-domain-cyber-security-04",
+    "source": "domain-cyber-security-03",
+    "target": "domain-cyber-security-04",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-cyber-security-domain-cyber-security-05",
+    "source": "subj-cyber-security",
+    "target": "domain-cyber-security-05",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-cyber-security-04-domain-cyber-security-05",
+    "source": "domain-cyber-security-04",
+    "target": "domain-cyber-security-05",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-cyber-security-domain-cyber-security-06",
+    "source": "subj-cyber-security",
+    "target": "domain-cyber-security-06",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-cyber-security-05-domain-cyber-security-06",
+    "source": "domain-cyber-security-05",
+    "target": "domain-cyber-security-06",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-cyber-security-domain-cyber-security-07",
+    "source": "subj-cyber-security",
+    "target": "domain-cyber-security-07",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-cyber-security-06-domain-cyber-security-07",
+    "source": "domain-cyber-security-06",
+    "target": "domain-cyber-security-07",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-cyber-security-domain-cyber-security-08",
+    "source": "subj-cyber-security",
+    "target": "domain-cyber-security-08",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-cyber-security-07-domain-cyber-security-08",
+    "source": "domain-cyber-security-07",
+    "target": "domain-cyber-security-08",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-cyber-security-domain-cyber-security-09",
+    "source": "subj-cyber-security",
+    "target": "domain-cyber-security-09",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-cyber-security-08-domain-cyber-security-09",
+    "source": "domain-cyber-security-08",
+    "target": "domain-cyber-security-09",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-cyber-security-domain-cyber-security-10",
+    "source": "subj-cyber-security",
+    "target": "domain-cyber-security-10",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-cyber-security-09-domain-cyber-security-10",
+    "source": "domain-cyber-security-09",
+    "target": "domain-cyber-security-10",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-cyber-security-domain-cyber-security-11",
+    "source": "subj-cyber-security",
+    "target": "domain-cyber-security-11",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-cyber-security-10-domain-cyber-security-11",
+    "source": "domain-cyber-security-10",
+    "target": "domain-cyber-security-11",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-cyber-security-domain-cyber-security-12",
+    "source": "subj-cyber-security",
+    "target": "domain-cyber-security-12",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-cyber-security-11-domain-cyber-security-12",
+    "source": "domain-cyber-security-11",
+    "target": "domain-cyber-security-12",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-cyber-security-domain-cyber-security-13",
+    "source": "subj-cyber-security",
+    "target": "domain-cyber-security-13",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-cyber-security-12-domain-cyber-security-13",
+    "source": "domain-cyber-security-12",
+    "target": "domain-cyber-security-13",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-cyber-security-domain-cyber-security-14",
+    "source": "subj-cyber-security",
+    "target": "domain-cyber-security-14",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-cyber-security-13-domain-cyber-security-14",
+    "source": "domain-cyber-security-13",
+    "target": "domain-cyber-security-14",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-contains-subj-cyber-security-domain-cyber-security-15",
+    "source": "subj-cyber-security",
+    "target": "domain-cyber-security-15",
+    "relation": "CONTAINS"
+  },
+  {
+    "id": "edge-prereq-domain-cyber-security-14-domain-cyber-security-15",
+    "source": "domain-cyber-security-14",
+    "target": "domain-cyber-security-15",
+    "relation": "PREREQUISITE_OF"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-01-trap-problem-solving-01-01",
+    "source": "domain-problem-solving-01",
+    "target": "trap-problem-solving-01-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-01-trap-problem-solving-01-04",
+    "source": "domain-problem-solving-01",
+    "target": "trap-problem-solving-01-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-02-trap-problem-solving-02-01",
+    "source": "domain-problem-solving-02",
+    "target": "trap-problem-solving-02-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-02-trap-problem-solving-02-09",
+    "source": "domain-problem-solving-02",
+    "target": "trap-problem-solving-02-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-02-trap-problem-solving-02-13",
+    "source": "domain-problem-solving-02",
+    "target": "trap-problem-solving-02-13",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-03-trap-problem-solving-03-01",
+    "source": "domain-problem-solving-03",
+    "target": "trap-problem-solving-03-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-03-trap-problem-solving-03-08",
+    "source": "domain-problem-solving-03",
+    "target": "trap-problem-solving-03-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-03-trap-problem-solving-03-14",
+    "source": "domain-problem-solving-03",
+    "target": "trap-problem-solving-03-14",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-04-trap-problem-solving-04-01",
+    "source": "domain-problem-solving-04",
+    "target": "trap-problem-solving-04-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-04-trap-problem-solving-04-07",
+    "source": "domain-problem-solving-04",
+    "target": "trap-problem-solving-04-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-04-trap-problem-solving-04-12",
+    "source": "domain-problem-solving-04",
+    "target": "trap-problem-solving-04-12",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-05-trap-problem-solving-05-01",
+    "source": "domain-problem-solving-05",
+    "target": "trap-problem-solving-05-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-05-trap-problem-solving-05-08",
+    "source": "domain-problem-solving-05",
+    "target": "trap-problem-solving-05-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-05-trap-problem-solving-05-12",
+    "source": "domain-problem-solving-05",
+    "target": "trap-problem-solving-05-12",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-06-trap-problem-solving-06-01",
+    "source": "domain-problem-solving-06",
+    "target": "trap-problem-solving-06-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-06-trap-problem-solving-06-06",
+    "source": "domain-problem-solving-06",
+    "target": "trap-problem-solving-06-06",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-06-trap-problem-solving-06-10",
+    "source": "domain-problem-solving-06",
+    "target": "trap-problem-solving-06-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-07-trap-problem-solving-07-01",
+    "source": "domain-problem-solving-07",
+    "target": "trap-problem-solving-07-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-07-trap-problem-solving-07-09",
+    "source": "domain-problem-solving-07",
+    "target": "trap-problem-solving-07-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-07-trap-problem-solving-07-18",
+    "source": "domain-problem-solving-07",
+    "target": "trap-problem-solving-07-18",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-08-trap-problem-solving-08-01",
+    "source": "domain-problem-solving-08",
+    "target": "trap-problem-solving-08-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-08-trap-problem-solving-08-06",
+    "source": "domain-problem-solving-08",
+    "target": "trap-problem-solving-08-06",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-08-trap-problem-solving-08-09",
+    "source": "domain-problem-solving-08",
+    "target": "trap-problem-solving-08-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-09-trap-problem-solving-09-01",
+    "source": "domain-problem-solving-09",
+    "target": "trap-problem-solving-09-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-09-trap-problem-solving-09-06",
+    "source": "domain-problem-solving-09",
+    "target": "trap-problem-solving-09-06",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-09-trap-problem-solving-09-10",
+    "source": "domain-problem-solving-09",
+    "target": "trap-problem-solving-09-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-09-trap-problem-solving-09-13",
+    "source": "domain-problem-solving-09",
+    "target": "trap-problem-solving-09-13",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-10-trap-problem-solving-10-04",
+    "source": "domain-problem-solving-10",
+    "target": "trap-problem-solving-10-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-10-trap-problem-solving-10-07",
+    "source": "domain-problem-solving-10",
+    "target": "trap-problem-solving-10-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-11-trap-problem-solving-11-01",
+    "source": "domain-problem-solving-11",
+    "target": "trap-problem-solving-11-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-11-trap-problem-solving-11-13",
+    "source": "domain-problem-solving-11",
+    "target": "trap-problem-solving-11-13",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-11-trap-problem-solving-11-18",
+    "source": "domain-problem-solving-11",
+    "target": "trap-problem-solving-11-18",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-12-trap-problem-solving-12-01",
+    "source": "domain-problem-solving-12",
+    "target": "trap-problem-solving-12-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-12-trap-problem-solving-12-09",
+    "source": "domain-problem-solving-12",
+    "target": "trap-problem-solving-12-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-12-trap-problem-solving-12-12",
+    "source": "domain-problem-solving-12",
+    "target": "trap-problem-solving-12-12",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-13-trap-problem-solving-13-01",
+    "source": "domain-problem-solving-13",
+    "target": "trap-problem-solving-13-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-13-trap-problem-solving-13-09",
+    "source": "domain-problem-solving-13",
+    "target": "trap-problem-solving-13-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-13-trap-problem-solving-13-12",
+    "source": "domain-problem-solving-13",
+    "target": "trap-problem-solving-13-12",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-14-trap-problem-solving-14-01",
+    "source": "domain-problem-solving-14",
+    "target": "trap-problem-solving-14-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-14-trap-problem-solving-14-04",
+    "source": "domain-problem-solving-14",
+    "target": "trap-problem-solving-14-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-14-trap-problem-solving-14-08",
+    "source": "domain-problem-solving-14",
+    "target": "trap-problem-solving-14-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-15-trap-problem-solving-15-01",
+    "source": "domain-problem-solving-15",
+    "target": "trap-problem-solving-15-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-15-trap-problem-solving-15-05",
+    "source": "domain-problem-solving-15",
+    "target": "trap-problem-solving-15-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-15-trap-problem-solving-15-09",
+    "source": "domain-problem-solving-15",
+    "target": "trap-problem-solving-15-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-16-trap-problem-solving-16-01",
+    "source": "domain-problem-solving-16",
+    "target": "trap-problem-solving-16-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-16-trap-problem-solving-16-11",
+    "source": "domain-problem-solving-16",
+    "target": "trap-problem-solving-16-11",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-problem-solving-16-trap-problem-solving-16-17",
+    "source": "domain-problem-solving-16",
+    "target": "trap-problem-solving-16-17",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-01-trap-programming-01-01",
+    "source": "domain-programming-01",
+    "target": "trap-programming-01-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-01-trap-programming-01-04",
+    "source": "domain-programming-01",
+    "target": "trap-programming-01-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-01-trap-programming-01-08",
+    "source": "domain-programming-01",
+    "target": "trap-programming-01-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-02-trap-programming-02-01",
+    "source": "domain-programming-02",
+    "target": "trap-programming-02-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-02-trap-programming-02-11",
+    "source": "domain-programming-02",
+    "target": "trap-programming-02-11",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-02-trap-programming-02-16",
+    "source": "domain-programming-02",
+    "target": "trap-programming-02-16",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-03-trap-programming-03-01",
+    "source": "domain-programming-03",
+    "target": "trap-programming-03-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-03-trap-programming-03-08",
+    "source": "domain-programming-03",
+    "target": "trap-programming-03-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-03-trap-programming-03-16",
+    "source": "domain-programming-03",
+    "target": "trap-programming-03-16",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-04-trap-programming-04-01",
+    "source": "domain-programming-04",
+    "target": "trap-programming-04-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-04-trap-programming-04-11",
+    "source": "domain-programming-04",
+    "target": "trap-programming-04-11",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-04-trap-programming-04-17",
+    "source": "domain-programming-04",
+    "target": "trap-programming-04-17",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-05-trap-programming-05-01",
+    "source": "domain-programming-05",
+    "target": "trap-programming-05-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-05-trap-programming-05-04",
+    "source": "domain-programming-05",
+    "target": "trap-programming-05-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-05-trap-programming-05-07",
+    "source": "domain-programming-05",
+    "target": "trap-programming-05-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-06-trap-programming-06-01",
+    "source": "domain-programming-06",
+    "target": "trap-programming-06-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-06-trap-programming-06-19",
+    "source": "domain-programming-06",
+    "target": "trap-programming-06-19",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-07-trap-programming-07-01",
+    "source": "domain-programming-07",
+    "target": "trap-programming-07-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-07-trap-programming-07-13",
+    "source": "domain-programming-07",
+    "target": "trap-programming-07-13",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-07-trap-programming-07-16",
+    "source": "domain-programming-07",
+    "target": "trap-programming-07-16",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-08-trap-programming-08-01",
+    "source": "domain-programming-08",
+    "target": "trap-programming-08-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-08-trap-programming-08-07",
+    "source": "domain-programming-08",
+    "target": "trap-programming-08-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-08-trap-programming-08-12",
+    "source": "domain-programming-08",
+    "target": "trap-programming-08-12",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-09-trap-programming-09-01",
+    "source": "domain-programming-09",
+    "target": "trap-programming-09-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-09-trap-programming-09-07",
+    "source": "domain-programming-09",
+    "target": "trap-programming-09-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-09-trap-programming-09-10",
+    "source": "domain-programming-09",
+    "target": "trap-programming-09-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-10-trap-programming-10-01",
+    "source": "domain-programming-10",
+    "target": "trap-programming-10-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-10-trap-programming-10-04",
+    "source": "domain-programming-10",
+    "target": "trap-programming-10-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-10-trap-programming-10-08",
+    "source": "domain-programming-10",
+    "target": "trap-programming-10-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-11-trap-programming-11-01",
+    "source": "domain-programming-11",
+    "target": "trap-programming-11-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-11-trap-programming-11-06",
+    "source": "domain-programming-11",
+    "target": "trap-programming-11-06",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-11-trap-programming-11-17",
+    "source": "domain-programming-11",
+    "target": "trap-programming-11-17",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-12-trap-programming-12-01",
+    "source": "domain-programming-12",
+    "target": "trap-programming-12-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-12-trap-programming-12-04",
+    "source": "domain-programming-12",
+    "target": "trap-programming-12-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-12-trap-programming-12-07",
+    "source": "domain-programming-12",
+    "target": "trap-programming-12-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-13-trap-programming-13-01",
+    "source": "domain-programming-13",
+    "target": "trap-programming-13-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-13-trap-programming-13-09",
+    "source": "domain-programming-13",
+    "target": "trap-programming-13-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-13-trap-programming-13-13",
+    "source": "domain-programming-13",
+    "target": "trap-programming-13-13",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-14-trap-programming-14-01",
+    "source": "domain-programming-14",
+    "target": "trap-programming-14-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-14-trap-programming-14-06",
+    "source": "domain-programming-14",
+    "target": "trap-programming-14-06",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-14-trap-programming-14-12",
+    "source": "domain-programming-14",
+    "target": "trap-programming-14-12",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-15-trap-programming-15-01",
+    "source": "domain-programming-15",
+    "target": "trap-programming-15-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-15-trap-programming-15-08",
+    "source": "domain-programming-15",
+    "target": "trap-programming-15-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-15-trap-programming-15-11",
+    "source": "domain-programming-15",
+    "target": "trap-programming-15-11",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-16-trap-programming-16-01",
+    "source": "domain-programming-16",
+    "target": "trap-programming-16-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-16-trap-programming-16-07",
+    "source": "domain-programming-16",
+    "target": "trap-programming-16-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-programming-16-trap-programming-16-14",
+    "source": "domain-programming-16",
+    "target": "trap-programming-16-14",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-01",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-11",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-11",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-14",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-14",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-18",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-18",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-23",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-23",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-30",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-30",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-33",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-33",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-36",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-36",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-40",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-40",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-46",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-46",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-54",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-54",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-57",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-57",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-61",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-61",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-64",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-64",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-68",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-68",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-71",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-71",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-01-trap-dsa-01-75",
+    "source": "domain-dsa-01",
+    "target": "trap-dsa-01-75",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-02-trap-dsa-02-01",
+    "source": "domain-dsa-02",
+    "target": "trap-dsa-02-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-02-trap-dsa-02-05",
+    "source": "domain-dsa-02",
+    "target": "trap-dsa-02-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-02-trap-dsa-02-12",
+    "source": "domain-dsa-02",
+    "target": "trap-dsa-02-12",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-03-trap-dsa-03-01",
+    "source": "domain-dsa-03",
+    "target": "trap-dsa-03-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-03-trap-dsa-03-04",
+    "source": "domain-dsa-03",
+    "target": "trap-dsa-03-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-03-trap-dsa-03-09",
+    "source": "domain-dsa-03",
+    "target": "trap-dsa-03-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-03-trap-dsa-03-13",
+    "source": "domain-dsa-03",
+    "target": "trap-dsa-03-13",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-03-trap-dsa-03-17",
+    "source": "domain-dsa-03",
+    "target": "trap-dsa-03-17",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-03-trap-dsa-03-21",
+    "source": "domain-dsa-03",
+    "target": "trap-dsa-03-21",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-03-trap-dsa-03-24",
+    "source": "domain-dsa-03",
+    "target": "trap-dsa-03-24",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-03-trap-dsa-03-27",
+    "source": "domain-dsa-03",
+    "target": "trap-dsa-03-27",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-03-trap-dsa-03-32",
+    "source": "domain-dsa-03",
+    "target": "trap-dsa-03-32",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-03-trap-dsa-03-39",
+    "source": "domain-dsa-03",
+    "target": "trap-dsa-03-39",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-03-trap-dsa-03-43",
+    "source": "domain-dsa-03",
+    "target": "trap-dsa-03-43",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-03-trap-dsa-03-55",
+    "source": "domain-dsa-03",
+    "target": "trap-dsa-03-55",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-03-trap-dsa-03-59",
+    "source": "domain-dsa-03",
+    "target": "trap-dsa-03-59",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-03-trap-dsa-03-68",
+    "source": "domain-dsa-03",
+    "target": "trap-dsa-03-68",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-dsa-03-trap-dsa-03-76",
+    "source": "domain-dsa-03",
+    "target": "trap-dsa-03-76",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-01-trap-databases-01-01",
+    "source": "domain-databases-01",
+    "target": "trap-databases-01-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-01-trap-databases-01-05",
+    "source": "domain-databases-01",
+    "target": "trap-databases-01-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-02-trap-databases-02-01",
+    "source": "domain-databases-02",
+    "target": "trap-databases-02-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-02-trap-databases-02-06",
+    "source": "domain-databases-02",
+    "target": "trap-databases-02-06",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-03-trap-databases-03-01",
+    "source": "domain-databases-03",
+    "target": "trap-databases-03-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-03-trap-databases-03-09",
+    "source": "domain-databases-03",
+    "target": "trap-databases-03-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-04-trap-databases-04-01",
+    "source": "domain-databases-04",
+    "target": "trap-databases-04-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-04-trap-databases-04-11",
+    "source": "domain-databases-04",
+    "target": "trap-databases-04-11",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-04-trap-databases-04-17",
+    "source": "domain-databases-04",
+    "target": "trap-databases-04-17",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-05-trap-databases-05-01",
+    "source": "domain-databases-05",
+    "target": "trap-databases-05-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-05-trap-databases-05-09",
+    "source": "domain-databases-05",
+    "target": "trap-databases-05-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-05-trap-databases-05-14",
+    "source": "domain-databases-05",
+    "target": "trap-databases-05-14",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-06-trap-databases-06-01",
+    "source": "domain-databases-06",
+    "target": "trap-databases-06-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-06-trap-databases-06-07",
+    "source": "domain-databases-06",
+    "target": "trap-databases-06-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-06-trap-databases-06-15",
+    "source": "domain-databases-06",
+    "target": "trap-databases-06-15",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-06-trap-databases-06-20",
+    "source": "domain-databases-06",
+    "target": "trap-databases-06-20",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-07-trap-databases-07-01",
+    "source": "domain-databases-07",
+    "target": "trap-databases-07-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-07-trap-databases-07-16",
+    "source": "domain-databases-07",
+    "target": "trap-databases-07-16",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-07-trap-databases-07-23",
+    "source": "domain-databases-07",
+    "target": "trap-databases-07-23",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-07-trap-databases-07-29",
+    "source": "domain-databases-07",
+    "target": "trap-databases-07-29",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-08-trap-databases-08-01",
+    "source": "domain-databases-08",
+    "target": "trap-databases-08-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-08-trap-databases-08-05",
+    "source": "domain-databases-08",
+    "target": "trap-databases-08-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-08-trap-databases-08-12",
+    "source": "domain-databases-08",
+    "target": "trap-databases-08-12",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-08-trap-databases-08-16",
+    "source": "domain-databases-08",
+    "target": "trap-databases-08-16",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-09-trap-databases-09-01",
+    "source": "domain-databases-09",
+    "target": "trap-databases-09-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-09-trap-databases-09-05",
+    "source": "domain-databases-09",
+    "target": "trap-databases-09-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-09-trap-databases-09-09",
+    "source": "domain-databases-09",
+    "target": "trap-databases-09-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-10-trap-databases-10-01",
+    "source": "domain-databases-10",
+    "target": "trap-databases-10-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-10-trap-databases-10-05",
+    "source": "domain-databases-10",
+    "target": "trap-databases-10-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-10-trap-databases-10-09",
+    "source": "domain-databases-10",
+    "target": "trap-databases-10-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-11-trap-databases-11-01",
+    "source": "domain-databases-11",
+    "target": "trap-databases-11-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-11-trap-databases-11-09",
+    "source": "domain-databases-11",
+    "target": "trap-databases-11-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-11-trap-databases-11-13",
+    "source": "domain-databases-11",
+    "target": "trap-databases-11-13",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-12-trap-databases-12-01",
+    "source": "domain-databases-12",
+    "target": "trap-databases-12-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-12-trap-databases-12-14",
+    "source": "domain-databases-12",
+    "target": "trap-databases-12-14",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-12-trap-databases-12-18",
+    "source": "domain-databases-12",
+    "target": "trap-databases-12-18",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-12-trap-databases-12-22",
+    "source": "domain-databases-12",
+    "target": "trap-databases-12-22",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-13-trap-databases-13-01",
+    "source": "domain-databases-13",
+    "target": "trap-databases-13-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-13-trap-databases-13-08",
+    "source": "domain-databases-13",
+    "target": "trap-databases-13-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-13-trap-databases-13-15",
+    "source": "domain-databases-13",
+    "target": "trap-databases-13-15",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-14-trap-databases-14-06",
+    "source": "domain-databases-14",
+    "target": "trap-databases-14-06",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-14-trap-databases-14-10",
+    "source": "domain-databases-14",
+    "target": "trap-databases-14-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-14-trap-databases-14-14",
+    "source": "domain-databases-14",
+    "target": "trap-databases-14-14",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-15-trap-databases-15-01",
+    "source": "domain-databases-15",
+    "target": "trap-databases-15-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-15-trap-databases-15-05",
+    "source": "domain-databases-15",
+    "target": "trap-databases-15-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-databases-15-trap-databases-15-09",
+    "source": "domain-databases-15",
+    "target": "trap-databases-15-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-databases-trap-databases-16-01",
+    "source": "subj-databases",
+    "target": "trap-databases-16-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-databases-trap-databases-16-05",
+    "source": "subj-databases",
+    "target": "trap-databases-16-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-databases-trap-databases-16-13",
+    "source": "subj-databases",
+    "target": "trap-databases-16-13",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-databases-trap-databases-17-01",
+    "source": "subj-databases",
+    "target": "trap-databases-17-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-databases-trap-databases-17-04",
+    "source": "subj-databases",
+    "target": "trap-databases-17-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-databases-trap-databases-17-14",
+    "source": "subj-databases",
+    "target": "trap-databases-17-14",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-01-trap-software-engineering-01-01",
+    "source": "domain-software-engineering-01",
+    "target": "trap-software-engineering-01-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-01-trap-software-engineering-01-05",
+    "source": "domain-software-engineering-01",
+    "target": "trap-software-engineering-01-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-01-trap-software-engineering-01-09",
+    "source": "domain-software-engineering-01",
+    "target": "trap-software-engineering-01-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-02-trap-software-engineering-02-01",
+    "source": "domain-software-engineering-02",
+    "target": "trap-software-engineering-02-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-02-trap-software-engineering-02-04",
+    "source": "domain-software-engineering-02",
+    "target": "trap-software-engineering-02-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-02-trap-software-engineering-02-08",
+    "source": "domain-software-engineering-02",
+    "target": "trap-software-engineering-02-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-03-trap-software-engineering-03-01",
+    "source": "domain-software-engineering-03",
+    "target": "trap-software-engineering-03-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-03-trap-software-engineering-03-04",
+    "source": "domain-software-engineering-03",
+    "target": "trap-software-engineering-03-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-03-trap-software-engineering-03-07",
+    "source": "domain-software-engineering-03",
+    "target": "trap-software-engineering-03-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-04-trap-software-engineering-04-01",
+    "source": "domain-software-engineering-04",
+    "target": "trap-software-engineering-04-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-04-trap-software-engineering-04-08",
+    "source": "domain-software-engineering-04",
+    "target": "trap-software-engineering-04-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-05-trap-software-engineering-05-01",
+    "source": "domain-software-engineering-05",
+    "target": "trap-software-engineering-05-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-05-trap-software-engineering-05-06",
+    "source": "domain-software-engineering-05",
+    "target": "trap-software-engineering-05-06",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-05-trap-software-engineering-05-11",
+    "source": "domain-software-engineering-05",
+    "target": "trap-software-engineering-05-11",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-06-trap-software-engineering-06-01",
+    "source": "domain-software-engineering-06",
+    "target": "trap-software-engineering-06-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-06-trap-software-engineering-06-06",
+    "source": "domain-software-engineering-06",
+    "target": "trap-software-engineering-06-06",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-06-trap-software-engineering-06-08",
+    "source": "domain-software-engineering-06",
+    "target": "trap-software-engineering-06-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-06-trap-software-engineering-06-11",
+    "source": "domain-software-engineering-06",
+    "target": "trap-software-engineering-06-11",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-07-trap-software-engineering-07-01",
+    "source": "domain-software-engineering-07",
+    "target": "trap-software-engineering-07-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-07-trap-software-engineering-07-05",
+    "source": "domain-software-engineering-07",
+    "target": "trap-software-engineering-07-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-07-trap-software-engineering-07-09",
+    "source": "domain-software-engineering-07",
+    "target": "trap-software-engineering-07-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-08-trap-software-engineering-08-04",
+    "source": "domain-software-engineering-08",
+    "target": "trap-software-engineering-08-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-08-trap-software-engineering-08-10",
+    "source": "domain-software-engineering-08",
+    "target": "trap-software-engineering-08-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-09-trap-software-engineering-09-01",
+    "source": "domain-software-engineering-09",
+    "target": "trap-software-engineering-09-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-09-trap-software-engineering-09-13",
+    "source": "domain-software-engineering-09",
+    "target": "trap-software-engineering-09-13",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-10-trap-software-engineering-10-01",
+    "source": "domain-software-engineering-10",
+    "target": "trap-software-engineering-10-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-10-trap-software-engineering-10-04",
+    "source": "domain-software-engineering-10",
+    "target": "trap-software-engineering-10-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-10-trap-software-engineering-10-08",
+    "source": "domain-software-engineering-10",
+    "target": "trap-software-engineering-10-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-11-trap-software-engineering-11-01",
+    "source": "domain-software-engineering-11",
+    "target": "trap-software-engineering-11-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-11-trap-software-engineering-11-04",
+    "source": "domain-software-engineering-11",
+    "target": "trap-software-engineering-11-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-11-trap-software-engineering-11-08",
+    "source": "domain-software-engineering-11",
+    "target": "trap-software-engineering-11-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-12-trap-software-engineering-12-01",
+    "source": "domain-software-engineering-12",
+    "target": "trap-software-engineering-12-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-12-trap-software-engineering-12-06",
+    "source": "domain-software-engineering-12",
+    "target": "trap-software-engineering-12-06",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-12-trap-software-engineering-12-10",
+    "source": "domain-software-engineering-12",
+    "target": "trap-software-engineering-12-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-13-trap-software-engineering-13-01",
+    "source": "domain-software-engineering-13",
+    "target": "trap-software-engineering-13-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-13-trap-software-engineering-13-05",
+    "source": "domain-software-engineering-13",
+    "target": "trap-software-engineering-13-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-13-trap-software-engineering-13-09",
+    "source": "domain-software-engineering-13",
+    "target": "trap-software-engineering-13-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-14-trap-software-engineering-14-01",
+    "source": "domain-software-engineering-14",
+    "target": "trap-software-engineering-14-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-14-trap-software-engineering-14-08",
+    "source": "domain-software-engineering-14",
+    "target": "trap-software-engineering-14-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-14-trap-software-engineering-14-11",
+    "source": "domain-software-engineering-14",
+    "target": "trap-software-engineering-14-11",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-15-trap-software-engineering-15-01",
+    "source": "domain-software-engineering-15",
+    "target": "trap-software-engineering-15-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-15-trap-software-engineering-15-08",
+    "source": "domain-software-engineering-15",
+    "target": "trap-software-engineering-15-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-software-engineering-15-trap-software-engineering-15-12",
+    "source": "domain-software-engineering-15",
+    "target": "trap-software-engineering-15-12",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-software-engineering-trap-software-engineering-16-01",
+    "source": "subj-software-engineering",
+    "target": "trap-software-engineering-16-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-software-engineering-trap-software-engineering-16-07",
+    "source": "subj-software-engineering",
+    "target": "trap-software-engineering-16-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-software-engineering-trap-software-engineering-16-10",
+    "source": "subj-software-engineering",
+    "target": "trap-software-engineering-16-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-01-trap-web-development-01-01",
+    "source": "domain-web-development-01",
+    "target": "trap-web-development-01-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-01-trap-web-development-01-04",
+    "source": "domain-web-development-01",
+    "target": "trap-web-development-01-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-01-trap-web-development-01-09",
+    "source": "domain-web-development-01",
+    "target": "trap-web-development-01-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-02-trap-web-development-02-01",
+    "source": "domain-web-development-02",
+    "target": "trap-web-development-02-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-02-trap-web-development-02-04",
+    "source": "domain-web-development-02",
+    "target": "trap-web-development-02-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-02-trap-web-development-02-07",
+    "source": "domain-web-development-02",
+    "target": "trap-web-development-02-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-03-trap-web-development-03-01",
+    "source": "domain-web-development-03",
+    "target": "trap-web-development-03-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-03-trap-web-development-03-13",
+    "source": "domain-web-development-03",
+    "target": "trap-web-development-03-13",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-03-trap-web-development-03-24",
+    "source": "domain-web-development-03",
+    "target": "trap-web-development-03-24",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-04-trap-web-development-04-01",
+    "source": "domain-web-development-04",
+    "target": "trap-web-development-04-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-04-trap-web-development-04-08",
+    "source": "domain-web-development-04",
+    "target": "trap-web-development-04-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-05-trap-web-development-05-01",
+    "source": "domain-web-development-05",
+    "target": "trap-web-development-05-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-05-trap-web-development-05-05",
+    "source": "domain-web-development-05",
+    "target": "trap-web-development-05-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-05-trap-web-development-05-10",
+    "source": "domain-web-development-05",
+    "target": "trap-web-development-05-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-06-trap-web-development-06-23",
+    "source": "domain-web-development-06",
+    "target": "trap-web-development-06-23",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-07-trap-web-development-07-14",
+    "source": "domain-web-development-07",
+    "target": "trap-web-development-07-14",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-08-trap-web-development-08-01",
+    "source": "domain-web-development-08",
+    "target": "trap-web-development-08-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-08-trap-web-development-08-08",
+    "source": "domain-web-development-08",
+    "target": "trap-web-development-08-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-09-trap-web-development-09-01",
+    "source": "domain-web-development-09",
+    "target": "trap-web-development-09-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-09-trap-web-development-09-06",
+    "source": "domain-web-development-09",
+    "target": "trap-web-development-09-06",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-09-trap-web-development-09-10",
+    "source": "domain-web-development-09",
+    "target": "trap-web-development-09-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-10-trap-web-development-10-01",
+    "source": "domain-web-development-10",
+    "target": "trap-web-development-10-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-10-trap-web-development-10-05",
+    "source": "domain-web-development-10",
+    "target": "trap-web-development-10-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-10-trap-web-development-10-08",
+    "source": "domain-web-development-10",
+    "target": "trap-web-development-10-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-11-trap-web-development-11-01",
+    "source": "domain-web-development-11",
+    "target": "trap-web-development-11-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-11-trap-web-development-11-04",
+    "source": "domain-web-development-11",
+    "target": "trap-web-development-11-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-11-trap-web-development-11-08",
+    "source": "domain-web-development-11",
+    "target": "trap-web-development-11-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-12-trap-web-development-12-01",
+    "source": "domain-web-development-12",
+    "target": "trap-web-development-12-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-12-trap-web-development-12-09",
+    "source": "domain-web-development-12",
+    "target": "trap-web-development-12-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-12-trap-web-development-12-16",
+    "source": "domain-web-development-12",
+    "target": "trap-web-development-12-16",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-13-trap-web-development-13-01",
+    "source": "domain-web-development-13",
+    "target": "trap-web-development-13-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-13-trap-web-development-13-06",
+    "source": "domain-web-development-13",
+    "target": "trap-web-development-13-06",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-13-trap-web-development-13-14",
+    "source": "domain-web-development-13",
+    "target": "trap-web-development-13-14",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-14-trap-web-development-14-01",
+    "source": "domain-web-development-14",
+    "target": "trap-web-development-14-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-14-trap-web-development-14-05",
+    "source": "domain-web-development-14",
+    "target": "trap-web-development-14-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-web-development-14-trap-web-development-14-08",
+    "source": "domain-web-development-14",
+    "target": "trap-web-development-14-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-web-development-trap-web-development-15-01",
+    "source": "subj-web-development",
+    "target": "trap-web-development-15-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-web-development-trap-web-development-15-04",
+    "source": "subj-web-development",
+    "target": "trap-web-development-15-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-web-development-trap-web-development-15-07",
+    "source": "subj-web-development",
+    "target": "trap-web-development-15-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-web-development-trap-web-development-16-01",
+    "source": "subj-web-development",
+    "target": "trap-web-development-16-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-web-development-trap-web-development-16-04",
+    "source": "subj-web-development",
+    "target": "trap-web-development-16-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-web-development-trap-web-development-16-09",
+    "source": "subj-web-development",
+    "target": "trap-web-development-16-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-web-development-trap-web-development-17-01",
+    "source": "subj-web-development",
+    "target": "trap-web-development-17-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-web-development-trap-web-development-17-04",
+    "source": "subj-web-development",
+    "target": "trap-web-development-17-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-web-development-trap-web-development-17-07",
+    "source": "subj-web-development",
+    "target": "trap-web-development-17-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-01-trap-computer-networks-01-01",
+    "source": "domain-computer-networks-01",
+    "target": "trap-computer-networks-01-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-01-trap-computer-networks-01-05",
+    "source": "domain-computer-networks-01",
+    "target": "trap-computer-networks-01-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-01-trap-computer-networks-01-08",
+    "source": "domain-computer-networks-01",
+    "target": "trap-computer-networks-01-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-02-trap-computer-networks-02-01",
+    "source": "domain-computer-networks-02",
+    "target": "trap-computer-networks-02-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-02-trap-computer-networks-02-08",
+    "source": "domain-computer-networks-02",
+    "target": "trap-computer-networks-02-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-02-trap-computer-networks-02-11",
+    "source": "domain-computer-networks-02",
+    "target": "trap-computer-networks-02-11",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-03-trap-computer-networks-03-01",
+    "source": "domain-computer-networks-03",
+    "target": "trap-computer-networks-03-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-03-trap-computer-networks-03-05",
+    "source": "domain-computer-networks-03",
+    "target": "trap-computer-networks-03-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-03-trap-computer-networks-03-08",
+    "source": "domain-computer-networks-03",
+    "target": "trap-computer-networks-03-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-04-trap-computer-networks-04-01",
+    "source": "domain-computer-networks-04",
+    "target": "trap-computer-networks-04-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-04-trap-computer-networks-04-05",
+    "source": "domain-computer-networks-04",
+    "target": "trap-computer-networks-04-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-04-trap-computer-networks-04-08",
+    "source": "domain-computer-networks-04",
+    "target": "trap-computer-networks-04-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-05-trap-computer-networks-05-01",
+    "source": "domain-computer-networks-05",
+    "target": "trap-computer-networks-05-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-05-trap-computer-networks-05-05",
+    "source": "domain-computer-networks-05",
+    "target": "trap-computer-networks-05-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-05-trap-computer-networks-05-07",
+    "source": "domain-computer-networks-05",
+    "target": "trap-computer-networks-05-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-05-trap-computer-networks-05-10",
+    "source": "domain-computer-networks-05",
+    "target": "trap-computer-networks-05-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-05-trap-computer-networks-05-13",
+    "source": "domain-computer-networks-05",
+    "target": "trap-computer-networks-05-13",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-05-trap-computer-networks-05-18",
+    "source": "domain-computer-networks-05",
+    "target": "trap-computer-networks-05-18",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-05-trap-computer-networks-05-22",
+    "source": "domain-computer-networks-05",
+    "target": "trap-computer-networks-05-22",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-06-trap-computer-networks-06-01",
+    "source": "domain-computer-networks-06",
+    "target": "trap-computer-networks-06-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-06-trap-computer-networks-06-05",
+    "source": "domain-computer-networks-06",
+    "target": "trap-computer-networks-06-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-07-trap-computer-networks-07-01",
+    "source": "domain-computer-networks-07",
+    "target": "trap-computer-networks-07-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-07-trap-computer-networks-07-08",
+    "source": "domain-computer-networks-07",
+    "target": "trap-computer-networks-07-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-computer-networks-07-trap-computer-networks-07-14",
+    "source": "domain-computer-networks-07",
+    "target": "trap-computer-networks-07-14",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-computer-networks-trap-computer-networks-08-01",
+    "source": "subj-computer-networks",
+    "target": "trap-computer-networks-08-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-computer-networks-trap-computer-networks-08-06",
+    "source": "subj-computer-networks",
+    "target": "trap-computer-networks-08-06",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-computer-networks-trap-computer-networks-08-12",
+    "source": "subj-computer-networks",
+    "target": "trap-computer-networks-08-12",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-computer-networks-trap-computer-networks-09-01",
+    "source": "subj-computer-networks",
+    "target": "trap-computer-networks-09-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-computer-networks-trap-computer-networks-09-13",
+    "source": "subj-computer-networks",
+    "target": "trap-computer-networks-09-13",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-01-trap-ai-ml-01-04",
+    "source": "domain-ai-ml-01",
+    "target": "trap-ai-ml-01-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-02-trap-ai-ml-02-01",
+    "source": "domain-ai-ml-02",
+    "target": "trap-ai-ml-02-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-02-trap-ai-ml-02-04",
+    "source": "domain-ai-ml-02",
+    "target": "trap-ai-ml-02-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-02-trap-ai-ml-02-09",
+    "source": "domain-ai-ml-02",
+    "target": "trap-ai-ml-02-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-03-trap-ai-ml-03-01",
+    "source": "domain-ai-ml-03",
+    "target": "trap-ai-ml-03-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-03-trap-ai-ml-03-06",
+    "source": "domain-ai-ml-03",
+    "target": "trap-ai-ml-03-06",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-03-trap-ai-ml-03-12",
+    "source": "domain-ai-ml-03",
+    "target": "trap-ai-ml-03-12",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-04-trap-ai-ml-04-01",
+    "source": "domain-ai-ml-04",
+    "target": "trap-ai-ml-04-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-04-trap-ai-ml-04-05",
+    "source": "domain-ai-ml-04",
+    "target": "trap-ai-ml-04-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-04-trap-ai-ml-04-14",
+    "source": "domain-ai-ml-04",
+    "target": "trap-ai-ml-04-14",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-05-trap-ai-ml-05-01",
+    "source": "domain-ai-ml-05",
+    "target": "trap-ai-ml-05-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-05-trap-ai-ml-05-04",
+    "source": "domain-ai-ml-05",
+    "target": "trap-ai-ml-05-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-05-trap-ai-ml-05-07",
+    "source": "domain-ai-ml-05",
+    "target": "trap-ai-ml-05-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-06-trap-ai-ml-06-01",
+    "source": "domain-ai-ml-06",
+    "target": "trap-ai-ml-06-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-06-trap-ai-ml-06-05",
+    "source": "domain-ai-ml-06",
+    "target": "trap-ai-ml-06-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-06-trap-ai-ml-06-09",
+    "source": "domain-ai-ml-06",
+    "target": "trap-ai-ml-06-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-07-trap-ai-ml-07-01",
+    "source": "domain-ai-ml-07",
+    "target": "trap-ai-ml-07-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-07-trap-ai-ml-07-05",
+    "source": "domain-ai-ml-07",
+    "target": "trap-ai-ml-07-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-07-trap-ai-ml-07-11",
+    "source": "domain-ai-ml-07",
+    "target": "trap-ai-ml-07-11",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-08-trap-ai-ml-08-01",
+    "source": "domain-ai-ml-08",
+    "target": "trap-ai-ml-08-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-08-trap-ai-ml-08-05",
+    "source": "domain-ai-ml-08",
+    "target": "trap-ai-ml-08-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-08-trap-ai-ml-08-12",
+    "source": "domain-ai-ml-08",
+    "target": "trap-ai-ml-08-12",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-09-trap-ai-ml-09-01",
+    "source": "domain-ai-ml-09",
+    "target": "trap-ai-ml-09-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-09-trap-ai-ml-09-05",
+    "source": "domain-ai-ml-09",
+    "target": "trap-ai-ml-09-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-10-trap-ai-ml-10-01",
+    "source": "domain-ai-ml-10",
+    "target": "trap-ai-ml-10-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-10-trap-ai-ml-10-04",
+    "source": "domain-ai-ml-10",
+    "target": "trap-ai-ml-10-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-10-trap-ai-ml-10-10",
+    "source": "domain-ai-ml-10",
+    "target": "trap-ai-ml-10-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-11-trap-ai-ml-11-01",
+    "source": "domain-ai-ml-11",
+    "target": "trap-ai-ml-11-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-11-trap-ai-ml-11-05",
+    "source": "domain-ai-ml-11",
+    "target": "trap-ai-ml-11-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-11-trap-ai-ml-11-09",
+    "source": "domain-ai-ml-11",
+    "target": "trap-ai-ml-11-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-12-trap-ai-ml-12-01",
+    "source": "domain-ai-ml-12",
+    "target": "trap-ai-ml-12-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-12-trap-ai-ml-12-05",
+    "source": "domain-ai-ml-12",
+    "target": "trap-ai-ml-12-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-12-trap-ai-ml-12-09",
+    "source": "domain-ai-ml-12",
+    "target": "trap-ai-ml-12-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-13-trap-ai-ml-13-01",
+    "source": "domain-ai-ml-13",
+    "target": "trap-ai-ml-13-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-13-trap-ai-ml-13-05",
+    "source": "domain-ai-ml-13",
+    "target": "trap-ai-ml-13-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-13-trap-ai-ml-13-10",
+    "source": "domain-ai-ml-13",
+    "target": "trap-ai-ml-13-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-14-trap-ai-ml-14-01",
+    "source": "domain-ai-ml-14",
+    "target": "trap-ai-ml-14-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-14-trap-ai-ml-14-05",
+    "source": "domain-ai-ml-14",
+    "target": "trap-ai-ml-14-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-14-trap-ai-ml-14-11",
+    "source": "domain-ai-ml-14",
+    "target": "trap-ai-ml-14-11",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-15-trap-ai-ml-15-01",
+    "source": "domain-ai-ml-15",
+    "target": "trap-ai-ml-15-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-15-trap-ai-ml-15-05",
+    "source": "domain-ai-ml-15",
+    "target": "trap-ai-ml-15-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-16-trap-ai-ml-16-01",
+    "source": "domain-ai-ml-16",
+    "target": "trap-ai-ml-16-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-16-trap-ai-ml-16-05",
+    "source": "domain-ai-ml-16",
+    "target": "trap-ai-ml-16-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-ai-ml-16-trap-ai-ml-16-12",
+    "source": "domain-ai-ml-16",
+    "target": "trap-ai-ml-16-12",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-ai-ml-trap-ai-ml-17-01",
+    "source": "subj-ai-ml",
+    "target": "trap-ai-ml-17-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-ai-ml-trap-ai-ml-17-07",
+    "source": "subj-ai-ml",
+    "target": "trap-ai-ml-17-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-subj-ai-ml-trap-ai-ml-17-10",
+    "source": "subj-ai-ml",
+    "target": "trap-ai-ml-17-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-01-trap-operating-systems-01-01",
+    "source": "domain-operating-systems-01",
+    "target": "trap-operating-systems-01-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-01-trap-operating-systems-01-06",
+    "source": "domain-operating-systems-01",
+    "target": "trap-operating-systems-01-06",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-02-trap-operating-systems-02-01",
+    "source": "domain-operating-systems-02",
+    "target": "trap-operating-systems-02-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-02-trap-operating-systems-02-05",
+    "source": "domain-operating-systems-02",
+    "target": "trap-operating-systems-02-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-02-trap-operating-systems-02-11",
+    "source": "domain-operating-systems-02",
+    "target": "trap-operating-systems-02-11",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-03-trap-operating-systems-03-01",
+    "source": "domain-operating-systems-03",
+    "target": "trap-operating-systems-03-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-03-trap-operating-systems-03-04",
+    "source": "domain-operating-systems-03",
+    "target": "trap-operating-systems-03-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-04-trap-operating-systems-04-01",
+    "source": "domain-operating-systems-04",
+    "target": "trap-operating-systems-04-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-04-trap-operating-systems-04-05",
+    "source": "domain-operating-systems-04",
+    "target": "trap-operating-systems-04-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-04-trap-operating-systems-04-10",
+    "source": "domain-operating-systems-04",
+    "target": "trap-operating-systems-04-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-05-trap-operating-systems-05-01",
+    "source": "domain-operating-systems-05",
+    "target": "trap-operating-systems-05-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-05-trap-operating-systems-05-04",
+    "source": "domain-operating-systems-05",
+    "target": "trap-operating-systems-05-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-05-trap-operating-systems-05-08",
+    "source": "domain-operating-systems-05",
+    "target": "trap-operating-systems-05-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-06-trap-operating-systems-06-01",
+    "source": "domain-operating-systems-06",
+    "target": "trap-operating-systems-06-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-06-trap-operating-systems-06-05",
+    "source": "domain-operating-systems-06",
+    "target": "trap-operating-systems-06-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-06-trap-operating-systems-06-09",
+    "source": "domain-operating-systems-06",
+    "target": "trap-operating-systems-06-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-06-trap-operating-systems-06-10",
+    "source": "domain-operating-systems-06",
+    "target": "trap-operating-systems-06-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-07-trap-operating-systems-07-01",
+    "source": "domain-operating-systems-07",
+    "target": "trap-operating-systems-07-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-07-trap-operating-systems-07-09",
+    "source": "domain-operating-systems-07",
+    "target": "trap-operating-systems-07-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-08-trap-operating-systems-08-01",
+    "source": "domain-operating-systems-08",
+    "target": "trap-operating-systems-08-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-08-trap-operating-systems-08-04",
+    "source": "domain-operating-systems-08",
+    "target": "trap-operating-systems-08-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-08-trap-operating-systems-08-11",
+    "source": "domain-operating-systems-08",
+    "target": "trap-operating-systems-08-11",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-09-trap-operating-systems-09-01",
+    "source": "domain-operating-systems-09",
+    "target": "trap-operating-systems-09-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-09-trap-operating-systems-09-05",
+    "source": "domain-operating-systems-09",
+    "target": "trap-operating-systems-09-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-operating-systems-09-trap-operating-systems-09-10",
+    "source": "domain-operating-systems-09",
+    "target": "trap-operating-systems-09-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-01-trap-cyber-security-01-01",
+    "source": "domain-cyber-security-01",
+    "target": "trap-cyber-security-01-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-01-trap-cyber-security-01-05",
+    "source": "domain-cyber-security-01",
+    "target": "trap-cyber-security-01-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-01-trap-cyber-security-01-08",
+    "source": "domain-cyber-security-01",
+    "target": "trap-cyber-security-01-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-02-trap-cyber-security-02-01",
+    "source": "domain-cyber-security-02",
+    "target": "trap-cyber-security-02-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-02-trap-cyber-security-02-04",
+    "source": "domain-cyber-security-02",
+    "target": "trap-cyber-security-02-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-02-trap-cyber-security-02-08",
+    "source": "domain-cyber-security-02",
+    "target": "trap-cyber-security-02-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-03-trap-cyber-security-03-01",
+    "source": "domain-cyber-security-03",
+    "target": "trap-cyber-security-03-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-03-trap-cyber-security-03-05",
+    "source": "domain-cyber-security-03",
+    "target": "trap-cyber-security-03-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-03-trap-cyber-security-03-08",
+    "source": "domain-cyber-security-03",
+    "target": "trap-cyber-security-03-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-04-trap-cyber-security-04-01",
+    "source": "domain-cyber-security-04",
+    "target": "trap-cyber-security-04-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-04-trap-cyber-security-04-08",
+    "source": "domain-cyber-security-04",
+    "target": "trap-cyber-security-04-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-04-trap-cyber-security-04-11",
+    "source": "domain-cyber-security-04",
+    "target": "trap-cyber-security-04-11",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-05-trap-cyber-security-05-01",
+    "source": "domain-cyber-security-05",
+    "target": "trap-cyber-security-05-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-05-trap-cyber-security-05-04",
+    "source": "domain-cyber-security-05",
+    "target": "trap-cyber-security-05-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-05-trap-cyber-security-05-07",
+    "source": "domain-cyber-security-05",
+    "target": "trap-cyber-security-05-07",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-06-trap-cyber-security-06-01",
+    "source": "domain-cyber-security-06",
+    "target": "trap-cyber-security-06-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-06-trap-cyber-security-06-09",
+    "source": "domain-cyber-security-06",
+    "target": "trap-cyber-security-06-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-06-trap-cyber-security-06-15",
+    "source": "domain-cyber-security-06",
+    "target": "trap-cyber-security-06-15",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-07-trap-cyber-security-07-01",
+    "source": "domain-cyber-security-07",
+    "target": "trap-cyber-security-07-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-07-trap-cyber-security-07-05",
+    "source": "domain-cyber-security-07",
+    "target": "trap-cyber-security-07-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-07-trap-cyber-security-07-10",
+    "source": "domain-cyber-security-07",
+    "target": "trap-cyber-security-07-10",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-08-trap-cyber-security-08-01",
+    "source": "domain-cyber-security-08",
+    "target": "trap-cyber-security-08-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-08-trap-cyber-security-08-04",
+    "source": "domain-cyber-security-08",
+    "target": "trap-cyber-security-08-04",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-08-trap-cyber-security-08-09",
+    "source": "domain-cyber-security-08",
+    "target": "trap-cyber-security-08-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-09-trap-cyber-security-09-01",
+    "source": "domain-cyber-security-09",
+    "target": "trap-cyber-security-09-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-09-trap-cyber-security-09-05",
+    "source": "domain-cyber-security-09",
+    "target": "trap-cyber-security-09-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-09-trap-cyber-security-09-09",
+    "source": "domain-cyber-security-09",
+    "target": "trap-cyber-security-09-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-10-trap-cyber-security-10-01",
+    "source": "domain-cyber-security-10",
+    "target": "trap-cyber-security-10-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-10-trap-cyber-security-10-05",
+    "source": "domain-cyber-security-10",
+    "target": "trap-cyber-security-10-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-10-trap-cyber-security-10-11",
+    "source": "domain-cyber-security-10",
+    "target": "trap-cyber-security-10-11",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-11-trap-cyber-security-11-01",
+    "source": "domain-cyber-security-11",
+    "target": "trap-cyber-security-11-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-11-trap-cyber-security-11-05",
+    "source": "domain-cyber-security-11",
+    "target": "trap-cyber-security-11-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-11-trap-cyber-security-11-09",
+    "source": "domain-cyber-security-11",
+    "target": "trap-cyber-security-11-09",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-12-trap-cyber-security-12-01",
+    "source": "domain-cyber-security-12",
+    "target": "trap-cyber-security-12-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-12-trap-cyber-security-12-08",
+    "source": "domain-cyber-security-12",
+    "target": "trap-cyber-security-12-08",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-12-trap-cyber-security-12-14",
+    "source": "domain-cyber-security-12",
+    "target": "trap-cyber-security-12-14",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-13-trap-cyber-security-13-01",
+    "source": "domain-cyber-security-13",
+    "target": "trap-cyber-security-13-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-13-trap-cyber-security-13-05",
+    "source": "domain-cyber-security-13",
+    "target": "trap-cyber-security-13-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-13-trap-cyber-security-13-13",
+    "source": "domain-cyber-security-13",
+    "target": "trap-cyber-security-13-13",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-14-trap-cyber-security-14-01",
+    "source": "domain-cyber-security-14",
+    "target": "trap-cyber-security-14-01",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-14-trap-cyber-security-14-05",
+    "source": "domain-cyber-security-14",
+    "target": "trap-cyber-security-14-05",
+    "relation": "HAS_TRAP"
+  },
+  {
+    "id": "edge-trap-domain-cyber-security-14-trap-cyber-security-14-11",
+    "source": "domain-cyber-security-14",
+    "target": "trap-cyber-security-14-11",
+    "relation": "HAS_TRAP"
+  }
+]

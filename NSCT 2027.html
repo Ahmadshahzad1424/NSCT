@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light dark"/>
+<link rel="icon" href="data:,"/>
+<title>NSCT 2027 — Research Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f7f4; --surface:#ffffff; --surface2:#eef2ee; --ink:#13211c; --muted:#5b6b62; --line:#dde3dd;
+  --accent:#0fJ6b4f; --accent2:#e8f3ed; --amber:#92400e; --amber-bg:#fef3c7; --red:#991b1b; --red-bg:#fef2f2;
+  --teal:#0f766e;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f1512; --surface:#171f1a; --surface2:#1e2a22; --ink:#e8efe9; --muted:#9db0a3; --line:#2a3a2f; --accent:#4ade80; --accent2:#1a2e22; --amber-bg:#2e2106; --red-bg:#2e1212; }
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px 64px}
+.topnav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topnav-inner{max-width:1080px;margin:0 auto;padding:10px 20px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.topnav a{font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);padding:9px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);min-height:36px;display:inline-flex;align-items:center}
+.topnav a:first-child{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.hero{padding:36px 0 8px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--accent)}
+h1{font-family:"Newsreader",serif;font-size:clamp(42px,7vw,72px);line-height:.95;letter-spacing:-.02em;margin:10px 0 14px}
+h1 span{display:block;font-weight:600;color:var(--muted);font-size:.52em;letter-spacing:-.01em;margin-top:6px}
+.lead{font-size:18px;max-width:720px;color:#2f3f36}
+@media(prefers-color-scheme:dark){.lead{color:#cbd8ce}}
+.meta{font-size:13px;color:var(--muted);margin-top:10px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px}
+.stat b{font-size:22px;line-height:1;display:block}
+.stat span{font-size:13px;color:var(--muted)}
+.badge{display:inline-flex;align-items:center;padding:4px 9px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.badge-tent{background:var(--amber-bg);color:var(--amber);border:1px solid #f59e0b33}
+.badge-conf{background:var(--accent2);color:var(--accent);border:1px solid #0f6b4f33}
+.badge-unc{background:#f1f5f9;color:#475569;border:1px solid var(--line)}
+@media(prefers-color-scheme:dark){.badge-unc{color:#cbd5e1}}
+.alert{border-radius:14px;padding:16px 18px;margin:16px 0;border:1px solid}
+.alert-amber{background:var(--amber-bg);border-color:#f59e0b44}
+.alert-red{background:var(--red-bg);border-color:#ef444444}
+.alert b{display:block;margin-bottom:4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card h3{margin:0 0 8px;font-size:16px}
+h2{font-family:"Newsreader",serif;font-size:34px;line-height:1.05;margin:48px 0 6px;letter-spacing:-.02em}
+h2 + p{color:var(--muted);max-width:700px;margin-top:6px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14px}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tr:last-child td{border-bottom:none}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:14px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px}
+.step i{width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:13px;margin-bottom:8px}
+.step p{font-size:13px;margin:0;color:var(--muted)} .step b{color:var(--ink);font-size:14px}
+.syllabus{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.syl{border:1px solid var(--line);background:var(--surface);border-radius:14px;overflow:hidden}
+.syl summary{list-style:none;cursor:pointer;padding:14px 16px;display:grid;grid-template-columns:36px 1fr auto;gap:12px;align-items:center;min-height:56px}
+.syl summary::-webkit-details-marker{display:none}
+.syl-num{font-weight:800;color:var(--muted);font-size:13px}
+.bar{height:8px;background:var(--surface2);border-radius:999px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:999px}
+.syl-body{padding:0 16px 16px 64px;color:var(--muted);font-size:14px}
+.weight{font-weight:800;white-space:nowrap}
+.bars{ background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.barrow{display:grid;grid-template-columns:170px 1fr 52px;gap:12px;align-items:center;padding:7px 0;font-size:13px}
+.barrow .track{height:10px;background:var(--surface2);border-radius:999px;overflow:hidden}
+.barrow .fill{height:100%;background:var(--teal)} .barrow.low .fill{background:#dc2626} .barrow.mid .fill{background:#d97706}
+.checklist{list-style:none;padding:0;margin:12px 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.checklist li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px 12px 38px;position:relative;font-size:14px}
+.checklist li::before{content:"✓";position:absolute;left:12px;top:11px;width:18px;height:18px;border-radius:50%;background:var(--accent);color:white;display:grid;place-items:center;font-size:11px;font-weight:800}
+.source{font-size:12px;color:var(--muted)}
+.pillrow{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.pill{font-size:13px;padding:8px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+@media(max-width:800px){ .stats{grid-template-columns:1fr 1fr} .grid2,.checklist{grid-template-columns:1fr} .steps{grid-template-columns:1fr 1fr} .barrow{grid-template-columns:120px 1fr 44px} .syl-body{padding-left:16px} }
+</style>
+</head>
+<body>
+<nav class="topnav"><div class="topnav-inner">
+<a href="#top">NSCT 2027</a><a href="#who">Who must sit it</a><a href="#syllabus">Syllabus</a><a href="#scoring">Scoring truth-check</a><a href="#results2026">2026 results</a><a href="#prep">Preparation</a><a href="#links">Official links</a>
+</div></nav>
+
+<div class="wrap" id="top">
+<header class="hero">
+<div class="eyebrow">HEC Pakistan • Research read 19 November 2026</div>
+<h1>NSCT 2027 <span>National Skill Competency Test — what is confirmed, what is still tentative, and what 2026 taught us.</span></h1>
+<p class="lead">A free, computer-based MCQ test for final-year computing graduates, run by HEC and conducted by Virtual University. It benchmarks practical skill against industry needs — not just theory. Participation is mandatory. A published “fail = no degree” rule was not found.</p>
+<p class="meta">Sources are named with each claim below. Tentative means announced but not yet finalised by HEC. This page is a snapshot of research read on 19 Nov 2026.</p>
+
+<div class="stats">
+<div class="stat"><b>23–24 Jan 2027</b><span>Tentative dates — Sat–Sun <span class="badge badge-tent">Tentative</span></span></div>
+<div class="stat"><b>100+ locations</b><span>Nationwide, computer-based test (CBT)</span></div>
+<div class="stat"><b>7th &amp; 8th sem</b><span>All computing / IT students — no exemption</span></div>
+<div class="stat"><b>~9–10 weeks</b><span>From 19 Nov 2026 to the tentative test</span></div>
+</div>
+
+<div class="alert alert-amber"><b>⚠ Portal check — 19 Nov 2026</b> <code>nsct.hec.gov.pk</code> would not resolve in the research browser (DNS failure). NSCT Prep also reported it unreachable on 12 Nov 2026. Use HEC’s main site and your university focal person as the working channels for now, and re-check the portal before relying on any date or rule. <span class="source">Source: research verification, 19 Nov 2026.</span></div>
+
+<div class="alert alert-red"><b>For University of Agriculture, Peshawar students — read this</b> UAP was named among the 44 institutions where HEC temporarily froze fresh computing admissions in June 2026 after the first NSCT. Posts on UAP’s own ICS/IT Facebook pages (10 Sept 2026) claim the ban was later lifted after a 2 Sept 2026 HEC review — but no HEC web page confirming UAP’s clearance was found. Verify directly with UAP / HEC; do not rely on the Facebook claim alone. Khyber Pakhtunkhwa’s 2026 pass rate was 30.2%, the second-lowest region. <span class="source">Sources: The News 23 Jun 2026; IlmkiDunya; BeyondTaleem; UAP ICS/IT Facebook posts 10 Sept 2026 (unconfirmed clearance).</span></div>
+</header>
+
+<section>
+<h2>What it is, who runs it, and why it exists</h2>
+<p>HEC describes NSCT as a landmark initiative to align academic outcomes with the global technology sector and improve employability and market readiness.</p>
+<div class="grid2">
+<div class="card"><h3>Owner &amp; testing body</h3><p><strong>Owner / announcer:</strong> Higher Education Commission (HEC) Pakistan.<br><strong>Conducted by:</strong> Virtual University of Pakistan (VU) — ran the control centre in Islamabad in April 2026. Contact on the 2026 portal: <code>nsct@vu.edu.pk</code>.<br><strong>Partners:</strong> MoITT, PSEB, P@SHA, NCEAC — plus the Education Testing Council (ETC) added in the 2027 announcement.</p><p class="source">HEC, 4 Mar 2026; APP, 10 Nov 2026 via TezKhabar.</p></div>
+<div class="card"><h3>Why it was created</h3><p>Created on the Prime Minister’s directives, via PSEB, after consultation with vice-chancellors in November 2025. The aim was to close the industry–academia skill gap: degrees were not reliably showing the practical skills employers need. HEC also uses it to benchmark and tier universities and to build a national talent pool.</p><p>Competency areas were finalised by a Technical Committee led by P@SHA, with industry, academia and accreditation bodies.</p><p class="source">The News, 25 Feb 2026; HEC, Mar 2026; NSCT portal text via search index.</p></div>
+</div>
+<div class="pillrow"><span class="pill">Free in 2026 — no 2027 fee announced</span><span class="pill">Described as biannual in The News (Feb 2026) — no HEC confirmation of a second 2027 sitting found</span><span class="pill">First sitting: April 2026</span></div>
+<blockquote style="margin:16px 0;padding:16px 18px;border-left:4px solid var(--accent);background:var(--surface);border-radius:0 12px 12px 0">“The NSCT has been introduced to assess the practical skills and professional competency of graduating students, and not just their theoretical knowledge.”<br><span class="source">— APP, 10 Nov 2026, via TezKhabar</span></blockquote>
+</section>
+
+<section id="who">
+<h2>Who must take it in 2027</h2>
+<p>Confirmed in APP (10 Nov 2026), HEC LinkedIn / Facebook (7 Nov 2026) and the Pakadmissions reproduction of the HEC advertisement (7 Nov 2026).</p>
+<table>
+<tr><th style="width:28%">Criterion</th><th>Rule</th></tr>
+<tr><td><strong>Semester</strong></td><td><strong>All 7th- and 8th-semester students</strong> of eligible programmes. “Participation is mandatory for all 7th and 8th semester students… No eligible student will be exempted.”</td></tr>
+<tr><td><strong>Programmes</strong></td><td>Computing and IT-related degrees at HEC-recognised universities — named in HEC notices: <strong>Computer Science, Information Technology, Software Engineering, Artificial Intelligence, Data Science</strong> and other relevant computing programmes.</td></tr>
+<tr><td><strong>Campuses</strong></td><td>Main campuses, sub-campuses, constituent colleges <strong>and affiliated colleges</strong> — all covered.</td></tr>
+<tr><td><strong>Not yet</strong></td><td>Semesters 1–6 sit it later, when they reach 7th / 8th semester. The test is treated as a once-per-cohort assessment in secondary guidance (Devdiary); HEC does not spell out the once-only point explicitly.</td></tr>
+<tr><td><strong>Borderline</strong></td><td>Computer Engineering / related programmes are usually counted as computing, but this is <strong>not stated in the 2027 notice</strong> — confirm with your departmental focal person. Non-computing degrees are not included.</td></tr>
+</table>
+<p style="margin-top:12px"><strong>Consequence of non-participation:</strong> HEC’s 2026 notices say universities must ensure full participation, and institutions failing to facilitate registration are placed below the lowest performance category in national benchmarking. No HEC rule was found saying non-attendance alone cancels an individual degree — but attendance is mandatory, so do not skip it.</p>
+</section>
+
+<section>
+<h2>Dates, format &amp; registration</h2>
+<div class="grid2">
+<div class="card"><h3>Dates — tentative, not final</h3><p><strong>23–24 January 2027 (Saturday–Sunday)</strong> — you are assigned a slot on <em>one</em> of the two days. Final schedule not yet published as of 19 Nov 2026.</p><p><strong>Registration deadline: not announced by HEC</strong> as of 19 Nov 2026. Focus Pakistan (9 Nov) and NiFT (16 Nov) both say to ignore unofficial deadlines.</p><p>⚠️ Pakadmissions’ index lists “15-Jan-2027” with no source on the advertisement page itself. Treat that as an aggregator listing only, <strong>not</strong> a confirmed HEC deadline.</p><p class="source">HEC LinkedIn 7 Nov 2026; APP 10 Nov 2026; ProPakistani 8 Nov 2026.</p></div>
+<div class="card"><h3>Format — 2026 known, 2027 not yet published</h3>
+<table style="border:none">
+<tr><td>Mode</td><td><strong>CBT, English, MCQs</strong> — CBT confirmed for 2027</td></tr>
+<tr><td>Questions</td><td>100 MCQs in 2026 — <em>not published for 2027</em></td></tr>
+<tr><td>Duration</td><td>120 minutes in 2026 — <em>not published for 2027</em></td></tr>
+<tr><td>Total marks</td><td>100 in 2026 — <em>not published for 2027</em></td></tr>
+<tr><td>Centres</td><td>165 centres / 112 cities in 2026 → <strong>100+ locations</strong> announced for 2027; no centre list published yet</td></tr>
+</table><p class="source">2026 format: Ezitech citing ProPakistani 19 May 2026; TestPointPk paper-pattern table (unofficial).</p></div>
+</div>
+
+<h3 style="margin-top:24px">Registration — through the university (2026 model; 2027 process not yet detailed)</h3>
+<div class="steps">
+<div class="step"><i>1</i><p><b>Focal person</b><br>University nominates an NSCT focal person per department / university.</p></div>
+<div class="step"><i>2</i><p><b>Candidate list</b><br>Focal person collects student data and submits lists to the portal. Students do not self-register in the official model.</p></div>
+<div class="step"><i>3</i><p><b>Verify profile</b><br>Students verified profiles on the portal in 2026 (40,784 completed registration).</p></div>
+<div class="step"><i>4</i><p><b>Roll number slip</b><br>Issued online — exact timing and centre allocation are on the slip.</p></div>
+<div class="step"><i>5</i><p><b>Centre query?</b><br>If you’ll be in a different city on test day, raise it with the focal person during registration.</p></div>
+</div>
+<div class="alert alert-amber"><b>Conflicting claim to ignore for now</b> NSCT Prep’s 2027 page describes self-registration (create an account, choose a test city, download admit card). That conflicts with the focal-person model in HEC’s notices, and NSCT Prep is independent, not HEC. Follow the focal person until HEC confirms otherwise. <span class="source">Source: nsctprep.dev/nsct-2027 vs HEC Mar 2026 notices.</span></div>
+<p><strong>Ask your department this week:</strong> (a) Who is the NSCT focal person? (b) Is your name on the candidate list? (c) What is the internal data-submission deadline? (d) When / how will the roll number slip be issued? (e) Which centre are you assigned to?</p>
+</section>
+
+<section id="syllabus">
+<h2>The 10 competency areas</h2>
+<p>From HEC’s “Areas of Competencies for National Skill Competency Test” document linked from <code>nsct.hec.gov.pk/AreasOfCompetencies</code>. The portal could not be re-verified live on 19 Nov 2026, so treat this as the <strong>official 2026 framework, not yet re-confirmed for 2027</strong> — HEC’s November 2026 announcement does not restate a syllabus. Weightage is a share of the test, not a guaranteed question count. Tap an area to see what it covers.</p>
+
+<div class="syllabus" id="sylList"></div>
+<p class="source">Weightage reproduced identically by NSCT Prep, T4Tutorials, TestPointPk, Gist, Devdiary and GeneratePaper, and matching HEC’s 2026 result reporting. Topic lists as in the HEC Areas document, reproduced at T4Tutorials / TestPointPk. Total topics: 149.</p>
+</section>
+
+<section id="scoring">
+<h2>Scoring — confirmed vs rumour</h2>
+<p>The most misunderstood part. Read the verdict, not the headline you saw on social media.</p>
+<table>
+<tr><th>Claim</th><th style="width:170px">Verdict</th><th>Evidence</th></tr>
+<tr><td>Participation is mandatory for 7th / 8th-semester computing students</td><td><span class="badge badge-conf">✓ Confirmed</span></td><td>APP 10 Nov 2026; HEC social 7 Nov 2026; HEC Mar 2026</td></tr>
+<tr><td>Failing blocks graduation / no degree without passing</td><td><span class="badge" style="background:var(--red-bg);color:var(--red)">✕ Not confirmed</span></td><td>No HEC page states it. Learnzeo FAQ &amp; Devdiary both say HEC has published no such rule. “Compulsory for degree completion” phrasing appears only in secondary outlets (Result.pk, Bloom Pakistan), not in the APP / HEC text verified here.</td></tr>
+<tr><td>Pass mark = 50 / 100</td><td><span class="badge badge-tent">⚠ Inferred</span></td><td>HEC’s overview puts 61.4% in the “F bracket” — consistent with F = &lt;50 — and all pass-rate reporting fits a 50 threshold. But NSCT Prep and Ezitech both note: no official pass mark has been published. Use 50 as a working target, not a guaranteed rule.</td></tr>
+<tr><td>Grading bands A ≥80, B 68–&lt;80, C 58–&lt;68, D 50–&lt;58, F &lt;50</td><td><span class="badge badge-unc">Unconfirmed</span></td><td>Single secondary source (Learnzeo), uncited. Those cut-points exactly match HEC’s general semester-system grade boundaries — they may be borrowed, not NSCT-specific.</td></tr>
+<tr><td>Result = score /100 + percentile + per-area scores</td><td><span class="badge badge-conf">✓ Confirmed</span></td><td>HEC result page structure: 10 area scores, Marks Obtained /100, Percentile, checked by CNIC.</td></tr>
+<tr><td>No negative marking</td><td><span class="badge badge-unc">Unconfirmed</span></td><td>Only TestPointPk (unofficial) says “No”. No HEC source found. Check the roll slip / on-screen instructions on test day.</td></tr>
+<tr><td>1 academic credit for qualifying students</td><td><span class="badge badge-conf">✓ 2026 only</span></td><td>HEC 4 Mar, 8 Mar &amp; 6 Apr 2026. “Qualifying” threshold is not defined. Not yet confirmed for 2027.</td></tr>
+<tr><td>Joint HEC–PSEB–P@SHA certificate for high achievers</td><td><span class="badge badge-conf">✓ 2026 only</span></td><td>HEC Mar–Apr 2026 (wording varies). 2027: not yet confirmed — Focus Pakistan flags this explicitly.</td></tr>
+<tr><td>National Talent Pool visible to employers</td><td><span class="badge badge-conf">✓ 2026 only</span></td><td>HEC 2026. P@SHA launched an “NSCT 2026 Talent Placement” programme in Oct 2026 (CW Pakistan, 24 Oct 2026).</td></tr>
+<tr><td>Internship / apprenticeship priority + certification pathways</td><td><span class="badge badge-conf">✓ 2026 only</span></td><td>HEC 4 Mar 2026, for qualifying students. 2027: not yet confirmed.</td></tr>
+</table>
+<div class="card" style="margin-top:14px"><strong>Bottom line:</strong> Aim for ≥50 as the working benchmark, and realistically 60–70+ to be safely in “qualifying” territory — the threshold is undefined and the 2026 national average was only 46.28. The documented consequence of a low score fell on the <em>institution</em> (benchmarking, admissions freeze), not on a published rule withholding an individual degree. Attendance, however, is mandatory.</div>
+</section>
+
+<section id="results2026">
+<h2>What happened in April 2026 — the first NSCT</h2>
+<p>Test: 4–5 April 2026 (Sat–Sun), CBT, free, conducted by VU. Results announced 17 June 2026.</p>
+<div class="stats">
+<div class="stat"><b>33,038</b><span>Appeared — 81% of 40,784 registered (57,241 records uploaded; 46,155 started sign-up)</span></div>
+<div class="stat"><b>46.28 / 100</b><span>National average. Most students scored 40–49.</span></div>
+<div class="stat"><b>61.4%</b><span>In the F bracket (&lt;50)</span></div>
+<div class="stat"><b>165 / 112</b><span>Centres / cities (HEC result-page figures — other reports give conflicting counts; see note)</span></div>
+</div>
+<p class="source">⚠ Conflicting scale figures exist: ProPakistani / EduVision say 188 universities, 122 cities; HEC Chairman (20 May 2026) said 33,000 students of 199 universities at 162 centres in 116 cities. Figures above are the HEC result-page / overview-report figures.</p>
+
+<div class="grid2">
+<div class="bars"><h3 style="margin-top:0">2026 subject averages (%) — where students were weakest</h3><div id="subjBars"></div><p class="source">HEC Overview Report via ProPakistani 17 Jun 2026 &amp; Learnzeo. Cognitive split: Understanding 49.5%, Application 45.1%, Analysis 44.8% — analysis questions were hardest.</p></div>
+<div class="bars"><h3 style="margin-top:0">2026 pass rates by region (%)</h3><div id="provBars"></div><p class="source">Only Islamabad was above 50%. KP: 30.2%.</p>
+<h3>Top institutions by pass rate</h3><p style="font-size:14px;line-height:1.9">Habib University 96.5% · ITU Punjab 90.4% · FAST-NUCES 89.5% · NUST 89.2% · GIKI 88.1% · NED 84.1% · UET Lahore 82.1%<br><span class="source">Learnzeo (secondary). Top scorers: 1st — University of Sindh, Jamshoro, 97/100; joint 2nd — Virtual University &amp; University of Swat, 96 each.</span></p></div>
+</div>
+
+<div class="card" style="margin-top:16px">
+<h3>The bottom-20% list &amp; the 44-institution admissions freeze</h3>
+<p>HEC published a “Bottom 20% Institutions in the NSCT” list. On <strong>22–23 June 2026</strong> HEC temporarily halted <strong>fresh admissions / intake in computing programmes at 44 institutions</strong>, pending review / audit and approval. It covered CS, SE, IT, AI, Data Science, Cyber Security and related programmes — <strong>fresh admissions only</strong>; current students’ degrees were not reported cancelled, and non-computing programmes were unaffected. It was described as a temporary quality-assurance measure, not a permanent closure.</p>
+<p><strong>UAP was named in the 44.</strong> KP had 14 institutions on the list, the most of any region. Note a count discrepancy: Pakera noted the bottom-20% list held 45 institutions on 8 Oct 2026 vs 44 in the freeze — do not quote 45 as the freeze number.</p>
+<p><strong>2 Sept 2026 follow-up (reported, not on HEC website):</strong> An HEC letter (Director QA Irfan Ullah) reproduced in Facebook posts says six institutions were formally prohibited from further intake until deficiencies were corrected: Alhamd Islamic University Islamabad, MNS UET Multan, University of Jhang, Preston University Islamabad, BRAINS Institute Peshawar, and SBBUVAS Sakrand. UAP is not on that six-list in those posts — but, as above, UAP’s clearance itself remains Facebook-only and unconfirmed on HEC’s site.</p>
+<p>Whether 2027 results will trigger fresh suspensions: <strong>HEC has not said</strong> (Focus Pakistan, 9 Nov 2026).</p>
+<p class="source">The News 23 Jun 2026; IlmkiDunya; BeyondTaleem; Facebook reproductions of the 2 Sept 2026 HEC letter.</p>
+</div>
+
+<div class="card" style="margin-top:12px"><h3>Lessons from 2026</h3><ul style="margin:6px 0;padding-left:18px">
+<li><strong>Core theory decays:</strong> OS, Networks, DSA and Databases scored lowest — they are taught early and then forgotten.</li>
+<li><strong>Analysis beats recall:</strong> analysis-level questions (44.8%) lagged understanding (49.5%).</li>
+<li><strong>Attendance matters:</strong> 19% of registered students never appeared (7,746 no-shows).</li>
+<li><strong>Institutional stakes are real:</strong> a weak cohort can freeze a department’s next intake.</li>
+<li>Students reported the April 2026 paper as unexpectedly difficult / industry-level (social-media comments, anecdotal — not verified, but consistent with the low average).</li>
+</ul></div>
+</section>
+
+<section id="prep">
+<h2>Preparation guidance — general</h2>
+<p>Prioritise by two lenses together: <strong>weightage</strong> (where the marks are) and <strong>2026 national weakness</strong> (where others lost marks). No official past or model paper exists — see the caution box below.</p>
+<table>
+<tr><th style="width:110px">Priority</th><th>Area</th><th>What to focus on</th></tr>
+<tr><td><strong>1</strong></td><td><strong>Problem Solving &amp; Analytical (20%)</strong></td><td>Double weight; 2026 avg only 49.1%. Logical &amp; quantitative reasoning, algorithmic thinking, complexity / Big-O, debugging, data-driven problem solving. Timed practice, not just reading.</td></tr>
+<tr><td><strong>2</strong></td><td><strong>AI / ML &amp; Data Analytics (10%)</strong></td><td>2026 avg 50.8% (2nd highest). Supervised / unsupervised, ensemble, evaluation (precision / recall / F1, ROC, cross-validation, overfitting, bias–variance), feature engineering, deep learning basics, NLP, computer vision, Python for AI, MLOps basics, AI ethics.</td></tr>
+<tr><td><strong>3</strong></td><td><strong>Programming (10%) + DSA (10%)</strong></td><td>Code traces in C++ / Java / Python, OOP, memory &amp; exception handling; arrays, linked lists, stacks / queues, trees, graphs, sorting / searching, hashing, Big-O. DSA 2026 avg was 40.2% — a differentiator.</td></tr>
+<tr><td><strong>4</strong></td><td><strong>Operating Systems (5%) + Networks &amp; Cloud (10%)</strong></td><td>Lowest 2026 averages (33.8% / 39.6%) — high return per hour. Processes / threads, CPU scheduling, deadlocks, memory / paging; OSI / TCP-IP, subnetting, DNS, HTTP, cloud models (IaaS / PaaS / SaaS).</td></tr>
+<tr><td><strong>5</strong></td><td><strong>Databases (10%) + Software Engineering (10%)</strong></td><td>SQL joins, GROUP BY, normalisation to 3NF, keys, transactions / ACID, indexing; SDLC models, Agile / Scrum, UML, testing types, Git. Databases 2026 avg 42.3%.</td></tr>
+<tr><td><strong>6</strong></td><td><strong>Web (10%) + Cyber Security (5%)</strong></td><td>HTML / CSS / JS basics, HTTP methods &amp; status codes, REST APIs; CIA triad, SQL injection / XSS / phishing, hashing vs encryption, authentication. Web was the highest-scoring area (54.1%) — cover basics, don’t over-invest.</td></tr>
+</table>
+<p style="font-size:14px;margin-top:10px"><strong>Time-split rule of thumb:</strong> allocate study time roughly by weightage, then shift about 30% of time from your strongest areas to your weakest. Use your own course notes and slides first — the test checks what a computing degree should already teach — and practise reading code on screen under time pressure.</p>
+
+<div class="grid2" style="margin-top:16px">
+<div class="card"><h3>Closest official material</h3><ul style="padding-left:18px;margin:6px 0">
+<li>HEC <strong>Areas of Competencies</strong> document — the syllabus itself (topic lists in the syllabus section above).</li>
+<li>HEC <strong>NSCT 2026 Overview Report &amp; result tables</strong> — use the subject averages as your diagnostic.</li>
+<li>Your own university course material.</li>
+</ul><p class="source">No official past / model paper was found. Ezitech, Devdiary and NSCT Prep all agree HEC has not published one; April 2026 was the first sitting.</p></div>
+<div class="card"><h3>Unofficial practice banks — practice only</h3><ul style="padding-left:18px;margin:6px 0">
+<li><a href="https://www.nsctprep.dev/" target="_blank" rel="noopener">NSCT Prep</a> — free, 26,342 MCQs across 149 topics; independent, explicitly not affiliated with HEC / VU / P@SHA.</li>
+<li>GitHub community bank cited by Devdiary: <code>github.com/C0de-N1nja/NSCT-Preparation</code> (2,000+ MCQs).</li>
+<li><a href="https://dev.to/muhammad_rehan_2412/nsct-2026-complete-preparation-guide-free-mcq-bank-study-resources-all-10-subjects-2763" target="_blank" rel="noopener">Dev.to NSCT guide</a> — 2,170+ MCQ bank.</li>
+<li><a href="https://t4tutorials.pk/nsct-mcqs-syllabus/" target="_blank" rel="noopener">T4Tutorials</a> — free MCQs / lectures; PDF book sold for 500 PKR.</li>
+<li><a href="https://testpointpk.com/v2.testpoint.pk/public/paper-mcqs/6598/nsct-syllabus" target="_blank" rel="noopener">TestPointPk</a> — syllabus + “guess paper” + PDFs.</li>
+</ul><p class="source">All unofficial — verify answers against course notes; they may contain errors.</p></div>
+</div>
+
+<div class="alert alert-amber"><b>Treat with caution</b> (i) Any “past paper” or “leaked paper” — none is official. (ii) “Guess papers” and paid PDFs promising the actual paper. (iii) Definitive pass-mark / negative-marking rules on prep sites — mostly uncited (see scoring section). (iv) “Fail = no degree” posts. (v) The Pakadmissions 15 Jan 2027 “deadline”. (vi) Social-media reels summarising the test — orientation, not a source. (vii) The Facebook claim that UAP’s ban was lifted.</div>
+
+<h3 style="margin-top:22px">General preparation checklist</h3>
+<ul class="checklist">
+<li><strong>Find your focal person</strong> and confirm your name is on the candidate list; ask the internal data-submission deadline.</li>
+<li><strong>Ask about the roll number slip</strong> — when / how it is issued and which centre you are assigned to; flag now if you’ll be in another city on 23–24 Jan.</li>
+<li><strong>Do not pay anyone</strong> for registration (free in 2026; no 2027 fee announced) or for “leaked” / “past” papers.</li>
+<li><strong>Run a diagnostic:</strong> one timed 100-question set in 120 minutes, on screen; score by area; name your 3 weakest areas.</li>
+<li><strong>Prioritise Problem Solving daily</strong> — it is 20% of the test: logic, quantitative, algorithmic thinking, Big-O, debugging.</li>
+<li><strong>Secure your strongest area</strong> — revise evaluation metrics, overfitting, supervised / unsupervised and deep-learning basics so it banks marks.</li>
+<li><strong>Fix the weak core:</strong> OS, Networks, DSA and Databases — the four lowest-scoring areas nationally in 2026.</li>
+<li><strong>Cover, don’t over-study:</strong> Web, SE and Cyber Security basics — HTTP / REST, SDLC / Agile / UML / testing / Git, CIA triad and common attacks.</li>
+<li><strong>Use course notes first;</strong> use MCQ banks only as timed practice and double-check answers.</li>
+<li><strong>Do timed mocks</strong> before the test and review every wrong answer with a one-line rule.</li>
+<li><strong>Target:</strong> ≥50/100 as the working benchmark; aim higher (65–75+) to be safely “qualifying” — the threshold is undefined.</li>
+<li><strong>Test day:</strong> bring CNIC + roll number slip, arrive early, and check the on-screen instructions on negative marking before deciding whether to attempt every question.</li>
+<li><strong>Re-check weekly until January:</strong> <code>nsct.hec.gov.pk</code>, <code>hec.gov.pk</code> announcements, and your university notice board — dates are tentative and the centre list, deadline and 2027 format are still unpublished.</li>
+<li><strong>After the test:</strong> save your result (score /100, per-area scores, percentile) — a strong percentile is CV material for employer applications.</li>
+</ul>
+</section>
+
+<section>
+<h2>Confirmed vs unconfirmed — at a glance</h2>
+<table>
+<tr><th>Fact</th><th style="width:210px">Status</th></tr>
+<tr><td>HEC-owned, VU-conducted; MoITT / PSEB / P@SHA / NCEAC partners</td><td><span class="badge badge-conf">Confirmed</span></td></tr>
+<tr><td>2027 dates 23–24 Jan 2027; CBT; 100+ locations</td><td><span class="badge badge-tent">Announced — tentative</span></td></tr>
+<tr><td>Mandatory for all 7th / 8th-semester computing students, all campus types</td><td><span class="badge badge-conf">Confirmed</span></td></tr>
+<tr><td>Registration via university focal person; roll slip online</td><td><span class="badge badge-conf">Confirmed 2026; assumed 2027</span></td></tr>
+<tr><td>2027 registration deadline</td><td><span class="badge badge-unc">Unconfirmed — none announced</span></td></tr>
+<tr><td>2027 format: 100 MCQs / 120 min / 100 marks</td><td><span class="badge badge-unc">Unconfirmed for 2027</span></td></tr>
+<tr><td>10 areas + weightage (20 / 10×7 / 5 / 5)</td><td><span class="badge badge-tent">2026 framework; not re-confirmed</span></td></tr>
+<tr><td>Pass mark 50/100; grading bands; no negative marking</td><td><span class="badge badge-unc">Unconfirmed</span></td></tr>
+<tr><td>Failing blocks graduation</td><td><span class="badge" style="background:var(--red-bg);color:var(--red)">No HEC rule found</span></td></tr>
+<tr><td>1 credit / joint certificate / talent pool / internship priority</td><td><span class="badge badge-conf">Confirmed 2026; 2027 unconfirmed</span></td></tr>
+<tr><td>First test 4–5 Apr 2026; 33,038 appeared; avg 46.28; results 17 Jun 2026</td><td><span class="badge badge-conf">Confirmed</span></td></tr>
+<tr><td>44 institutions’ fresh admissions frozen Jun 2026; UAP on the list</td><td><span class="badge badge-conf">Confirmed</span></td></tr>
+<tr><td>UAP ban lifted after 2 Sept 2026 review</td><td><span class="badge badge-unc">Unconfirmed — Facebook only</span></td></tr>
+<tr><td>Official past / model papers exist</td><td><span class="badge badge-unc">None found</span></td></tr>
+<tr><td>Free of charge; held twice a year</td><td><span class="badge badge-tent">2026 / reported only</span></td></tr>
+</table>
+<p style="margin-top:12px"><strong>Open questions:</strong> 2027 deadline, centre list, exact timings, fee, question count / duration, negative marking, pass mark, whether 2027 repeats the 2026 benefits, whether a student sits once or in both 7th and 8th semester, and how repeaters / absent students are treated in 2027 — none published by HEC as of 19 Nov 2026.</p>
+</section>
+
+<section id="links">
+<h2>Official links</h2>
+<table>
+<tr><th>Link</th><th>What it is</th><th style="width:200px">Status 19 Nov 2026</th></tr>
+<tr><td><a href="https://nsct.hec.gov.pk/" target="_blank" rel="noopener">nsct.hec.gov.pk</a></td><td>Official NSCT portal (info, Areas of Competencies, results)</td><td>DNS-unreachable in research browser; re-check</td></tr>
+<tr><td><a href="https://nsct.hec.gov.pk/AreasOfCompetencies" target="_blank" rel="noopener">nsct.hec.gov.pk/AreasOfCompetencies</a></td><td>Official syllabus + weightage</td><td>Cited by prep sites; not live-verified 19 Nov</td></tr>
+<tr><td><a href="https://www.hec.gov.pk/english/news/news/Pages/HEC-Announces-National-Skill-Competency.aspx" target="_blank" rel="noopener">HEC announcement, 4 Mar 2026</a></td><td>Launch, benefits, focal persons</td><td>Read in full</td></tr>
+<tr><td><a href="https://www.hec.gov.pk//english/news/news/Pages/IT-Skill-Competency-Test--.aspx" target="_blank" rel="noopener">HEC, 8 Mar 2026</a></td><td>Participation, focal persons, 1 credit</td><td>Read in full</td></tr>
+<tr><td><a href="https://www.hec.gov.pk//english/news/news/Pages/HEC-Conducts-First-ever-National-Skill-Competency-Test-in-112-Cities.aspx" target="_blank" rel="noopener">HEC, 6 Apr 2026</a></td><td>First test conducted</td><td>Read in full</td></tr>
+<tr><td><a href="https://www.hec.gov.pk//english/HECAnnouncements/Pages/NSCT-Result.aspx" target="_blank" rel="noopener">HEC NSCT 2026 Result</a></td><td>Result &amp; university-wise performance</td><td>Read 19 Nov 2026</td></tr>
+<tr><td><a href="https://www.hec.gov.pk/english/scholarshipsgrants/Documents/Complete%20NSCT%20Report%20and%20Analytics.pdf" target="_blank" rel="noopener">HEC NSCT 2026 Overview Report (PDF)</a></td><td>Full analytics</td><td>Via search / secondary reporting</td></tr>
+<tr><td><a href="https://en.tezkhabar.tv/hec-announces-nsct-2027-for-computing-it-students/" target="_blank" rel="noopener">APP via TezKhabar, 10 Nov 2026</a></td><td>NSCT 2027 announcement (APP republication; original app.com.pk was blocked in the research browser)</td><td>Verified via republication</td></tr>
+<tr><td><a href="https://www.linkedin.com/posts/hec-pakistan_nsct2027-hec-highereducation-activity-7524793928668094464-ZxAF" target="_blank" rel="noopener">HEC Pakistan LinkedIn, 7 Nov 2026</a></td><td>Official NSCT 2027 post</td><td>Via search index</td></tr>
+<tr><td><a href="https://www.pakadmissions.com/hec-national-skill-competency-test-nsct-2027-for-computing-it-programs" target="_blank" rel="noopener">Pakadmissions, 7 Nov 2026</a></td><td>Fullest reproduction of the HEC 2027 advertisement (reproduction, not HEC itself)</td><td>Read in full</td></tr>
+</table>
+<p style="font-size:14px;margin-top:10px"><strong>Finding:</strong> No NSCT 2027 page was found on hec.gov.pk’s own announcements index as of 19 Nov 2026 — the 2027 announcement appears to have gone out as a press release / social post and newspaper advertisement. For 2027, your university focal person is currently the most reliable channel.</p>
+</section>
+
+<div class="footer">
+<p><strong>About this brief:</strong> Built entirely from a deep-research report read on 19 November 2026. Every confirmed value is carried with its source; every hedge, conflict and unconfirmed item in that report is preserved above. No value, option or link has been added beyond the report. Other sources cited in the report include ProPakistani (8 Nov 2026; 17 Jun 2026), The News (25 Feb &amp; 23 Jun 2026), Focus Pakistan (9 Nov 2026), NiFT (16 Nov 2026), Learnzeo, Ezitech, Devdiary, NSCT Prep, T4Tutorials and TestPointPk — each labelled in place as official, news, or unofficial prep material.</p>
+<p>Confidence in the report: High for the tentative 2027 dates, mandatory scope and 2026 facts (HEC / APP). Medium for the 10-area weightage (consistent reproductions; portal not live-verifiable). Low / unconfirmed for a 2027 pass mark, negative marking, deadline, centre list and repeated benefits.</p>
+</div>
+</div>
+
+<script>
+var syllabus=[
+{n:"Problem Solving & Analytical Skills",w:20,t:16,d:"Introduction to Problem Solving; Problem Understanding & Analysis; Logical Reasoning; Algorithms & Flow Control; Data Representation & Abstraction; Pattern Recognition & Generalisation; Mathematical & Quantitative Reasoning; Algorithmic Thinking; Critical Thinking & Decision Making; Debugging & Error Analysis; Complexity & Efficiency Awareness; Problem Solving Using Programming; Data-Driven Problem Solving; Creative Thinking; Real-World Problem Solving; Communication of Solutions. Highest weight — double any other area. 2026 national average here: 49.1%."},
+{n:"Programming (C++ / Java / Python)",w:10,t:16,d:"Fundamentals; Data Types & Variables; Operators; Control Structures; Functions; I/O; Strings; Arrays & Collections; OOP; Memory Management; Exception Handling; Modules & Libraries; Advanced Concepts; Concurrency (intro); Debugging, Testing & Optimisation; Development Practices. Often tested as code traces."},
+{n:"Data Structures & Algorithms",w:10,t:12,d:"Foundations; Linear and Non-Linear Data Structures; Searching; Sorting; Hashing; Tree Algorithms; Graph Algorithms; Algorithm Design Techniques; Advanced Data Structures; String Algorithms; Complexity & Optimisation."},
+{n:"Databases",w:10,t:17,d:"Database Systems & Architecture; Data Models; Relational Concepts; Relational Algebra & Calculus; SQL & Advanced SQL; Design & Normalisation; Transaction Management; Concurrency Control; Recovery; Indexing & File Organisation; Query Processing & Optimisation; Security; Distributed Databases; NoSQL; Data Warehousing & Mining (intro)."},
+{n:"Software Engineering",w:10,t:16,d:"Process Models; Agile; Requirements Engineering; Project Management; Design; Architecture; UI Design; Implementation; Testing; Maintenance & Evolution; Quality Assurance; Metrics; Configuration Management; Risk Management; Security Engineering."},
+{n:"Web Development",w:10,t:17,d:"Web Architecture & Protocols; HTML; CSS & Responsive Design; JavaScript & Advanced JS; Frontend Frameworks; Backend Fundamentals; Server-Side Programming; Databases for Web Apps; Web Security; Performance; Testing & Debugging; Deployment & Hosting; Web APIs; Modern Practices."},
+{n:"Computer Networks & Cloud Computing",w:10,t:10,d:"Data Communication; Computer Networks; Data Link, Network, Transport and Application Layers; Wireless Networks; Cloud Computing; Network Security (networks perspective); Next Generation Networks."},
+{n:"AI / Machine Learning & Data Analytics",w:10,t:17,d:"Intro to AI, ML & Data Analytics; Mathematical Foundations; Python for AI; Data Collection & Pre-processing; EDA; Supervised Learning; Ensemble Learning; Unsupervised Learning; Model Evaluation & Validation; Feature Engineering; Deep Learning & Advanced DL; NLP; Computer Vision; Big Data (intro); Model Deployment & MLOps Basics; AI Ethics, Security & Privacy."},
+{n:"Operating Systems",w:5,t:12,d:"OS Structures; Process Management; CPU Scheduling; Threads; Concurrency & Synchronisation; Deadlocks; Memory Management; File Systems; Secondary Storage; I/O Systems; Protection & Security. Lowest 2026 national average: 33.8%."},
+{n:"Cyber Security",w:5,t:16,d:"Security Fundamentals & Principles; Cryptography Basics; Network Security; OS Security; Web Application Security; Malware & Attack Techniques; Authentication & Access Control; Secure Software Development; Wireless & Mobile Security; Cloud Security; Digital Forensics; Incident Response; Monitoring & Auditing; Cyber Laws & Ethics; Emerging Trends."}
+];
+document.getElementById('sylList').innerHTML = syllabus.map(function(s,i){
+  var q = Math.round(s.w);
+  return '<details class="syl"'+(i===0?' open':'')+'><summary><span class="syl-num">'+String(i+1).padStart(2,'0')+'</span><span><strong>'+s.n+'</strong><span class="bar"><i style="width:'+(s.w*5)+'%"></i></span></span><span class="weight">'+s.w+'% · '+s.t+' topics</span></summary><div class="syl-body">'+s.d+'<br><span class="source">Implied questions if the 2026 100-MCQ format repeats: ~'+q+' — unconfirmed for 2027.</span></div></details>';
+}).join('');
+
+var subj=[["Web Development",54.1],["AI & ML",50.8],["Software Engineering",50.1],["Problem Solving & Analytics",49.1],["Programming",47.8],["Cyber Security",47.2],["Databases",42.3],["Data Structures & Algorithms",40.2],["Networks & Cloud",39.6],["Operating Systems",33.8]];
+document.getElementById('subjBars').innerHTML = subj.map(function(r){
+  var cls = r[1]<40?'low':(r[1]<48?'mid':'');
+  return '<div class="barrow '+cls+'"><span>'+r[0]+'</span><span class="track"><span class="fill" style="display:block;width:'+r[1]+'%"></span></span><b>'+r[1]+'%</b></div>';
+}).join('');
+var prov=[["Islamabad (ICT)",52.9],["Sindh",42.0],["Punjab",39.4],["Gilgit-Baltistan",32.6],["AJK",31.0],["Khyber Pakhtunkhwa",30.2],["Balochistan",29.0]];
+document.getElementById('provBars').innerHTML = prov.map(function(r){
+  var cls = r[1]<35?'low':(r[1]<50?'mid':'');
+  return '<div class="barrow '+cls+'"><span>'+r[0]+'</span><span class="track"><span class="fill" style="display:block;width:'+r[1]+'%"></span></span><b>'+r[1]+'%</b></div>';
+}).join('');
+</script>
+</body>
+</html>
