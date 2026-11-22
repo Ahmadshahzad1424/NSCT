@@ -23,10 +23,10 @@
         "A": "Lexical Analyzer",
         "B": "Pre-processor",
         "C": "Assembler",
-        "D": "Linker The Linker is the final stage. It resolves references between different files and combines them."
+        "D": "Linker"
       },
       "correctAnswer": "D",
-      "explanation": "If you call a function that is declared but not defined anywhere, the Linker will throw an error."
+      "explanation": "The Linker is the final stage. It resolves references between different files and combines them. If you call a function that is declared but not defined anywhere, the Linker will throw an error."
     },
     {
       "id": "programming-q002",
@@ -40,10 +40,10 @@
         "A": "Dynamically Typed",
         "B": "Statically Typed",
         "C": "Weakly Typed",
-        "D": "Interpreted Static typing means the variable's type is fixed at compile-time and cannot change. Java, C++,"
+        "D": "Interpreted"
       },
       "correctAnswer": "B",
-      "explanation": "and Swift are statically typed languages."
+      "explanation": "Static typing means the variable's type is fixed at compile-time and cannot change. Java, C++, and Swift are statically typed languages."
     },
     {
       "id": "programming-q003",
@@ -57,10 +57,10 @@
         "A": "A Compiled language like C++ or Rust",
         "B": "An Interpreted language like Python",
         "C": "A scripting language like Ruby",
-        "D": "A markup language like HTML Compiled languages are translated directly into machine-specific binary before running. This"
+        "D": "A markup language like HTML"
       },
       "correctAnswer": "A",
-      "explanation": "avoids the overhead of line-by-line interpretation, offering the highest possible execution speed."
+      "explanation": "Compiled languages are translated directly into machine-specific binary before running. This avoids the overhead of line-by-line interpretation, offering the highest possible execution speed."
     },
     {
       "id": "programming-q004",
@@ -74,10 +74,10 @@
         "A": "7",
         "B": "\"52\" (String concatenation)",
         "C": "Error: Type Mismatch",
-        "D": "5 In weakly typed languages, the engine performs \"Type Coercion.\" Since one operand is a"
+        "D": "5"
       },
       "correctAnswer": "B",
-      "explanation": "string, it implicitly converts the integer 2 to a string and joins them. In a Strongly Typed language like Python, this would cause a crash."
+      "explanation": "In weakly typed languages, the engine performs \"Type Coercion.\" Since one operand is a string, it implicitly converts the integer 2 to a string and joins them. In a Strongly Typed language like Python, this would cause a crash."
     },
     {
       "id": "programming-q005",
@@ -91,10 +91,10 @@
         "A": "Object-Oriented Programming",
         "B": "Procedural Programming",
         "C": "Functional Programming",
-        "D": "Low-level Assembly Functional programming (like Haskell or parts of Scala/JS) treats computation as the"
+        "D": "Low-level Assembly"
       },
       "correctAnswer": "C",
-      "explanation": "evaluation of mathematical functions, avoiding mutable data and changing state."
+      "explanation": "Functional programming (like Haskell or parts of Scala/JS) treats computation as the evaluation of mathematical functions, avoiding mutable data and changing state."
     },
     {
       "id": "programming-q006",
@@ -108,10 +108,10 @@
         "A": "Lexical Analysis",
         "B": "Syntax Analysis (Parsing)",
         "C": "Code Optimization",
-        "D": "Code Generation Syntax analysis (Parsing) checks the structure of the code against the grammar rules of the"
+        "D": "Code Generation"
       },
       "correctAnswer": "B",
-      "explanation": "language. A missing parenthesis is a grammatical (syntax) error."
+      "explanation": "Syntax analysis (Parsing) checks the structure of the code against the grammar rules of the language. A missing parenthesis is a grammatical (syntax) error."
     },
     {
       "id": "programming-q007",
@@ -142,10 +142,10 @@
         "A": "Statically Typed Compiled Language",
         "B": "Dynamically Typed Interpreted Language",
         "C": "Assembly Language",
-        "D": "Parallel Language Interpreted languages (like Python or Bash) allow for \"Read-Eval-Print-Loop\" (REPL)"
+        "D": "Parallel Language"
       },
       "correctAnswer": "B",
-      "explanation": "development. You write the code and run it immediately, making them ideal for quick scripts and automation."
+      "explanation": "Interpreted languages (like Python or Bash) allow for \"Read-Eval-Print-Loop\" (REPL) development. You write the code and run it immediately, making them ideal for quick scripts and automation."
     },
     {
       "id": "programming-q009",
@@ -176,10 +176,10 @@
         "A": "150",
         "B": "\"10050\"",
         "C": "TypeError: cannot concatenate 'str' and 'int'",
-        "D": "100 Strong typing prevents the implicit conversion of types. You cannot add a number to a string"
+        "D": "100"
       },
       "correctAnswer": "C",
-      "explanation": "without explicitly converting one of them first (e.g., int(x) + y )."
+      "explanation": "Strong typing prevents the implicit conversion of types. You cannot add a number to a string without explicitly converting one of them first (e.g., int(x) + y )."
     },
     {
       "id": "programming-q011",
@@ -193,10 +193,10 @@
         "A": "Functional",
         "B": "Imperative",
         "C": "Object-Oriented",
-        "D": "Logic-based Encapsulation involves bundling data and the methods that operate on that data into a single"
+        "D": "Logic-based"
       },
       "correctAnswer": "C",
-      "explanation": "unit (Object), and restricting direct access to some of the object's components."
+      "explanation": "Encapsulation involves bundling data and the methods that operate on that data into a single unit (Object), and restricting direct access to some of the object's components."
     },
     {
       "id": "programming-q012",
@@ -210,10 +210,10 @@
         "A": "Conditional statements",
         "B": "Heavy use of Recursion (which fills the stack)",
         "C": "Global constants",
-        "D": "Integer variables Recursion uses the \"Call Stack\" for every function call. On a memory-constrained device"
+        "D": "Integer variables"
       },
       "correctAnswer": "B",
-      "explanation": "(microcontroller), a deep recursion will cause a \"Stack Overflow\" almost immediately."
+      "explanation": "Recursion uses the \"Call Stack\" for every function call. On a memory-constrained device (microcontroller), a deep recursion will cause a \"Stack Overflow\" almost immediately."
     },
     {
       "id": "programming-q013",
@@ -295,10 +295,10 @@
         "A": "10 (Rounded up)",
         "B": "9 (Truncated)",
         "C": "9.99",
-        "D": "Compilation Error Explicit casting from"
+        "D": "Compilation Error"
       },
       "correctAnswer": "B",
-      "explanation": "double to int performs **truncation**, not rounding. The decimal part is simply chopped off, resulting in 9."
+      "explanation": "Explicit casting from double to int performs **truncation**, not rounding. The decimal part is simply chopped off, resulting in 9."
     },
     {
       "id": "programming-q018",
@@ -312,10 +312,10 @@
         "A": "32-bit signed int",
         "B": "32-bit unsigned int",
         "C": "64-bit long (int64)",
-        "D": "float A 32-bit signed int maxes at ~2.1 billion. A 32-bit unsigned int maxes at ~4.2 billion. To safely"
+        "D": "float"
       },
       "correctAnswer": "C",
-      "explanation": "store 8 billion, a 64-bit long is required."
+      "explanation": "A 32-bit signed int maxes at ~2.1 billion. A 32-bit unsigned int maxes at ~4.2 billion. To safely store 8 billion, a 64-bit long is required."
     },
     {
       "id": "programming-q019",
@@ -363,10 +363,10 @@
         "A": "128",
         "B": "-128",
         "C": "0",
-        "D": "1 This is an Overflow trap. 127 is the maximum value for a byte ("
+        "D": "1"
       },
       "correctAnswer": "B",
-      "explanation": "01111111 ). Adding 1 results in 10000000 , which in two's complement represents -128."
+      "explanation": "This is an Overflow trap. 127 is the maximum value for a byte ( 01111111 ). Adding 1 results in 10000000 , which in two's complement represents -128."
     },
     {
       "id": "programming-q022",
@@ -397,10 +397,10 @@
         "A": "Java's null is an integer 0.",
         "B": "C++ NULL is usually a macro for 0; Java/C# null is a literal representing an unassigned object reference.",
         "C": "There is no functional difference.",
-        "D": "null can be used with primitives in Java."
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": "In C++, NULL is often just the number 0. In Java, null is a special value that can only be assigned to reference types (objects), not primitives."
+      "explanation": "null can be used with primitives in Java. In C++, NULL is often just the number 0. In Java, null is a special value that can only be assigned to reference types (objects), not primitives."
     },
     {
       "id": "programming-q024",
@@ -431,10 +431,10 @@
         "A": "B",
         "B": "66",
         "C": "A1",
-        "D": "Error When you perform arithmetic on a"
+        "D": "Error"
       },
       "correctAnswer": "B",
-      "explanation": "char , it is implicitly promoted to an int . 65 + 1 = 66. To print 'B', you would need to cast it back: (char)(c + 1) ."
+      "explanation": "When you perform arithmetic on a char , it is implicitly promoted to an int . 65 + 1 = 66. To print 'B', you would need to cast it back: (char)(c + 1) ."
     },
     {
       "id": "programming-q026",
@@ -448,10 +448,10 @@
         "A": "Integer Overflow",
         "B": "Accumulation of Floating-Point Rounding Errors",
         "C": "Division by Zero",
-        "D": "Logic error in the loop Binary floating-point types (float/double) cannot represent many decimal fractions (like 0.1)"
+        "D": "Logic error in the loop"
       },
       "correctAnswer": "B",
-      "explanation": "exactly. Over millions of transactions, these tiny errors add up to significant financial discrepancies."
+      "explanation": "Binary floating-point types (float/double) cannot represent many decimal fractions (like 0.1) exactly. Over millions of transactions, these tiny errors add up to significant financial discrepancies."
     },
     {
       "id": "programming-q027",
@@ -499,10 +499,10 @@
         "A": "2",
         "B": "2.0",
         "C": "2.5",
-        "D": "2.500000 When performing arithmetic between an"
+        "D": "2.500000"
       },
       "correctAnswer": "C",
-      "explanation": "int and a float , the int is promoted to a float . 10.0 / 4.0 = 2.5."
+      "explanation": "When performing arithmetic between an int and a float , the int is promoted to a float . 10.0 / 4.0 = 2.5."
     },
     {
       "id": "programming-q030",
@@ -533,10 +533,10 @@
         "A": "5",
         "B": "4",
         "C": "5.0",
-        "D": "2.5 Operators are left-associative."
+        "D": "2.5"
       },
       "correctAnswer": "B",
-      "explanation": "Step 1: 5 / 2 (Integer division) = 2 . Step 2: 2 * 2 = 4 ."
+      "explanation": "Operators are left-associative. Step 1: 5 / 2 (Integer division) = 2 . Step 2: 2 * 2 = 4 ."
     },
     {
       "id": "programming-q032",
@@ -550,10 +550,10 @@
         "A": "x=11, y=11",
         "B": "x=11, y=10",
         "C": "x=10, y=11",
-        "D": "x=10, y=10 This is Postfix increment."
+        "D": "x=10, y=10"
       },
       "correctAnswer": "B",
-      "explanation": "y is assigned the current value of x (10), and then x is incremented to 11."
+      "explanation": "This is Postfix increment. y is assigned the current value of x (10), and then x is incremented to 11."
     },
     {
       "id": "programming-q033",
@@ -567,10 +567,10 @@
         "A": "N / 10 == 0",
         "B": "N % 10 == 0",
         "C": "N & 10 == 0",
-        "D": "N || 10 The modulo operator ( %"
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": ") returns the remainder. If a number is a multiple of 10, the remainder when divided by 10 will be exactly 0."
+      "explanation": "N || 10 The modulo operator ( % ) returns the remainder. If a number is a multiple of 10, the remainder when divided by 10 will be exactly 0."
     },
     {
       "id": "programming-q034",
@@ -584,10 +584,10 @@
         "A": "1",
         "B": "0",
         "C": "true",
-        "D": "Error This is Short-Circuit Evaluation"
+        "D": "Error"
       },
       "correctAnswer": "B",
-      "explanation": ". Because the first part of the OR (||) is true , the second part (++count > 0) is never even looked at by the computer. Therefore, count remains 0."
+      "explanation": "This is Short-Circuit Evaluation . Because the first part of the OR (||) is true , the second part (++count > 0) is never even looked at by the computer. Therefore, count remains 0."
     },
     {
       "id": "programming-q035",
@@ -601,10 +601,10 @@
         "A": "8",
         "B": "2",
         "C": "6",
-        "D": "7 5 in binary: 101 3 in binary:"
+        "D": "7"
       },
       "correctAnswer": "C",
-      "explanation": "011 XOR result: 110 (which is 6 in decimal). XOR is 1 if bits are different, 0 if they are same."
+      "explanation": "5 in binary: 101 3 in binary: 011 XOR result: 110 (which is 6 in decimal). XOR is 1 if bits are different, 0 if they are same."
     },
     {
       "id": "programming-q036",
@@ -618,10 +618,10 @@
         "A": "Alpha",
         "B": "Beta",
         "C": "True",
-        "D": "10 Condition: (10 > 5) is True AND"
+        "D": "10"
       },
       "correctAnswer": "B",
-      "explanation": "(20 < 15) is False. True && False results in False. The ternary operator returns the second option: \"Beta\"."
+      "explanation": "Condition: (10 > 5) is True AND (20 < 15) is False. True && False results in False. The ternary operator returns the second option: \"Beta\"."
     },
     {
       "id": "programming-q037",
@@ -652,10 +652,10 @@
         "A": "16",
         "B": "4",
         "C": "2",
-        "D": "1 >>= 2 is Right Shift by 2. 8 in binary is"
+        "D": "1"
       },
       "correctAnswer": "C",
-      "explanation": "1000 . Shift right once: 0100 (4). Shift right twice: 0010 (2)."
+      "explanation": ">>= 2 is Right Shift by 2. 8 in binary is 1000 . Shift right once: 0100 (4). Shift right twice: 0010 (2)."
     },
     {
       "id": "programming-q039",
@@ -669,10 +669,10 @@
         "A": "There is no difference.",
         "B": "& is for booleans, && is for integers.",
         "C": "&& is a logical operator with short-circuiting; & is a bitwise operator that always evaluates both sides.",
-        "D": "& is faster than && ."
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "If you use & with booleans, it will check the second condition even if the first is already false. && will stop immediately if the first is false."
+      "explanation": "& is faster than && . If you use & with booleans, it will check the second condition even if the first is already false. && will stop immediately if the first is false."
     },
     {
       "id": "programming-q040",
@@ -686,10 +686,10 @@
         "A": "True",
         "B": "False",
         "C": "30",
-        "D": "Error Precedence: * is higher than"
+        "D": "Error"
       },
       "correctAnswer": "A",
-      "explanation": "+ . Step 1: 5 * 2 = 10 . Step 2: 10 + 10 = 20 . Step 3: 20 == 20 is True."
+      "explanation": "Precedence: * is higher than + . Step 1: 5 * 2 = 10 . Step 2: 10 + 10 = 20 . Step 3: 20 == 20 is True."
     },
     {
       "id": "programming-q041",
@@ -703,10 +703,10 @@
         "A": "AND (&)",
         "B": "OR (|)",
         "C": "XOR (^)",
-        "D": "NOT (~) The \"XOR Swap Algorithm\" uses"
+        "D": "NOT (~)"
       },
       "correctAnswer": "C",
-      "explanation": "a = a ^ b; b = a ^ b; a = a ^ b; to swap values without extra memory."
+      "explanation": "The \"XOR Swap Algorithm\" uses a = a ^ b; b = a ^ b; a = a ^ b; to swap values without extra memory."
     },
     {
       "id": "programming-q042",
@@ -720,10 +720,10 @@
         "A": "Zero",
         "B": "Non-Zero",
         "C": "Error",
-        "D": "5 In C++, x = 0 is an assignment"
+        "D": "5"
       },
       "correctAnswer": "B",
-      "explanation": ", not a comparison. It sets x to 0 and returns the value 0. In C++, 0 is treated as false . Therefore, it executes the else block."
+      "explanation": "In C++, x = 0 is an assignment , not a comparison. It sets x to 0 and returns the value 0. In C++, 0 is treated as false . Therefore, it executes the else block."
     },
     {
       "id": "programming-q043",
@@ -737,10 +737,10 @@
         "A": "10",
         "B": "11",
         "C": "12",
-        "D": "13 Step 1: ++i increments i to 6 and returns 6."
+        "D": "13"
       },
       "correctAnswer": "C",
-      "explanation": "Step 2: i++ uses the current value of i (which is now 6) and then increments it to 7. Step 3: 6 + 6 = 12 ."
+      "explanation": "Step 1: ++i increments i to 6 and returns 6. Step 2: i++ uses the current value of i (which is now 6) and then increments it to 7. Step 3: 6 + 6 = 12 ."
     },
     {
       "id": "programming-q044",
@@ -754,10 +754,10 @@
         "A": "+ (Addition)",
         "B": "&& (Logical AND)",
         "C": "== (Equality)",
-        "D": "= (Assignment) Assignment is almost always the last thing to happen in an expression so that the entire right-"
+        "D": ""
       },
       "correctAnswer": "D",
-      "explanation": "hand side can be calculated first."
+      "explanation": "= (Assignment) Assignment is almost always the last thing to happen in an expression so that the entire right- hand side can be calculated first."
     },
     {
       "id": "programming-q045",
@@ -771,10 +771,10 @@
         "A": "10",
         "B": "4",
         "C": "2",
-        "D": "12 Precedence: % > + > << ."
+        "D": "12"
       },
       "correctAnswer": "B",
-      "explanation": "Step 1: 10 % 3 = 1 . Step 2: 1 + 4 = 5 . (Wait, check precedence: + is higher than << ). Step 3: 5 << 1 = 10 . Wait, Correction: Modulo (1) + 4 = 5. Left shift 1 = 10. Correction on common implementation: In C++/Java, + is higher than << . 10 % 3 (1) + 4 = 5. 5 << 1 = 10 . (Note: Always check language-specific tables, but + is usually higher than bit-shifts)."
+      "explanation": "Precedence: % > + > << . Step 1: 10 % 3 = 1 . Step 2: 1 + 4 = 5 . (Wait, check precedence: + is higher than << ). Step 3: 5 << 1 = 10 . Wait, Correction: Modulo (1) + 4 = 5. Left shift 1 = 10. Correction on common implementation: In C++/Java, + is higher than << . 10 % 3 (1) + 4 = 5. 5 << 1 = 10 . (Note: Always check language-specific tables, but + is usually higher than bit-shifts)."
     },
     {
       "id": "programming-q046",
@@ -788,10 +788,10 @@
         "A": "B",
         "B": "BCD",
         "C": "BCD (due to missing break statements)",
-        "D": "Error Because there are no break"
+        "D": "Error"
       },
       "correctAnswer": "C",
-      "explanation": "statements, once the program matches case 2 , it \"falls through\" and executes every subsequent case, including the default ."
+      "explanation": "Because there are no break statements, once the program matches case 2 , it \"falls through\" and executes every subsequent case, including the default ."
     },
     {
       "id": "programming-q047",
@@ -822,10 +822,10 @@
         "A": "6",
         "B": "4",
         "C": "3",
-        "D": "2 Outer i: 0, 1, 2. Inner j: 0, 1."
+        "D": "2"
       },
       "correctAnswer": "B",
-      "explanation": "(0,0): i==j skip. (0,1): Hello (1). (1,0): Hello (2). (1,1): i==j skip. (2,0): Hello (3). (2,1): Hello (4). Total = 4."
+      "explanation": "Outer i: 0, 1, 2. Inner j: 0, 1. (0,0): i==j skip. (0,1): Hello (1). (1,0): Hello (2). (1,1): i==j skip. (2,0): Hello (3). (2,1): Hello (4). Total = 4."
     },
     {
       "id": "programming-q049",
@@ -856,10 +856,10 @@
         "A": "A single for loop running N times.",
         "B": "Two nested for loops, both running N times.",
         "C": "A switch statement with N cases.",
-        "D": "An if-else chain with N conditions."
+        "D": "An"
       },
       "correctAnswer": "B",
-      "explanation": "In nested loops, the total iterations are N * N. This quadratic growth (O(N)) is the \"fingerprint\" of many inefficient algorithms (like Bubble Sort)."
+      "explanation": "if-else chain with N conditions. In nested loops, the total iterations are N * N. This quadratic growth (O(N)) is the \"fingerprint\" of many inefficient algorithms (like Bubble Sort)."
     },
     {
       "id": "programming-q051",
@@ -873,10 +873,10 @@
         "A": "6",
         "B": "2",
         "C": "1",
-        "D": "0 i=0: sum = 0+0 = 0."
+        "D": "0"
       },
       "correctAnswer": "C",
-      "explanation": "i=1: sum = 0-1 = -1. i=2: sum = -1+2 = 1. i=3: i==3 BREAK. Final sum = 1."
+      "explanation": "i=0: sum = 0+0 = 0. i=1: sum = 0-1 = -1. i=2: sum = -1+2 = 1. i=3: i==3 BREAK. Final sum = 1."
     },
     {
       "id": "programming-q052",
@@ -924,10 +924,10 @@
         "A": "10",
         "B": "11",
         "C": "12",
-        "D": "15 Start: x=0."
+        "D": "15"
       },
       "correctAnswer": "B",
-      "explanation": "Loop 1: x=2. Loop 2: x=4. Loop 3: x=6. Loop 4: (x is not < 5), x = 6 + 5 = 11. Loop 5: (11 < 10) is False. Exit. Final x=11."
+      "explanation": "Start: x=0. Loop 1: x=2. Loop 2: x=4. Loop 3: x=6. Loop 4: (x is not < 5), x = 6 + 5 = 11. Loop 5: (11 < 10) is False. Exit. Final x=11."
     },
     {
       "id": "programming-q055",
@@ -941,10 +941,10 @@
         "A": "Nested for loops",
         "B": "if-else chain",
         "C": "switch-case",
-        "D": "do-while State machines transition between named states (e.g., IDLE, RUNNING, ERROR). A"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "switch statement is the most readable and efficient way to map these discrete integer or enum-based states."
+      "explanation": "do-while State machines transition between named states (e.g., IDLE, RUNNING, ERROR). A switch statement is the most readable and efficient way to map these discrete integer or enum-based states."
     },
     {
       "id": "programming-q056",
@@ -958,10 +958,10 @@
         "A": "0 1 2",
         "B": "2",
         "C": "3",
-        "D": "Nothing (Infinite loop) There is a semicolon"
+        "D": "Nothing (Infinite loop)"
       },
       "correctAnswer": "C",
-      "explanation": "; immediately after the for loop header. This means the loop body is empty. The loop runs 3 times (i becomes 0, 1, 2, then 3). When i=3, the loop ends, and 3 is printed."
+      "explanation": "There is a semicolon ; immediately after the for loop header. This means the loop body is empty. The loop runs 3 times (i becomes 0, 1, 2, then 3). When i=3, the loop ends, and 3 is printed."
     },
     {
       "id": "programming-q057",
@@ -992,10 +992,10 @@
         "A": "switch (paused)",
         "B": "if (!paused) { applyGravity(); } inside the game loop.",
         "C": "A while (!paused) loop inside the gravity function.",
-        "D": "do { applyGravity(); } while (!paused);"
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": "Game logic typically uses a main game loop. You check the state (paused) using an if in each frame to decide whether to execute specific logic."
+      "explanation": "do { applyGravity(); } while (!paused); Game logic typically uses a main game loop. You check the state (paused) using an if in each frame to decide whether to execute specific logic."
     },
     {
       "id": "programming-q059",
@@ -1009,10 +1009,10 @@
         "A": "4",
         "B": "5",
         "C": "6",
-        "D": "0 The condition is checked 5 times where it is True (x=0,1,2,3,4). It is checked 1 final time"
+        "D": "0"
       },
       "correctAnswer": "C",
-      "explanation": "where it is False (x=5) to terminate the loop. Total = 6 checks."
+      "explanation": "The condition is checked 5 times where it is True (x=0,1,2,3,4). It is checked 1 final time where it is False (x=5) to terminate the loop. Total = 6 checks."
     },
     {
       "id": "programming-q060",
@@ -1026,10 +1026,10 @@
         "A": "1",
         "B": "1 2 3",
         "C": "1 2",
-        "D": "Error A goto statement combined with a label can create a loop. This is functionally equivalent to a"
+        "D": "Error"
       },
       "correctAnswer": "B",
-      "explanation": "do-while loop, printing 1, 2, and 3. (Note: goto is discouraged in professional code but valid syntax)."
+      "explanation": "A goto statement combined with a label can create a loop. This is functionally equivalent to a do-while loop, printing 1, 2, and 3. (Note: goto is discouraged in professional code but valid syntax)."
     },
     {
       "id": "programming-q061",
@@ -1060,10 +1060,10 @@
         "A": "0 1 2 3 4 5",
         "B": "1 2 4 5",
         "C": "1 2 3 4 5",
-        "D": "0 1 2 4 5 i=0: 0%3==0 continue."
+        "D": "0 1 2 4 5"
       },
       "correctAnswer": "B",
-      "explanation": "i=1: print 1. i=2: print 2. i=3: 3%3==0 continue. i=4: print 4. i=5: print 5. i=6: i>5 BREAK. Final: 1 2 4 5."
+      "explanation": "i=0: 0%3==0 continue. i=1: print 1. i=2: print 2. i=3: 3%3==0 continue. i=4: print 4. i=5: print 5. i=6: i>5 BREAK. Final: 1 2 4 5."
     },
     {
       "id": "programming-q063",
@@ -1111,10 +1111,10 @@
         "A": "30",
         "B": "10",
         "C": "-10",
-        "D": "0 The condition (10 > 20) is False. The ternary operator returns the value after the colon:"
+        "D": "0"
       },
       "correctAnswer": "B",
-      "explanation": "b - a , which is 20 - 10 = 10 ."
+      "explanation": "The condition (10 > 20) is False. The ternary operator returns the value after the colon: b - a , which is 20 - 10 = 10 ."
     },
     {
       "id": "programming-q066",
@@ -1145,10 +1145,10 @@
         "A": "20",
         "B": "10",
         "C": "0",
-        "D": "Error Because n is a primitive passed by value, the function receives a copy. The calculation"
+        "D": "Error"
       },
       "correctAnswer": "B",
-      "explanation": "x = 20 only changes the copy inside the function. The original n remains 10."
+      "explanation": "Because n is a primitive passed by value, the function receives a copy. The calculation x = 20 only changes the copy inside the function. The original n remains 10."
     },
     {
       "id": "programming-q068",
@@ -1179,10 +1179,10 @@
         "A": "1",
         "B": "2",
         "C": "0",
-        "D": "Error In Java, objects are passed by value of the reference. The function receives a copy of the"
+        "D": "Error"
       },
       "correctAnswer": "B",
-      "explanation": "\"remote control\" to the list. Using that control to .add() modifies the actual object on the heap."
+      "explanation": "In Java, objects are passed by value of the reference. The function receives a copy of the \"remote control\" to the list. Using that control to .add() modifies the actual object on the heap."
     },
     {
       "id": "programming-q070",
@@ -1196,10 +1196,10 @@
         "A": "Compile-time (Static) Polymorphism",
         "B": "Runtime (Dynamic) Polymorphism",
         "C": "Recursive Polymorphism",
-        "D": "Inline Polymorphism Overloading is resolved by the compiler based on the function signature (name + parameters)."
+        "D": "Inline Polymorphism"
       },
       "correctAnswer": "A",
-      "explanation": "It decides which version to call before the program ever runs."
+      "explanation": "Overloading is resolved by the compiler based on the function signature (name + parameters). It decides which version to call before the program ever runs."
     },
     {
       "id": "programming-q071",
@@ -1213,10 +1213,10 @@
         "A": "It uses too much CPU.",
         "B": "You cannot add n to a function.",
         "C": "It lacks a base case, causing infinite recursion.",
-        "D": "It should be sum(n + 1) ."
+        "D": "It should be"
       },
       "correctAnswer": "C",
-      "explanation": "It will call sum(3) sum(2) sum(1) sum(0) sum(-1) and so on forever until a Stack Overflow occurs."
+      "explanation": "sum(n + 1) . It will call sum(3) sum(2) sum(1) sum(0) sum(-1) and so on forever until a Stack Overflow occurs."
     },
     {
       "id": "programming-q072",
@@ -1247,10 +1247,10 @@
         "A": "10",
         "B": "15",
         "C": "Error: Missing parameter",
-        "D": "5 This uses a **Default Parameter**. If the second argument is not provided, the function uses"
+        "D": "5"
       },
       "correctAnswer": "B",
-      "explanation": "the default value of 5. 10 + 5 = 15 ."
+      "explanation": "This uses a **Default Parameter**. If the second argument is not provided, the function uses the default value of 5. 10 + 5 = 15 ."
     },
     {
       "id": "programming-q074",
@@ -1281,10 +1281,10 @@
         "A": "100",
         "B": "50",
         "C": "Error",
-        "D": "Null The x inside the function is a"
+        "D": "Null"
       },
       "correctAnswer": "B",
-      "explanation": "Local Variable . It \"shadows\" the global x , but only within that function's scope. The global x remains unchanged at 50."
+      "explanation": "The x inside the function is a Local Variable . It \"shadows\" the global x , but only within that function's scope. The global x remains unchanged at 50."
     },
     {
       "id": "programming-q076",
@@ -1315,10 +1315,10 @@
         "A": "2",
         "B": "3",
         "C": "4",
-        "D": "5 f(2) = 1+0 = 1."
+        "D": "5"
       },
       "correctAnswer": "B",
-      "explanation": "f(3) = 1+1 = 2. f(4) = 2+1 = 3. (This is the Fibonacci sequence)."
+      "explanation": "f(2) = 1+0 = 1. f(3) = 1+1 = 2. f(4) = 2+1 = 3. (This is the Fibonacci sequence)."
     },
     {
       "id": "programming-q078",
@@ -1349,10 +1349,10 @@
         "A": "Pass by Value",
         "B": "Pass by Reference (or Pointer)",
         "C": "Pass as a String",
-        "D": "Pass by Global Variable Pass-by-value would create a 1GB copy of the object in memory, which is slow and wasteful."
+        "D": "Pass by Global Variable"
       },
       "correctAnswer": "B",
-      "explanation": "Pass-by-reference only passes a 64-bit memory address, which is near-instant."
+      "explanation": "Pass-by-value would create a 1GB copy of the object in memory, which is slow and wasteful. Pass-by-reference only passes a 64-bit memory address, which is near-instant."
     },
     {
       "id": "programming-q080",
@@ -1383,10 +1383,10 @@
         "A": "2",
         "B": "3",
         "C": "6",
-        "D": "Error This uses **Keyword Arguments**. The order doesn't matter as long as the parameters are"
+        "D": "Error"
       },
       "correctAnswer": "C",
-      "explanation": "explicitly named. 2 * 3 = 6 ."
+      "explanation": "This uses **Keyword Arguments**. The order doesn't matter as long as the parameters are explicitly named. 2 * 3 = 6 ."
     },
     {
       "id": "programming-q082",
@@ -1434,10 +1434,10 @@
         "A": "10",
         "B": "20",
         "C": "Error",
-        "D": "0 Since x is not declared inside the function, it refers to the"
+        "D": "0"
       },
       "correctAnswer": "B",
-      "explanation": "Global Variable . Calling update() changes the global value to 20."
+      "explanation": "Since x is not declared inside the function, it refers to the Global Variable . Calling update() changes the global value to 20."
     },
     {
       "id": "programming-q085",
@@ -1468,10 +1468,10 @@
         "A": "stdin",
         "B": "stdout",
         "C": "stderr",
-        "D": "stdlog stderr is the standard error stream. It is unbuffered in many environments and is specifically"
+        "D": "stdlog"
       },
       "correctAnswer": "C",
-      "explanation": "designed to keep error messages separate from the standard output (stdout), which might be piped to another process or file."
+      "explanation": "stderr is the standard error stream. It is unbuffered in many environments and is specifically designed to keep error messages separate from the standard output (stdout), which might be piped to another process or file."
     },
     {
       "id": "programming-q087",
@@ -1587,10 +1587,10 @@
         "A": "Apple Orange",
         "B": "AppleOrange",
         "C": "Apple-Orange",
-        "D": "Apple - Orange By default, print"
+        "D": "Apple - Orange"
       },
       "correctAnswer": "C",
-      "explanation": "adds a newline ( \\n ). Overriding the end parameter replaces the newline with the specified string, joining the two outputs on one line."
+      "explanation": "By default, print adds a newline ( \\n ). Overriding the end parameter replaces the newline with the specified string, joining the two outputs on one line."
     },
     {
       "id": "programming-q094",
@@ -1621,10 +1621,10 @@
         "A": "Deadlock",
         "B": "Blocking I/O",
         "C": "Infinite Recursion",
-        "D": "Segmentation Fault In \"Blocking\" I/O, the program execution stops at the read command and waits until data is"
+        "D": "Segmentation Fault"
       },
       "correctAnswer": "B",
-      "explanation": "available. To prevent this, developers use \"Non-blocking I/O\" or \"Asynchronous\" programming."
+      "explanation": "In \"Blocking\" I/O, the program execution stops at the read command and waits until data is available. To prevent this, developers use \"Non-blocking I/O\" or \"Asynchronous\" programming."
     },
     {
       "id": "programming-q096",
@@ -1655,10 +1655,10 @@
         "A": "Hello World",
         "B": "Hello",
         "C": "Error",
-        "D": "World Strings are immutable."
+        "D": "World"
       },
       "correctAnswer": "B",
-      "explanation": "s1 + \" World\" creates a new string. s1 now points to that new object, but s2 still points to the original \"Hello\" object."
+      "explanation": "Strings are immutable. s1 + \" World\" creates a new string. s1 now points to that new object, but s2 still points to the original \"Hello\" object."
     },
     {
       "id": "programming-q098",
@@ -1723,10 +1723,10 @@
         "A": "Grad",
         "B": "rad",
         "C": "adu",
-        "D": "Gra Slicing [1:4] starts at index 1 ('r') and goes"
+        "D": "Gra"
       },
       "correctAnswer": "B",
-      "explanation": "up to but not including index 4 ('u'). The characters are index 1('r'), 2('a'), 3('d'). Result: \"rad\"."
+      "explanation": "Slicing [1:4] starts at index 1 ('r') and goes up to but not including index 4 ('u'). The characters are index 1('r'), 2('a'), 3('d'). Result: \"rad\"."
     },
     {
       "id": "programming-q102",
@@ -1774,10 +1774,10 @@
         "A": "30",
         "B": "1020",
         "C": "Error",
-        "D": "10 Because val is a string, the"
+        "D": "10"
       },
       "correctAnswer": "B",
-      "explanation": "+ operator performs Concatenation , not addition. The integer 20 is converted to the string \"20\" and joined."
+      "explanation": "Because val is a string, the + operator performs Concatenation , not addition. The integer 20 is converted to the string \"20\" and joined."
     },
     {
       "id": "programming-q105",
@@ -1791,10 +1791,10 @@
         "A": "reverse() and sort()",
         "B": "split(\",\") or indexOf() with substring()",
         "C": "toUpperCase() and trim()",
-        "D": "replace() and append() split(\",\")"
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": "creates an array of all items, making the name easy to access by index. substring() allows you to cut a specific portion of the string based on index positions found by indexOf() ."
+      "explanation": "replace() and append() split(\",\") creates an array of all items, making the name easy to access by index. substring() allows you to cut a specific portion of the string based on index positions found by indexOf() ."
     },
     {
       "id": "programming-q106",
@@ -1825,10 +1825,10 @@
         "A": "O(1)",
         "B": "O(log N)",
         "C": "O(N)",
-        "D": "O(N) To reverse a string, you must visit every character at least once (or half of them). This results"
+        "D": "O(N)"
       },
       "correctAnswer": "C",
-      "explanation": "in a Linear growth rate relative to the string's length."
+      "explanation": "To reverse a string, you must visit every character at least once (or half of them). This results in a Linear growth rate relative to the string's length."
     },
     {
       "id": "programming-q108",
@@ -1842,10 +1842,10 @@
         "A": "ABCDE",
         "B": "1234",
         "C": "54321",
-        "D": "123456 Regex breakdown: ^ (start),"
+        "D": "123456"
       },
       "correctAnswer": "C",
-      "explanation": "\\d (digit), {5} (exactly five times), $ (end). Only a string of exactly five digits will match."
+      "explanation": "Regex breakdown: ^ (start), \\d (digit), {5} (exactly five times), $ (end). Only a string of exactly five digits will match."
     },
     {
       "id": "programming-q109",
@@ -1876,10 +1876,10 @@
         "A": "StringBuilder",
         "B": "StringBuffer",
         "C": "String",
-        "D": "char[] StringBuilder is faster but"
+        "D": "char[]"
       },
       "correctAnswer": "B",
-      "explanation": "not thread-safe. StringBuffer is synchronized, meaning it includes internal locks to prevent multiple threads from corrupting the string data during simultaneous access."
+      "explanation": "StringBuilder is faster but not thread-safe. StringBuffer is synchronized, meaning it includes internal locks to prevent multiple threads from corrupting the string data during simultaneous access."
     },
     {
       "id": "programming-q111",
@@ -1910,10 +1910,10 @@
         "A": "ArrayList",
         "B": "Linked List",
         "C": "HashSet",
-        "D": "Stack A HashSet automatically ignores duplicates. Because its lookup and insertion time is"
+        "D": "Stack"
       },
       "correctAnswer": "C",
-      "explanation": "O(1) , it can process the million IDs much faster than a list, which would require O(N^2) to check every element against every other element."
+      "explanation": "A HashSet automatically ignores duplicates. Because its lookup and insertion time is O(1) , it can process the million IDs much faster than a list, which would require O(N^2) to check every element against every other element."
     },
     {
       "id": "programming-q113",
@@ -1927,10 +1927,10 @@
         "A": "[10, 15, 30]",
         "B": "[10, 15, 30]",
         "C": "[15, 20, 30]",
-        "D": "[10, 20, 15] 1. Start: [10, 20, 30]"
+        "D": "[10, 20, 15]"
       },
       "correctAnswer": "B",
-      "explanation": ". 2. add(1, 15) : Inserts 15 at index 1, shifting others [10, 15, 20, 30] . 3. remove(2) : Removes the item at index 2 (which is 20) [10, 15, 30] ."
+      "explanation": "1. Start: [10, 20, 30] . 2. add(1, 15) : Inserts 15 at index 1, shifting others [10, 15, 20, 30] . 3. remove(2) : Removes the item at index 2 (which is 20) [10, 15, 30] ."
     },
     {
       "id": "programming-q114",
@@ -1944,10 +1944,10 @@
         "A": "50 elements, index [5][10]",
         "B": "15 elements, index [4][9]",
         "C": "50 elements, index [4][9]",
-        "D": "50 elements, index [5][9] Total elements = 5 * 10 = 50. Since indices are 0-based, the rows go from 0-4 and the"
+        "D": "50 elements, index [5][9]"
       },
       "correctAnswer": "C",
-      "explanation": "columns go from 0-9. The last element is [4][9] ."
+      "explanation": "Total elements = 5 * 10 = 50. Since indices are 0-based, the rows go from 0-4 and the columns go from 0-9. The last element is [4][9] ."
     },
     {
       "id": "programming-q115",
@@ -1995,10 +1995,10 @@
         "A": "Queue",
         "B": "Stack",
         "C": "Array",
-        "D": "Map A Stack works like a pile of plates. The last one you put on top is the first one you take off."
+        "D": "Map"
       },
       "correctAnswer": "B",
-      "explanation": ""
+      "explanation": "A Stack works like a pile of plates. The last one you put on top is the first one you take off."
     },
     {
       "id": "programming-q118",
@@ -2012,10 +2012,10 @@
         "A": "Queue",
         "B": "Set",
         "C": "Stack",
-        "D": "HashMap \"Undo\" requires getting the most recent action back first. This is exactly what a Stack's"
+        "D": "HashMap"
       },
       "correctAnswer": "C",
-      "explanation": "pop() operation does."
+      "explanation": "\"Undo\" requires getting the most recent action back first. This is exactly what a Stack's pop() operation does."
     },
     {
       "id": "programming-q119",
@@ -2029,10 +2029,10 @@
         "A": "Garbage Value",
         "B": "Null",
         "C": "0",
-        "D": "Error In Java and C#, numeric arrays are automatically initialized with 0 for all elements upon"
+        "D": "Error"
       },
       "correctAnswer": "C",
-      "explanation": "creation. In C++, this would result in a \"Garbage Value\" (whatever was previously in that memory)."
+      "explanation": "In Java and C#, numeric arrays are automatically initialized with 0 for all elements upon creation. In C++, this would result in a \"Garbage Value\" (whatever was previously in that memory)."
     },
     {
       "id": "programming-q120",
@@ -2046,10 +2046,10 @@
         "A": "O(N)",
         "B": "O(log N)",
         "C": "O(1)",
-        "D": "O(N log N) A HashMap uses a hash function to compute an index for the key. This allows the computer to"
+        "D": "O(N log N)"
       },
       "correctAnswer": "C",
-      "explanation": "go directly to the value's location, making it near-instant regardless of how many items are in the map."
+      "explanation": "A HashMap uses a hash function to compute an index for the key. This allows the computer to go directly to the value's location, making it near-instant regardless of how many items are in the map."
     },
     {
       "id": "programming-q121",
@@ -2063,10 +2063,10 @@
         "A": "Stack",
         "B": "Queue",
         "C": "HashSet",
-        "D": "Array A Queue follows FIFO (First-In-First-Out), making it perfect for scheduling tasks in the order"
+        "D": "Array"
       },
       "correctAnswer": "B",
-      "explanation": "they arrived."
+      "explanation": "A Queue follows FIFO (First-In-First-Out), making it perfect for scheduling tasks in the order they arrived."
     },
     {
       "id": "programming-q122",
@@ -2097,10 +2097,10 @@
         "A": "10",
         "B": "20",
         "C": "30",
-        "D": "60 1. Push 10 [10] 2. Push 20 [10, 20]"
+        "D": "60"
       },
       "correctAnswer": "C",
-      "explanation": "3. Pop [10] (20 removed) 4. Push 30 [10, 30] 5. Peek returns the top element without removing it: 30."
+      "explanation": "1. Push 10 [10] 2. Push 20 [10, 20] 3. Pop [10] (20 removed) 4. Push 30 [10, 30] 5. Peek returns the top element without removing it: 30."
     },
     {
       "id": "programming-q124",
@@ -2114,10 +2114,10 @@
         "A": "O(1)",
         "B": "O(N)",
         "C": "O(log N)",
-        "D": "O(N^2) To put something at the very beginning of an array, every single existing element must be"
+        "D": "O(N^2)"
       },
       "correctAnswer": "B",
-      "explanation": "shifted one position to the right to make room. If there are N elements, this takes N operations."
+      "explanation": "To put something at the very beginning of an array, every single existing element must be shifted one position to the right to make room. If there are N elements, this takes N operations."
     },
     {
       "id": "programming-q125",
@@ -2131,10 +2131,10 @@
         "A": "List",
         "B": "Set",
         "C": "Map",
-        "D": "Queue A Map is designed for Key-Value pairs. The Country Name would be the Key, and the Capital"
+        "D": "Queue"
       },
       "correctAnswer": "C",
-      "explanation": "would be the Value."
+      "explanation": "A Map is designed for Key-Value pairs. The Country Name would be the Key, and the Capital would be the Value."
     },
     {
       "id": "programming-q126",
@@ -2182,10 +2182,10 @@
         "A": "Simple Queue",
         "B": "Stack",
         "C": "PriorityQueue (Heap)",
-        "D": "LinkedList A PriorityQueue doesn't follow the order of arrival. Instead, it uses a sorting criteria (like a"
+        "D": "LinkedList"
       },
       "correctAnswer": "C",
-      "explanation": "Heap) to ensure the \"most important\" item is always at the head of the queue."
+      "explanation": "A PriorityQueue doesn't follow the order of arrival. Instead, it uses a sorting criteria (like a Heap) to ensure the \"most important\" item is always at the head of the queue."
     },
     {
       "id": "programming-q129",
@@ -2199,10 +2199,10 @@
         "A": "3",
         "B": "2",
         "C": "1",
-        "D": "Error A Set cannot contain duplicate values. Adding \"A\" a second time does nothing. The set only"
+        "D": "Error"
       },
       "correctAnswer": "B",
-      "explanation": "contains {\"A\", \"B\"} , so the size is 2."
+      "explanation": "A Set cannot contain duplicate values. Adding \"A\" a second time does nothing. The set only contains {\"A\", \"B\"} , so the size is 2."
     },
     {
       "id": "programming-q130",
@@ -2233,10 +2233,10 @@
         "A": "Inheritance",
         "B": "Overloading",
         "C": "Encapsulation",
-        "D": "Instantiation Encapsulation hides the internal implementation of a class. By exposing only a public API"
+        "D": "Instantiation"
       },
       "correctAnswer": "C",
-      "explanation": "(methods), other classes don't depend on how data is stored, only on the methods provided, which reduces coupling."
+      "explanation": "Encapsulation hides the internal implementation of a class. By exposing only a public API (methods), other classes don't depend on how data is stored, only on the methods provided, which reduces coupling."
     },
     {
       "id": "programming-q132",
@@ -2250,10 +2250,10 @@
         "A": "Static Binding",
         "B": "Dynamic (Late) Binding",
         "C": "Encapsulation",
-        "D": "Method Overloading This is a core part of Polymorphism. Because the decision of which method to execute"
+        "D": "Method Overloading"
       },
       "correctAnswer": "B",
-      "explanation": "happens at Runtime (based on the actual object on the heap), it is called Dynamic or Late Binding."
+      "explanation": "This is a core part of Polymorphism. Because the decision of which method to execute happens at Runtime (based on the actual object on the heap), it is called Dynamic or Late Binding."
     },
     {
       "id": "programming-q133",
@@ -2267,10 +2267,10 @@
         "A": "Parent",
         "B": "Child",
         "C": "ParentChild",
-        "D": "Compilation Error Even though the"
+        "D": "Compilation Error"
       },
       "correctAnswer": "B",
-      "explanation": "Reference is of type Parent, the Object is a Child. In method overriding, the version in the actual object type (Child) always takes priority at runtime."
+      "explanation": "Even though the Reference is of type Parent, the Object is a Child. In method overriding, the version in the actual object type (Child) always takes priority at runtime."
     },
     {
       "id": "programming-q134",
@@ -2301,10 +2301,10 @@
         "A": "A Private Class",
         "B": "A Static Class",
         "C": "An Abstract Class",
-        "D": "An Interface Abstract classes are meant to be base classes. They cannot be turned into objects"
+        "D": "An Interface"
       },
       "correctAnswer": "C",
-      "explanation": "(instantiated) using the new keyword, forcing developers to inherit from them instead."
+      "explanation": "Abstract classes are meant to be base classes. They cannot be turned into objects (instantiated) using the new keyword, forcing developers to inherit from them instead."
     },
     {
       "id": "programming-q136",
@@ -2318,10 +2318,10 @@
         "A": "1",
         "B": "0",
         "C": "3",
-        "D": "Error The static keyword means count"
+        "D": "Error"
       },
       "correctAnswer": "C",
-      "explanation": "is shared by all instances. Every time the constructor runs (3 times), it increments the same shared variable."
+      "explanation": "The static keyword means count is shared by all instances. Every time the constructor runs (3 times), it increments the same shared variable."
     },
     {
       "id": "programming-q137",
@@ -2369,10 +2369,10 @@
         "A": "x must be private.",
         "B": "A static method cannot access a non-static (instance) variable.",
         "C": "display() must return an int.",
-        "D": "print is not a valid keyword."
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": "Static methods exist at the class level. They don't know which specific object's x they should print, because they can be called even if zero objects of Test have been created."
+      "explanation": "print is not a valid keyword. Static methods exist at the class level. They don't know which specific object's x they should print, because they can be called even if zero objects of Test have been created."
     },
     {
       "id": "programming-q140",
@@ -2454,10 +2454,10 @@
         "A": "Inheritance",
         "B": "Encapsulation",
         "C": "Diversity",
-        "D": "Runtime Polymorphism This is \"Data Hiding.\" By making the field private and providing a public method, you control"
+        "D": "Runtime Polymorphism"
       },
       "correctAnswer": "B",
-      "explanation": "how the data is accessed and validated, protecting the integrity of the object."
+      "explanation": "This is \"Data Hiding.\" By making the field private and providing a public method, you control how the data is accessed and validated, protecting the integrity of the object."
     },
     {
       "id": "programming-q145",
@@ -2505,10 +2505,10 @@
         "A": "Encapsulation",
         "B": "Data Hiding",
         "C": "Polymorphism",
-        "D": "Multiple Inheritance Polymorphism allows you to treat a group of different objects (Managers, Developers) as their"
+        "D": "Multiple Inheritance"
       },
       "correctAnswer": "C",
-      "explanation": "common type (Employee) and call the same method name, while getting the specific behavior for each."
+      "explanation": "Polymorphism allows you to treat a group of different objects (Managers, Developers) as their common type (Employee) and call the same method name, while getting the specific behavior for each."
     },
     {
       "id": "programming-q148",
@@ -2607,10 +2607,10 @@
         "A": "static",
         "B": "abstract",
         "C": "final (or sealed)",
-        "D": "private Marking a method final ensures that its implementation is \"final\" and cannot be changed by"
+        "D": "private"
       },
       "correctAnswer": "C",
-      "explanation": "subclasses. (Note: private methods are also effectively final)."
+      "explanation": "Marking a method final ensures that its implementation is \"final\" and cannot be changed by subclasses. (Note: private methods are also effectively final)."
     },
     {
       "id": "programming-q154",
@@ -2658,10 +2658,10 @@
         "A": "Heap",
         "B": "Data Segment",
         "C": "Stack",
-        "D": "Text Segment In most architectures, the Stack grows downward from high memory addresses, while the"
+        "D": "Text Segment"
       },
       "correctAnswer": "C",
-      "explanation": "Heap grows upward from low addresses. This \"growing towards each other\" design maximizes the use of available space."
+      "explanation": "In most architectures, the Stack grows downward from high memory addresses, while the Heap grows upward from low addresses. This \"growing towards each other\" design maximizes the use of available space."
     },
     {
       "id": "programming-q157",
@@ -2692,10 +2692,10 @@
         "A": "Dangling Pointer",
         "B": "Memory Leak",
         "C": "Segmentation Fault",
-        "D": "Stack Overflow The first line allocates memory for an integer (10) on the heap. The second line makes"
+        "D": "Stack Overflow"
       },
       "correctAnswer": "B",
-      "explanation": "ptr point to a new integer (20). The memory for \"10\" is still allocated, but we no longer have a pointer to it, so it can never be deleted. This is a memory leak."
+      "explanation": "The first line allocates memory for an integer (10) on the heap. The second line makes ptr point to a new integer (20). The memory for \"10\" is still allocated, but we no longer have a pointer to it, so it can never be deleted. This is a memory leak."
     },
     {
       "id": "programming-q159",
@@ -2726,10 +2726,10 @@
         "A": "Mark-and-Sweep",
         "B": "Reference Counting",
         "C": "Generational Collection",
-        "D": "Stop-the-world Reference Counting is simple but has a major flaw: it cannot handle \"Circular References\""
+        "D": "Stop-the-world"
       },
       "correctAnswer": "B",
-      "explanation": "(where Object A points to B, and B points to A, keeping both counts at 1 even if the rest of the program has forgotten them)."
+      "explanation": "Reference Counting is simple but has a major flaw: it cannot handle \"Circular References\" (where Object A points to B, and B points to A, keeping both counts at 1 even if the rest of the program has forgotten them)."
     },
     {
       "id": "programming-q161",
@@ -2777,10 +2777,10 @@
         "A": "Manual Garbage Collection",
         "B": "Pointer Arithmetic",
         "C": "RAII (Resource Acquisition Is Initialization)",
-        "D": "Static Allocation Smart pointers like"
+        "D": "Static Allocation"
       },
       "correctAnswer": "C",
-      "explanation": "unique_ptr use RAII. When the smart pointer object goes out of scope (e.g., a function ends), its destructor is called, which automatically deletes the heap memory it was managing."
+      "explanation": "Smart pointers like unique_ptr use RAII. When the smart pointer object goes out of scope (e.g., a function ends), its destructor is called, which automatically deletes the heap memory it was managing."
     },
     {
       "id": "programming-q164",
@@ -2794,10 +2794,10 @@
         "A": "16 bits",
         "B": "32 bits",
         "C": "64 bits",
-        "D": "8 bits 2^32 equals approximately 4.29 billion. Therefore, a 32-bit address can uniquely identify 4.29"
+        "D": "8 bits"
       },
       "correctAnswer": "B",
-      "explanation": "billion individual bytes (4GB). This is why 32-bit operating systems cannot use more than 4GB of RAM."
+      "explanation": "2^32 equals approximately 4.29 billion. Therefore, a 32-bit address can uniquely identify 4.29 billion individual bytes (4GB). This is why 32-bit operating systems cannot use more than 4GB of RAM."
     },
     {
       "id": "programming-q165",
@@ -2828,10 +2828,10 @@
         "A": "Checked Exception",
         "B": "Unchecked (Runtime) Exception",
         "C": "System Error",
-        "D": "Interrupted Exception Unchecked exceptions (like"
+        "D": "Interrupted Exception"
       },
       "correctAnswer": "B",
-      "explanation": "NullPointerException or ArithmeticException ) are typically the result of bad logic. Since they can happen anywhere, the language doesn't force you to declare them, unlike Checked exceptions (I/O, SQL)."
+      "explanation": "Unchecked exceptions (like NullPointerException or ArithmeticException ) are typically the result of bad logic. Since they can happen anywhere, the language doesn't force you to declare them, unlike Checked exceptions (I/O, SQL)."
     },
     {
       "id": "programming-q167",
@@ -2845,10 +2845,10 @@
         "A": "A, 1",
         "B": "A, B, C",
         "C": "A, C (followed by return 1)",
-        "D": "A, B The finally block is guaranteed to run. Even if the"
+        "D": "A, B"
       },
       "correctAnswer": "C",
-      "explanation": "try block encounters a return , the execution \"pauses,\" runs the finally code, and then completes the return."
+      "explanation": "The finally block is guaranteed to run. Even if the try block encounters a return , the execution \"pauses,\" runs the finally code, and then completes the return."
     },
     {
       "id": "programming-q168",
@@ -2862,10 +2862,10 @@
         "A": "It makes the program run slower.",
         "B": "It \"swallows\" the exception, hiding the fact that an error occurred and making debugging impossible.",
         "C": "It causes a memory leak.",
-        "D": "It prevents the finally block from running."
+        "D": "It prevents the"
       },
       "correctAnswer": "B",
-      "explanation": "Ignoring an exception means the program may continue in an unstable or corrupted state without any log or error message to help the developer find the root cause."
+      "explanation": "finally block from running. Ignoring an exception means the program may continue in an unstable or corrupted state without any log or error message to help the developer find the root cause."
     },
     {
       "id": "programming-q169",
@@ -2879,10 +2879,10 @@
         "A": "They are identical.",
         "B": "throw is used to actually trigger an exception; throws is used in the method header to declare potential exceptions.",
         "C": "throws is for errors; throw is for exceptions.",
-        "D": "throw is used in Python; throws"
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": "is used in Java. throw new Exception() is an action. void myMethod() throws IOException is a declaration (a warning to the caller)."
+      "explanation": "throw is used in Python; throws is used in Java. throw new Exception() is an action. void myMethod() throws IOException is a declaration (a warning to the caller)."
     },
     {
       "id": "programming-q170",
@@ -2930,10 +2930,10 @@
         "A": "Print \"Error\" and exit the program.",
         "B": "Return 0.",
         "C": "Throw a custom InsufficientFundsException .",
-        "D": "Use a while loop to wait for more money."
+        "D": "Use a"
       },
       "correctAnswer": "C",
-      "explanation": "Custom exceptions make code more readable and allow the calling logic to specifically handle \"Business Rule\" violations differently than \"Technical Errors.\""
+      "explanation": "while loop to wait for more money. Custom exceptions make code more readable and allow the calling logic to specifically handle \"Business Rule\" violations differently than \"Technical Errors.\""
     },
     {
       "id": "programming-q173",
@@ -2947,10 +2947,10 @@
         "A": "10",
         "B": "0",
         "C": "Compilation Error (Variable scope)",
-        "D": "Error: Division by zero In many languages (like Java/C#), variables declared inside a"
+        "D": "Error: Division by zero"
       },
       "correctAnswer": "C",
-      "explanation": "try block are local to that block. x cannot be accessed in the catch block or the print statement unless it was declared before the try block."
+      "explanation": "In many languages (like Java/C#), variables declared inside a try block are local to that block. x cannot be accessed in the catch block or the print statement unless it was declared before the try block."
     },
     {
       "id": "programming-q174",
@@ -2981,10 +2981,10 @@
         "A": "try",
         "B": "catch",
         "C": "finally",
-        "D": "throw The finally block is the \"Cleanup\" zone. Whether the operation succeeded or failed, you"
+        "D": "throw"
       },
       "correctAnswer": "C",
-      "explanation": "must release external resources like DB connections, File handles, or Network sockets."
+      "explanation": "The finally block is the \"Cleanup\" zone. Whether the operation succeeded or failed, you must release external resources like DB connections, File handles, or Network sockets."
     },
     {
       "id": "programming-q176",
@@ -3015,10 +3015,10 @@
         "A": "handle",
         "B": "rescue",
         "C": "except",
-        "D": "error Python uses try...except...finally"
+        "D": "error"
       },
       "correctAnswer": "C",
-      "explanation": ". Ruby uses begin...rescue...ensure . Though keywords vary, the logic remains identical across OOP languages."
+      "explanation": "Python uses try...except...finally . Ruby uses begin...rescue...ensure . Though keywords vary, the logic remains identical across OOP languages."
     },
     {
       "id": "programming-q178",
@@ -3117,10 +3117,10 @@
         "A": "Compilers",
         "B": "Operating Systems",
         "C": "Package Managers (Dependency Management)",
-        "D": "Text Editors Package managers automate the process of installing, upgrading, configuring, and removing"
+        "D": "Text Editors"
       },
       "correctAnswer": "C",
-      "explanation": "software libraries (dependencies) that your project needs to function."
+      "explanation": "Package managers automate the process of installing, upgrading, configuring, and removing software libraries (dependencies) that your project needs to function."
     },
     {
       "id": "programming-q184",
@@ -3236,10 +3236,10 @@
         "A": "Version \"Final_Revised_v2\"",
         "B": "Version \"2023-October\"",
         "C": "Version \"2.4.1\" (Major.Minor.Patch)",
-        "D": "Version \"Alpha-Test-01\" SemVer is the industry standard for libraries."
+        "D": "Version \"Alpha-Test-01\""
       },
       "correctAnswer": "C",
-      "explanation": "Major (breaking changes), Minor (new features, no breaks), and Patch (bug fixes). This allows developers to safely automate updates."
+      "explanation": "SemVer is the industry standard for libraries. Major (breaking changes), Minor (new features, no breaks), and Patch (bug fixes). This allows developers to safely automate updates."
     },
     {
       "id": "programming-q191",
@@ -3287,10 +3287,10 @@
         "A": "Multi-threading",
         "B": "Recursion",
         "C": "Reflection",
-        "D": "Type Casting Reflection allows a framework (like Spring, Hibernate, or Entity Framework) to \"look\" at your"
+        "D": "Type Casting"
       },
       "correctAnswer": "C",
-      "explanation": "class at runtime, see that you named a variable userName , and then generate the SQL CREATE TABLE command automatically."
+      "explanation": "Reflection allows a framework (like Spring, Hibernate, or Entity Framework) to \"look\" at your class at runtime, see that you named a variable userName , and then generate the SQL CREATE TABLE command automatically."
     },
     {
       "id": "programming-q194",
@@ -3304,10 +3304,10 @@
         "A": "[2, 4, 6, 8]",
         "B": "[3, 4]",
         "C": "[6, 8]",
-        "D": "[1, 2, 6, 8] 1."
+        "D": "[1, 2, 6, 8]"
       },
       "correctAnswer": "C",
-      "explanation": "filter(x > 2) keeps only [3, 4] . 2. map(x * 2) multiplies those values [6, 8] ."
+      "explanation": "1. filter(x > 2) keeps only [3, 4] . 2. map(x * 2) multiplies those values [6, 8] ."
     },
     {
       "id": "programming-q195",
@@ -3389,10 +3389,10 @@
         "A": "15, 3",
         "B": "15, 4.0",
         "C": "Error: Type mismatch",
-        "D": "15, 4 The template generates an"
+        "D": "15, 4"
       },
       "correctAnswer": "B",
-      "explanation": "int version for the first call (15) and a double version for the second call (4.0). Templates provide powerful type-specific logic."
+      "explanation": "The template generates an int version for the first call (15) and a double version for the second call (4.0). Templates provide powerful type-specific logic."
     },
     {
       "id": "programming-q200",
@@ -3423,10 +3423,10 @@
         "A": "Reflection",
         "B": "Bounded Wildcards / Generic Constraints (e.g., <T extends Animal>)",
         "C": "Lambdas",
-        "D": "Type Erasure Bounded generics (Constraints) allow you to restrict the types that can be used with a generic"
+        "D": "Type Erasure"
       },
       "correctAnswer": "B",
-      "explanation": "class, ensuring that they share a specific parent or interface."
+      "explanation": "Bounded generics (Constraints) allow you to restrict the types that can be used with a generic class, ensuring that they share a specific parent or interface."
     },
     {
       "id": "programming-q202",
@@ -3457,10 +3457,10 @@
         "A": "3",
         "B": "10",
         "C": "30",
-        "D": "Error multiplier(3) returns a closure where"
+        "D": "Error"
       },
       "correctAnswer": "C",
-      "explanation": "factor is 3. When triple(10) is called, it executes 10 * 3 , resulting in 30."
+      "explanation": "multiplier(3) returns a closure where factor is 3. When triple(10) is called, it executes 10 * 3 , resulting in 30."
     },
     {
       "id": "programming-q204",
@@ -3525,10 +3525,10 @@
         "A": "Deadlock",
         "B": "Race Condition",
         "C": "Memory Leak",
-        "D": "Livelock Both threads read 0, incremented it to 1, and wrote it back. Because the operation was not"
+        "D": "Livelock"
       },
       "correctAnswer": "B",
-      "explanation": "Atomic or Synchronized , one increment was lost."
+      "explanation": "Both threads read 0, incremented it to 1, and wrote it back. Because the operation was not Atomic or Synchronized , one increment was lost."
     },
     {
       "id": "programming-q208",
@@ -3542,10 +3542,10 @@
         "A": "1",
         "B": "2",
         "C": "0",
-        "D": "Error The Mutex ensures that only one thread can be in the \"Critical Section\" (x = x + 1) at a time. If"
+        "D": "Error"
       },
       "correctAnswer": "B",
-      "explanation": "Thread A has the lock, Thread B must wait until A unlocks it. This guarantees a correct sum of 2."
+      "explanation": "The Mutex ensures that only one thread can be in the \"Critical Section\" (x = x + 1) at a time. If Thread A has the lock, Thread B must wait until A unlocks it. This guarantees a correct sum of 2."
     },
     {
       "id": "programming-q209",
@@ -3610,10 +3610,10 @@
         "A": "It runs only on one thread.",
         "B": "It functions correctly during simultaneous execution by multiple threads without data corruption.",
         "C": "It cannot be deleted by the OS.",
-        "D": "It uses the safe keyword in C++."
+        "D": "It uses the"
       },
       "correctAnswer": "B",
-      "explanation": "Thread-safety is achieved through synchronization (locks), using immutable data, or using \"Atomic\" variables that handle concurrency at the hardware level."
+      "explanation": "safe keyword in C++. Thread-safety is achieved through synchronization (locks), using immutable data, or using \"Atomic\" variables that handle concurrency at the hardware level."
     },
     {
       "id": "programming-q213",
@@ -3661,10 +3661,10 @@
         "A": "Deadlock",
         "B": "Livelock",
         "C": "Race Condition",
-        "D": "Success In a Livelock, threads are not \"blocked\" (waiting), but they are stuck in a loop of reacting to"
+        "D": "Success"
       },
       "correctAnswer": "B",
-      "explanation": "each other (like two people in a hallway trying to step out of each other's way but moving in the same direction repeatedly)."
+      "explanation": "In a Livelock, threads are not \"blocked\" (waiting), but they are stuck in a loop of reacting to each other (like two people in a hallway trying to step out of each other's way but moving in the same direction repeatedly)."
     },
     {
       "id": "programming-q216",
@@ -3695,10 +3695,10 @@
         "A": "Unit Testing",
         "B": "Alpha Testing",
         "C": "Regression Testing",
-        "D": "Stress Testing Regression testing involves running all existing test cases after a change to ensure that new"
+        "D": "Stress Testing"
       },
       "correctAnswer": "C",
-      "explanation": "code hasn't \"regressed\" or broken old, working functionality."
+      "explanation": "Regression testing involves running all existing test cases after a change to ensure that new code hasn't \"regressed\" or broken old, working functionality."
     },
     {
       "id": "programming-q218",
@@ -3746,10 +3746,10 @@
         "A": "Refactoring",
         "B": "Memoization (Caching)",
         "C": "Multi-threading",
-        "D": "Dead-code elimination Memoization is a specific form of caching used in dynamic programming. It trades memory"
+        "D": "Dead-code elimination"
       },
       "correctAnswer": "B",
-      "explanation": "(Space) for speed (Time) by storing the results of expensive function calls."
+      "explanation": "Memoization is a specific form of caching used in dynamic programming. It trades memory (Space) for speed (Time) by storing the results of expensive function calls."
     },
     {
       "id": "programming-q221",
@@ -3797,10 +3797,10 @@
         "A": "A Linter",
         "B": "A Compiler",
         "C": "A Profiler",
-        "D": "A Text Editor A Profiler tracks execution time and memory usage per function. It would reveal which specific"
+        "D": "A Text Editor"
       },
       "correctAnswer": "C",
-      "explanation": "part of the code (e.g., a slow DB query) is causing the bottleneck under high load."
+      "explanation": "A Profiler tracks execution time and memory usage per function. It would reveal which specific part of the code (e.g., a slow DB query) is causing the bottleneck under high load."
     },
     {
       "id": "programming-q224",
@@ -3865,10 +3865,10 @@
         "A": "Staged",
         "B": "Modified",
         "C": "Untracked",
-        "D": "Committed A new file is \"Untracked\" by Git until you run"
+        "D": "Committed"
       },
       "correctAnswer": "C",
-      "explanation": "git add . Once added, it becomes \"Staged.\" After git commit , it is stored in the local repository."
+      "explanation": "A new file is \"Untracked\" by Git until you run git add . Once added, it becomes \"Staged.\" After git commit , it is stored in the local repository."
     },
     {
       "id": "programming-q228",
@@ -3882,10 +3882,10 @@
         "A": "Syntax Error",
         "B": "Runtime Exception",
         "C": "Merge Conflict",
-        "D": "Pull Request Denial Git is smart, but it cannot decide which version of a specific line is \"correct.\" A human must"
+        "D": "Pull Request Denial"
       },
       "correctAnswer": "C",
-      "explanation": "manually resolve the conflict by picking the right code and committing the result."
+      "explanation": "Git is smart, but it cannot decide which version of a specific line is \"correct.\" A human must manually resolve the conflict by picking the right code and committing the result."
     },
     {
       "id": "programming-q229",
@@ -3916,10 +3916,10 @@
         "A": "Sprint Planning",
         "B": "Retrospective",
         "C": "Daily Standup",
-        "D": "Code Review The Daily Standup is a \"sync\" meeting designed to keep the team aligned and identify"
+        "D": "Code Review"
       },
       "correctAnswer": "C",
-      "explanation": "obstacles quickly."
+      "explanation": "The Daily Standup is a \"sync\" meeting designed to keep the team aligned and identify obstacles quickly."
     },
     {
       "id": "programming-q231",

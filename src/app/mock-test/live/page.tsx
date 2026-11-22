@@ -6,6 +6,7 @@ import {
   Clock, 
   Flag, 
   CheckCircle2, 
+  XCircle,
   ChevronLeft, 
   ChevronRight, 
   RotateCcw, 
@@ -13,7 +14,8 @@ import {
   Menu,
   X,
   Send,
-  HelpCircle
+  HelpCircle,
+  Zap
 } from 'lucide-react';
 import { useExamStore } from '@/lib/store/useExamStore';
 import { useProgressStore } from '@/lib/store/useProgressStore';
@@ -36,6 +38,7 @@ export default function LiveExamPage() {
   const [paletteFilter, setPaletteFilter] = useState<string>('ALL');
   const [showSubmitModal, setShowSubmitModal] = useState(false);
   const [mobilePaletteOpen, setMobilePaletteOpen] = useState(false);
+  const [instantFeedback, setInstantFeedback] = useState<boolean>(true);
 
   // Timer interval
   useEffect(() => {
@@ -143,6 +146,20 @@ export default function LiveExamPage() {
           {/* Right: Submit Button & Mobile Palette Toggle */}
           <div className="flex items-center gap-2">
             <button
+              onClick={() => setInstantFeedback(!instantFeedback)}
+              className={`px-3 py-1.5 rounded-xl text-xs font-mono font-bold border transition-all flex items-center gap-1.5 ${
+                instantFeedback
+                  ? 'bg-emerald-500/10 border-emerald-500/40 text-emerald-300 shadow-sm'
+                  : 'bg-slate-800 border-slate-700 text-slate-400'
+              }`}
+              title="Show correct answer immediately on click vs silent exam simulation"
+            >
+              <Zap className={`w-3.5 h-3.5 ${instantFeedback ? 'text-emerald-400 animate-pulse' : 'text-slate-500'}`} />
+              <span className="hidden sm:inline">Instant Reveal:</span>
+              <span>{instantFeedback ? 'ON' : 'OFF'}</span>
+            </button>
+
+            <button
               onClick={() => setMobilePaletteOpen(!mobilePaletteOpen)}
               className="lg:hidden p-2 rounded-lg border border-[var(--border)] text-[var(--muted)]"
               aria-label="Toggle Palette"
@@ -205,32 +222,99 @@ export default function LiveExamPage() {
               {(['A', 'B', 'C', 'D'] as const).map((optKey) => {
                 const optText = currentQ?.options[optKey];
                 const isSelected = selectedAnswer === optKey;
+                const isCorrect = currentQ?.correctAnswer === optKey;
+
+                let btnStyle = 'border-slate-800 bg-slate-900/60 hover:border-slate-700 hover:bg-slate-800/80 text-slate-200';
+                let indicatorStyle = 'bg-slate-800 text-slate-300 border border-slate-700';
+
+                if (instantFeedback && selectedAnswer) {
+                  if (isCorrect) {
+                    btnStyle = 'border-emerald-500 bg-emerald-500/15 text-emerald-200 ring-2 ring-emerald-500/50 shadow-md shadow-emerald-500/15';
+                    indicatorStyle = 'bg-emerald-500 text-slate-950 font-black';
+                  } else if (isSelected && !isCorrect) {
+                    btnStyle = 'border-rose-500 bg-rose-500/15 text-rose-200 ring-2 ring-rose-500/50 shadow-md shadow-rose-500/15';
+                    indicatorStyle = 'bg-rose-500 text-white font-black';
+                  } else {
+                    btnStyle = 'opacity-40 border-slate-800 bg-slate-900/40 text-slate-500';
+                    indicatorStyle = 'bg-slate-800/60 text-slate-600 border border-slate-800';
+                  }
+                } else if (isSelected) {
+                  btnStyle = 'border-emerald-500 bg-emerald-500/20 text-emerald-300 ring-1 ring-emerald-500';
+                  indicatorStyle = 'bg-emerald-500 text-slate-950 font-black';
+                }
 
                 return (
                   <button
                     key={optKey}
                     type="button"
                     onClick={() => selectAnswer(currentQ.id, optKey)}
-                    className={`w-full p-4 rounded-xl border text-left transition-all flex items-start gap-3.5 ${
-                      isSelected
-                        ? 'border-emerald-600 bg-emerald-50 dark:bg-emerald-950/40 ring-1 ring-emerald-500'
-                        : 'border-[var(--border)] bg-[var(--card)] hover:border-slate-400 hover:bg-[var(--accent)]/40'
-                    }`}
+                    className={`w-full p-4 rounded-xl border text-left transition-all flex items-start gap-3.5 ${btnStyle}`}
                   >
-                    <div className={`w-6 h-6 rounded-full flex items-center justify-center text-xs font-black shrink-0 transition-colors ${
-                      isSelected
-                        ? 'bg-emerald-600 text-white'
-                        : 'bg-[var(--accent)] text-[var(--foreground)] border border-[var(--border)]'
-                    }`}>
+                    <div className={`w-6 h-6 rounded-full flex items-center justify-center text-xs font-black shrink-0 transition-colors ${indicatorStyle}`}>
                       {optKey}
                     </div>
-                    <span className="text-sm font-medium text-[var(--foreground)] leading-snug">
+                    <span className="text-sm font-medium leading-snug flex-1">
                       {optText}
                     </span>
+                    {instantFeedback && selectedAnswer && isCorrect && (
+                      <span className="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-emerald-500/20 text-emerald-400 border border-emerald-500/40 shrink-0">
+                        ✓ Correct Answer
+                      </span>
+                    )}
+                    {instantFeedback && selectedAnswer && isSelected && !isCorrect && (
+                      <span className="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-rose-500/20 text-rose-400 border border-rose-500/40 shrink-0">
+                        ✗ Your Choice (Wrong)
+                      </span>
+                    )}
                   </button>
                 );
               })}
             </div>
+
+            {/* Instant Answer Reveal & Trap Deconstruction Box */}
+            {instantFeedback && selectedAnswer && (
+              <div className="mt-4 p-4 sm:p-5 rounded-2xl border border-slate-800 bg-slate-950/85 backdrop-blur-xl space-y-3 animate-in fade-in duration-200">
+                <div className="flex items-center justify-between border-b border-slate-800 pb-2.5">
+                  <div className="flex items-center gap-2">
+                    {selectedAnswer === currentQ.correctAnswer ? (
+                      <span className="flex items-center gap-1.5 text-xs font-black text-emerald-400 uppercase tracking-wider">
+                        <CheckCircle2 className="w-4 h-4 shrink-0" />
+                        <span>Correct! (+1 Mark)</span>
+                      </span>
+                    ) : (
+                      <span className="flex items-center gap-1.5 text-xs font-black text-rose-400 uppercase tracking-wider">
+                        <XCircle className="w-4 h-4 shrink-0" />
+                        <span>Incorrect — Option {currentQ.correctAnswer} is the Right Answer</span>
+                      </span>
+                    )}
+                  </div>
+                  <span className="text-[10px] font-mono text-slate-400 uppercase">
+                    Live Question Diagnostic
+                  </span>
+                </div>
+
+                <div className="space-y-1">
+                  <span className="text-[11px] font-bold text-slate-300 uppercase tracking-wider block font-mono">
+                    Official Explanation:
+                  </span>
+                  <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                    {currentQ.explanation}
+                  </p>
+                </div>
+
+                {currentQ.trapAlert && (
+                  <div className="p-3 rounded-xl bg-rose-500/10 border border-rose-500/20 text-xs text-rose-300 flex items-start gap-2.5">
+                    <AlertTriangle className="w-4 h-4 text-rose-400 shrink-0 mt-0.5" />
+                    <div>
+                      <strong className="text-rose-200 block mb-0.5 font-bold uppercase tracking-wide text-[10px] font-mono">
+                        Common Distractor Trap:
+                      </strong>
+                      <span>{currentQ.trapAlert}</span>
+                    </div>
+                  </div>
+                )}
+              </div>
+            )}
           </div>
 
           {/* Bottom Navigation Buttons */}

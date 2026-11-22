@@ -40,10 +40,10 @@
         "A": "Supervised Learning",
         "B": "Unsupervised Learning",
         "C": "Reinforcement Learning",
-        "D": "Data Mining In Supervised Learning, the input data (emails) is paired with a known output label (Spam/Not"
+        "D": "Data Mining"
       },
       "correctAnswer": "A",
-      "explanation": "Spam). The model learns the mapping from input to output."
+      "explanation": "In Supervised Learning, the input data (emails) is paired with a known output label (Spam/Not Spam). The model learns the mapping from input to output."
     },
     {
       "id": "ai-ml-q003",
@@ -57,10 +57,10 @@
         "A": "Supervised Learning",
         "B": "Unsupervised Learning",
         "C": "Deep Learning",
-        "D": "Regression This is Clustering (a form of Unsupervised Learning). Since there were no pre-existing \"labels\""
+        "D": "Regression"
       },
       "correctAnswer": "B",
-      "explanation": "or target groups, the model had to find natural groupings within the data itself."
+      "explanation": "This is Clustering (a form of Unsupervised Learning). Since there were no pre-existing \"labels\" or target groups, the model had to find natural groupings within the data itself."
     },
     {
       "id": "ai-ml-q004",
@@ -108,10 +108,10 @@
         "A": "pandas",
         "B": "numpy",
         "C": "tensorflow",
-        "D": "matplotlib NumPy (Numerical Python) provides high-performance multidimensional array objects and"
+        "D": "matplotlib"
       },
       "correctAnswer": "B",
-      "explanation": "tools to work with these arrays, forming the foundation of nearly all ML libraries in Python."
+      "explanation": "NumPy (Numerical Python) provides high-performance multidimensional array objects and tools to work with these arrays, forming the foundation of nearly all ML libraries in Python."
     },
     {
       "id": "ai-ml-q007",
@@ -142,10 +142,10 @@
         "A": "Computer Vision",
         "B": "Robotics",
         "C": "Natural Language Processing (NLP)",
-        "D": "Reinforcement Learning NLP bridges the gap between human communication and machine understanding, powering"
+        "D": "Reinforcement Learning"
       },
       "correctAnswer": "C",
-      "explanation": "tools like ChatGPT, Google Translate, and Siri."
+      "explanation": "NLP bridges the gap between human communication and machine understanding, powering tools like ChatGPT, Google Translate, and Siri."
     },
     {
       "id": "ai-ml-q009",
@@ -210,10 +210,10 @@
         "A": "[3, 8]",
         "B": "7",
         "C": "11",
-        "D": "5 Dot Product = (1*3) + (2*4) = 3 + 8 = 11."
+        "D": "5"
       },
       "correctAnswer": "C",
-      "explanation": ""
+      "explanation": "Dot Product = (1*3) + (2*4) = 3 + 8 = 11."
     },
     {
       "id": "ai-ml-q013",
@@ -227,10 +227,10 @@
         "A": "Mean",
         "B": "Median",
         "C": "Mode",
-        "D": "Standard Deviation The Mean is skewed by outliers. The Median is robust because it is simply the middle value"
+        "D": "Standard Deviation"
       },
       "correctAnswer": "B",
-      "explanation": "and remains unaffected by how high or low the extreme values are."
+      "explanation": "The Mean is skewed by outliers. The Median is robust because it is simply the middle value and remains unaffected by how high or low the extreme values are."
     },
     {
       "id": "ai-ml-q014",
@@ -278,10 +278,10 @@
         "A": "4",
         "B": "5",
         "C": "6",
-        "D": "20 Mean = (2+4+6+8) / 4 = 20 / 4 = 5."
+        "D": "20"
       },
       "correctAnswer": "B",
-      "explanation": ""
+      "explanation": "Mean = (2+4+6+8) / 4 = 20 / 4 = 5."
     },
     {
       "id": "ai-ml-q017",
@@ -346,10 +346,10 @@
         "A": "256",
         "B": "8",
         "C": "4",
-        "D": "16 Standard Deviation is the square root of the Variance. $\\sqrt{16} = 4$."
+        "D": "16"
       },
       "correctAnswer": "C",
-      "explanation": ""
+      "explanation": "Standard Deviation is the square root of the Variance. $\\sqrt{16} = 4$."
     },
     {
       "id": "ai-ml-q021",
@@ -414,10 +414,10 @@
         "A": "Mean",
         "B": "Median",
         "C": "Variance",
-        "D": "Correlation This is the mathematical formula for variance: the average of the squared differences from the"
+        "D": "Correlation"
       },
       "correctAnswer": "C",
-      "explanation": "Mean."
+      "explanation": "This is the mathematical formula for variance: the average of the squared differences from the Mean."
     },
     {
       "id": "ai-ml-q025",
@@ -431,10 +431,10 @@
         "A": "Determinant = 0",
         "B": "Determinant 0",
         "C": "Multiply by 0",
-        "D": "Take the square root A matrix is only invertible (non-singular) if its determinant is non-zero. If the determinant is 0,"
+        "D": "Take the square root"
       },
       "correctAnswer": "B",
-      "explanation": "the matrix is singular and has no inverse."
+      "explanation": "A matrix is only invertible (non-singular) if its determinant is non-zero. If the determinant is 0, the matrix is singular and has no inverse."
     },
     {
       "id": "ai-ml-q026",
@@ -448,10 +448,10 @@
         "A": "[1, 2]",
         "B": "10",
         "C": "3",
-        "D": "1 The column 'A' contains the values 1 and 2."
+        "D": "1"
       },
       "correctAnswer": "C",
-      "explanation": "df['A'].sum() calculates 1 + 2 = 3."
+      "explanation": "The column 'A' contains the values 1 and 2. df['A'].sum() calculates 1 + 2 = 3."
     },
     {
       "id": "ai-ml-q027",
@@ -482,10 +482,10 @@
         "A": "df.select(df['age'] > 30)",
         "B": "df[df['age'] > 30] analysis.py import pandas as pd df = pd.DataFrame({'A': [1, 2], 'B': [3, 4]}) print (df['A'].sum())",
         "C": "df.filter(age > 30)",
-        "D": "df.rows(age > 30) This is called \"Boolean Indexing\" or \"Masking.\" The expression"
+        "D": "df.rows(age > 30)"
       },
       "correctAnswer": "B",
-      "explanation": "df['age'] > 30 creates a series of True/False values, and Pandas uses that to filter the rows."
+      "explanation": "This is called \"Boolean Indexing\" or \"Masking.\" The expression df['age'] > 30 creates a series of True/False values, and Pandas uses that to filter the rows."
     },
     {
       "id": "ai-ml-q029",
@@ -516,10 +516,10 @@
         "A": "Rows",
         "B": "Columns",
         "C": "The index of the table",
-        "D": "The diagonal values In Pandas, axis=0"
+        "D": "The diagonal values"
       },
       "correctAnswer": "B",
-      "explanation": "refers to the index (rows), and axis=1 refers to the columns. df.drop('A', axis=1) removes column 'A'."
+      "explanation": "In Pandas, axis=0 refers to the index (rows), and axis=1 refers to the columns. df.drop('A', axis=1) removes column 'A'."
     },
     {
       "id": "ai-ml-q031",
@@ -533,10 +533,10 @@
         "A": "[10, 20]",
         "B": "[20, 30] slice.py import numpy as np arr = np.array([ 10 , 20 , 30 , 40 ]) print (arr[1:3])",
         "C": "[20, 30, 40]",
-        "D": "[10, 20, 30] Python slicing is [start : stop]"
+        "D": "[10, 20, 30]"
       },
       "correctAnswer": "B",
-      "explanation": ", where start is inclusive and stop is exclusive. Indices are 0-based. Index 1 is 20, Index 2 is 30. Index 3 is excluded."
+      "explanation": "Python slicing is [start : stop] , where start is inclusive and stop is exclusive. Indices are 0-based. Index 1 is 20, Index 2 is 30. Index 3 is excluded."
     },
     {
       "id": "ai-ml-q032",
@@ -550,10 +550,10 @@
         "A": "df.drop_na()",
         "B": "df.fillna(df.mean())",
         "C": "df.replace_mean()",
-        "D": "df.mean().fillna() fillna() allows you to fill missing values with a scalar (e.g., 0) or a computed series (e.g.,"
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": "the mean of the column)."
+      "explanation": "df.mean().fillna() fillna() allows you to fill missing values with a scalar (e.g., 0) or a computed series (e.g., the mean of the column)."
     },
     {
       "id": "ai-ml-q033",
@@ -584,10 +584,10 @@
         "A": "They are exactly the same.",
         "B": "loc searches for an index label named '0'; iloc retrieves the row at integer position 0.",
         "C": "loc is for columns; iloc is for rows.",
-        "D": "loc is slower."
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": "loc is label-based (if your index is names, e.g., 'Row1', 'Row2', loc['Row1'] works). iloc is positional (integer index), ignoring names."
+      "explanation": "loc is slower. loc is label-based (if your index is names, e.g., 'Row1', 'Row2', loc['Row1'] works). iloc is positional (integer index), ignoring names."
     },
     {
       "id": "ai-ml-q035",
@@ -618,10 +618,10 @@
         "A": "[1, 2, 3, 1, 2, 3]",
         "B": "[2, 4, 6]",
         "C": "[1, 2, 3, 2, 4, 6]",
-        "D": "Error In NumPy, arithmetic operations on arrays are broadcast (applied element-wise). Multiplying"
+        "D": "Error"
       },
       "correctAnswer": "B",
-      "explanation": "the array by 2 multiplies every element inside it by 2."
+      "explanation": "In NumPy, arithmetic operations on arrays are broadcast (applied element-wise). Multiplying the array by 2 multiplies every element inside it by 2."
     },
     {
       "id": "ai-ml-q037",
@@ -652,10 +652,10 @@
         "A": "3",
         "B": "1",
         "C": "2",
-        "D": "6 The column 'B' contains [1, 2, 3]."
+        "D": "6"
       },
       "correctAnswer": "C",
-      "explanation": "max() returns 3 and min() returns 1. So 3 - 1 = 2."
+      "explanation": "The column 'B' contains [1, 2, 3]. max() returns 3 and min() returns 1. So 3 - 1 = 2."
     },
     {
       "id": "ai-ml-q039",
@@ -669,10 +669,10 @@
         "A": "[2, 4]",
         "B": "[4, 6, 8]",
         "C": "[6, 8]",
-        "D": "[2, 4, 6] The condition arr > 4"
+        "D": "[2, 4, 6]"
       },
       "correctAnswer": "C",
-      "explanation": "creates a Boolean mask [False, False, True, True]. Only elements where the condition is True are returned, which are 6 and 8."
+      "explanation": "The condition arr > 4 creates a Boolean mask [False, False, True, True]. Only elements where the condition is True are returned, which are 6 and 8."
     },
     {
       "id": "ai-ml-q040",
@@ -686,10 +686,10 @@
         "A": "1",
         "B": "2",
         "C": "3",
-        "D": "0 One-Hot Encoding creates a new binary (0 or 1) column for every unique category found in"
+        "D": "0"
       },
       "correctAnswer": "C",
-      "explanation": "the column. Since there are 3 categories, it adds 3 columns."
+      "explanation": "One-Hot Encoding creates a new binary (0 or 1) column for every unique category found in the column. Since there are 3 categories, it adds 3 columns."
     },
     {
       "id": "ai-ml-q041",
@@ -703,10 +703,10 @@
         "A": "0.25",
         "B": "0.5",
         "C": "0.75",
-        "D": "1.0 Formula: (Value - Min) / (Max - Min)"
+        "D": "1.0"
       },
       "correctAnswer": "B",
-      "explanation": ". (25 - 0) / (50 - 0) = 25 / 50 = 0.5."
+      "explanation": "Formula: (Value - Min) / (Max - Min) . (25 - 0) / (50 - 0) = 25 / 50 = 0.5."
     },
     {
       "id": "ai-ml-q042",
@@ -907,10 +907,10 @@
         "A": "Normally distributed",
         "B": "Left-skewed",
         "C": "Right-skewed (Positively skewed)",
-        "D": "Uniformly distributed If the tail of the distribution extends to the right (higher values), it is called \"Right-skewed\" or"
+        "D": "Uniformly distributed"
       },
       "correctAnswer": "C",
-      "explanation": "\"Positively skewed.\""
+      "explanation": "If the tail of the distribution extends to the right (higher values), it is called \"Right-skewed\" or \"Positively skewed.\""
     },
     {
       "id": "ai-ml-q054",
@@ -975,10 +975,10 @@
         "A": "Histogram",
         "B": "Boxplot eda_plot.py import matplotlib.pyplot as plt data = [ 1 , 2 , 2 , 3 , 3 , 3 , 4 ] plt.hist(data, bins= 4 ) plt.show()",
         "C": "Scatterplot",
-        "D": "Bar chart Scatterplots are the gold standard for bivariate analysis of two numerical variables; they reveal"
+        "D": "Bar chart"
       },
       "correctAnswer": "C",
-      "explanation": "the nature of the relationship (linear, exponential, or random)."
+      "explanation": "Scatterplots are the gold standard for bivariate analysis of two numerical variables; they reveal the nature of the relationship (linear, exponential, or random)."
     },
     {
       "id": "ai-ml-q058",
@@ -1281,10 +1281,10 @@
         "A": "Linear Regression",
         "B": "Logistic Regression",
         "C": "K-Nearest Neighbors (KNN)",
-        "D": "Polynomial Regression \"Non-parametric\" means the model does not make assumptions about the functional form of"
+        "D": "Polynomial Regression"
       },
       "correctAnswer": "C",
-      "explanation": "the data (no fixed set of parameters). KNN just looks at the data points themselves."
+      "explanation": "\"Non-parametric\" means the model does not make assumptions about the functional form of the data (no fixed set of parameters). KNN just looks at the data points themselves."
     },
     {
       "id": "ai-ml-q076",
@@ -1332,10 +1332,10 @@
         "A": "Linear Regression",
         "B": "Decision Tree",
         "C": "K-Means",
-        "D": "PCA Decision Trees split data recursively into smaller subsets (nodes) based on feature values"
+        "D": "PCA"
       },
       "correctAnswer": "B",
-      "explanation": "until a leaf node (prediction) is reached."
+      "explanation": "Decision Trees split data recursively into smaller subsets (nodes) based on feature values until a leaf node (prediction) is reached."
     },
     {
       "id": "ai-ml-q079",
@@ -1417,10 +1417,10 @@
         "A": "Gradient Boosting",
         "B": "Random Forest",
         "C": "Logistic Regression",
-        "D": "Support Vector Machine Random Forest creates multiple decision trees using random subsets of data (Bootstrapping)"
+        "D": "Support Vector Machine"
       },
       "correctAnswer": "B",
-      "explanation": "and features, then averages them (Aggregating). This is the definition of Bagging."
+      "explanation": "Random Forest creates multiple decision trees using random subsets of data (Bootstrapping) and features, then averages them (Aggregating). This is the definition of Bagging."
     },
     {
       "id": "ai-ml-q084",
@@ -1468,10 +1468,10 @@
         "A": "Boosting",
         "B": "Bagging",
         "C": "Feature Engineering",
-        "D": "Removing all features Bagging (like Random Forest) is specifically designed to reduce variance. By averaging"
+        "D": "Removing all features"
       },
       "correctAnswer": "B",
-      "explanation": "multiple models, it smooths out the over-sensitive \"noisy\" predictions of individual overfit trees."
+      "explanation": "Bagging (like Random Forest) is specifically designed to reduce variance. By averaging multiple models, it smooths out the over-sensitive \"noisy\" predictions of individual overfit trees."
     },
     {
       "id": "ai-ml-q087",
@@ -1519,10 +1519,10 @@
         "A": "Bagging Regressor",
         "B": "Decision Tree",
         "C": "AdaBoost",
-        "D": "K-Means AdaBoost (Adaptive Boosting) was one of the first successful boosting algorithms. It increases"
+        "D": "K-Means"
       },
       "correctAnswer": "C",
-      "explanation": "the weights of observations that were misclassified by previous iterations."
+      "explanation": "AdaBoost (Adaptive Boosting) was one of the first successful boosting algorithms. It increases the weights of observations that were misclassified by previous iterations."
     },
     {
       "id": "ai-ml-q090",
@@ -1536,10 +1536,10 @@
         "A": "Boosting",
         "B": "Bagging",
         "C": "Random Forest",
-        "D": "Random Subspace Method Boosting algorithms (like XGBoost or AdaBoost) are designed to \"boost\" the performance of"
+        "D": "Random Subspace Method"
       },
       "correctAnswer": "A",
-      "explanation": "weak learners, effectively reducing bias and allowing the final ensemble to fit complex, non- linear boundaries."
+      "explanation": "Boosting algorithms (like XGBoost or AdaBoost) are designed to \"boost\" the performance of weak learners, effectively reducing bias and allowing the final ensemble to fit complex, non- linear boundaries."
     },
     {
       "id": "ai-ml-q091",
@@ -1655,10 +1655,10 @@
         "A": "Linear Regression",
         "B": "Logistic Regression",
         "C": "K-Means Clustering",
-        "D": "Support Vector Machines Clustering (Unsupervised Learning) is used to find inherent groups within a dataset where no"
+        "D": "Support Vector Machines"
       },
       "correctAnswer": "C",
-      "explanation": "pre-defined classes exist."
+      "explanation": "Clustering (Unsupervised Learning) is used to find inherent groups within a dataset where no pre-defined classes exist."
     },
     {
       "id": "ai-ml-q098",
@@ -1689,10 +1689,10 @@
         "A": "Classification",
         "B": "Regression",
         "C": "Association Rule Mining",
-        "D": "Clustering Association Rule Mining searches for rules like \"If X then Y\" in large transactional datasets,"
+        "D": "Clustering"
       },
       "correctAnswer": "C",
-      "explanation": "which is often called Market Basket Analysis."
+      "explanation": "Association Rule Mining searches for rules like \"If X then Y\" in large transactional datasets, which is often called Market Basket Analysis."
     },
     {
       "id": "ai-ml-q100",
@@ -1723,10 +1723,10 @@
         "A": "K-Means",
         "B": "DBSCAN",
         "C": "Linear Regression",
-        "D": "Naive Bayes DBSCAN (Density-Based Spatial Clustering of Applications with Noise) groups points that are"
+        "D": "Naive Bayes"
       },
       "correctAnswer": "B",
-      "explanation": "packed closely together and marks points in low-density regions as noise. It does not require you to pre-specify the number of clusters."
+      "explanation": "DBSCAN (Density-Based Spatial Clustering of Applications with Noise) groups points that are packed closely together and marks points in low-density regions as noise. It does not require you to pre-specify the number of clusters."
     },
     {
       "id": "ai-ml-q102",
@@ -1927,10 +1927,10 @@
         "A": "0.80",
         "B": "0.88",
         "C": "0.90",
-        "D": "0.50 Precision = TP / (TP + FP)."
+        "D": "0.50"
       },
       "correctAnswer": "B",
-      "explanation": "80 / (80 + 10) = 80 / 90 0.88."
+      "explanation": "Precision = TP / (TP + FP). 80 / (80 + 10) = 80 / 90 0.88."
     },
     {
       "id": "ai-ml-q114",
@@ -1944,10 +1944,10 @@
         "A": "0.80",
         "B": "0.88",
         "C": "0.88",
-        "D": "0.50 Recall = TP / (TP + FN)."
+        "D": "0.50"
       },
       "correctAnswer": "C",
-      "explanation": "80 / (80 + 10) = 80 / 90 0.88."
+      "explanation": "Recall = TP / (TP + FN). 80 / (80 + 10) = 80 / 90 0.88."
     },
     {
       "id": "ai-ml-q115",
@@ -1978,10 +1978,10 @@
         "A": "Precision",
         "B": "Recall (Sensitivity)",
         "C": "Accuracy",
-        "D": "Specificity Recall measures how many of the actual positive cases (sick patients) we successfully"
+        "D": "Specificity"
       },
       "correctAnswer": "B",
-      "explanation": "caught. High recall ensures fewer people are told they are healthy when they are actually sick."
+      "explanation": "Recall measures how many of the actual positive cases (sick patients) we successfully caught. High recall ensures fewer people are told they are healthy when they are actually sick."
     },
     {
       "id": "ai-ml-q117",
@@ -2063,10 +2063,10 @@
         "A": "Overfitting",
         "B": "Underfitting",
         "C": "Balanced model",
-        "D": "Data leakage Large gap between training and testing error is the definition of overfitting. The model is too"
+        "D": "Data leakage"
       },
       "correctAnswer": "A",
-      "explanation": "well-adapted to the training set and cannot generalize."
+      "explanation": "Large gap between training and testing error is the definition of overfitting. The model is too well-adapted to the training set and cannot generalize."
     },
     {
       "id": "ai-ml-q122",
@@ -2182,10 +2182,10 @@
         "A": "TP / Total positives.",
         "B": "TP / (TP + FP)",
         "C": "TN / Total negatives.",
-        "D": "FP / (FP + FN) Precision answers: \"When the model predicts Positive, how often is it actually correct?\" It"
+        "D": "FP / (FP + FN)"
       },
       "correctAnswer": "B",
-      "explanation": "minimizes False Positives."
+      "explanation": "Precision answers: \"When the model predicts Positive, how often is it actually correct?\" It minimizes False Positives."
     },
     {
       "id": "ai-ml-q129",
@@ -2216,10 +2216,10 @@
         "A": "Recall",
         "B": "Precision",
         "C": "Accuracy",
-        "D": "AUC Legitimate mail being flagged as spam is a \"False Positive.\" To ensure legitimate mail isn't"
+        "D": "AUC"
       },
       "correctAnswer": "B",
-      "explanation": "lost, we need extremely high Precision (minimize False Positives)."
+      "explanation": "Legitimate mail being flagged as spam is a \"False Positive.\" To ensure legitimate mail isn't lost, we need extremely high Precision (minimize False Positives)."
     },
     {
       "id": "ai-ml-q131",
@@ -2284,10 +2284,10 @@
         "A": "One-Hot Encoding",
         "B": "Principal Component Analysis (PCA)",
         "C": "Min-Max Scaling",
-        "D": "Label Encoding PCA is specifically designed to handle correlated features by transforming them into a smaller"
+        "D": "Label Encoding"
       },
       "correctAnswer": "B",
-      "explanation": "set of uncorrelated features (Principal Components) that explain the majority of the variance."
+      "explanation": "PCA is specifically designed to handle correlated features by transforming them into a smaller set of uncorrelated features (Principal Components) that explain the majority of the variance."
     },
     {
       "id": "ai-ml-q135",
@@ -2318,10 +2318,10 @@
         "A": "df.encode('Gender')",
         "B": "pd.get_dummies(df['Gender'])",
         "C": "df.label_encode('Gender')",
-        "D": "df.one_hot('Gender') pd.get_dummies()"
+        "D": "df.one_hot('Gender')"
       },
       "correctAnswer": "B",
-      "explanation": "is the standard Pandas function to convert categorical variables into dummy/indicator variables (One-Hot Encoding)."
+      "explanation": "pd.get_dummies() is the standard Pandas function to convert categorical variables into dummy/indicator variables (One-Hot Encoding)."
     },
     {
       "id": "ai-ml-q137",
@@ -2488,10 +2488,10 @@
         "A": "Exploding Gradient",
         "B": "Vanishing Gradient",
         "C": "Overfitting",
-        "D": "Bias-Variance Tradeoff In deep networks, as the error is backpropagated, the gradient is multiplied by small values at"
+        "D": "Bias-Variance Tradeoff"
       },
       "correctAnswer": "B",
-      "explanation": "each layer. In very deep networks, the gradient shrinks to near zero, meaning early layers never receive meaningful weight updates."
+      "explanation": "In deep networks, as the error is backpropagated, the gradient is multiplied by small values at each layer. In very deep networks, the gradient shrinks to near zero, meaning early layers never receive meaningful weight updates."
     },
     {
       "id": "ai-ml-q147",
@@ -2505,10 +2505,10 @@
         "A": "ReLU",
         "B": "Sigmoid",
         "C": "Softmax",
-        "D": "Tanh Softmax converts raw outputs (logits) into a probability distribution that sums to 1.0, making it"
+        "D": "Tanh"
       },
       "correctAnswer": "C",
-      "explanation": "ideal for picking one of many categories."
+      "explanation": "Softmax converts raw outputs (logits) into a probability distribution that sums to 1.0, making it ideal for picking one of many categories."
     },
     {
       "id": "ai-ml-q148",
@@ -2522,10 +2522,10 @@
         "A": "10",
         "B": "15",
         "C": "50",
-        "D": "55 Every input connects to every neuron in the next layer. 10 inputs * 5 neurons = 50 weights."
+        "D": "55"
       },
       "correctAnswer": "C",
-      "explanation": "(Note: Plus 5 biases, totaling 55 trainable parameters)."
+      "explanation": "Every input connects to every neuron in the next layer. 10 inputs * 5 neurons = 50 weights. (Note: Plus 5 biases, totaling 55 trainable parameters)."
     },
     {
       "id": "ai-ml-q149",
@@ -2794,10 +2794,10 @@
         "A": "Convolution",
         "B": "Self-Attention",
         "C": "Pooling",
-        "D": "Backpropagation Self-Attention allows the model to assign weights to every word in the sentence based on its"
+        "D": "Backpropagation"
       },
       "correctAnswer": "B",
-      "explanation": "relevance to the current word being processed, creating a direct \"link\" regardless of distance."
+      "explanation": "Self-Attention allows the model to assign weights to every word in the sentence based on its relevance to the current word being processed, creating a direct \"link\" regardless of distance."
     },
     {
       "id": "ai-ml-q165",
@@ -2964,10 +2964,10 @@
         "A": "Part-of-Speech Tagging",
         "B": "Sentiment Analysis",
         "C": "Named Entity Recognition (NER)",
-        "D": "Tokenization Sentiment analysis classifies the emotional polarity of text, which is the standard way to"
+        "D": "Tokenization"
       },
       "correctAnswer": "B",
-      "explanation": "interpret customer feedback automatically."
+      "explanation": "Sentiment analysis classifies the emotional polarity of text, which is the standard way to interpret customer feedback automatically."
     },
     {
       "id": "ai-ml-q175",
@@ -2981,10 +2981,10 @@
         "A": "[\"Data\", \"Science\", \"is\", \"fun\"]",
         "B": "[\"Data\", \"Science\", \"is\", \"fun!\"]",
         "C": "[\"D\", \"a\", \"t\", \"a\"...]",
-        "D": "[\"Data Science\", \"is fun\"] tokenizer.py"
+        "D": "[\"Data Science\", \"is fun\"]"
       },
       "correctAnswer": "B",
-      "explanation": "text = \"Data Science is fun!\" tokens = text. split () A basic word-level tokenizer (like split() ) uses whitespace to separate tokens. The exclamation mark remains attached to \"fun!\". Advanced tokenizers handle punctuation separately."
+      "explanation": "tokenizer.py text = \"Data Science is fun!\" tokens = text. split () A basic word-level tokenizer (like split() ) uses whitespace to separate tokens. The exclamation mark remains attached to \"fun!\". Advanced tokenizers handle punctuation separately."
     },
     {
       "id": "ai-ml-q176",
@@ -3117,10 +3117,10 @@
         "A": "10x10",
         "B": "8x8",
         "C": "7x7",
-        "D": "3x3 Formula: (W - F + 2P)/S + 1"
+        "D": "3x3"
       },
       "correctAnswer": "B",
-      "explanation": ". (10 - 3 + 0)/1 + 1 = 8. The output is an 8x8 matrix."
+      "explanation": "Formula: (W - F + 2P)/S + 1 . (10 - 3 + 0)/1 + 1 = 8. The output is an 8x8 matrix."
     },
     {
       "id": "ai-ml-q184",
@@ -3168,10 +3168,10 @@
         "A": "Color Invariance",
         "B": "Rotation Invariance",
         "C": "Size Invariance",
-        "D": "Resolution Invariance An ideal vision model should recognize an object regardless of how it is rotated, scaled, or"
+        "D": "Resolution Invariance"
       },
       "correctAnswer": "B",
-      "explanation": "positioned. This is called \"Invariance.\""
+      "explanation": "An ideal vision model should recognize an object regardless of how it is rotated, scaled, or positioned. This is called \"Invariance.\""
     },
     {
       "id": "ai-ml-q187",
@@ -3270,10 +3270,10 @@
         "A": "Volume",
         "B": "Velocity",
         "C": "Visibility",
-        "D": "Variety The core \"Vs\" are Volume, Velocity, Variety, Veracity, and Value. Visibility is not considered a"
+        "D": "Variety"
       },
       "correctAnswer": "C",
-      "explanation": "defining characteristic of Big Data."
+      "explanation": "The core \"Vs\" are Volume, Velocity, Variety, Veracity, and Value. Visibility is not considered a defining characteristic of Big Data."
     },
     {
       "id": "ai-ml-q193",
@@ -3389,10 +3389,10 @@
         "A": "SQL (Relational)",
         "B": "NoSQL (Distributed/Big Data)",
         "C": "Flat Files (Text)",
-        "D": "Spreadsheets Relational databases struggle with 1 billion rows of semi-structured logs. A Big Data system"
+        "D": "Spreadsheets"
       },
       "correctAnswer": "B",
-      "explanation": "(like Cassandra or BigQuery) is designed specifically for this scale and schema flexibility."
+      "explanation": "Relational databases struggle with 1 billion rows of semi-structured logs. A Big Data system (like Cassandra or BigQuery) is designed specifically for this scale and schema flexibility."
     },
     {
       "id": "ai-ml-q200",
@@ -3457,10 +3457,10 @@
         "A": "Memory Leak",
         "B": "Training Bias",
         "C": "Concept Drift",
-        "D": "Server Timeout Concept Drift occurs when the statistical properties of the target variable change over time,"
+        "D": "Server Timeout"
       },
       "correctAnswer": "C",
-      "explanation": "rendering the old model's \"rules\" invalid."
+      "explanation": "Concept Drift occurs when the statistical properties of the target variable change over time, rendering the old model's \"rules\" invalid."
     },
     {
       "id": "ai-ml-q204",
@@ -3508,10 +3508,10 @@
         "A": "Data Augmentation",
         "B": "Deleting the logs",
         "C": "Monitoring and Model Retraining Pipeline",
-        "D": "Increasing the GPU RAM Continuous monitoring is essential. If performance drops, it triggers an automated (or manual)"
+        "D": "Increasing the GPU RAM"
       },
       "correctAnswer": "C",
-      "explanation": "retraining pipeline that feeds recent data back into the model to keep it up to date."
+      "explanation": "Continuous monitoring is essential. If performance drops, it triggers an automated (or manual) retraining pipeline that feeds recent data back into the model to keep it up to date."
     },
     {
       "id": "ai-ml-q207",
@@ -3610,10 +3610,10 @@
         "A": "Data Drift",
         "B": "Overfitting",
         "C": "Algorithmic Bias",
-        "D": "Concept Drift Algorithmic Bias occurs when a model produces systematically prejudiced results due to"
+        "D": "Concept Drift"
       },
       "correctAnswer": "C",
-      "explanation": "biased training data or flawed assumptions in the model design."
+      "explanation": "Algorithmic Bias occurs when a model produces systematically prejudiced results due to biased training data or flawed assumptions in the model design."
     },
     {
       "id": "ai-ml-q213",
@@ -3644,10 +3644,10 @@
         "A": "One-Hot Encoding",
         "B": "Data Augmentation",
         "C": "Federated Learning",
-        "D": "Clustering Federated Learning allows models to train locally on user devices or servers. Only the \"model"
+        "D": "Clustering"
       },
       "correctAnswer": "C",
-      "explanation": "updates\" (the gradients) are sent to a central server, never the raw private data."
+      "explanation": "Federated Learning allows models to train locally on user devices or servers. Only the \"model updates\" (the gradients) are sent to a central server, never the raw private data."
     },
     {
       "id": "ai-ml-q215",
@@ -3661,10 +3661,10 @@
         "A": "Data Poisoning",
         "B": "Adversarial Evasion Attack",
         "C": "A model deployment bug",
-        "D": "Training bias Evasion attacks involve crafting inputs (adversarial examples) that are designed to deceive a"
+        "D": "Training bias"
       },
       "correctAnswer": "B",
-      "explanation": "model into making a misclassification while looking normal to a human."
+      "explanation": "Evasion attacks involve crafting inputs (adversarial examples) that are designed to deceive a model into making a misclassification while looking normal to a human."
     },
     {
       "id": "ai-ml-q216",
@@ -3729,10 +3729,10 @@
         "A": "Evasion Attack",
         "B": "Data Poisoning",
         "C": "Model Inversion",
-        "D": "Model Theft Data Poisoning happens during the *training* phase. If the training data is compromised, the"
+        "D": "Model Theft"
       },
       "correctAnswer": "B",
-      "explanation": "model learns the wrong rules, essentially planting a \"backdoor\" or degrading accuracy."
+      "explanation": "Data Poisoning happens during the *training* phase. If the training data is compromised, the model learns the wrong rules, essentially planting a \"backdoor\" or degrading accuracy."
     },
     {
       "id": "ai-ml-q220",
@@ -3763,10 +3763,10 @@
         "A": "Scalability",
         "B": "Interpretability (Explainability)",
         "C": "Robustness",
-        "D": "Throughput Interpretability is the counter to the \"Black Box\" problem. It ensures we can audit the logic of"
+        "D": "Throughput"
       },
       "correctAnswer": "B",
-      "explanation": "the AI to ensure it aligns with human values and legal requirements."
+      "explanation": "Interpretability is the counter to the \"Black Box\" problem. It ensures we can audit the logic of the AI to ensure it aligns with human values and legal requirements."
     }
   ]
 }

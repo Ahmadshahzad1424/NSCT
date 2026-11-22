@@ -23,10 +23,10 @@
         "A": "Drafting pseudocode",
         "B": "Understanding the problem",
         "C": "Selecting a programming language",
-        "D": "Testing edge cases Understanding the problem establishes the inputs, expected outputs, rules, and constraints."
+        "D": "Testing edge cases"
       },
       "correctAnswer": "B",
-      "explanation": "Without this, any plan or code written may solve the wrong problem entirely."
+      "explanation": "Understanding the problem establishes the inputs, expected outputs, rules, and constraints. Without this, any plan or code written may solve the wrong problem entirely."
     },
     {
       "id": "problem-solving-q002",
@@ -40,10 +40,10 @@
         "A": "Abstraction",
         "B": "Decomposition",
         "C": "Generalization",
-        "D": "Pattern Recognition Decomposition involves breaking down a large, complex system into smaller, more"
+        "D": "Pattern Recognition"
       },
       "correctAnswer": "B",
-      "explanation": "manageable sub-components that can be tackled individually."
+      "explanation": "Decomposition involves breaking down a large, complex system into smaller, more manageable sub-components that can be tackled individually."
     },
     {
       "id": "problem-solving-q003",
@@ -57,10 +57,10 @@
         "A": "Abstraction",
         "B": "Algorithm Design",
         "C": "Bottom-up Implementation",
-        "D": "Divide and Conquer Abstraction is the process of filtering out or ignoring characteristics that are unnecessary for"
+        "D": "Divide and Conquer"
       },
       "correctAnswer": "A",
-      "explanation": "solving the specific problem at hand."
+      "explanation": "Abstraction is the process of filtering out or ignoring characteristics that are unnecessary for solving the specific problem at hand."
     },
     {
       "id": "problem-solving-q004",
@@ -91,10 +91,10 @@
         "A": "Brute Force",
         "B": "Pattern Recognition",
         "C": "Top-down Design",
-        "D": "Abstraction Pattern recognition is the ability to notice similarities, trends, or repeating structures in data,"
+        "D": "Abstraction"
       },
       "correctAnswer": "B",
-      "explanation": "which can then be used to formulate a solution or defense."
+      "explanation": "Pattern recognition is the ability to notice similarities, trends, or repeating structures in data, which can then be used to formulate a solution or defense."
     },
     {
       "id": "problem-solving-q006",
@@ -108,10 +108,10 @@
         "A": "Heuristic Search",
         "B": "Brute Force",
         "C": "Divide and Conquer",
-        "D": "Algorithmic Optimization Brute force involves exhaustively checking every possible candidate until the correct solution"
+        "D": "Algorithmic Optimization"
       },
       "correctAnswer": "B",
-      "explanation": "is found. It guarantees success but is highly inefficient for large problem spaces."
+      "explanation": "Brute force involves exhaustively checking every possible candidate until the correct solution is found. It guarantees success but is highly inefficient for large problem spaces."
     },
     {
       "id": "problem-solving-q007",
@@ -142,10 +142,10 @@
         "A": "Understand",
         "B": "Plan",
         "C": "Execute",
-        "D": "Verify Pseudocode is a way of organizing logic without worrying about actual syntax. This is done"
+        "D": "Verify"
       },
       "correctAnswer": "B",
-      "explanation": "during the planning phase, before actual execution (coding) begins."
+      "explanation": "Pseudocode is a way of organizing logic without worrying about actual syntax. This is done during the planning phase, before actual execution (coding) begins."
     },
     {
       "id": "problem-solving-q009",
@@ -159,10 +159,10 @@
         "A": "Top-down design",
         "B": "Bottom-up design",
         "C": "Top-down testing",
-        "D": "Ill-defined modeling Bottom-up design starts with the smallest, most basic elements (arm, sensor). Once these are"
+        "D": "Ill-defined modeling"
       },
       "correctAnswer": "B",
-      "explanation": "functioning, they are combined to form larger systems until the full product is complete."
+      "explanation": "Bottom-up design starts with the smallest, most basic elements (arm, sensor). Once these are functioning, they are combined to form larger systems until the full product is complete."
     },
     {
       "id": "problem-solving-q010",
@@ -176,10 +176,10 @@
         "A": "Planning",
         "B": "Execution",
         "C": "Verification",
-        "D": "Abstraction Verification involves testing the system, finding discrepancies between expected and actual"
+        "D": "Abstraction"
       },
       "correctAnswer": "C",
-      "explanation": "output, and debugging. Since the code is already executed, the developer is now verifying/ debugging."
+      "explanation": "Verification involves testing the system, finding discrepancies between expected and actual output, and debugging. Since the code is already executed, the developer is now verifying/ debugging."
     },
     {
       "id": "problem-solving-q011",
@@ -193,10 +193,10 @@
         "A": "Algorithm Design",
         "B": "Decomposition",
         "C": "Pattern Recognition",
-        "D": "Syntax Memorization Computational thinking is about logical problem solving (Decomposition, Pattern Recognition,"
+        "D": "Syntax Memorization"
       },
       "correctAnswer": "D",
-      "explanation": "Abstraction, Algorithm Design). Memorizing specific language syntax is not a conceptual thinking pillar."
+      "explanation": "Computational thinking is about logical problem solving (Decomposition, Pattern Recognition, Abstraction, Algorithm Design). Memorizing specific language syntax is not a conceptual thinking pillar."
     },
     {
       "id": "problem-solving-q012",
@@ -210,10 +210,10 @@
         "A": "Brute Force",
         "B": "Heuristics",
         "C": "Bottom-up design",
-        "D": "Exact algorithms Because time is limited and calculating all moves (brute force) is impossible, the program"
+        "D": "Exact algorithms"
       },
       "correctAnswer": "B",
-      "explanation": "relies on an evaluation formula (a heuristic shortcut) to yield a strong, practical choice quickly."
+      "explanation": "Because time is limited and calculating all moves (brute force) is impossible, the program relies on an evaluation formula (a heuristic shortcut) to yield a strong, practical choice quickly."
     },
     {
       "id": "problem-solving-q013",
@@ -227,10 +227,10 @@
         "A": "An algorithm",
         "B": "A constraint",
         "C": "A functional requirement",
-        "D": "An edge case This describes what"
+        "D": "An edge case"
       },
       "correctAnswer": "C",
-      "explanation": "the system must do (calculate payroll), which makes it a core functional requirement."
+      "explanation": "This describes what the system must do (calculate payroll), which makes it a core functional requirement."
     },
     {
       "id": "problem-solving-q014",
@@ -244,10 +244,10 @@
         "A": "Functional requirement",
         "B": "Non-functional requirement",
         "C": "UI/UX constraint",
-        "D": "Implicit assumption Non-functional requirements specify"
+        "D": "Implicit assumption"
       },
       "correctAnswer": "B",
-      "explanation": "how well or how fast a system operates (performance, security, scalability), rather than what specific tasks it performs."
+      "explanation": "Non-functional requirements specify how well or how fast a system operates (performance, security, scalability), rather than what specific tasks it performs."
     },
     {
       "id": "problem-solving-q015",
@@ -261,10 +261,10 @@
         "A": "Age = 25",
         "B": "Age = 40",
         "C": "Age = -1",
-        "D": "Age = 60 An edge case (or boundary condition) is an extreme, unexpected, or invalid input. A negative"
+        "D": "Age = 60"
       },
       "correctAnswer": "C",
-      "explanation": "age is physically impossible and could break calculations if not handled properly."
+      "explanation": "An edge case (or boundary condition) is an extreme, unexpected, or invalid input. A negative age is physically impossible and could break calculations if not handled properly."
     },
     {
       "id": "problem-solving-q016",
@@ -278,10 +278,10 @@
         "A": "Bottom-up design",
         "B": "Fishbone analysis",
         "C": "The 5 Whys",
-        "D": "Brute force debugging The \"5 Whys\" is an iterative interrogative technique used to explore the cause-and-effect"
+        "D": "Brute force debugging"
       },
       "correctAnswer": "C",
-      "explanation": "relationships underlying a particular problem, leading to the root cause."
+      "explanation": "The \"5 Whys\" is an iterative interrogative technique used to explore the cause-and-effect relationships underlying a particular problem, leading to the root cause."
     },
     {
       "id": "problem-solving-q017",
@@ -295,10 +295,10 @@
         "A": "Gantt Chart",
         "B": "Flowchart",
         "C": "Fishbone (Ishikawa) Diagram",
-        "D": "Entity-Relationship Diagram The Fishbone diagram is a cause-and-effect diagram that helps managers and developers"
+        "D": "Entity-Relationship Diagram"
       },
       "correctAnswer": "C",
-      "explanation": "track down the reasons for imperfections, variations, or failures."
+      "explanation": "The Fishbone diagram is a cause-and-effect diagram that helps managers and developers track down the reasons for imperfections, variations, or failures."
     },
     {
       "id": "problem-solving-q018",
@@ -312,10 +312,10 @@
         "A": "Explicit requirements",
         "B": "Implicit requirements",
         "C": "Edge cases",
-        "D": "System constraints Implicit requirements are features that are logically expected (like basic security) even if the"
+        "D": "System constraints"
       },
       "correctAnswer": "B",
-      "explanation": "client forgets to explicitly write them down."
+      "explanation": "Implicit requirements are features that are logically expected (like basic security) even if the client forgets to explicitly write them down."
     },
     {
       "id": "problem-solving-q019",
@@ -346,10 +346,10 @@
         "A": "Decomposition",
         "B": "Iteration",
         "C": "Abstraction",
-        "D": "Execution Abstraction is the process of removing or hiding unnecessary details to focus purely on the"
+        "D": "Execution"
       },
       "correctAnswer": "C",
-      "explanation": "core logic and constraints of the problem."
+      "explanation": "Abstraction is the process of removing or hiding unnecessary details to focus purely on the core logic and constraints of the problem."
     },
     {
       "id": "problem-solving-q021",
@@ -363,10 +363,10 @@
         "A": "Input definition",
         "B": "Output definition",
         "C": "Heuristic",
-        "D": "Constraint A constraint is a strict boundary or limitation placed on the solution. Memory limits, time limits,"
+        "D": "Constraint"
       },
       "correctAnswer": "D",
-      "explanation": "and budget caps are all constraints."
+      "explanation": "A constraint is a strict boundary or limitation placed on the solution. Memory limits, time limits, and budget caps are all constraints."
     },
     {
       "id": "problem-solving-q022",
@@ -414,10 +414,10 @@
         "A": "A = 10, B = 5",
         "B": "A = 1000, B = 2",
         "C": "A = 10, B = 0",
-        "D": "A = -10, B = -5 Division by zero is mathematically undefined and will cause a runtime error in most"
+        "D": "A = -10, B = -5"
       },
       "correctAnswer": "C",
-      "explanation": "programming languages. It is a critical boundary case that must be handled (e.g., by returning an error message)."
+      "explanation": "Division by zero is mathematically undefined and will cause a runtime error in most programming languages. It is a critical boundary case that must be handled (e.g., by returning an error message)."
     },
     {
       "id": "problem-solving-q025",
@@ -431,10 +431,10 @@
         "A": "Constraints",
         "B": "Inputs",
         "C": "Outputs",
-        "D": "Logic These are the data items provided to the system by the user, making them the inputs of the"
+        "D": "Logic"
       },
       "correctAnswer": "B",
-      "explanation": "problem space."
+      "explanation": "These are the data items provided to the system by the user, making them the inputs of the problem space."
     },
     {
       "id": "problem-solving-q026",
@@ -482,10 +482,10 @@
         "A": "Focusing only on inputs and outputs without worrying about internal logic yet",
         "B": "Hiding the code so other developers cannot steal it",
         "C": "Testing software by deleting random lines of code",
-        "D": "A terminal command interface In early problem analysis, treating a system as a \"black box\" helps you clearly define what"
+        "D": "A terminal command interface"
       },
       "correctAnswer": "A",
-      "explanation": "data goes in and what data must come out, before you get distracted by how to code the internal logic."
+      "explanation": "In early problem analysis, treating a system as a \"black box\" helps you clearly define what data goes in and what data must come out, before you get distracted by how to code the internal logic."
     },
     {
       "id": "problem-solving-q029",
@@ -499,10 +499,10 @@
         "A": "Execution speed",
         "B": "UI/UX Design",
         "C": "Clarifying constraints and input parameters",
-        "D": "Server maintenance Asking detailed questions about the nature of the data helps clarify the exact constraints and"
+        "D": "Server maintenance"
       },
       "correctAnswer": "C",
-      "explanation": "parameters, which determines the best algorithmic approach to take."
+      "explanation": "Asking detailed questions about the nature of the data helps clarify the exact constraints and parameters, which determines the best algorithmic approach to take."
     },
     {
       "id": "problem-solving-q030",
@@ -533,10 +533,10 @@
         "A": "OR",
         "B": "AND",
         "C": "XOR",
-        "D": "NOT The AND operator (often written as"
+        "D": "NOT"
       },
       "correctAnswer": "B",
-      "explanation": "&& ) strictly requires all joined operands to be true. If even one is false, the entire expression evaluates to false."
+      "explanation": "The AND operator (often written as && ) strictly requires all joined operands to be true. If even one is false, the entire expression evaluates to false."
     },
     {
       "id": "problem-solving-q032",
@@ -550,10 +550,10 @@
         "A": "True",
         "B": "False",
         "C": "Null",
-        "D": "Error Step 1: (A OR B) is (True OR False) True."
+        "D": "Error"
       },
       "correctAnswer": "B",
-      "explanation": "Step 2: (NOT C) is (NOT True) False. Step 3: True AND False False."
+      "explanation": "Step 1: (A OR B) is (True OR False) True. Step 2: (NOT C) is (NOT True) False. Step 3: True AND False False."
     },
     {
       "id": "problem-solving-q033",
@@ -567,10 +567,10 @@
         "A": "Access Granted",
         "B": "Access Denied",
         "C": "System Error",
-        "D": "Prompt for Doctor approval Logic:"
+        "D": "Prompt for Doctor approval"
       },
       "correctAnswer": "B",
-      "explanation": "Doctor OR (Nurse AND ShiftActive) . Since the user is not a Doctor (False) and ShiftActive is False (Nurse AND False = False), the total result is False (Access Denied)."
+      "explanation": "Logic: Doctor OR (Nurse AND ShiftActive) . Since the user is not a Doctor (False) and ShiftActive is False (Nurse AND False = False), the total result is False (Access Denied)."
     },
     {
       "id": "problem-solving-q034",
@@ -584,10 +584,10 @@
         "A": "(Age <= 18) AND (Is_Citizen == False)",
         "B": "(Age < 18) OR (Is_Citizen == False)",
         "C": "(Age <= 18) OR (Is_Citizen == False)",
-        "D": "(Age > 18) OR (Is_Citizen == True)"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "De Morgan's Law: NOT (A AND B) becomes (NOT A) OR (NOT B) . The opposite of > 18 is <= 18 . The opposite of == True is == False ."
+      "explanation": "(Age > 18) OR (Is_Citizen == True) De Morgan's Law: NOT (A AND B) becomes (NOT A) OR (NOT B) . The opposite of > 18 is <= 18 . The opposite of == True is == False ."
     },
     {
       "id": "problem-solving-q035",
@@ -601,10 +601,10 @@
         "A": "Lazy Initialization",
         "B": "Short-Circuit Evaluation",
         "C": "Compiler Optimization",
-        "D": "Redundancy Checking Short-circuit evaluation saves processing time and prevents errors. For example, in"
+        "D": "Redundancy Checking"
       },
       "correctAnswer": "B",
-      "explanation": "if (x ! = 0 AND y/x > 5) , if x is 0, the first part is False, so the program skips the second part, avoiding a divide-by-zero error."
+      "explanation": "Short-circuit evaluation saves processing time and prevents errors. For example, in if (x ! = 0 AND y/x > 5) , if x is 0, the first part is False, so the program skips the second part, avoiding a divide-by-zero error."
     },
     {
       "id": "problem-solving-q036",
@@ -635,10 +635,10 @@
         "A": "OR",
         "B": "NAND",
         "C": "XOR (Exclusive OR)",
-        "D": "NOR XOR means \"one or the other, but not both\". If both are True, XOR is False. If both are False,"
+        "D": "NOR"
       },
       "correctAnswer": "C",
-      "explanation": "XOR is False."
+      "explanation": "XOR means \"one or the other, but not both\". If both are True, XOR is False. If both are False, XOR is False."
     },
     {
       "id": "problem-solving-q038",
@@ -652,10 +652,10 @@
         "A": "Alpha",
         "B": "Beta",
         "C": "Gamma",
-        "D": "Nothing The outer condition (5 > 2 AND 5 < 10)"
+        "D": "Nothing"
       },
       "correctAnswer": "A",
-      "explanation": "is True. It enters the inner block. The inner condition (5 == 5 OR 5 == 6) is True. Therefore, it prints \"Alpha\"."
+      "explanation": "The outer condition (5 > 2 AND 5 < 10) is True. It enters the inner block. The inner condition (5 == 5 OR 5 == 6) is True. Therefore, it prints \"Alpha\"."
     },
     {
       "id": "problem-solving-q039",
@@ -686,10 +686,10 @@
         "A": "True",
         "B": "False",
         "C": "Null",
-        "D": "Error Step 1: True XOR False evaluates to True."
+        "D": "Error"
       },
       "correctAnswer": "A",
-      "explanation": "Step 2: NOT False evaluates to True. Step 3: True AND True evaluates to True."
+      "explanation": "Step 1: True XOR False evaluates to True. Step 2: NOT False evaluates to True. Step 3: True AND True evaluates to True."
     },
     {
       "id": "problem-solving-q041",
@@ -703,10 +703,10 @@
         "A": "Premium Member, Cart = $50",
         "B": "Free Member, Cart = $100",
         "C": "Premium Member, Cart = $51",
-        "D": "Premium Member, Cart = $49 The condition is strictly"
+        "D": "Premium Member, Cart = $49"
       },
       "correctAnswer": "C",
-      "explanation": "> 50 , not >= 50 . Therefore, the cart must be at least $51 (or $50.01) alongside the Premium membership. Option C is the only one that satisfies both AND conditions."
+      "explanation": "The condition is strictly > 50 , not >= 50 . Therefore, the cart must be at least $51 (or $50.01) alongside the Premium membership. Option C is the only one that satisfies both AND conditions."
     },
     {
       "id": "problem-solving-q042",
@@ -720,10 +720,10 @@
         "A": "False",
         "B": "True",
         "C": "Null",
-        "D": "Infinite Loop isValid starts as False."
+        "D": "Infinite Loop"
       },
       "correctAnswer": "B",
-      "explanation": "NOT isValid is True, so the if block executes. Inside, isValid is assigned the value of NOT isValid (which is NOT False True). It prints True."
+      "explanation": "isValid starts as False. NOT isValid is True, so the if block executes. Inside, isValid is assigned the value of NOT isValid (which is NOT False True). It prints True."
     },
     {
       "id": "problem-solving-q043",
@@ -737,10 +737,10 @@
         "A": "if (temperature > 30 OR humidity > 80)",
         "B": "if (temperature > 30 XOR humidity > 80)",
         "C": "if (temperature > 30 AND humidity > 80)",
-        "D": "if (temperature > 30) AND if (humidity > 80)"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "Nested if statements mean \"If this is true, check if the next thing is also true.\" This is the exact definition of the logical AND operator."
+      "explanation": "if (temperature > 30) AND if (humidity > 80) Nested if statements mean \"If this is true, check if the next thing is also true.\" This is the exact definition of the logical AND operator."
     },
     {
       "id": "problem-solving-q044",
@@ -771,10 +771,10 @@
         "A": "You cannot chain three ANDs together.",
         "B": "It requires all three conditions to be true simultaneously, failing for years like 2024.",
         "C": "It will cause a division by zero error.",
-        "D": "% is not a valid operator."
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": "The logic is flawed. A year like 2024 is divisible by 4, but NOT by 100. Because it uses AND for all three, 2024 would fail. The correct logic is: (year % 4 == 0 AND year % 100 != 0) OR (year % 400 == 0) ."
+      "explanation": "% is not a valid operator. The logic is flawed. A year like 2024 is divisible by 4, but NOT by 100. Because it uses AND for all three, 2024 would fail. The correct logic is: (year % 4 == 0 AND year % 100 != 0) OR (year % 400 == 0) ."
     },
     {
       "id": "problem-solving-q046",
@@ -788,10 +788,10 @@
         "A": "(Blacklist AND Failed > 100) OR Whitelist",
         "B": "(Blacklist OR Failed > 100) AND Whitelist",
         "C": "(Blacklist OR Failed > 100) AND NOT Whitelist",
-        "D": "NOT Whitelist OR Blacklist OR Failed > 100"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "To be blocked, you must meet the bad criteria (Blacklist OR Failed > 100) AND simultaneously NOT be excused by the exception (AND NOT Whitelist) ."
+      "explanation": "NOT Whitelist OR Blacklist OR Failed > 100 To be blocked, you must meet the bad criteria (Blacklist OR Failed > 100) AND simultaneously NOT be excused by the exception (AND NOT Whitelist) ."
     },
     {
       "id": "problem-solving-q047",
@@ -805,10 +805,10 @@
         "A": "1110",
         "B": "0110",
         "C": "1000",
-        "D": "0000 Bitwise AND compares each bit vertically. 1 AND 1 = 1. 1 AND 0 = 0. 0 AND 1 = 0. 0 AND 0 ="
+        "D": "0000"
       },
       "correctAnswer": "C",
-      "explanation": "0. Therefore, 1100 & 1010 = 1000."
+      "explanation": "Bitwise AND compares each bit vertically. 1 AND 1 = 1. 1 AND 0 = 0. 0 AND 1 = 0. 0 AND 0 = 0. Therefore, 1100 & 1010 = 1000."
     },
     {
       "id": "problem-solving-q048",
@@ -822,10 +822,10 @@
         "A": "1",
         "B": "2",
         "C": "3",
-        "D": "0 First IF: True OR False is True (count = 1)."
+        "D": "0"
       },
       "correctAnswer": "B",
-      "explanation": "Second IF: True AND False is False (count stays 1). Third IF: NOT False is True (count = 2)."
+      "explanation": "First IF: True OR False is True (count = 1). Second IF: True AND False is False (count stays 1). Third IF: NOT False is True (count = 2)."
     },
     {
       "id": "problem-solving-q049",
@@ -839,10 +839,10 @@
         "A": "Always false",
         "B": "Always true, regardless of the inputs",
         "C": "Only true if both inputs are true",
-        "D": "A syntax error A tautology is a formula that is unconditionally true. For example:"
+        "D": "A syntax error"
       },
       "correctAnswer": "B",
-      "explanation": "A OR (NOT A) . No matter what value A holds, the statement will always evaluate to True."
+      "explanation": "A tautology is a formula that is unconditionally true. For example: A OR (NOT A) . No matter what value A holds, the statement will always evaluate to True."
     },
     {
       "id": "problem-solving-q050",
@@ -890,10 +890,10 @@
         "A": "True",
         "B": "False",
         "C": "10",
-        "D": "Error (A < B) is True. (B == 20) is True. The XOR operator strictly requires ONE to be true and the"
+        "D": "Error"
       },
       "correctAnswer": "B",
-      "explanation": "other false. Since BOTH are True, True XOR True evaluates to False."
+      "explanation": "(A < B) is True. (B == 20) is True. The XOR operator strictly requires ONE to be true and the other false. Since BOTH are True, True XOR True evaluates to False."
     },
     {
       "id": "problem-solving-q053",
@@ -907,10 +907,10 @@
         "A": "True",
         "B": "False",
         "C": "Null",
-        "D": "Syntax Error Step 1: (True AND False) is False."
+        "D": "Syntax Error"
       },
       "correctAnswer": "B",
-      "explanation": "Step 2: (False OR True) is True. Step 3: Combine: (False OR True) is True. Step 4: Apply the outer NOT: NOT (True) evaluates to False."
+      "explanation": "Step 1: (True AND False) is False. Step 2: (False OR True) is True. Step 3: Combine: (False OR True) is True. Step 4: Apply the outer NOT: NOT (True) evaluates to False."
     },
     {
       "id": "problem-solving-q054",
@@ -924,10 +924,10 @@
         "A": "while (exitKey == True AND timer > 0)",
         "B": "while (exitKey == False OR timer > 0)",
         "C": "while (exitKey == False AND timer > 0)",
-        "D": "while (NOT exitKey OR timer > 0)"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "Both conditions must be met to keep running: The exit key must be False, AND the timer must be > 0. If you use OR, the loop would keep running even if the timer hit zero, simply because the exit key wasn't pressed."
+      "explanation": "while (NOT exitKey OR timer > 0) Both conditions must be met to keep running: The exit key must be False, AND the timer must be > 0. If you use OR, the loop would keep running even if the timer hit zero, simply because the exit key wasn't pressed."
     },
     {
       "id": "problem-solving-q055",
@@ -941,10 +941,10 @@
         "A": ". It is impossible for something to be True and False at the exact same time, so it always evaluates to False.",
         "B": "A statement that is always false, regardless of inputs.",
         "C": "Two different programming languages working together.",
-        "D": "Using != instead of == ."
+        "D": "Using"
       },
       "correctAnswer": "B",
-      "explanation": "A contradiction is the opposite of a tautology. It is logically impossible. Example: A AND (NOT"
+      "explanation": "!= instead of == . A contradiction is the opposite of a tautology. It is logically impossible. Example: A AND (NOT"
     },
     {
       "id": "problem-solving-q056",
@@ -975,10 +975,10 @@
         "A": "Rectangle",
         "B": "Oval",
         "C": "Parallelogram",
-        "D": "Diamond A diamond shape indicates a decision. It typically has one arrow entering it and two arrows"
+        "D": "Diamond"
       },
       "correctAnswer": "D",
-      "explanation": "exiting it (one for True/Yes, one for False/No)."
+      "explanation": "A diamond shape indicates a decision. It typically has one arrow entering it and two arrows exiting it (one for True/Yes, one for False/No)."
     },
     {
       "id": "problem-solving-q058",
@@ -992,10 +992,10 @@
         "A": "3",
         "B": "5",
         "C": "6",
-        "D": "0 Iteration 1: sum = 0 + 1 = 1."
+        "D": "0"
       },
       "correctAnswer": "C",
-      "explanation": "Iteration 2: sum = 1 + 2 = 3. Iteration 3: sum = 3 + 3 = 6. The loop ends, and 6 is printed."
+      "explanation": "Iteration 1: sum = 0 + 1 = 1. Iteration 2: sum = 1 + 2 = 3. Iteration 3: sum = 3 + 3 = 6. The loop ends, and 6 is printed."
     },
     {
       "id": "problem-solving-q059",
@@ -1043,10 +1043,10 @@
         "A": "6",
         "B": "5",
         "C": "4",
-        "D": "10 Start: x = 10."
+        "D": "10"
       },
       "correctAnswer": "C",
-      "explanation": "Loop 1: 10 > 5 (True) x = 8. Loop 2: 8 > 5 (True) x = 6. Loop 3: 6 > 5 (True) x = 4. Loop 4: 4 > 5 (False) Loop ends. Prints 4."
+      "explanation": "Start: x = 10. Loop 1: 10 > 5 (True) x = 8. Loop 2: 8 > 5 (True) x = 6. Loop 3: 6 > 5 (True) x = 4. Loop 4: 4 > 5 (False) Loop ends. Prints 4."
     },
     {
       "id": "problem-solving-q062",
@@ -1060,10 +1060,10 @@
         "A": "A FOR loop",
         "B": "A WHILE loop",
         "C": "An IF-ELSE statement",
-        "D": "A SWITCH statement A while loop is best when the number of iterations is unknown in advance (e.g.,"
+        "D": "A SWITCH statement"
       },
       "correctAnswer": "B",
-      "explanation": "while NOT EOF ). A for loop is best when you know exactly how many times you need to loop."
+      "explanation": "A while loop is best when the number of iterations is unknown in advance (e.g., while NOT EOF ). A for loop is best when you know exactly how many times you need to loop."
     },
     {
       "id": "problem-solving-q063",
@@ -1077,10 +1077,10 @@
         "A": "7",
         "B": "12",
         "C": "4",
-        "D": "3 The outer loop runs 4 times. For every 1 time the outer loop runs, the inner loop runs 3 times."
+        "D": "3"
       },
       "correctAnswer": "B",
-      "explanation": "Therefore, 4 3 = 12 total executions."
+      "explanation": "The outer loop runs 4 times. For every 1 time the outer loop runs, the inner loop runs 3 times. Therefore, 4 3 = 12 total executions."
     },
     {
       "id": "problem-solving-q064",
@@ -1111,10 +1111,10 @@
         "A": "1, 2, 3, 4",
         "B": "1, 2",
         "C": "1, 3, 4",
-        "D": "3, 4 When i is 1, it prints 1. When"
+        "D": "3, 4"
       },
       "correctAnswer": "C",
-      "explanation": "i is 2, the continue triggers, skipping the print statement and jumping to i=3 . Then it prints 3 and 4."
+      "explanation": "When i is 1, it prints 1. When i is 2, the continue triggers, skipping the print statement and jumping to i=3 . Then it prints 3 and 4."
     },
     {
       "id": "problem-solving-q066",
@@ -1128,10 +1128,10 @@
         "A": "Because the condition count > 0 is initially false.",
         "B": "Because while loops always run infinitely.",
         "C": "Because the counter is incrementing instead of decrementing.",
-        "D": "Because print prevents the loop from stopping."
+        "D": "Because"
       },
       "correctAnswer": "C",
-      "explanation": "The variable count starts at 10 and goes up (11, 12, 13...). It will always be greater than 0, so the condition (count > 0) will never become False. It should have been count = count - 1 ."
+      "explanation": "print prevents the loop from stopping. The variable count starts at 10 and goes up (11, 12, 13...). It will always be greater than 0, so the condition (count > 0) will never become False. It should have been count = count - 1 ."
     },
     {
       "id": "problem-solving-q067",
@@ -1162,10 +1162,10 @@
         "A": "A = 5, B = 10",
         "B": "A = 10, B = 5",
         "C": "A = 15, B = 0",
-        "D": "A = 0, B = 15 Step 1: A = 5 + 10 = 15."
+        "D": "A = 0, B = 15"
       },
       "correctAnswer": "B",
-      "explanation": "Step 2: B = 15 - 10 = 5. Step 3: A = 15 - 5 = 10. Result: A is 10, B is 5. The values have been successfully swapped!"
+      "explanation": "Step 1: A = 5 + 10 = 15. Step 2: B = 15 - 10 = 5. Step 3: A = 15 - 5 = 10. Result: A is 10, B is 5. The values have been successfully swapped!"
     },
     {
       "id": "problem-solving-q069",
@@ -1196,10 +1196,10 @@
         "A": "2, 1, 0, Ignition",
         "B": "2, 1, Ignition",
         "C": "Ignition, 1, 2",
-        "D": "2, 1, 0 Call 1: n=2. Prints 2. Calls blastoff(1)."
+        "D": "2, 1, 0"
       },
       "correctAnswer": "B",
-      "explanation": "Call 2: n=1. Prints 1. Calls blastoff(0). Call 3: n=0. Prints \"Ignition\". Function ends."
+      "explanation": "Call 1: n=2. Prints 2. Calls blastoff(1). Call 2: n=1. Prints 1. Calls blastoff(0). Call 3: n=0. Prints \"Ignition\". Function ends."
     },
     {
       "id": "problem-solving-q071",
@@ -1213,10 +1213,10 @@
         "A": "Stop",
         "B": "Go",
         "C": "Stop Go",
-        "D": "Error Because there is no break"
+        "D": "Error"
       },
       "correctAnswer": "C",
-      "explanation": "statement after case \"Red\" , the code experiences \"fall-through\" and continues to execute the next case, printing both \"Stop\" and \"Go\"."
+      "explanation": "Because there is no break statement after case \"Red\" , the code experiences \"fall-through\" and continues to execute the next case, printing both \"Stop\" and \"Go\"."
     },
     {
       "id": "problem-solving-q072",
@@ -1230,10 +1230,10 @@
         "A": "10",
         "B": "5",
         "C": "6",
-        "D": "Infinite The loop increments i by 2 each time. The values of"
+        "D": "Infinite"
       },
       "correctAnswer": "B",
-      "explanation": "i will be: 0, 2, 4, 6, 8. When i becomes 10, the condition 10 < 10 is False. It executes exactly 5 times."
+      "explanation": "The loop increments i by 2 each time. The values of i will be: 0, 2, 4, 6, 8. When i becomes 10, the condition 10 < 10 is False. It executes exactly 5 times."
     },
     {
       "id": "problem-solving-q073",
@@ -1315,10 +1315,10 @@
         "A": "0",
         "B": "1",
         "C": "2",
-        "D": "Infinite Start: flag is False."
+        "D": "Infinite"
       },
       "correctAnswer": "B",
-      "explanation": "NOT flag is True, so the loop enters. It prints \"Running\". Then, flag becomes True. The loop restarts, NOT True is False. The loop breaks. It prints \"Done\". Total \"Running\" prints = 1."
+      "explanation": "Start: flag is False. NOT flag is True, so the loop enters. It prints \"Running\". Then, flag becomes True. The loop restarts, NOT True is False. The loop breaks. It prints \"Done\". Total \"Running\" prints = 1."
     },
     {
       "id": "problem-solving-q078",
@@ -1332,10 +1332,10 @@
         "A": "FOR loop",
         "B": "WHILE loop",
         "C": "DO-WHILE loop",
-        "D": "IF-ELSE chain A DO-WHILE loop is perfect here because you must display the menu to the user"
+        "D": "IF-ELSE chain"
       },
       "correctAnswer": "C",
-      "explanation": "at least once before you can check if they selected the \"Exit\" condition."
+      "explanation": "A DO-WHILE loop is perfect here because you must display the menu to the user at least once before you can check if they selected the \"Exit\" condition."
     },
     {
       "id": "problem-solving-q079",
@@ -1366,10 +1366,10 @@
         "A": "A",
         "B": "A, then B",
         "C": "A, then C",
-        "D": "B, then C x is 10. The first IF is True (10 > 5), so it enters the block. The nested IF is True (10 == 10), so"
+        "D": "B, then C"
       },
       "correctAnswer": "B",
-      "explanation": "it prints \"A\". Then, it continues sequentially to print \"B\". It ignores the ELSE block."
+      "explanation": "x is 10. The first IF is True (10 > 5), so it enters the block. The nested IF is True (10 == 10), so it prints \"A\". Then, it continues sequentially to print \"B\". It ignores the ELSE block."
     },
     {
       "id": "problem-solving-q081",
@@ -1400,10 +1400,10 @@
         "A": "Equal",
         "B": "Not Equal",
         "C": "Null",
-        "D": "Compilation Error Due to the IEEE 754 standard for floating-point arithmetic,"
+        "D": "Compilation Error"
       },
       "correctAnswer": "B",
-      "explanation": "0.1 + 0.2 actually results in something like 0.30000000000000004 . Therefore, direct equality ( == ) returns False."
+      "explanation": "Due to the IEEE 754 standard for floating-point arithmetic, 0.1 + 0.2 actually results in something like 0.30000000000000004 . Therefore, direct equality ( == ) returns False."
     },
     {
       "id": "problem-solving-q083",
@@ -1417,10 +1417,10 @@
         "A": "ASCII",
         "B": "Extended ASCII",
         "C": "UTF-8 (Unicode)",
-        "D": "Base64 ASCII only supports 128 standard English characters. UTF-8 (Unicode) is a variable-length"
+        "D": "Base64"
       },
       "correctAnswer": "C",
-      "explanation": "encoding system that supports over a million characters, covering virtually all human languages and emojis."
+      "explanation": "ASCII only supports 128 standard English characters. UTF-8 (Unicode) is a variable-length encoding system that supports over a million characters, covering virtually all human languages and emojis."
     },
     {
       "id": "problem-solving-q084",
@@ -1434,10 +1434,10 @@
         "A": "10000101",
         "B": "11111010",
         "C": "11111011",
-        "D": "00000101 Step 1: Write positive 5 in 8-bit binary"
+        "D": "00000101"
       },
       "correctAnswer": "C",
-      "explanation": "00000101 . Step 2: Invert all bits (One's complement) 11111010 . Step 3: Add 1 (Two's complement) 11111011 ."
+      "explanation": "Step 1: Write positive 5 in 8-bit binary 00000101 . Step 2: Invert all bits (One's complement) 11111010 . Step 3: Add 1 (Two's complement) 11111011 ."
     },
     {
       "id": "problem-solving-q085",
@@ -1451,10 +1451,10 @@
         "A": "Floating-point truncation",
         "B": "Memory Leak",
         "C": "Integer Overflow",
-        "D": "Garbage Collection The maximum value for a 32-bit signed integer is 2,147,483,647. If you add more money to"
+        "D": "Garbage Collection"
       },
       "correctAnswer": "C",
-      "explanation": "that max value, it exceeds the binary capacity, flips the sign bit (the highest bit), and wraps around into negative numbers."
+      "explanation": "The maximum value for a 32-bit signed integer is 2,147,483,647. If you add more money to that max value, it exceeds the binary capacity, flips the sign bit (the highest bit), and wraps around into negative numbers."
     },
     {
       "id": "problem-solving-q086",
@@ -1485,10 +1485,10 @@
         "A": "127",
         "B": "128",
         "C": "255",
-        "D": "256 An 8-bit unsigned integer can hold 2^8 values, which is 256 total values ranging from 0 to 255."
+        "D": "256"
       },
       "correctAnswer": "C",
-      "explanation": "Therefore, the maximum represented value is 255."
+      "explanation": "An 8-bit unsigned integer can hold 2^8 values, which is 256 total values ranging from 0 to 255. Therefore, the maximum represented value is 255."
     },
     {
       "id": "problem-solving-q088",
@@ -1519,10 +1519,10 @@
         "A": "256, Green",
         "B": "128, Blue",
         "C": "255, Red",
-        "D": "0, Black Hexadecimal uses base 16 (0-9, A-F)."
+        "D": "0, Black"
       },
       "correctAnswer": "C",
-      "explanation": "F is 15. FF is (15 * 16^1) + (15 * 16^0) = 240 + 15 = 255. In the RGB (Red, Green, Blue) format, #FF0000 means maximum Red, zero Green, zero Blue."
+      "explanation": "Hexadecimal uses base 16 (0-9, A-F). F is 15. FF is (15 * 16^1) + (15 * 16^0) = 240 + 15 = 255. In the RGB (Red, Green, Blue) format, #FF0000 means maximum Red, zero Green, zero Blue."
     },
     {
       "id": "problem-solving-q090",
@@ -1536,10 +1536,10 @@
         "A": "Zipping the file",
         "B": "Base64 Encoding",
         "C": "Two's Complement",
-        "D": "Hashing Base64 encoding takes raw binary data (like an image) and translates it into standard"
+        "D": "Hashing"
       },
       "correctAnswer": "B",
-      "explanation": "printable ASCII characters so it can safely pass through text-only systems like email protocols."
+      "explanation": "Base64 encoding takes raw binary data (like an image) and translates it into standard printable ASCII characters so it can safely pass through text-only systems like email protocols."
     },
     {
       "id": "problem-solving-q091",
@@ -1570,10 +1570,10 @@
         "A": "2.5",
         "B": "2.0",
         "C": "2",
-        "D": "Compilation Error Because both a"
+        "D": "Compilation Error"
       },
       "correctAnswer": "B",
-      "explanation": "and b are integers, integer division is performed first (5 / 2 = 2). The decimal part is discarded. Only after the division is the result (2) cast to a float (2.0) to be stored in result . To fix this, one operand must be cast to float before dividing."
+      "explanation": "Because both a and b are integers, integer division is performed first (5 / 2 = 2). The decimal part is discarded. Only after the division is the result (2) cast to a float (2.0) to be stored in result . To fix this, one operand must be cast to float before dividing."
     },
     {
       "id": "problem-solving-q093",
@@ -1587,10 +1587,10 @@
         "A": "Hashing",
         "B": "Floating Point Abstraction",
         "C": "Bit Masking / Bit Flags",
-        "D": "Base64 Encoding Using individual bits within an integer to represent boolean states (True/False for Read, Write,"
+        "D": "Base64 Encoding"
       },
       "correctAnswer": "C",
-      "explanation": "Execute) is called Bit Masking. It is highly memory efficient. 111 in binary is 7 in decimal, which is why chmod 777 gives full permissions in Linux."
+      "explanation": "Using individual bits within an integer to represent boolean states (True/False for Read, Write, Execute) is called Bit Masking. It is highly memory efficient. 111 in binary is 7 in decimal, which is why chmod 777 gives full permissions in Linux."
     },
     {
       "id": "problem-solving-q094",
@@ -1604,10 +1604,10 @@
         "A": "Data Encapsulation and Abstraction",
         "B": "Polymorphism",
         "C": "Memory Allocation",
-        "D": "Data Scrubbing Classes abstract away raw primitive data by bundling them together into meaningful, real-"
+        "D": "Data Scrubbing"
       },
       "correctAnswer": "A",
-      "explanation": "world concepts (Encapsulation), allowing the programmer to interact with a \"Student\" rather than loose memory variables."
+      "explanation": "Classes abstract away raw primitive data by bundling them together into meaningful, real- world concepts (Encapsulation), allowing the programmer to interact with a \"Student\" rather than loose memory variables."
     },
     {
       "id": "problem-solving-q095",
@@ -1621,10 +1621,10 @@
         "A": "10",
         "B": "11",
         "C": "12",
-        "D": "13 Reading from right to left: (1 * 2^0) + (1 * 2^1) + (0 * 2^2) + (1 * 2^3) = 1 + 2 + 0 + 8 = 11."
+        "D": "13"
       },
       "correctAnswer": "B",
-      "explanation": ""
+      "explanation": "Reading from right to left: (1 * 2^0) + (1 * 2^1) + (0 * 2^2) + (1 * 2^3) = 1 + 2 + 0 + 8 = 11."
     },
     {
       "id": "problem-solving-q096",
@@ -1638,10 +1638,10 @@
         "A": "A",
         "B": "1",
         "C": "65",
-        "D": "97 In memory, characters are just numbers. In the ASCII table, the uppercase letter 'A' is mapped"
+        "D": "97"
       },
       "correctAnswer": "C",
-      "explanation": "to the decimal integer 65. Lowercase 'a' is 97."
+      "explanation": "In memory, characters are just numbers. In the ASCII table, the uppercase letter 'A' is mapped to the decimal integer 65. Lowercase 'a' is 97."
     },
     {
       "id": "problem-solving-q097",
@@ -1706,10 +1706,10 @@
         "A": "Recursive Decomposition",
         "B": "Brute Force Validation",
         "C": "Generalization",
-        "D": "Floating-Point Abstraction The developer identified a repeating pattern (numeric length validation) and created a"
+        "D": "Floating-Point Abstraction"
       },
       "correctAnswer": "C",
-      "explanation": "generalized, reusable function that can be applied to multiple specific cases."
+      "explanation": "The developer identified a repeating pattern (numeric length validation) and created a generalized, reusable function that can be applied to multiple specific cases."
     },
     {
       "id": "problem-solving-q101",
@@ -1723,10 +1723,10 @@
         "A": "123Data",
         "B": "Report2",
         "C": "Invoice99",
-        "D": "File_01 The regex translates to: Start with one or more letters ("
+        "D": "File_01"
       },
       "correctAnswer": "C",
-      "explanation": "[a-zA-Z]+ ) and end with exactly two digits ( [0-9]{2} ). \"Invoice99\" fits this perfectly. \"File_01\" fails because of the underscore."
+      "explanation": "The regex translates to: Start with one or more letters ( [a-zA-Z]+ ) and end with exactly two digits ( [0-9]{2} ). \"Invoice99\" fits this perfectly. \"File_01\" fails because of the underscore."
     },
     {
       "id": "problem-solving-q102",
@@ -1740,10 +1740,10 @@
         "A": "Inductive Reasoning",
         "B": "Deductive Reasoning",
         "C": "Formal Verification",
-        "D": "Deterministic Logic Inductive reasoning goes from specific observations (specific tests of Bubble Sort) to a"
+        "D": "Deterministic Logic"
       },
       "correctAnswer": "A",
-      "explanation": "general conclusion or rule."
+      "explanation": "Inductive reasoning goes from specific observations (specific tests of Bubble Sort) to a general conclusion or rule."
     },
     {
       "id": "problem-solving-q103",
@@ -1757,10 +1757,10 @@
         "A": "Brute Force Scanning",
         "B": "Data Abstraction",
         "C": "Pattern Recognition (Heuristic Analysis)",
-        "D": "Bottom-up Implementation Security software often uses \"signatures\" or heuristic patterns to identify threats. Even if the"
+        "D": "Bottom-up Implementation"
       },
       "correctAnswer": "C",
-      "explanation": "code is slightly changed, the underlying \"pattern\" of the behavior remains recognizable."
+      "explanation": "Security software often uses \"signatures\" or heuristic patterns to identify threats. Even if the code is slightly changed, the underlying \"pattern\" of the behavior remains recognizable."
     },
     {
       "id": "problem-solving-q104",
@@ -1774,10 +1774,10 @@
         "A": "Effective Pattern Recognition",
         "B": "Over-Generalization (The \"Swiss Army Knife\" Anti-pattern)",
         "C": "Proper Data Abstraction",
-        "D": "Recursive Logic Over-generalization happens when you try to force unrelated patterns into a single solution."
+        "D": "Recursive Logic"
       },
       "correctAnswer": "B",
-      "explanation": "This creates \"tight coupling,\" where unrelated parts of the code depend on each other, making the system brittle."
+      "explanation": "Over-generalization happens when you try to force unrelated patterns into a single solution. This creates \"tight coupling,\" where unrelated parts of the code depend on each other, making the system brittle."
     },
     {
       "id": "problem-solving-q105",
@@ -1808,10 +1808,10 @@
         "A": "N = (Previous * 2) - 1",
         "B": "N = Sum of the two preceding numbers",
         "C": "N = Previous + Prime Number",
-        "D": "N = Previous squared This is the Fibonacci sequence. The generalized pattern is"
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": "F(n) = F(n-1) + F(n-2) ."
+      "explanation": "N = Previous squared This is the Fibonacci sequence. The generalized pattern is F(n) = F(n-1) + F(n-2) ."
     },
     {
       "id": "problem-solving-q107",
@@ -1825,10 +1825,10 @@
         "A": "Data Encapsulation",
         "B": "Inductive Reasoning",
         "C": "Generalization through Generic Programming",
-        "D": "Short-Circuit Evaluation Generic programming (Templates/Generics) is the ultimate form of generalization in software."
+        "D": "Short-Circuit Evaluation"
       },
       "correctAnswer": "C",
-      "explanation": "You write the logic once using a placeholder type T , and the computer applies that pattern to any data type."
+      "explanation": "Generic programming (Templates/Generics) is the ultimate form of generalization in software. You write the logic once using a placeholder type T , and the computer applies that pattern to any data type."
     },
     {
       "id": "problem-solving-q108",
@@ -1893,10 +1893,10 @@
         "A": "Pattern Recognition followed by Generalization",
         "B": "Decomposition followed by Abstraction",
         "C": "Brute Force followed by Debugging",
-        "D": "Heuristic Guessing You recognized the specific pattern (IP range + Time) and generalized it into a universal"
+        "D": "Heuristic Guessing"
       },
       "correctAnswer": "A",
-      "explanation": "security rule."
+      "explanation": "You recognized the specific pattern (IP range + Time) and generalized it into a universal security rule."
     },
     {
       "id": "problem-solving-q112",
@@ -1927,10 +1927,10 @@
         "A": "next = i + 1",
         "B": "next = (i + 1) / N",
         "C": "next = (i + 1) % N",
-        "D": "next = i % (N + 1) The modulo operator ("
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "% ) is the standard way to implement circular logic. If i = 9 and N = 10 , (9+1) % 10 results in 0 , successfully wrapping the index."
+      "explanation": "next = i % (N + 1) The modulo operator ( % ) is the standard way to implement circular logic. If i = 9 and N = 10 , (9+1) % 10 results in 0 , successfully wrapping the index."
     },
     {
       "id": "problem-solving-q114",
@@ -1944,10 +1944,10 @@
         "A": "32",
         "B": "42",
         "C": "47",
-        "D": "51 Hexadecimal is Base 16."
+        "D": "51"
       },
       "correctAnswer": "C",
-      "explanation": "2 is in the 16s place, and F (which is 15) is in the 1s place. Calculation: (2 * 16) + (15 * 1) = 32 + 15 = 47 ."
+      "explanation": "Hexadecimal is Base 16. 2 is in the 16s place, and F (which is 15) is in the 1s place. Calculation: (2 * 16) + (15 * 1) = 32 + 15 = 47 ."
     },
     {
       "id": "problem-solving-q115",
@@ -1961,10 +1961,10 @@
         "A": "{1, 2, 3, 4, 5, 6}",
         "B": "{3, 4}",
         "C": "{1, 2}",
-        "D": "{5, 6} In Set Theory and SQL, INTERSECT"
+        "D": "{5, 6}"
       },
       "correctAnswer": "B",
-      "explanation": "returns only the elements that are present in BOTH sets. 3 and 4 are the only common IDs."
+      "explanation": "In Set Theory and SQL, INTERSECT returns only the elements that are present in BOTH sets. 3 and 4 are the only common IDs."
     },
     {
       "id": "problem-solving-q116",
@@ -1978,10 +1978,10 @@
         "A": "Mean (Average)",
         "B": "Median",
         "C": "Range",
-        "D": "Standard Deviation The Mean is highly sensitive to outliersa few 60-second hits will pull the average up"
+        "D": "Standard Deviation"
       },
       "correctAnswer": "B",
-      "explanation": "significantly. The Median is the \"middle\" value and is much more resistant to extreme outliers, making it better for latency analysis."
+      "explanation": "The Mean is highly sensitive to outliersa few 60-second hits will pull the average up significantly. The Median is the \"middle\" value and is much more resistant to extreme outliers, making it better for latency analysis."
     },
     {
       "id": "problem-solving-q117",
@@ -1995,10 +1995,10 @@
         "A": "5,040",
         "B": "6,561",
         "C": "10,000",
-        "D": "40 For each of the 4 slots, there are 10 possibilities (0 through 9)."
+        "D": "40"
       },
       "correctAnswer": "C",
-      "explanation": "Calculation: 10 * 10 * 10 * 10 = 10^4 = 10,000 ."
+      "explanation": "For each of the 4 slots, there are 10 possibilities (0 through 9). Calculation: 10 * 10 * 10 * 10 = 10^4 = 10,000 ."
     },
     {
       "id": "problem-solving-q118",
@@ -2012,10 +2012,10 @@
         "A": "x = 3.5, y = 1",
         "B": "x = 3, y = 1",
         "C": "x = 3, y = 0.5",
-        "D": "x = 4, y = 1 Integer division ("
+        "D": "x = 4, y = 1"
       },
       "correctAnswer": "B",
-      "explanation": "7 / 2 ) truncates the decimal and returns 3 . The modulo operator ( 7 % 2 ) returns the remainder of the division, which is 1 ."
+      "explanation": "Integer division ( 7 / 2 ) truncates the decimal and returns 3 . The modulo operator ( 7 % 2 ) returns the remainder of the division, which is 1 ."
     },
     {
       "id": "problem-solving-q119",
@@ -2029,10 +2029,10 @@
         "A": "2%",
         "B": "1%",
         "C": "0.1%",
-        "D": "0.01% To find the probability of two independent events both happening, you multiply their individual"
+        "D": "0.01%"
       },
       "correctAnswer": "D",
-      "explanation": "probabilities. Calculation: 0.01 * 0.01 = 0.0001 , which is 0.01% ."
+      "explanation": "To find the probability of two independent events both happening, you multiply their individual probabilities. Calculation: 0.01 * 0.01 = 0.0001 , which is 0.01% ."
     },
     {
       "id": "problem-solving-q120",
@@ -2046,10 +2046,10 @@
         "A": "128",
         "B": "256",
         "C": "512",
-        "D": "64 The formula for the n-th term of a GP is"
+        "D": "64"
       },
       "correctAnswer": "B",
-      "explanation": "a * r^(n-1) , where a=4 and r=2 . Calculation: 4 * 2^(7-1) = 4 * 2^6 = 4 * 64 = 256 ."
+      "explanation": "The formula for the n-th term of a GP is a * r^(n-1) , where a=4 and r=2 . Calculation: 4 * 2^(7-1) = 4 * 2^6 = 4 * 64 = 256 ."
     },
     {
       "id": "problem-solving-q121",
@@ -2063,10 +2063,10 @@
         "A": "Boolean Algebra",
         "B": "Integration",
         "C": "Modular Arithmetic",
-        "D": "Matrix Multiplication Hash tables take a large input key, convert it to a number, and then use"
+        "D": "Matrix Multiplication"
       },
       "correctAnswer": "C",
-      "explanation": "index = hash(key) % array_size to map it to a specific bucket. This relies entirely on modular arithmetic."
+      "explanation": "Hash tables take a large input key, convert it to a number, and then use index = hash(key) % array_size to map it to a specific bucket. This relies entirely on modular arithmetic."
     },
     {
       "id": "problem-solving-q122",
@@ -2080,10 +2080,10 @@
         "A": "18",
         "B": "22",
         "C": "26",
-        "D": "30 Calculation: (1 * 2^4) + (1 * 2^3) + (0 * 2^2) + (1 * 2^1) + (0 * 2^0)"
+        "D": "30"
       },
       "correctAnswer": "C",
-      "explanation": "= 16 + 8 + 0 + 2 + 0 = 26 ."
+      "explanation": "Calculation: (1 * 2^4) + (1 * 2^3) + (0 * 2^2) + (1 * 2^1) + (0 * 2^0) = 16 + 8 + 0 + 2 + 0 = 26 ."
     },
     {
       "id": "problem-solving-q123",
@@ -2097,10 +2097,10 @@
         "A": "1,010 ms",
         "B": "1,000 ms",
         "C": "500 ms",
-        "D": "10,000 ms This is an AP where a = 10"
+        "D": "10,000 ms"
       },
       "correctAnswer": "B",
-      "explanation": "and the common difference d = 10 . Formula: a + (n-1)d 10 + (100-1)10 = 10 + 990 = 1,000 ms ."
+      "explanation": "This is an AP where a = 10 and the common difference d = 10 . Formula: a + (n-1)d 10 + (100-1)10 = 10 + 990 = 1,000 ms ."
     },
     {
       "id": "problem-solving-q124",
@@ -2114,10 +2114,10 @@
         "A": "if (n / 2 == 0)",
         "B": "if (n % 2 == 0)",
         "C": "if (n % 2 != 0)",
-        "D": "if (n % 1 == 0) Even numbers have no remainder when divided by 2. Therefore,"
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": "n % 2 == 0 is the standard mathematical check for parity."
+      "explanation": "if (n % 1 == 0) Even numbers have no remainder when divided by 2. Therefore, n % 2 == 0 is the standard mathematical check for parity."
     },
     {
       "id": "problem-solving-q125",
@@ -2131,10 +2131,10 @@
         "A": "20",
         "B": "10",
         "C": "5",
-        "D": "25 Since order doesn't matter, this is a"
+        "D": "25"
       },
       "correctAnswer": "B",
-      "explanation": "Combination (5 Choose 2). Formula: n! / [r!(n-r)!] 5! / (2! * 3!) 120 / (2 * 6) = 120 / 12 = 10 ."
+      "explanation": "Since order doesn't matter, this is a Combination (5 Choose 2). Formula: n! / [r!(n-r)!] 5! / (2! * 3!) 120 / (2 * 6) = 120 / 12 = 10 ."
     },
     {
       "id": "problem-solving-q126",
@@ -2148,10 +2148,10 @@
         "A": "n^2 (Quadratic)",
         "B": "n log n (Linearithmic)",
         "C": "2^n (Exponential)",
-        "D": "100n (Linear) Exponential functions ("
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "2^n ) eventually surpass all polynomial functions (like n^2 or n^100 ) as n increases, making them highly inefficient for large-scale computing."
+      "explanation": "100n (Linear) Exponential functions ( 2^n ) eventually surpass all polynomial functions (like n^2 or n^100 ) as n increases, making them highly inefficient for large-scale computing."
     },
     {
       "id": "problem-solving-q127",
@@ -2165,10 +2165,10 @@
         "A": "3",
         "B": "4",
         "C": "9",
-        "D": "12 Total weight = 3 + 1 = 4. Server A's share is 3/4 of the total."
+        "D": "12"
       },
       "correctAnswer": "C",
-      "explanation": "Calculation: (3/4) * 12 = 9 ."
+      "explanation": "Total weight = 3 + 1 = 4. Server A's share is 3/4 of the total. Calculation: (3/4) * 12 = 9 ."
     },
     {
       "id": "problem-solving-q128",
@@ -2182,10 +2182,10 @@
         "A": "1010",
         "B": "1100",
         "C": "1110",
-        "D": "1000 1011 (11 in decimal) + 0011 (3 in decimal)"
+        "D": "1000"
       },
       "correctAnswer": "C",
-      "explanation": "------- 1110 (14 in decimal)."
+      "explanation": "1011 (11 in decimal) + 0011 (3 in decimal) ------- 1110 (14 in decimal)."
     },
     {
       "id": "problem-solving-q129",
@@ -2199,10 +2199,10 @@
         "A": "Commutative Property",
         "B": "Associative Property",
         "C": "Distributive Property",
-        "D": "De Morgan's Property The Associative property states that the grouping of operands does not change the result for"
+        "D": "De Morgan's Property"
       },
       "correctAnswer": "B",
-      "explanation": "operations like Addition, Multiplication, AND, and OR."
+      "explanation": "The Associative property states that the grouping of operands does not change the result for operations like Addition, Multiplication, AND, and OR."
     },
     {
       "id": "problem-solving-q130",
@@ -2216,10 +2216,10 @@
         "A": "3x3",
         "B": "3x1",
         "C": "1x3",
-        "D": "1x1 When multiplying an (m x n) matrix by an (n x p) matrix, the resulting matrix has dimensions"
+        "D": "1x1"
       },
       "correctAnswer": "C",
-      "explanation": "(m x p). Here, (1 x 3) * (3 x 3) results in a (1 x 3) matrix."
+      "explanation": "When multiplying an (m x n) matrix by an (n x p) matrix, the resulting matrix has dimensions (m x p). Here, (1 x 3) * (3 x 3) results in a (1 x 3) matrix."
     },
     {
       "id": "problem-solving-q131",
@@ -2233,10 +2233,10 @@
         "A": "10%",
         "B": "25%",
         "C": "50%",
-        "D": "15% There are exactly 25 prime numbers between 1 and 100 (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31,"
+        "D": "15%"
       },
       "correctAnswer": "B",
-      "explanation": "37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97). So the probability is 25/100 = 25%."
+      "explanation": "There are exactly 25 prime numbers between 1 and 100 (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97). So the probability is 25/100 = 25%."
     },
     {
       "id": "problem-solving-q132",
@@ -2250,10 +2250,10 @@
         "A": "3.65 days",
         "B": "8.76 hours",
         "C": "50 minutes",
-        "D": "1 hour Downtime = 0.1% of a year."
+        "D": "1 hour"
       },
       "correctAnswer": "B",
-      "explanation": "Calculation: 365 days * 24 hours * 0.001 = 8.76 hours ."
+      "explanation": "Downtime = 0.1% of a year. Calculation: 365 days * 24 hours * 0.001 = 8.76 hours ."
     },
     {
       "id": "problem-solving-q133",
@@ -2267,10 +2267,10 @@
         "A": "A",
         "B": "0 (False)",
         "C": "1 (True)",
-        "D": "NOT A In OR logic, if any input is True (1), the output is always True (1), regardless of the other input."
+        "D": "NOT A"
       },
       "correctAnswer": "C",
-      "explanation": "This is known as the Null Law (or Identity Law for OR)."
+      "explanation": "In OR logic, if any input is True (1), the output is always True (1), regardless of the other input. This is known as the Null Law (or Identity Law for OR)."
     },
     {
       "id": "problem-solving-q134",
@@ -2284,10 +2284,10 @@
         "A": "row + col",
         "B": "row * col",
         "C": "(row * Cols) + col",
-        "D": "(col * Rows) + row This is the \"Row-Major\" order formula. You skip all the rows above you ("
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "row * Cols ) and then add your current column offset."
+      "explanation": "(col * Rows) + row This is the \"Row-Major\" order formula. You skip all the rows above you ( row * Cols ) and then add your current column offset."
     },
     {
       "id": "problem-solving-q135",
@@ -2301,10 +2301,10 @@
         "A": "20",
         "B": "30",
         "C": "20",
-        "D": "27 The Mode is the value that appears most frequently in a dataset. 20 appears three times,"
+        "D": "27"
       },
       "correctAnswer": "C",
-      "explanation": "while others appear once."
+      "explanation": "The Mode is the value that appears most frequently in a dataset. 20 appears three times, while others appear once."
     },
     {
       "id": "problem-solving-q136",
@@ -2318,10 +2318,10 @@
         "A": "36",
         "B": "260",
         "C": "26",
-        "D": "100 This is the Fundamental Counting Principle. Total = (Options for slot 1) * (Options for slot 2) ="
+        "D": "100"
       },
       "correctAnswer": "B",
-      "explanation": "26 * 10 = 260 ."
+      "explanation": "This is the Fundamental Counting Principle. Total = (Options for slot 1) * (Options for slot 2) = 26 * 10 = 260 ."
     },
     {
       "id": "problem-solving-q137",
@@ -2335,10 +2335,10 @@
         "A": "Law of Large Numbers",
         "B": "Chaos Theory",
         "C": "The Birthday Paradox",
-        "D": "Pythagorean Theorem The Birthday Paradox proves that in a room of just 23 people, there's a 50% chance two"
+        "D": "Pythagorean Theorem"
       },
       "correctAnswer": "C",
-      "explanation": "people share a birthday. In computing, this explains why hash collisions occur much sooner than expected as the number of keys increases."
+      "explanation": "The Birthday Paradox proves that in a room of just 23 people, there's a 50% chance two people share a birthday. In computing, this explains why hash collisions occur much sooner than expected as the number of keys increases."
     },
     {
       "id": "problem-solving-q138",
@@ -2352,10 +2352,10 @@
         "A": "Dynamic Programming",
         "B": "Backtracking",
         "C": "Greedy Algorithm",
-        "D": "Divide and Conquer Greedy algorithms prioritize the locally optimal choice. While they are very fast (O(N)), they do"
+        "D": "Divide and Conquer"
       },
       "correctAnswer": "C",
-      "explanation": "not always find the mathematically perfect global solution."
+      "explanation": "Greedy algorithms prioritize the locally optimal choice. While they are very fast (O(N)), they do not always find the mathematically perfect global solution."
     },
     {
       "id": "problem-solving-q139",
@@ -2369,10 +2369,10 @@
         "A": "Quick Sort",
         "B": "Merge Sort",
         "C": "Insertion Sort",
-        "D": "Selection Sort Insertion Sort is highly efficient (nearly O(N)) for datasets that are already substantially sorted,"
+        "D": "Selection Sort"
       },
       "correctAnswer": "C",
-      "explanation": "making it a better choice than O(N log N) algorithms for this specific case."
+      "explanation": "Insertion Sort is highly efficient (nearly O(N)) for datasets that are already substantially sorted, making it a better choice than O(N log N) algorithms for this specific case."
     },
     {
       "id": "problem-solving-q140",
@@ -2386,10 +2386,10 @@
         "A": "12",
         "B": "16",
         "C": "23",
-        "D": "38 Array size is 10. Indices are 0 to 9."
+        "D": "38"
       },
       "correctAnswer": "B",
-      "explanation": "low = 0, high = 9 . mid = floor((0 + 9) / 2) = 4 . The element at index 4 is 16 ."
+      "explanation": "Array size is 10. Indices are 0 to 9. low = 0, high = 9 . mid = floor((0 + 9) / 2) = 4 . The element at index 4 is 16 ."
     },
     {
       "id": "problem-solving-q141",
@@ -2403,10 +2403,10 @@
         "A": "500",
         "B": "1,000",
         "C": "10",
-        "D": "100 Binary Search has a complexity of"
+        "D": "100"
       },
       "correctAnswer": "C",
-      "explanation": "O(log2 N) . log2(1000) is approximately 9.96 . Therefore, the maximum number of steps is 10."
+      "explanation": "Binary Search has a complexity of O(log2 N) . log2(1000) is approximately 9.96 . Therefore, the maximum number of steps is 10."
     },
     {
       "id": "problem-solving-q142",
@@ -2454,10 +2454,10 @@
         "A": "Bellman-Ford",
         "B": "Brute Force Search",
         "C": "Dijkstras Algorithm",
-        "D": "Floyd-Warshall Dijkstra's algorithm is the most efficient greedy algorithm for finding the shortest path in a"
+        "D": "Floyd-Warshall"
       },
       "correctAnswer": "C",
-      "explanation": "graph where all edge weights are positive."
+      "explanation": "Dijkstra's algorithm is the most efficient greedy algorithm for finding the shortest path in a graph where all edge weights are positive."
     },
     {
       "id": "problem-solving-q145",
@@ -2471,10 +2471,10 @@
         "A": "15",
         "B": "9",
         "C": "5",
-        "D": "8 solve(5) = 5 + solve(3) solve(3)"
+        "D": "8"
       },
       "correctAnswer": "B",
-      "explanation": "= 3 + solve(1) solve(1) = 1 (Base case) Result: 5 + 3 + 1 = 9."
+      "explanation": "solve(5) = 5 + solve(3) solve(3) = 3 + solve(1) solve(1) = 1 (Base case) Result: 5 + 3 + 1 = 9."
     },
     {
       "id": "problem-solving-q146",
@@ -2488,10 +2488,10 @@
         "A": "O(N)",
         "B": "O(log N)",
         "C": "O(N^2)",
-        "D": "O(2^N) Each loop runs N times. Because they are nested, the inner block runs"
+        "D": "O(2^N)"
       },
       "correctAnswer": "C",
-      "explanation": "N * N times, which is O(N^2) (Quadratic complexity)."
+      "explanation": "Each loop runs N times. Because they are nested, the inner block runs N * N times, which is O(N^2) (Quadratic complexity)."
     },
     {
       "id": "problem-solving-q147",
@@ -2505,10 +2505,10 @@
         "A": "10 seconds",
         "B": "100 seconds",
         "C": "1,000 seconds",
-        "D": "20 seconds Input size N increased by a factor of 10. Since the complexity is"
+        "D": "20 seconds"
       },
       "correctAnswer": "B",
-      "explanation": "N^2 , the time increases by 10^2 = 100 times. 1 sec * 100 = 100 seconds ."
+      "explanation": "Input size N increased by a factor of 10. Since the complexity is N^2 , the time increases by 10^2 = 100 times. 1 sec * 100 = 100 seconds ."
     },
     {
       "id": "problem-solving-q148",
@@ -2539,10 +2539,10 @@
         "A": "Backtracking",
         "B": "Dynamic Programming",
         "C": "Greedy Algorithm",
-        "D": "Brute Force Huffman Coding is a greedy algorithm. It builds a tree by repeatedly picking the two least"
+        "D": "Brute Force"
       },
       "correctAnswer": "C",
-      "explanation": "frequent characters and combining them."
+      "explanation": "Huffman Coding is a greedy algorithm. It builds a tree by repeatedly picking the two least frequent characters and combining them."
     },
     {
       "id": "problem-solving-q150",
@@ -2556,10 +2556,10 @@
         "A": "[1, 2, 4, 5]",
         "B": "[1, 4, 2, 5]",
         "C": "[1, 5, 4, 2]",
-        "D": "[5, 4, 2, 1] Pass 1: (5,1) (1,5)"
+        "D": "[5, 4, 2, 1]"
       },
       "correctAnswer": "B",
-      "explanation": "(5,4) (4,5) (5,2) (2,5) Final: [1, 4, 2, 5] . Notice 5 \"bubbled\" to the end."
+      "explanation": "Pass 1: (5,1) (1,5) (5,4) (4,5) (5,2) (2,5) Final: [1, 4, 2, 5] . Notice 5 \"bubbled\" to the end."
     },
     {
       "id": "problem-solving-q151",
@@ -2590,10 +2590,10 @@
         "A": "Greedy Algorithm",
         "B": "Divide and Conquer",
         "C": "Backtracking",
-        "D": "Selection Sort Backtracking explores paths and \"backtracks\" as soon as it determines that the current path"
+        "D": "Selection Sort"
       },
       "correctAnswer": "C",
-      "explanation": "cannot possibly lead to a valid solution."
+      "explanation": "Backtracking explores paths and \"backtracks\" as soon as it determines that the current path cannot possibly lead to a valid solution."
     },
     {
       "id": "problem-solving-q153",
@@ -2624,10 +2624,10 @@
         "A": "O(N)",
         "B": "O(N log N)",
         "C": "O(N^2)",
-        "D": "O(log N) Merge Sort consistently divides the array in half (log N steps) and merges all elements at each"
+        "D": "O(log N)"
       },
       "correctAnswer": "B",
-      "explanation": "level (N steps), resulting in O(N log N) complexity regardless of the initial order of data."
+      "explanation": "Merge Sort consistently divides the array in half (log N steps) and merges all elements at each level (N steps), resulting in O(N log N) complexity regardless of the initial order of data."
     },
     {
       "id": "problem-solving-q155",
@@ -2641,10 +2641,10 @@
         "A": "29 and 37",
         "B": "29 and 10",
         "C": "14 and 13",
-        "D": "10 and 13 Selection Sort looks for the smallest element in the entire list (10) and swaps it with the"
+        "D": "10 and 13"
       },
       "correctAnswer": "B",
-      "explanation": "element at the first position (29)."
+      "explanation": "Selection Sort looks for the smallest element in the entire list (10) and swaps it with the element at the first position (29)."
     },
     {
       "id": "problem-solving-q156",
@@ -2709,10 +2709,10 @@
         "A": "DCBA",
         "B": "DBCA",
         "C": "ACBD",
-        "D": "BCAD Pointers: left=0 ('A'), right=3 ('D')"
+        "D": "BCAD"
       },
       "correctAnswer": "B",
-      "explanation": ". After swapping indices 0 and 3, the string becomes \"DBCA\" ."
+      "explanation": "Pointers: left=0 ('A'), right=3 ('D') . After swapping indices 0 and 3, the string becomes \"DBCA\" ."
     },
     {
       "id": "problem-solving-q160",
@@ -2726,10 +2726,10 @@
         "A": "2ms",
         "B": "20ms",
         "C": "1,024ms (approx 1 sec)",
-        "D": "100ms N increased by 10. The time factor is"
+        "D": "100ms"
       },
       "correctAnswer": "C",
-      "explanation": "2^10 = 1,024 . 1ms * 1,024 = 1,024ms . This shows how dangerous exponential growth is."
+      "explanation": "N increased by 10. The time factor is 2^10 = 1,024 . 1ms * 1,024 = 1,024ms . This shows how dangerous exponential growth is."
     },
     {
       "id": "problem-solving-q161",
@@ -2794,10 +2794,10 @@
         "A": "Confirmation Bias",
         "B": "False Dilemma",
         "C": "Sunk Cost Fallacy",
-        "D": "Ad Hominem The Sunk Cost Fallacy is the tendency to follow through on an endeavor if we have already"
+        "D": "Ad Hominem"
       },
       "correctAnswer": "C",
-      "explanation": "invested time, effort, or money into it, whether or not the current costs outweigh the benefits."
+      "explanation": "The Sunk Cost Fallacy is the tendency to follow through on an endeavor if we have already invested time, effort, or money into it, whether or not the current costs outweigh the benefits."
     },
     {
       "id": "problem-solving-q165",
@@ -2811,10 +2811,10 @@
         "A": "Security",
         "B": "Availability (the system may go offline)",
         "C": "Performance",
-        "D": "Data Integrity CAP Theorem states you can only have two. If you choose C and P, you cannot guarantee"
+        "D": "Data Integrity"
       },
       "correctAnswer": "B",
-      "explanation": "Availability (A) during a network split, because to remain consistent, the nodes must stop accepting updates."
+      "explanation": "CAP Theorem states you can only have two. If you choose C and P, you cannot guarantee Availability (A) during a network split, because to remain consistent, the nodes must stop accepting updates."
     },
     {
       "id": "problem-solving-q166",
@@ -2930,10 +2930,10 @@
         "A": "Deception",
         "B": "Laziness",
         "C": "Risk Buffer (Managing Uncertainty)",
-        "D": "Poor time management Professional decision-making involves accounting for \"Unknown Unknowns.\" Adding a buffer"
+        "D": "Poor time management"
       },
       "correctAnswer": "C",
-      "explanation": "is a critical risk management strategy to ensure deadlines are met even if small issues arise."
+      "explanation": "Professional decision-making involves accounting for \"Unknown Unknowns.\" Adding a buffer is a critical risk management strategy to ensure deadlines are met even if small issues arise."
     },
     {
       "id": "problem-solving-q173",
@@ -2998,10 +2998,10 @@
         "A": "5%",
         "B": "10%",
         "C": "0.25%",
-        "D": "2.5% Probability of one failing = 5% (0.05)."
+        "D": "2.5%"
       },
       "correctAnswer": "C",
-      "explanation": "Probability of both independent events failing = 0.05 * 0.05 = 0.0025 (or 0.25%). This calculation is used to justify the cost of redundancy."
+      "explanation": "Probability of one failing = 5% (0.05). Probability of both independent events failing = 0.05 * 0.05 = 0.0025 (or 0.25%). This calculation is used to justify the cost of redundancy."
     },
     {
       "id": "problem-solving-q177",
@@ -3032,10 +3032,10 @@
         "A": "\"Replace it with a WHILE loop.\"",
         "B": "\"Rewrite it in C++.\"",
         "C": "\"Have you profiled the code to see where the actual bottleneck is?\"",
-        "D": "\"FOR loops are never slow.\" Critical thinking requires evidence. Profiling (measuring execution time) is the only way to"
+        "D": "\"FOR loops are never slow.\""
       },
       "correctAnswer": "C",
-      "explanation": "prove where a performance bottleneck actually exists before wasting time on \"optimizations\" that might not help."
+      "explanation": "Critical thinking requires evidence. Profiling (measuring execution time) is the only way to prove where a performance bottleneck actually exists before wasting time on \"optimizations\" that might not help."
     },
     {
       "id": "problem-solving-q179",
@@ -3083,10 +3083,10 @@
         "A": "Syntax Error",
         "B": "Linker Error",
         "C": "Runtime Error",
-        "D": "Logical Error Logical errors are \"silent.\" The code is grammatically correct and the computer executes it, but"
+        "D": "Logical Error"
       },
       "correctAnswer": "D",
-      "explanation": "the logic is flawed (e.g., using + instead of * ). Because there is no crash or error message, these require deep analysis."
+      "explanation": "Logical errors are \"silent.\" The code is grammatically correct and the computer executes it, but the logic is flawed (e.g., using + instead of * ). Because there is no crash or error message, these require deep analysis."
     },
     {
       "id": "problem-solving-q182",
@@ -3134,10 +3134,10 @@
         "A": "A, B, C",
         "B": "B",
         "C": "B, C",
-        "D": "A, C Division by zero triggers an exception. Execution jumps immediately from the"
+        "D": "A, C"
       },
       "correctAnswer": "C",
-      "explanation": "try block to the catch block (printing \"B\"). The finally block always runs regardless of whether an error occurred, so it prints \"C\"."
+      "explanation": "Division by zero triggers an exception. Execution jumps immediately from the try block to the catch block (printing \"B\"). The finally block always runs regardless of whether an error occurred, so it prints \"C\"."
     },
     {
       "id": "problem-solving-q185",
@@ -3185,10 +3185,10 @@
         "A": "Brute Force Debugging",
         "B": "Binary Search Debugging (or Bisecting)",
         "C": "Linear Debugging",
-        "D": "Rubber Ducking By halving the search space repeatedly, you can find the origin of a bug in"
+        "D": "Rubber Ducking"
       },
       "correctAnswer": "B",
-      "explanation": "O(log N) time. This is much faster than checking line-by-line."
+      "explanation": "By halving the search space repeatedly, you can find the origin of a bug in O(log N) time. This is much faster than checking line-by-line."
     },
     {
       "id": "problem-solving-q188",
@@ -3253,10 +3253,10 @@
         "A": "Syntax Error",
         "B": "Stack Overflow",
         "C": "Memory Leak",
-        "D": "Deadlock A memory leak occurs when a program allocates memory but forgets to release it. Over time,"
+        "D": "Deadlock"
       },
       "correctAnswer": "C",
-      "explanation": "the \"leaked\" memory consumes all available RAM, slowing the system until it runs out of memory (OOM) and crashes."
+      "explanation": "A memory leak occurs when a program allocates memory but forgets to release it. Over time, the \"leaked\" memory consumes all available RAM, slowing the system until it runs out of memory (OOM) and crashes."
     },
     {
       "id": "problem-solving-q192",
@@ -3321,10 +3321,10 @@
         "A": "A Heisenbug",
         "B": "A Deadlock",
         "C": "A Race Condition",
-        "D": "A Logic Loop Deadlock is a specific runtime error in concurrent systems where Process A waits for B, and B"
+        "D": "A Logic Loop"
       },
       "correctAnswer": "B",
-      "explanation": "waits for A. Neither can proceed, and the system freezes."
+      "explanation": "Deadlock is a specific runtime error in concurrent systems where Process A waits for B, and B waits for A. Neither can proceed, and the system freezes."
     },
     {
       "id": "problem-solving-q196",
@@ -3338,10 +3338,10 @@
         "A": "10, 5",
         "B": "5, 10",
         "C": "5, 10 (or 10, 10 if pass-by-reference, but usually 5, 10)",
-        "D": "Error The logic inside swap is broken."
+        "D": "Error"
       },
       "correctAnswer": "C",
-      "explanation": "a = b (a becomes 10). Then b = a (b becomes 10). Furthermore, in many languages, x and y are passed by value, meaning the original variables outside the function never change."
+      "explanation": "The logic inside swap is broken. a = b (a becomes 10). Then b = a (b becomes 10). Furthermore, in many languages, x and y are passed by value, meaning the original variables outside the function never change."
     },
     {
       "id": "problem-solving-q197",
@@ -3525,10 +3525,10 @@
         "A": "O(N)",
         "B": "O(2N)",
         "C": "O(N)",
-        "D": "O(log N) The total operations are"
+        "D": "O(log N)"
       },
       "correctAnswer": "C",
-      "explanation": "N + N = 2N . In Big-O notation, we drop the constant coefficients. Therefore, O(2N) simplifies to O(N) ."
+      "explanation": "The total operations are N + N = 2N . In Big-O notation, we drop the constant coefficients. Therefore, O(2N) simplifies to O(N) ."
     },
     {
       "id": "problem-solving-q208",
@@ -3542,10 +3542,10 @@
         "A": "O(N)",
         "B": "O(2N)",
         "C": "O(N)",
-        "D": "O(N log N) For every 1 iteration of the outer loop (which runs N times), the inner loop runs N times. This"
+        "D": "O(N log N)"
       },
       "correctAnswer": "C",
-      "explanation": "results in N * N = N total operations, which is Quadratic complexity."
+      "explanation": "For every 1 iteration of the outer loop (which runs N times), the inner loop runs N times. This results in N * N = N total operations, which is Quadratic complexity."
     },
     {
       "id": "problem-solving-q209",
@@ -3593,10 +3593,10 @@
         "A": "O(1)",
         "B": "O(log N)",
         "C": "O(N)",
-        "D": "O(N log N) Because the list is unsorted, you cannot use Binary Search (O(log N)). You must check every"
+        "D": "O(N log N)"
       },
       "correctAnswer": "C",
-      "explanation": "item one by one (Linear Search), resulting in O(N) complexity."
+      "explanation": "Because the list is unsorted, you cannot use Binary Search (O(log N)). You must check every item one by one (Linear Search), resulting in O(N) complexity."
     },
     {
       "id": "problem-solving-q212",
@@ -3610,10 +3610,10 @@
         "A": "O(N)",
         "B": "O(log N)",
         "C": "O(1)",
-        "D": "O(N) The loop variable i doubles each time (1, 2, 4, 8, 16...). The number of times you can double"
+        "D": "O(N)"
       },
       "correctAnswer": "B",
-      "explanation": "a number before reaching N is log2(N) . This is Logarithmic complexity."
+      "explanation": "The loop variable i doubles each time (1, 2, 4, 8, 16...). The number of times you can double a number before reaching N is log2(N) . This is Logarithmic complexity."
     },
     {
       "id": "problem-solving-q213",
@@ -3627,10 +3627,10 @@
         "A": "O(N)",
         "B": "O(N log N)",
         "C": "O(N)",
-        "D": "O(N) This involves a nested structure: for each N, do N work. This is the definition of Quadratic"
+        "D": "O(N)"
       },
       "correctAnswer": "C",
-      "explanation": "complexity, O(N) ."
+      "explanation": "This involves a nested structure: for each N, do N work. This is the definition of Quadratic complexity, O(N) ."
     },
     {
       "id": "problem-solving-q214",
@@ -3661,10 +3661,10 @@
         "A": "O(N)",
         "B": "O(N)",
         "C": "O(500N)",
-        "D": "O(1) The inner loop does not depend on"
+        "D": "O(1)"
       },
       "correctAnswer": "B",
-      "explanation": "N ; it always runs exactly 500 times (a constant). Total operations = 500 * N . Since we drop constants in Big-O, it is O(N) ."
+      "explanation": "The inner loop does not depend on N ; it always runs exactly 500 times (a constant). Total operations = 500 * N . Since we drop constants in Big-O, it is O(N) ."
     },
     {
       "id": "problem-solving-q216",
@@ -3712,10 +3712,10 @@
         "A": "3 milliseconds",
         "B": "20 milliseconds",
         "C": "1 second",
-        "D": "Approximately 17 minutes N increased by 20. The time factor is"
+        "D": "Approximately 17 minutes"
       },
       "correctAnswer": "D",
-      "explanation": "2^20 . 2^10 is ~1,000. 2^20 is ~1,000,000. 1ms * 1,000,000 = 1,000 seconds , which is roughly 16.6 minutes."
+      "explanation": "N increased by 20. The time factor is 2^20 . 2^10 is ~1,000. 2^20 is ~1,000,000. 1ms * 1,000,000 = 1,000 seconds , which is roughly 16.6 minutes."
     },
     {
       "id": "problem-solving-q219",
@@ -3729,10 +3729,10 @@
         "A": "500",
         "B": "100 log n",
         "C": "n",
-        "D": "n Big-O only cares about the fastest-growing term. As"
+        "D": "n"
       },
       "correctAnswer": "C",
-      "explanation": "n approaches infinity, n will dwarf all other terms. Coefficients (5) are also dropped."
+      "explanation": "Big-O only cares about the fastest-growing term. As n approaches infinity, n will dwarf all other terms. Coefficients (5) are also dropped."
     },
     {
       "id": "problem-solving-q220",
@@ -3763,10 +3763,10 @@
         "A": "O(N)",
         "B": "O(N)",
         "C": "O(1)",
-        "D": "O(log N) Space complexity follows the same growth rules as time. A grid of"
+        "D": "O(log N)"
       },
       "correctAnswer": "B",
-      "explanation": "N rows and N columns occupies N * N memory slots."
+      "explanation": "Space complexity follows the same growth rules as time. A grid of N rows and N columns occupies N * N memory slots."
     },
     {
       "id": "problem-solving-q222",
@@ -3780,10 +3780,10 @@
         "A": "N",
         "B": "Approximately N / 2",
         "C": "N",
-        "D": "log N This is a triangular loop. The first time it runs N, then N-1, then N-2... until 1. The sum is"
+        "D": "log N"
       },
       "correctAnswer": "B",
-      "explanation": "N(N+1)/2 . In Big-O terms, this is still O(N) , but the actual operation count is half of N."
+      "explanation": "This is a triangular loop. The first time it runs N, then N-1, then N-2... until 1. The sum is N(N+1)/2 . In Big-O terms, this is still O(N) , but the actual operation count is half of N."
     },
     {
       "id": "problem-solving-q223",
@@ -3831,10 +3831,10 @@
         "A": "O(1)",
         "B": "O(N)",
         "C": "O(log N)",
-        "D": "O(N) Every recursive call adds a new \"frame\" to the call stack in memory. If the recursion goes"
+        "D": "O(N)"
       },
       "correctAnswer": "B",
-      "explanation": "N levels deep, it uses O(N) space in the stack, even if no new arrays are created."
+      "explanation": "Every recursive call adds a new \"frame\" to the call stack in memory. If the recursion goes N levels deep, it uses O(N) space in the stack, even if no new arrays are created."
     },
     {
       "id": "problem-solving-q226",
@@ -3899,10 +3899,10 @@
         "A": "15",
         "B": "5",
         "C": "0",
-        "D": "20 The function is called as update(5, 10)"
+        "D": "20"
       },
       "correctAnswer": "C",
-      "explanation": ". Inside the function: a = 5, b = 10 . Calculation: (5 * 2) - 10 = 10 - 10 = 0 ."
+      "explanation": "The function is called as update(5, 10) . Inside the function: a = 5, b = 10 . Calculation: (5 * 2) - 10 = 10 - 10 = 0 ."
     },
     {
       "id": "problem-solving-q230",
@@ -3933,10 +3933,10 @@
         "A": "KISS (Keep It Simple, Stupid)",
         "B": "DRY (Don't Repeat Yourself)",
         "C": "YAGNI (You Ain't Gonna Need It)",
-        "D": "Separation of Concerns DRY states that every piece of knowledge must have a single, unambiguous representation"
+        "D": "Separation of Concerns"
       },
       "correctAnswer": "B",
-      "explanation": "within a system. You should move those 10 lines into a single function and call that function five times."
+      "explanation": "DRY states that every piece of knowledge must have a single, unambiguous representation within a system. You should move those 10 lines into a single function and call that function five times."
     },
     {
       "id": "problem-solving-q232",
@@ -3950,10 +3950,10 @@
         "A": "15",
         "B": "6",
         "C": "9",
-        "D": "0 The loop runs from 1 to 5. The"
+        "D": "0"
       },
       "correctAnswer": "B",
-      "explanation": "if condition only triggers for even numbers: 2 and 4. total = 2 + 4 = 6 ."
+      "explanation": "The loop runs from 1 to 5. The if condition only triggers for even numbers: 2 and 4. total = 2 + 4 = 6 ."
     },
     {
       "id": "problem-solving-q233",
@@ -3967,10 +3967,10 @@
         "A": "DRY",
         "B": "Persistence Ignorance",
         "C": "KISS (Keep It Simple, Stupid)",
-        "D": "Encapsulation KISS emphasizes that most systems work best if they are kept simple. Over-engineering a"
+        "D": "Encapsulation"
       },
       "correctAnswer": "C",
-      "explanation": "small project adds unnecessary cost, time, and maintenance difficulty."
+      "explanation": "KISS emphasizes that most systems work best if they are kept simple. Over-engineering a small project adds unnecessary cost, time, and maintenance difficulty."
     },
     {
       "id": "problem-solving-q234",
@@ -4001,10 +4001,10 @@
         "A": "High",
         "B": "Medium",
         "C": "Low",
-        "D": "Medium, Low 7 is not greater than 10, so it skips the first"
+        "D": "Medium, Low"
       },
       "correctAnswer": "B",
-      "explanation": "if . 7 is greater than 5, so it enters the second if and returns \"Medium\". Once a function returns , it stops executing immediately."
+      "explanation": "7 is not greater than 10, so it skips the first if . 7 is greater than 5, so it enters the second if and returns \"Medium\". Once a function returns , it stops executing immediately."
     },
     {
       "id": "problem-solving-q236",
@@ -4035,10 +4035,10 @@
         "A": "Division (/)",
         "B": "Multiplication (*)",
         "C": "Modulo (%)",
-        "D": "Exponent (**) The modulo operator returns the remainder of a division."
+        "D": "Exponent (**)"
       },
       "correctAnswer": "C",
-      "explanation": "100 % 3 would return 1 , which is the leftover task."
+      "explanation": "The modulo operator returns the remainder of a division. 100 % 3 would return 1 , which is the leftover task."
     },
     {
       "id": "problem-solving-q238",
@@ -4069,10 +4069,10 @@
         "A": "3",
         "B": "6",
         "C": "1",
-        "D": "0 Iteration 1: val = 1 * 1 = 1."
+        "D": "0"
       },
       "correctAnswer": "B",
-      "explanation": "Iteration 2: val = 1 * 2 = 2. Iteration 3: val = 2 * 3 = 6."
+      "explanation": "Iteration 1: val = 1 * 1 = 1. Iteration 2: val = 1 * 2 = 2. Iteration 3: val = 2 * 3 = 6."
     },
     {
       "id": "problem-solving-q240",
@@ -4103,10 +4103,10 @@
         "A": "Buy a faster CPU.",
         "B": "Add a small \"sleep\" or \"wait\" command inside the loop to yield time to the OS.",
         "C": "Use a for loop instead of while .",
-        "D": "Remove all if statements from the loop."
+        "D": "Remove all"
       },
       "correctAnswer": "B",
-      "explanation": "A \"busy-wait\" loop runs as fast as the CPU allows, wasting cycles. Adding even a 1ms sleep allows the Operating System to handle other tasks, dropping CPU usage significantly."
+      "explanation": "if statements from the loop. A \"busy-wait\" loop runs as fast as the CPU allows, wasting cycles. Adding even a 1ms sleep allows the Operating System to handle other tasks, dropping CPU usage significantly."
     },
     {
       "id": "problem-solving-q242",
@@ -4120,10 +4120,10 @@
         "A": "Recursion",
         "B": "Over-engineering",
         "C": "Data-driven logic (replacing code with data structures)",
-        "D": "Brute force Using a dictionary makes the code much cleaner and easier to maintain. To add a new"
+        "D": "Brute force"
       },
       "correctAnswer": "C",
-      "explanation": "country, you just add a new entry to the data (the dictionary) rather than adding more code (if- else)."
+      "explanation": "Using a dictionary makes the code much cleaner and easier to maintain. To add a new country, you just add a new entry to the data (the dictionary) rather than adding more code (if- else)."
     },
     {
       "id": "problem-solving-q243",
@@ -4137,10 +4137,10 @@
         "A": "1",
         "B": "99",
         "C": "Error",
-        "D": "Null When you say y = x , you aren't copying the list; you are making"
+        "D": "Null"
       },
       "correctAnswer": "B",
-      "explanation": "y point to the exact same memory location as x . Changing y[0] also changes x[0] . This is a common source of bugs in programming."
+      "explanation": "When you say y = x , you aren't copying the list; you are making y point to the exact same memory location as x . Changing y[0] also changes x[0] . This is a common source of bugs in programming."
     },
     {
       "id": "problem-solving-q244",
@@ -4171,10 +4171,10 @@
         "A": "55 / 10 (Integer division)",
         "B": "55 % 10",
         "C": "ceil(55 / 10) (Ceiling of float division)",
-        "D": "55 - 10 55 / 10 is 5.5. Since you cannot have half a page, you must round UP to 6. This is what the"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "ceil (ceiling) function does."
+      "explanation": "55 - 10 55 / 10 is 5.5. Since you cannot have half a page, you must round UP to 6. This is what the ceil (ceiling) function does."
     },
     {
       "id": "problem-solving-q246",
@@ -4188,10 +4188,10 @@
         "A": "Core logic",
         "B": "Primary functions",
         "C": "Side Effects",
-        "D": "Recursion Printing and writing to files are side effects because they affect the \"outside world\" (the"
+        "D": "Recursion"
       },
       "correctAnswer": "C",
-      "explanation": "console and the disk) rather than just calculating and returning a value."
+      "explanation": "Printing and writing to files are side effects because they affect the \"outside world\" (the console and the disk) rather than just calculating and returning a value."
     },
     {
       "id": "problem-solving-q247",
@@ -4222,10 +4222,10 @@
         "A": "3",
         "B": "4",
         "C": "6",
-        "D": "1 mystery(3) 3 + mystery(2) mystery(2)"
+        "D": "1"
       },
       "correctAnswer": "C",
-      "explanation": "2 + mystery(1) mystery(1) 1 Total: 3 + 2 + 1 = 6 ."
+      "explanation": "mystery(3) 3 + mystery(2) mystery(2) 2 + mystery(1) mystery(1) 1 Total: 3 + 2 + 1 = 6 ."
     },
     {
       "id": "problem-solving-q249",
@@ -4358,10 +4358,10 @@
         "A": "Mean ($130k)",
         "B": "Median ($40k)",
         "C": "Range ($470k)",
-        "D": "Standard Deviation The Mean is skewed by the CEO's $500k salary. The Median (the middle value when sorted)"
+        "D": "Standard Deviation"
       },
       "correctAnswer": "B",
-      "explanation": "is $40k, which much more accurately represents what the \"average\" worker actually earns."
+      "explanation": "The Mean is skewed by the CEO's $500k salary. The Median (the middle value when sorted) is $40k, which much more accurately represents what the \"average\" worker actually earns."
     },
     {
       "id": "problem-solving-q257",
@@ -4375,10 +4375,10 @@
         "A": "Beta Testing",
         "B": "Unit Testing",
         "C": "A/B Testing",
-        "D": "Load Testing A/B testing is a data-driven method for comparing two versions of a single variable to"
+        "D": "Load Testing"
       },
       "correctAnswer": "C",
-      "explanation": "determine which one is more effective based on a specific metric (in this case, sales/ conversions)."
+      "explanation": "A/B testing is a data-driven method for comparing two versions of a single variable to determine which one is more effective based on a specific metric (in this case, sales/ conversions)."
     },
     {
       "id": "problem-solving-q258",
@@ -4511,10 +4511,10 @@
         "A": "55",
         "B": "40",
         "C": "64",
-        "D": "70 3 standard deviations = 3 * 5 = 15"
+        "D": "70"
       },
       "correctAnswer": "D",
-      "explanation": ". Upper threshold = 50 + 15 = 65 . Since 70 is greater than 65, it is statistically an outlier."
+      "explanation": "3 standard deviations = 3 * 5 = 15 . Upper threshold = 50 + 15 = 65 . Since 70 is greater than 65, it is statistically an outlier."
     },
     {
       "id": "problem-solving-q266",
@@ -4613,10 +4613,10 @@
         "A": "Convergent Thinking",
         "B": "Divergent Thinking",
         "C": "Linear Thinking",
-        "D": "Critical Thinking Divergent thinking is about \"expanding\" the possibilities. It encourages creativity by generating"
+        "D": "Critical Thinking"
       },
       "correctAnswer": "B",
-      "explanation": "many potential solutions before any of them are judged or narrowed down."
+      "explanation": "Divergent thinking is about \"expanding\" the possibilities. It encourages creativity by generating many potential solutions before any of them are judged or narrowed down."
     },
     {
       "id": "problem-solving-q272",
@@ -4630,10 +4630,10 @@
         "A": "Thinking by Analogy",
         "B": "Vertical Thinking",
         "C": "First Principles Thinking",
-        "D": "Incremental Innovation First Principles thinking involves stripping a problem to its fundamental physical or"
+        "D": "Incremental Innovation"
       },
       "correctAnswer": "C",
-      "explanation": "mathematical truths and building upward, rather than just comparing it to existing market examples."
+      "explanation": "First Principles thinking involves stripping a problem to its fundamental physical or mathematical truths and building upward, rather than just comparing it to existing market examples."
     },
     {
       "id": "problem-solving-q273",
@@ -4647,10 +4647,10 @@
         "A": "Algorithmic Optimization",
         "B": "Problem Reframing",
         "C": "Lateral Expansion",
-        "D": "Data Abstraction The developer reframed the problem from a technical one (\"Speed up the sync\") to a"
+        "D": "Data Abstraction"
       },
       "correctAnswer": "B",
-      "explanation": "psychological one (\"Reduce the user's perceived wait time\")."
+      "explanation": "The developer reframed the problem from a technical one (\"Speed up the sync\") to a psychological one (\"Reduce the user's perceived wait time\")."
     },
     {
       "id": "problem-solving-q274",
@@ -4681,10 +4681,10 @@
         "A": "Convergent Thinking",
         "B": "Lateral Thinking",
         "C": "Redundant Design",
-        "D": "Procedural Thinking Lateral thinking involves finding \"non-obvious\" paths to a solution. Using the client's machine"
+        "D": "Procedural Thinking"
       },
       "correctAnswer": "B",
-      "explanation": "to do the server's work is an indirect, creative approach to cost-cutting."
+      "explanation": "Lateral thinking involves finding \"non-obvious\" paths to a solution. Using the client's machine to do the server's work is an indirect, creative approach to cost-cutting."
     },
     {
       "id": "problem-solving-q276",
@@ -4715,10 +4715,10 @@
         "A": "Convergent thinking",
         "B": "Divergent thinking",
         "C": "Critical analysis",
-        "D": "Code refactoring By removing the fear of criticism, the team can engage in divergent thinking, exploring \"wild\""
+        "D": "Code refactoring"
       },
       "correctAnswer": "B",
-      "explanation": "ideas that might eventually be refined into a unique and effective solution."
+      "explanation": "By removing the fear of criticism, the team can engage in divergent thinking, exploring \"wild\" ideas that might eventually be refined into a unique and effective solution."
     },
     {
       "id": "problem-solving-q278",
@@ -4749,10 +4749,10 @@
         "A": "First Principles Thinking",
         "B": "Convergent Logic",
         "C": "Analogical Thinking (Biomimicry)",
-        "D": "Brute Force Design Analogical thinking involves taking a solution from a completely different field (biology) and"
+        "D": "Brute Force Design"
       },
       "correctAnswer": "C",
-      "explanation": "applying its pattern to your current field (IT)."
+      "explanation": "Analogical thinking involves taking a solution from a completely different field (biology) and applying its pattern to your current field (IT)."
     },
     {
       "id": "problem-solving-q280",
@@ -4834,10 +4834,10 @@
         "A": "Horizontal Scaling",
         "B": "Technical Debt Recovery",
         "C": "Atomicity (part of ACID properties)",
-        "D": "Blue-Green Deployment Atomicity ensures that a series of operations either all succeed or all fail. In real-world finance,"
+        "D": "Blue-Green Deployment"
       },
       "correctAnswer": "C",
-      "explanation": "this is a non-negotiable requirement for data integrity."
+      "explanation": "Atomicity ensures that a series of operations either all succeed or all fail. In real-world finance, this is a non-negotiable requirement for data integrity."
     },
     {
       "id": "problem-solving-q285",
@@ -4885,10 +4885,10 @@
         "A": "A/B Testing",
         "B": "Vertical Scaling",
         "C": "Blue-Green Deployment",
-        "D": "Unit Testing Blue-Green deployment eliminates downtime during updates and provides an \"instant"
+        "D": "Unit Testing"
       },
       "correctAnswer": "C",
-      "explanation": "rollback\" if the new code (Green) has a bugyou just flip the traffic back to the old environment (Blue)."
+      "explanation": "Blue-Green deployment eliminates downtime during updates and provides an \"instant rollback\" if the new code (Green) has a bugyou just flip the traffic back to the old environment (Blue)."
     },
     {
       "id": "problem-solving-q288",
@@ -5038,10 +5038,10 @@
         "A": "8 hours",
         "B": "1 hour",
         "C": "~4.3 minutes",
-        "D": "30 seconds 99.99% means 0.01% downtime."
+        "D": "30 seconds"
       },
       "correctAnswer": "C",
-      "explanation": "30 days * 24 hrs * 60 mins = 43,200 total minutes. 0.0001 * 43,200 = 4.32 minutes. Very strict!"
+      "explanation": "99.99% means 0.01% downtime. 30 days * 24 hrs * 60 mins = 43,200 total minutes. 0.0001 * 43,200 = 4.32 minutes. Very strict!"
     },
     {
       "id": "problem-solving-q297",
@@ -5055,10 +5055,10 @@
         "A": "Security",
         "B": "User Interface Design",
         "C": "Throughput and Bandwidth Scalability",
-        "D": "Input Validation This is a classic scalability issue. The system can handle a small volume (low throughput) but"
+        "D": "Input Validation"
       },
       "correctAnswer": "C",
-      "explanation": "hits a bottleneck when the data volume increases."
+      "explanation": "This is a classic scalability issue. The system can handle a small volume (low throughput) but hits a bottleneck when the data volume increases."
     },
     {
       "id": "problem-solving-q298",
@@ -5123,10 +5123,10 @@
         "A": "A Beta version",
         "B": "A Security hole",
         "C": "A Canary Release / Dark Launch",
-        "D": "Unit Testing Canary releases allow you to test a new feature on a small \"safe\" group of real users in"
+        "D": "Unit Testing"
       },
       "correctAnswer": "C",
-      "explanation": "production. If the 5% don't crash, you slowly roll it out to 100%."
+      "explanation": "Canary releases allow you to test a new feature on a small \"safe\" group of real users in production. If the 5% don't crash, you slowly roll it out to 100%."
     },
     {
       "id": "problem-solving-q302",
@@ -5157,10 +5157,10 @@
         "A": "\"fixed bug\"",
         "B": "\"updates\"",
         "C": "\"Fix: Resolve NullPointerException in LoginController when email is empty\"",
-        "D": "\"asdfghjkl\" A professional commit message should be concise but descriptive. It should state"
+        "D": "\"asdfghjkl\""
       },
       "correctAnswer": "C",
-      "explanation": "what was changed and where , allowing other team members to understand the history of the project without opening the code."
+      "explanation": "A professional commit message should be concise but descriptive. It should state what was changed and where , allowing other team members to understand the history of the project without opening the code."
     },
     {
       "id": "problem-solving-q304",
@@ -5225,10 +5225,10 @@
         "A": "(H1) and [code]",
         "B": "# and ```",
         "C": "<h1> and <script>",
-        "D": "* and /code/ Markdown uses # for H1,"
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": "## for H2, etc. Triple backticks ( ``` ) are used to create code blocks with optional syntax highlighting."
+      "explanation": "* and /code/ Markdown uses # for H1, ## for H2, etc. Triple backticks ( ``` ) are used to create code blocks with optional syntax highlighting."
     },
     {
       "id": "problem-solving-q308",
@@ -5310,10 +5310,10 @@
         "A": "Diamond",
         "B": "Rectangle",
         "C": "Parallelogram",
-        "D": "Oval In standard flowcharting (ISO), a"
+        "D": "Oval"
       },
       "correctAnswer": "C",
-      "explanation": "Parallelogram represents Input or Output . A Rectangle represents a Process, and a Diamond represents a Decision."
+      "explanation": "In standard flowcharting (ISO), a Parallelogram represents Input or Output . A Rectangle represents a Process, and a Diamond represents a Decision."
     },
     {
       "id": "problem-solving-q313",

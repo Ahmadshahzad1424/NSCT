@@ -40,10 +40,10 @@
         "A": "The JavaScript Engine (V8)",
         "B": "The Rendering Engine (Blink vs. WebKit)",
         "C": "The User Interface Wrapper",
-        "D": "The Browser Cache Rendering engines (like Blink in Chrome/Edge and WebKit in Safari) interpret HTML and CSS."
+        "D": "The Browser Cache"
       },
       "correctAnswer": "B",
-      "explanation": "Because they are developed by different teams, support for the latest web standards can vary."
+      "explanation": "Rendering engines (like Blink in Chrome/Edge and WebKit in Safari) interpret HTML and CSS. Because they are developed by different teams, support for the latest web standards can vary."
     },
     {
       "id": "web-development-q003",
@@ -74,10 +74,10 @@
         "A": "Client-side Rendering (CSR)",
         "B": "Peer-to-Peer (P2P)",
         "C": "Server-side environment using a Reverse Proxy/Web Server",
-        "D": "Browser-based Virtual Machine The"
+        "D": "Browser-based Virtual Machine"
       },
       "correctAnswer": "C",
-      "explanation": "server: Nginx header identifies the software running on the remote host. Nginx is a high-performance web server and reverse proxy, indicating a standard server-side hosting environment."
+      "explanation": "The server: Nginx header identifies the software running on the remote host. Nginx is a high-performance web server and reverse proxy, indicating a standard server-side hosting environment."
     },
     {
       "id": "web-development-q005",
@@ -176,10 +176,10 @@
         "A": "1",
         "B": "3",
         "C": "8",
-        "D": "10 Every individual asset (HTML, CSS, JS, Image, Font) requires its own HTTP request. Total = 1"
+        "D": "10"
       },
       "correctAnswer": "C",
-      "explanation": "(HTML) + 2 (CSS) + 5 (Images) = 8. (Note: Modern HTTP/2 can multiplex these, but they are still distinct requests)."
+      "explanation": "Every individual asset (HTML, CSS, JS, Image, Font) requires its own HTTP request. Total = 1 (HTML) + 2 (CSS) + 5 (Images) = 8. (Note: Modern HTTP/2 can multiplex these, but they are still distinct requests)."
     },
     {
       "id": "web-development-q011",
@@ -193,10 +193,10 @@
         "A": "Backend Latency",
         "B": "Client-side Performance / Rendering",
         "C": "DNS Resolution speed",
-        "D": "Database Indexing Performance is split. If the server is fast but the browser struggles to process the downloaded"
+        "D": "Database Indexing"
       },
       "correctAnswer": "B",
-      "explanation": "data, the issue lies in frontend optimization (rendering path)."
+      "explanation": "Performance is split. If the server is fast but the browser struggles to process the downloaded data, the issue lies in frontend optimization (rendering path)."
     },
     {
       "id": "web-development-q012",
@@ -210,10 +210,10 @@
         "A": "HTML",
         "B": "CSS",
         "C": "JavaScript",
-        "D": "XML HTML provides the structure; CSS provides the presentation; JavaScript provides the"
+        "D": "XML"
       },
       "correctAnswer": "C",
-      "explanation": "behavior/interactivity."
+      "explanation": "HTML provides the structure; CSS provides the presentation; JavaScript provides the behavior/interactivity."
     },
     {
       "id": "web-development-q013",
@@ -244,10 +244,10 @@
         "A": "302 Found (Temporary Redirect)",
         "B": "301 Moved Permanently",
         "C": "404 Not Found",
-        "D": "200 OK 301 indicates a permanent move. Search engines (like Google) will transfer the \"ranking"
+        "D": "200 OK"
       },
       "correctAnswer": "B",
-      "explanation": "power\" of the old URL to the new one. 302 is for temporary moves where the old URL should still be indexed."
+      "explanation": "301 indicates a permanent move. Search engines (like Google) will transfer the \"ranking power\" of the old URL to the new one. 302 is for temporary moves where the old URL should still be indexed."
     },
     {
       "id": "web-development-q015",
@@ -261,10 +261,10 @@
         "A": "{\"name\": \"Alice\"}",
         "B": "name=Alice",
         "C": "Nothing (GET requests should not have a body)",
-        "D": "An error 500 script.js fetch ( '/api/user/101'"
+        "D": "An error 500"
       },
       "correctAnswer": "C",
-      "explanation": ", { method: 'GET' , body: JSON . stringify ({ name: 'Alice' }) }); According to HTTP specifications, GET requests are intended to retrieve data only. Most browsers and servers will ignore the body of a GET request. Data for GET requests should be sent via Query Parameters (e.g., ?name=Alice )."
+      "explanation": "script.js fetch ( '/api/user/101' , { method: 'GET' , body: JSON . stringify ({ name: 'Alice' }) }); According to HTTP specifications, GET requests are intended to retrieve data only. Most browsers and servers will ignore the body of a GET request. Data for GET requests should be sent via Query Parameters (e.g., ?name=Alice )."
     },
     {
       "id": "web-development-q016",
@@ -312,10 +312,10 @@
         "A": "401 Unauthorized",
         "B": "403 Forbidden",
         "C": "404 Not Found",
-        "D": "500 Internal Server Error 401 means \"Who are you? Please log in.\" 403 means \"I know who you are, but you are not"
+        "D": "500 Internal Server Error"
       },
       "correctAnswer": "B",
-      "explanation": "allowed to go here.\""
+      "explanation": "401 means \"Who are you? Please log in.\" 403 means \"I know who you are, but you are not allowed to go here.\""
     },
     {
       "id": "web-development-q019",
@@ -363,10 +363,10 @@
         "A": "100ms",
         "B": "150ms",
         "C": "200ms",
-        "D": "300ms 1. Client sends SYN (0.5 RTT). 2. Server sends SYN-ACK (0.5 RTT). 3. Client sends ACK +"
+        "D": "300ms"
       },
       "correctAnswer": "B",
-      "explanation": "Data (0.5 RTT). Total delay = 1.5 * 100ms = 150ms. (Note: In HTTPS, the TLS handshake adds even more RTTs)."
+      "explanation": "1. Client sends SYN (0.5 RTT). 2. Server sends SYN-ACK (0.5 RTT). 3. Client sends ACK + Data (0.5 RTT). Total delay = 1.5 * 100ms = 150ms. (Note: In HTTPS, the TLS handshake adds even more RTTs)."
     },
     {
       "id": "web-development-q022",
@@ -380,10 +380,10 @@
         "A": "Caching",
         "B": "Idempotency (using a unique request key or PUT method)",
         "C": "Compression",
-        "D": "Persistence Idempotent operations can be repeated without changing the result. For non-idempotent tasks"
+        "D": "Persistence"
       },
       "correctAnswer": "B",
-      "explanation": "like \"Withdraw,\" developers often use an \"Idempotency Key\" in the header to tell the server: \"If you see this ID again, ignore it.\""
+      "explanation": "Idempotent operations can be repeated without changing the result. For non-idempotent tasks like \"Withdraw,\" developers often use an \"Idempotency Key\" in the header to tell the server: \"If you see this ID again, ignore it.\""
     },
     {
       "id": "web-development-q023",
@@ -516,10 +516,10 @@
         "A": "<body>",
         "B": "<main>",
         "C": "<head>",
-        "D": "<section> The <head> section is for machine-readable information. The"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "<body> is for the content that the end-user sees."
+      "explanation": "<section> The <head> section is for machine-readable information. The <body> is for the content that the end-user sees."
     },
     {
       "id": "web-development-q031",
@@ -533,10 +533,10 @@
         "A": "<input type=\"checkbox\">",
         "B": "<input type=\"radio\">",
         "C": "<input type=\"text\">",
-        "D": "<input type=\"select\"> Radio buttons are designed for selecting one option from a group (by giving them all the same"
+        "D": "<input type=\"select\">"
       },
       "correctAnswer": "B",
-      "explanation": "name attribute). Checkboxes allow multiple selections."
+      "explanation": "Radio buttons are designed for selecting one option from a group (by giving them all the same name attribute). Checkboxes allow multiple selections."
     },
     {
       "id": "web-development-q032",
@@ -550,10 +550,10 @@
         "A": "You must close it with </img> .",
         "B": "The alt attribute is missing, which is a bad practice for accessibility.",
         "C": "The img tag is obsolete in HTML5.",
-        "D": "src must be an absolute URL."
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": "While the image might display, the alt attribute is required for web standards and accessibility. It provides a text alternative for images if they fail to load or for users with screen readers. index.html <img src = \"logo.png\" >"
+      "explanation": "src must be an absolute URL. While the image might display, the alt attribute is required for web standards and accessibility. It provides a text alternative for images if they fail to load or for users with screen readers. index.html <img src = \"logo.png\" >"
     },
     {
       "id": "web-development-q033",
@@ -584,10 +584,10 @@
         "A": "<h6>",
         "B": "<header>",
         "C": "<h1>",
-        "D": "<title> <h1> through <h6> are the heading tags, with"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "<h1> representing the highest-level heading (most important) and <h6> the lowest."
+      "explanation": "<title> <h1> through <h6> are the heading tags, with <h1> representing the highest-level heading (most important) and <h6> the lowest."
     },
     {
       "id": "web-development-q035",
@@ -635,10 +635,10 @@
         "A": "<input type=\"text\">",
         "B": "<input type=\"number\">",
         "C": "<input type=\"numeric\">",
-        "D": "<input type=\"integer\"> type=\"number\""
+        "D": "<input type=\"integer\">"
       },
       "correctAnswer": "B",
-      "explanation": "is an HTML5 feature. Mobile browsers detect this attribute and automatically switch to the numeric soft-keyboard, improving usability."
+      "explanation": "type=\"number\" is an HTML5 feature. Mobile browsers detect this attribute and automatically switch to the numeric soft-keyboard, improving usability."
     },
     {
       "id": "web-development-q038",
@@ -669,10 +669,10 @@
         "A": "<top> and <bottom>",
         "B": "<thead> and <tbody>",
         "C": "<title> and <body>",
-        "D": "<header> and <footer> Semantic table structure uses"
+        "D": "<header> and <footer>"
       },
       "correctAnswer": "B",
-      "explanation": "<thead> for the headers, <tbody> for the main data, and <tfoot> for the footer. This is also important for accessibility."
+      "explanation": "Semantic table structure uses <thead> for the headers, <tbody> for the main data, and <tfoot> for the footer. This is also important for accessibility."
     },
     {
       "id": "web-development-q040",
@@ -720,10 +720,10 @@
         "A": "<link>",
         "B": "<url>",
         "C": "<a>",
-        "D": "<href> <a> stands for \"Anchor.\" It uses the"
+        "D": "<href>"
       },
       "correctAnswer": "C",
-      "explanation": "href (hypertext reference) attribute to point to the target URL."
+      "explanation": "<a> stands for \"Anchor.\" It uses the href (hypertext reference) attribute to point to the target URL."
     },
     {
       "id": "web-development-q043",
@@ -737,10 +737,10 @@
         "A": "100px",
         "B": "120px",
         "C": "130px",
-        "D": "150px Total Width = width + left-padding + right-padding + left-border + right-border."
+        "D": "150px"
       },
       "correctAnswer": "D",
-      "explanation": "100 + 20 + 20 + 5 + 5 = 150px. The margin is outside the box and does not contribute to the element's width."
+      "explanation": "Total Width = width + left-padding + right-padding + left-border + right-border. 100 + 20 + 20 + 5 + 5 = 150px. The margin is outside the box and does not contribute to the element's width."
     },
     {
       "id": "web-development-q044",
@@ -754,10 +754,10 @@
         "A": ".menu-item { color: blue; }",
         "B": "#submit-btn { color: red; }",
         "C": "div.header #nav-link { color: green; }",
-        "D": "div { color: black; } Specificity is calculated as (ID count, Class count, Element count). Option C has one ID, one"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "class, and one element (1, 1, 1). Option B has one ID (1, 0, 0). (1,1,1) is higher than (1,0,0). style.css div { width: 100px; padding: 20px; border: 5px solid black; margin: 10px; }"
+      "explanation": "div { color: black; } Specificity is calculated as (ID count, Class count, Element count). Option C has one ID, one class, and one element (1, 1, 1). Option B has one ID (1, 0, 0). (1,1,1) is higher than (1,0,0). style.css div { width: 100px; padding: 20px; border: 5px solid black; margin: 10px; }"
     },
     {
       "id": "web-development-q045",
@@ -771,10 +771,10 @@
         "A": "visibility: hidden;",
         "B": "opacity: 0;",
         "C": "display: none;",
-        "D": "margin: auto; display: none; removes the element from the document flow."
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "visibility: hidden; hides the element but keeps the space it occupied in the layout."
+      "explanation": "margin: auto; display: none; removes the element from the document flow. visibility: hidden; hides the element but keeps the space it occupied in the layout."
     },
     {
       "id": "web-development-q046",
@@ -822,10 +822,10 @@
         "A": "margin: center;",
         "B": "margin: 0 auto;",
         "C": "margin: 100%;",
-        "D": "margin-left: 50%; Setting top/bottom margin to 0 and left/right margin to"
+        "D": "margin-left: 50%;"
       },
       "correctAnswer": "B",
-      "explanation": "auto tells the browser to split the remaining space equally on both sides, centering the block element."
+      "explanation": "Setting top/bottom margin to 0 and left/right margin to auto tells the browser to split the remaining space equally on both sides, centering the block element."
     },
     {
       "id": "web-development-q049",
@@ -856,10 +856,10 @@
         "A": "text-color:",
         "B": "font-color:",
         "C": "color:",
-        "D": "background-color: In CSS, the color"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "property defines the foreground (text) color. font-color is a common beginner mistake; it does not exist."
+      "explanation": "background-color: In CSS, the color property defines the foreground (text) color. font-color is a common beginner mistake; it does not exist."
     },
     {
       "id": "web-development-q051",
@@ -907,10 +907,10 @@
         "A": "rem is always larger.",
         "B": "rem is relative to the root element's font size, making the UI accessible if the user changes their browser settings.",
         "C": "px is depreciated in HTML5.",
-        "D": "rem is only for mobile."
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": "px is an absolute unit. rem is relative. If a user sets their browser to \"Large Text,\" rem units will grow accordingly, whereas px will stay the same, which is a common accessibility failure."
+      "explanation": "rem is only for mobile. px is an absolute unit. rem is relative. If a user sets their browser to \"Large Text,\" rem units will grow accordingly, whereas px will stay the same, which is a common accessibility failure."
     },
     {
       "id": "web-development-q054",
@@ -924,10 +924,10 @@
         "A": "Parent: static , Child: absolute",
         "B": "Parent: relative , Child: absolute",
         "C": "Parent: fixed , Child: relative",
-        "D": "Parent: absolute , Child: fixed"
+        "D": "Parent:"
       },
       "correctAnswer": "B",
-      "explanation": "To position a child absolutely relative to its parent, the parent must be set to relative (or any non-static position) to become the \"anchor\" for the child's coordinate system."
+      "explanation": "absolute , Child: fixed To position a child absolutely relative to its parent, the parent must be set to relative (or any non-static position) to become the \"anchor\" for the child's coordinate system."
     },
     {
       "id": "web-development-q055",
@@ -958,10 +958,10 @@
         "A": "display: none;",
         "B": "opacity: 0;",
         "C": "Using a \"visually-hidden\" CSS class (clip-path/off-screen).",
-        "D": "visibility: hidden; display: none"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "and visibility: hidden often remove elements from screen reader accessibility. To hide them for visual users but keep them for screen readers, engineers move the element off-screen using CSS properties like clip: rect(0 0 0 0) ."
+      "explanation": "visibility: hidden; display: none and visibility: hidden often remove elements from screen reader accessibility. To hide them for visual users but keep them for screen readers, engineers move the element off-screen using CSS properties like clip: rect(0 0 0 0) ."
     },
     {
       "id": "web-development-q057",
@@ -1026,10 +1026,10 @@
         "A": "justify-content: center;",
         "B": "align-items: center;",
         "C": "justify-content: center; align-items: center;",
-        "D": "text-align: center; justify-content"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "centers along the main axis (usually horizontal), and align-items centers along the cross axis (usually vertical). Both are needed for perfect centering."
+      "explanation": "text-align: center; justify-content centers along the main axis (usually horizontal), and align-items centers along the cross axis (usually vertical). Both are needed for perfect centering."
     },
     {
       "id": "web-development-q061",
@@ -1111,10 +1111,10 @@
         "A": "image-width: 100%;",
         "B": "max-width: 100%; height: auto;",
         "C": "overflow: hidden;",
-        "D": "position: fixed; max-width: 100%"
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": "ensures the image scales down if the container is smaller than the image, and height: auto maintains the aspect ratio."
+      "explanation": "position: fixed; max-width: 100% ensures the image scales down if the container is smaller than the image, and height: auto maintains the aspect ratio."
     },
     {
       "id": "web-development-q066",
@@ -1145,10 +1145,10 @@
         "A": "article p:nth-child(1)",
         "B": "article p:first-of-type",
         "C": "article p:first-paragraph",
-        "D": "article + p :first-of-type selects the first element of that type within the parent."
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": ":first-child would fail if the first child of the article was an h1 instead of a p ."
+      "explanation": "article + p :first-of-type selects the first element of that type within the parent. :first-child would fail if the first child of the article was an h1 instead of a p ."
     },
     {
       "id": "web-development-q068",
@@ -1230,10 +1230,10 @@
         "A": "@transition",
         "B": "animation-name",
         "C": "@keyframe-map",
-        "D": "transform: move; You define the frames using"
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": "@keyframes myMove { ... } , and then link them to the element using animation-name: myMove; ."
+      "explanation": "transform: move; You define the frames using @keyframes myMove { ... } , and then link them to the element using animation-name: myMove; ."
     },
     {
       "id": "web-development-q073",
@@ -1264,10 +1264,10 @@
         "A": ":active",
         "B": ":hover",
         "C": ":focus",
-        "D": ":visited The :hover pseudo-class applies styles when the pointer device (like a mouse) is over the"
+        "D": ""
       },
       "correctAnswer": "B",
-      "explanation": "element. :active is for the split second the button is clicked."
+      "explanation": ":visited The :hover pseudo-class applies styles when the pointer device (like a mouse) is over the element. :active is for the split second the button is clicked."
     },
     {
       "id": "web-development-q075",
@@ -1315,10 +1315,10 @@
         "A": "They are identical in result.",
         "B": "opacity: 0 removes the element from layout; visibility: hidden keeps it.",
         "C": "opacity: 0 makes the element invisible but it can still receive click events; visibility: hidden hides it and disables interactions.",
-        "D": "opacity is only for images."
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "opacity: 0 just makes the element transparent (like a ghost). visibility: hidden hides it and effectively removes it from the \"click\" interaction layer."
+      "explanation": "opacity is only for images. opacity: 0 just makes the element transparent (like a ghost). visibility: hidden hides it and effectively removes it from the \"click\" interaction layer."
     },
     {
       "id": "web-development-q078",
@@ -1332,10 +1332,10 @@
         "A": "10",
         "B": "ReferenceError",
         "C": "undefined",
-        "D": "0 Due to hoisting, the declaration"
+        "D": "0"
       },
       "correctAnswer": "C",
-      "explanation": "var x is lifted to the top, but the assignment x = 10 stays in place. Therefore, when the console logs x , it exists but has no value yet."
+      "explanation": "Due to hoisting, the declaration var x is lifted to the top, but the assignment x = 10 stays in place. Therefore, when the console logs x , it exists but has no value yet."
     },
     {
       "id": "web-development-q079",
@@ -1349,10 +1349,10 @@
         "A": "var myVar = 10;",
         "B": "let myVar = 10; script.js console .log(x); var x = 10 ;",
         "C": "const myVar = 10;",
-        "D": "myVar = 10; const is for values that do not change (constants), while"
+        "D": "myVar = 10;"
       },
       "correctAnswer": "C",
-      "explanation": "let is for values that may change (reassigned). Both are block-scoped, unlike var ."
+      "explanation": "const is for values that do not change (constants), while let is for values that may change (reassigned). Both are block-scoped, unlike var ."
     },
     {
       "id": "web-development-q080",
@@ -1366,10 +1366,10 @@
         "A": "523",
         "B": "\"73\"",
         "C": "\"523\"",
-        "D": "10 JavaScript evaluates left-to-right."
+        "D": "10"
       },
       "correctAnswer": "B",
-      "explanation": "5 + 2 results in the number 7 . Then, 7 + \"3\" triggers string concatenation, turning the 7 into a string, resulting in \"73\" ."
+      "explanation": "JavaScript evaluates left-to-right. 5 + 2 results in the number 7 . Then, 7 + \"3\" triggers string concatenation, turning the 7 into a string, resulting in \"73\" ."
     },
     {
       "id": "web-development-q081",
@@ -1383,10 +1383,10 @@
         "A": "They are exactly the same.",
         "B": "null is automatically assigned by JS; undefined is assigned by the developer.",
         "C": "undefined means a variable has been declared but has no value; null is an assignment value representing \"no value\" or \"empty.\"",
-        "D": "null can only be used in objects."
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "undefined is the default value for uninitialized variables. null is a special object type that developers intentionally assign to signify an empty or non-existent value."
+      "explanation": "null can only be used in objects. undefined is the default value for uninitialized variables. null is a special object type that developers intentionally assign to signify an empty or non-existent value."
     },
     {
       "id": "web-development-q082",
@@ -1400,10 +1400,10 @@
         "A": "true, true",
         "B": "false, true logic.js const a = 5 ; const b = \"5\" ; console .log(a == b); console .log(a === b);",
         "C": "true, false",
-        "D": "false, false == performs type coercion (the string \"5\" becomes the number 5)."
+        "D": "false, false"
       },
       "correctAnswer": "C",
-      "explanation": "=== checks both value and type, so 5 (number) is not equal to 5 (string)."
+      "explanation": "== performs type coercion (the string \"5\" becomes the number 5). === checks both value and type, so 5 (number) is not equal to 5 (string)."
     },
     {
       "id": "web-development-q083",
@@ -1434,10 +1434,10 @@
         "A": "undefined",
         "B": "null",
         "C": "5",
-        "D": "Error Arrow functions with a single expression have an \"implicit return.\" The code"
+        "D": "Error"
       },
       "correctAnswer": "C",
-      "explanation": "x + y is automatically returned without the need for the return keyword."
+      "explanation": "Arrow functions with a single expression have an \"implicit return.\" The code x + y is automatically returned without the need for the return keyword."
     },
     {
       "id": "web-development-q085",
@@ -1468,10 +1468,10 @@
         "A": "button.onclick = clickFunction();",
         "B": "button.addEventListener('click', clickFunction);",
         "C": "button.onEvent('click', clickFunction);",
-        "D": "button.link(clickFunction); addEventListener"
+        "D": "button.link(clickFunction);"
       },
       "correctAnswer": "B",
-      "explanation": "is the standard, modern, and most robust way to attach events, as it allows multiple listeners on the same element, unlike the .onclick property which can be overwritten."
+      "explanation": "addEventListener is the standard, modern, and most robust way to attach events, as it allows multiple listeners on the same element, unlike the .onclick property which can be overwritten."
     },
     {
       "id": "web-development-q087",
@@ -1502,10 +1502,10 @@
         "A": "true",
         "B": "false",
         "C": "undefined",
-        "D": "Error An empty array [] is \"truthy.\" Applying the NOT operator ("
+        "D": "Error"
       },
       "correctAnswer": "B",
-      "explanation": "! ) turns it into a boolean. Therefore, ![] is false ."
+      "explanation": "An empty array [] is \"truthy.\" Applying the NOT operator ( ! ) turns it into a boolean. Therefore, ![] is false ."
     },
     {
       "id": "web-development-q089",
@@ -1536,10 +1536,10 @@
         "A": "let",
         "B": "var",
         "C": "global",
-        "D": "function let (and const ) provide block-scoping (the"
+        "D": "function"
       },
       "correctAnswer": "A",
-      "explanation": "if block). var is function-scoped and would \"leak\" outside the block."
+      "explanation": "let (and const ) provide block-scoping (the if block). var is function-scoped and would \"leak\" outside the block."
     },
     {
       "id": "web-development-q091",
@@ -1570,10 +1570,10 @@
         "A": "\"null\"",
         "B": "\"undefined\"",
         "C": "\"object\"",
-        "D": "\"number\" This is a well-known legacy bug in JavaScript's internal implementation. Even though it"
+        "D": "\"number\""
       },
       "correctAnswer": "C",
-      "explanation": "represents \"nothing,\" JS incorrectly classifies it as an object type."
+      "explanation": "This is a well-known legacy bug in JavaScript's internal implementation. Even though it represents \"nothing,\" JS incorrectly classifies it as an object type."
     },
     {
       "id": "web-development-q093",
@@ -1604,10 +1604,10 @@
         "A": "forEach()",
         "B": "filter()",
         "C": "reduce()",
-        "D": "sort() filter() creates a new array filled with elements that pass a test implemented by the"
+        "D": "sort()"
       },
       "correctAnswer": "B",
-      "explanation": "provided function."
+      "explanation": "filter() creates a new array filled with elements that pass a test implemented by the provided function."
     },
     {
       "id": "web-development-q095",
@@ -1672,10 +1672,10 @@
         "A": "1, 1",
         "B": "1, 2",
         "C": "0, 1",
-        "D": "ReferenceError closure_test.js function"
+        "D": "ReferenceError"
       },
       "correctAnswer": "B",
-      "explanation": "outer () { let count = 0 ; return () => { count++; console .log(count); }; } const counter = outer (); counter (); counter (); The inner function forms a closure. Even though outer() has finished executing, the counter function maintains a reference to the count variable in its private lexical scope."
+      "explanation": "closure_test.js function outer () { let count = 0 ; return () => { count++; console .log(count); }; } const counter = outer (); counter (); counter (); The inner function forms a closure. Even though outer() has finished executing, the counter function maintains a reference to the count variable in its private lexical scope."
     },
     {
       "id": "web-development-q099",
@@ -1706,10 +1706,10 @@
         "A": "'NSCT'",
         "B": "undefined (or window/global object)",
         "C": "'obj'",
-        "D": "null Arrow functions do not bind their own"
+        "D": "null"
       },
       "correctAnswer": "B",
-      "explanation": "this . They inherit this from the lexical scope (where they were defined). In this case, this points to the outer global context, not the object."
+      "explanation": "Arrow functions do not bind their own this . They inherit this from the lexical scope (where they were defined). In this case, this points to the outer global context, not the object."
     },
     {
       "id": "web-development-q101",
@@ -1740,10 +1740,10 @@
         "A": "[[1, 2], 3]",
         "B": "[1, 2, 3]",
         "C": "[1, 2, 1, 2, 3]",
-        "D": "Error The spread operator ( ..."
+        "D": "Error"
       },
       "correctAnswer": "B",
-      "explanation": ") \"unpacks\" the array arr1 into its individual elements, allowing them to be inserted directly into the new array definition."
+      "explanation": "The spread operator ( ... ) \"unpacks\" the array arr1 into its individual elements, allowing them to be inserted directly into the new array definition."
     },
     {
       "id": "web-development-q103",
@@ -1808,10 +1808,10 @@
         "A": "1, 2, 3",
         "B": "1, 3, 2",
         "C": "2, 1, 3",
-        "D": "3, 1, 2 console.log('1') and '3'"
+        "D": "3, 1, 2"
       },
       "correctAnswer": "B",
-      "explanation": "are synchronous. setTimeout is pushed to the Callback Queue, even with 0ms delay. The Event Loop only runs the queue after the stack is empty."
+      "explanation": "console.log('1') and '3' are synchronous. setTimeout is pushed to the Callback Queue, even with 0ms delay. The Event Loop only runs the queue after the stack is empty."
     },
     {
       "id": "web-development-q107",
@@ -1842,10 +1842,10 @@
         "A": "20",
         "B": "30",
         "C": "40",
-        "D": "undefined The empty comma ( , ,"
+        "D": "undefined"
       },
       "correctAnswer": "B",
-      "explanation": ") skips the second element (20). The variable y is then assigned to the third element, which is 30."
+      "explanation": "The empty comma ( , , ) skips the second element (20). The variable y is then assigned to the third element, which is 30."
     },
     {
       "id": "web-development-q109",
@@ -1876,10 +1876,10 @@
         "A": ".call()",
         "B": ".apply()",
         "C": ".bind()",
-        "D": "All of the above All three are used to define"
+        "D": "All of the above"
       },
       "correctAnswer": "D",
-      "explanation": "this . call and apply execute the function immediately (passing args differently); bind returns a new function with the context preset."
+      "explanation": "All three are used to define this . call and apply execute the function immediately (passing args differently); bind returns a new function with the context preset."
     },
     {
       "id": "web-development-q111",
@@ -1961,10 +1961,10 @@
         "A": "!",
         "B": "&",
         "C": "||",
-        "D": "?? In (A || B) , if A is truthy, B is never evaluated (short-circuited). This is used heavily for"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "setting defaults: const name = userInput || \"Default\";"
+      "explanation": "?? In (A || B) , if A is truthy, B is never evaluated (short-circuited). This is used heavily for setting defaults: const name = userInput || \"Default\";"
     },
     {
       "id": "web-development-q116",
@@ -1978,10 +1978,10 @@
         "A": "null",
         "B": "'Default'",
         "C": "undefined",
-        "D": "Error The ?? (Nullish Coalescing) operator only uses the right-hand side if the left-hand side is"
+        "D": "Error"
       },
       "correctAnswer": "B",
-      "explanation": "null or undefined . Unlike || , it doesn't trigger on 0 or empty strings."
+      "explanation": "The ?? (Nullish Coalescing) operator only uses the right-hand side if the left-hand side is null or undefined . Unlike || , it doesn't trigger on 0 or empty strings."
     },
     {
       "id": "web-development-q117",
@@ -2335,10 +2335,10 @@
         "A": "200 OK",
         "B": "204 No Content",
         "C": "404 Not Found",
-        "D": "500 Server Error Even though the request is a DELETE, if the resource is missing, the server cannot delete it"
+        "D": "500 Server Error"
       },
       "correctAnswer": "C",
-      "explanation": "and should inform the client that the specific resource identifier does not exist (404)."
+      "explanation": "Even though the request is a DELETE, if the resource is missing, the server cannot delete it and should inform the client that the specific resource identifier does not exist (404)."
     },
     {
       "id": "web-development-q138",
@@ -2386,10 +2386,10 @@
         "A": "Database Indexing",
         "B": "Database Connection Pooling",
         "C": "Result Caching",
-        "D": "Sharding Opening a connection to a database is expensive. A \"pool\" keeps a set of connections open"
+        "D": "Sharding"
       },
       "correctAnswer": "B",
-      "explanation": "and ready to use, assigning them to requests as they arrive and returning them when finished."
+      "explanation": "Opening a connection to a database is expensive. A \"pool\" keeps a set of connections open and ready to use, assigning them to requests as they arrive and returning them when finished."
     },
     {
       "id": "web-development-q141",
@@ -2607,10 +2607,10 @@
         "A": "PostgreSQL (Relational)",
         "B": "MongoDB (Document-store)",
         "C": "Redis (Key-Value Store)",
-        "D": "Neo4j (Graph) Redis is an in-memory key-value store that supports native TTL (Time-To-Live) on keys. It is"
+        "D": "Neo4j (Graph)"
       },
       "correctAnswer": "C",
-      "explanation": "the gold standard for caching and session storage because it is incredibly fast and handles the expiration automatically."
+      "explanation": "Redis is an in-memory key-value store that supports native TTL (Time-To-Live) on keys. It is the gold standard for caching and session storage because it is incredibly fast and handles the expiration automatically."
     },
     {
       "id": "web-development-q154",
@@ -2675,10 +2675,10 @@
         "A": "Sequelize",
         "B": "Mongoose",
         "C": "Hibernate",
-        "D": "SQLAlchemy Mongoose is the industry-standard \"Object Data Modeling\" (ODM) library for MongoDB."
+        "D": "SQLAlchemy"
       },
       "correctAnswer": "B",
-      "explanation": "Sequelize is for SQL databases (PostgreSQL/MySQL), and SQLAlchemy is for Python."
+      "explanation": "Mongoose is the industry-standard \"Object Data Modeling\" (ODM) library for MongoDB. Sequelize is for SQL databases (PostgreSQL/MySQL), and SQLAlchemy is for Python."
     },
     {
       "id": "web-development-q158",
@@ -2811,10 +2811,10 @@
         "A": "PostgreSQL",
         "B": "MongoDB",
         "C": "Redis",
-        "D": "Oracle The aggregate syntax with operators like"
+        "D": "Oracle"
       },
       "correctAnswer": "B",
-      "explanation": "$match and $group is the standard for MongoDB's data analysis pipelines."
+      "explanation": "The aggregate syntax with operators like $match and $group is the standard for MongoDB's data analysis pipelines."
     },
     {
       "id": "web-development-q166",
@@ -2896,10 +2896,10 @@
         "A": "XSS",
         "B": "Cross-Site Request Forgery (CSRF)",
         "C": "SQL Injection",
-        "D": "MITM Attack CSRF exploits the browser's habit of automatically sending cookies with every request. The"
+        "D": "MITM Attack"
       },
       "correctAnswer": "B",
-      "explanation": "bank server thinks the user clicked the button because the request includes a valid session cookie. Use CSRF tokens to prevent this."
+      "explanation": "CSRF exploits the browser's habit of automatically sending cookies with every request. The bank server thinks the user clicked the button because the request includes a valid session cookie. Use CSRF tokens to prevent this."
     },
     {
       "id": "web-development-q171",
@@ -2913,10 +2913,10 @@
         "A": "SQL Injection",
         "B": "CSRF",
         "C": "Cross-Site Scripting (XSS) (by preventing JS from reading the cookie)",
-        "D": "Port Scanning httpOnly: true prevents the browser's JavaScript engine from accessing the cookie via"
+        "D": "Port Scanning"
       },
       "correctAnswer": "C",
-      "explanation": "document.cookie . Even if there is an XSS vulnerability, the attacker cannot steal the session cookie."
+      "explanation": "httpOnly: true prevents the browser's JavaScript engine from accessing the cookie via document.cookie . Even if there is an XSS vulnerability, the attacker cannot steal the session cookie."
     },
     {
       "id": "web-development-q172",
@@ -3202,10 +3202,10 @@
         "A": "Largest Contentful Paint (LCP)",
         "B": "First Input Delay (FID)",
         "C": "Cumulative Layout Shift (CLS)",
-        "D": "Time to First Byte (TTFB) CLS measures visual stability. When elements move around after the initial render (due to"
+        "D": "Time to First Byte (TTFB)"
       },
       "correctAnswer": "C",
-      "explanation": "images without height/width attributes, for example), it causes a bad user experience."
+      "explanation": "CLS measures visual stability. When elements move around after the initial render (due to images without height/width attributes, for example), it causes a bad user experience."
     },
     {
       "id": "web-development-q189",
@@ -3321,10 +3321,10 @@
         "A": "Network Latency",
         "B": "Payload Size",
         "C": "CSS Rendering Speed",
-        "D": "DOM Tree Depth Compression reduces the actual number of bytes transferred over the network, making the"
+        "D": "DOM Tree Depth"
       },
       "correctAnswer": "B",
-      "explanation": "\"payload\" smaller. This helps lower the time-to-download, especially for slow connections."
+      "explanation": "Compression reduces the actual number of bytes transferred over the network, making the \"payload\" smaller. This helps lower the time-to-download, especially for slow connections."
     },
     {
       "id": "web-development-q196",
@@ -3389,10 +3389,10 @@
         "A": "Elements Panel",
         "B": "Console Panel",
         "C": "Network Panel",
-        "D": "Application Panel The Network Panel tracks every HTTP request. It will show the exact URL being requested,"
+        "D": "Application Panel"
       },
       "correctAnswer": "C",
-      "explanation": "the headers, the payload, and the response code, which is essential for diagnosing API communication issues."
+      "explanation": "The Network Panel tracks every HTTP request. It will show the exact URL being requested, the headers, the payload, and the response code, which is essential for diagnosing API communication issues."
     },
     {
       "id": "web-development-q200",
@@ -3491,10 +3491,10 @@
         "A": "Sources",
         "B": "Network",
         "C": "Memory (Heap Snapshot)",
-        "D": "Application The Memory tab allows you to take \"Heap Snapshots.\" By comparing two snapshots taken at"
+        "D": "Application"
       },
       "correctAnswer": "C",
-      "explanation": "different times, you can identify objects that were created but never deleted (leaked)."
+      "explanation": "The Memory tab allows you to take \"Heap Snapshots.\" By comparing two snapshots taken at different times, you can identify objects that were created but never deleted (leaked)."
     },
     {
       "id": "web-development-q206",
@@ -3559,10 +3559,10 @@
         "A": "IaaS (Infrastructure as a Service)",
         "B": "PaaS (Platform as a Service)",
         "C": "On-Premise Data Center",
-        "D": "Bare Metal Server PaaS (like Heroku, Vercel, or Render) abstracts away the server/OS management, letting"
+        "D": "Bare Metal Server"
       },
       "correctAnswer": "B",
-      "explanation": "developers focus purely on code. IaaS requires the developer to manage the virtual machine's OS and security."
+      "explanation": "PaaS (like Heroku, Vercel, or Render) abstracts away the server/OS management, letting developers focus purely on code. IaaS requires the developer to manage the virtual machine's OS and security."
     },
     {
       "id": "web-development-q210",
@@ -3593,10 +3593,10 @@
         "A": "Rollback Testing",
         "B": "Disaster Recovery",
         "C": "Blue-Green Deployment",
-        "D": "Database Sharding In Blue-Green deployment, you deploy the new code (Green) while the old code (Blue) is live."
+        "D": "Database Sharding"
       },
       "correctAnswer": "C",
-      "explanation": "Once Green is verified, you switch the router to point all traffic to Green. If a bug is found, you switch back to Blue in seconds."
+      "explanation": "In Blue-Green deployment, you deploy the new code (Green) while the old code (Blue) is live. Once Green is verified, you switch the router to point all traffic to Green. If a bug is found, you switch back to Blue in seconds."
     },
     {
       "id": "web-development-q212",
@@ -3610,10 +3610,10 @@
         "A": "Vertical Scaling (Scale-up)",
         "B": "Horizontal Scaling (Scale-out)",
         "C": "Normalization",
-        "D": "Minification Horizontal scaling (adding more nodes) is the standard for web apps because there is a"
+        "D": "Minification"
       },
       "correctAnswer": "B",
-      "explanation": "physical limit to how much RAM/CPU one server can hold (Vertical scaling)."
+      "explanation": "Horizontal scaling (adding more nodes) is the standard for web apps because there is a physical limit to how much RAM/CPU one server can hold (Vertical scaling)."
     },
     {
       "id": "web-development-q213",
@@ -3729,10 +3729,10 @@
         "A": "GET",
         "B": "POST",
         "C": "PUT",
-        "D": "PATCH GET is the \"Safe\" method. According to the HTTP spec, it should only be used to retrieve data"
+        "D": "PATCH"
       },
       "correctAnswer": "A",
-      "explanation": "and should never modify the state of the server (e.g., it shouldn't delete or insert records)."
+      "explanation": "GET is the \"Safe\" method. According to the HTTP spec, it should only be used to retrieve data and should never modify the state of the server (e.g., it shouldn't delete or insert records)."
     },
     {
       "id": "web-development-q220",
@@ -3746,10 +3746,10 @@
         "A": "response.lat",
         "B": "response.location.lat()",
         "C": "response.location.lat",
-        "D": "response.location[lat] The lat"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "key is a property inside the location object. The correct access path is dot notation: object.property.nested_property ."
+      "explanation": "response.location[lat] The lat key is a property inside the location object. The correct access path is dot notation: object.property.nested_property ."
     },
     {
       "id": "web-development-q221",
@@ -3831,10 +3831,10 @@
         "A": "GET",
         "B": "POST",
         "C": "HEAD",
-        "D": "OPTIONS POST is designed for submitting data, including large binary streams (multipart/form-data)."
+        "D": "OPTIONS"
       },
       "correctAnswer": "B",
-      "explanation": "GET is limited by URL length and is not designed for data uploads."
+      "explanation": "POST is designed for submitting data, including large binary streams (multipart/form-data). GET is limited by URL length and is not designed for data uploads."
     },
     {
       "id": "web-development-q226",
@@ -3916,10 +3916,10 @@
         "A": "jQuery",
         "B": "TypeScript",
         "C": "WebAssembly (Wasm)",
-        "D": "Service Workers WebAssembly is a low-level, binary-format language for the web. It enables high-performance"
+        "D": "Service Workers"
       },
       "correctAnswer": "C",
-      "explanation": "applications (like Photoshop Web or Figma) to run in the browser using code originally written in systems languages."
+      "explanation": "WebAssembly is a low-level, binary-format language for the web. It enables high-performance applications (like Photoshop Web or Figma) to run in the browser using code originally written in systems languages."
     },
     {
       "id": "web-development-q231",
@@ -3933,10 +3933,10 @@
         "A": "Node.js modules",
         "B": "Web Components (Custom Elements & Shadow DOM)",
         "C": "CSS Modules",
-        "D": "Global jQuery plugins Web Components are a browser-native standard. Unlike React components, which only work"
+        "D": "Global jQuery plugins"
       },
       "correctAnswer": "B",
-      "explanation": "in React, Web Components are standard HTML elements that work in any browser without dependencies."
+      "explanation": "Web Components are a browser-native standard. Unlike React components, which only work in React, Web Components are standard HTML elements that work in any browser without dependencies."
     },
     {
       "id": "web-development-q232",
@@ -4001,10 +4001,10 @@
         "A": "package.json",
         "B": "index.php",
         "C": "manifest.json",
-        "D": "robots.txt The manifest.json file tells the mobile OS the app's name, icons, and theme colors, which"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "enables the \"Add to Home Screen\" functionality."
+      "explanation": "robots.txt The manifest.json file tells the mobile OS the app's name, icons, and theme colors, which enables the \"Add to Home Screen\" functionality."
     },
     {
       "id": "web-development-q236",

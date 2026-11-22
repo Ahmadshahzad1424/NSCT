@@ -23,10 +23,10 @@
         "A": "Simplex",
         "B": "Half Duplex",
         "C": "Full Duplex",
-        "D": "Multiplex Full Duplex allows simultaneous bi-directional communication. Half Duplex allows bi-"
+        "D": "Multiplex"
       },
       "correctAnswer": "C",
-      "explanation": "directional communication but only one direction at a time. Simplex is one-way only."
+      "explanation": "Full Duplex allows simultaneous bi-directional communication. Half Duplex allows bi- directional communication but only one direction at a time. Simplex is one-way only."
     },
     {
       "id": "computer-networks-q002",
@@ -40,10 +40,10 @@
         "A": "3000 bps",
         "B": "9000 bps",
         "C": "6000 bps",
-        "D": "12000 bps C = B * log2(1 + S/N)."
+        "D": "12000 bps"
       },
       "correctAnswer": "B",
-      "explanation": "C = 3000 * log2(1 + 7) = 3000 * log2(8). Since log2(8) = 3, Capacity = 3000 * 3 = 9000 bps."
+      "explanation": "C = B * log2(1 + S/N). C = 3000 * log2(1 + 7) = 3000 * log2(8). Since log2(8) = 3, Capacity = 3000 * 3 = 9000 bps."
     },
     {
       "id": "computer-networks-q003",
@@ -57,10 +57,10 @@
         "A": "Twisted Pair",
         "B": "Coaxial Cable",
         "C": "Fiber Optic Cable",
-        "D": "Radio waves Fiber optics use light signals instead of electrical currents. Because they do not conduct"
+        "D": "Radio waves"
       },
       "correctAnswer": "C",
-      "explanation": "electricity, they are completely immune to EMI and crosstalk."
+      "explanation": "Fiber optics use light signals instead of electrical currents. Because they do not conduct electricity, they are completely immune to EMI and crosstalk."
     },
     {
       "id": "computer-networks-q004",
@@ -108,10 +108,10 @@
         "A": "1000 bps",
         "B": "250 bps",
         "C": "4000 bps",
-        "D": "8000 bps Bit Rate = Baud Rate * Bits per Signal. 1000 (Baud) * 4 (bits/signal) = 4000 bps."
+        "D": "8000 bps"
       },
       "correctAnswer": "C",
-      "explanation": ""
+      "explanation": "Bit Rate = Baud Rate * Bits per Signal. 1000 (Baud) * 4 (bits/signal) = 4000 bps."
     },
     {
       "id": "computer-networks-q007",
@@ -159,10 +159,10 @@
         "A": "Category 6 Ethernet Cable",
         "B": "Coaxial Cable",
         "C": "Single-mode Fiber Optic Cable",
-        "D": "Bluetooth Copper cables (Ethernet/Coax) have a distance limit (typically 100m for Ethernet). Fiber optic,"
+        "D": "Bluetooth"
       },
       "correctAnswer": "C",
-      "explanation": "specifically Single-mode, can travel kilometers without needing a repeater."
+      "explanation": "Copper cables (Ethernet/Coax) have a distance limit (typically 100m for Ethernet). Fiber optic, specifically Single-mode, can travel kilometers without needing a repeater."
     },
     {
       "id": "computer-networks-q010",
@@ -176,10 +176,10 @@
         "A": "TDM",
         "B": "FDM",
         "C": "WDM (Wavelength Division Multiplexing)",
-        "D": "PCM WDM sends multiple light signals with different wavelengths (colors) through the same fiber"
+        "D": "PCM"
       },
       "correctAnswer": "C",
-      "explanation": "strand simultaneously."
+      "explanation": "WDM sends multiple light signals with different wavelengths (colors) through the same fiber strand simultaneously."
     },
     {
       "id": "computer-networks-q011",
@@ -193,10 +193,10 @@
         "A": "Application Layer",
         "B": "Presentation Layer",
         "C": "Session Layer",
-        "D": "Transport Layer The Presentation Layer handles data formatting, ensuring that the application-level data is in a"
+        "D": "Transport Layer"
       },
       "correctAnswer": "B",
-      "explanation": "syntax (e.g., JPEG, ASCII, Encrypted) that the receiving system can understand."
+      "explanation": "The Presentation Layer handles data formatting, ensuring that the application-level data is in a syntax (e.g., JPEG, ASCII, Encrypted) that the receiving system can understand."
     },
     {
       "id": "computer-networks-q012",
@@ -210,10 +210,10 @@
         "A": "Bus Topology",
         "B": "Star Topology",
         "C": "Ring Topology",
-        "D": "Mesh Topology Star topology is the most common architecture. It relies on a central node (Switch/Hub) to"
+        "D": "Mesh Topology"
       },
       "correctAnswer": "B",
-      "explanation": "route traffic. Its main benefit is fault isolation: one node's failure does not impact the rest of the network."
+      "explanation": "Star topology is the most common architecture. It relies on a central node (Switch/Hub) to route traffic. Its main benefit is fault isolation: one node's failure does not impact the rest of the network."
     },
     {
       "id": "computer-networks-q013",
@@ -261,10 +261,10 @@
         "A": "Data Link Layer (Layer 2)",
         "B": "Network Layer (Layer 3)",
         "C": "Transport Layer (Layer 4)",
-        "D": "Application Layer (Layer 7) network_trace.log"
+        "D": "Application Layer (Layer 7)"
       },
       "correctAnswer": "B",
-      "explanation": "[2024-05-12] Packet arriving at gateway... [2024-05-12] Checking IP Header destination... [2024-05-12] Forwarding to next hop... Routers operate at the Network Layer, making routing decisions based on IP addresses found in the packet's IP header."
+      "explanation": "network_trace.log [2024-05-12] Packet arriving at gateway... [2024-05-12] Checking IP Header destination... [2024-05-12] Forwarding to next hop... Routers operate at the Network Layer, making routing decisions based on IP addresses found in the packet's IP header."
     },
     {
       "id": "computer-networks-q016",
@@ -295,10 +295,10 @@
         "A": "5",
         "B": "15",
         "C": "10",
-        "D": "20 The formula for links in a full mesh is $n(n-1)/2$. For 5 nodes: $5(4)/2 = 20/2 = 10$. Mesh"
+        "D": "20"
       },
       "correctAnswer": "C",
-      "explanation": "networks are expensive due to cabling costs."
+      "explanation": "The formula for links in a full mesh is $n(n-1)/2$. For 5 nodes: $5(4)/2 = 20/2 = 10$. Mesh networks are expensive due to cabling costs."
     },
     {
       "id": "computer-networks-q018",
@@ -312,10 +312,10 @@
         "A": "Network Layer",
         "B": "Data Link Layer",
         "C": "Presentation Layer",
-        "D": "Application Layer The Data Link Layer is responsible for framing and hop-to-hop error detection (e.g., using"
+        "D": "Application Layer"
       },
       "correctAnswer": "B",
-      "explanation": "CRC checks on a frame)."
+      "explanation": "The Data Link Layer is responsible for framing and hop-to-hop error detection (e.g., using CRC checks on a frame)."
     },
     {
       "id": "computer-networks-q019",
@@ -346,10 +346,10 @@
         "A": "Router",
         "B": "Switch",
         "C": "Hub",
-        "D": "Gateway A Switch is \"smarter\" than a Hub; it learns MAC addresses and sends traffic only to the port"
+        "D": "Gateway"
       },
       "correctAnswer": "B",
-      "explanation": "where the intended recipient is connected, rather than broadcasting to everyone."
+      "explanation": "A Switch is \"smarter\" than a Hub; it learns MAC addresses and sends traffic only to the port where the intended recipient is connected, rather than broadcasting to everyone."
     },
     {
       "id": "computer-networks-q021",
@@ -397,10 +397,10 @@
         "A": "Mesh Model",
         "B": "Client-Server Model",
         "C": "Hierarchical Model",
-        "D": "Star Model The Client-Server model is the standard for the internet. The server provides a service (e.g.,"
+        "D": "Star Model"
       },
       "correctAnswer": "B",
-      "explanation": "website files) and the client requests that service."
+      "explanation": "The Client-Server model is the standard for the internet. The server provides a service (e.g., website files) and the client requests that service."
     },
     {
       "id": "computer-networks-q024",
@@ -414,10 +414,10 @@
         "A": "Application Layer",
         "B": "Transport Layer",
         "C": "Network Layer",
-        "D": "Physical Layer TCP (Transmission Control Protocol) is responsible for end-to-end communication,"
+        "D": "Physical Layer"
       },
       "correctAnswer": "B",
-      "explanation": "segmentation, and reliability, which are Layer 4 functions."
+      "explanation": "TCP (Transmission Control Protocol) is responsible for end-to-end communication, segmentation, and reliability, which are Layer 4 functions."
     },
     {
       "id": "computer-networks-q025",
@@ -448,10 +448,10 @@
         "A": "Packet",
         "B": "Frame",
         "C": "Segment",
-        "D": "Bits Data units at the physical layer are just raw 1s and 0s (Bits). Layer 2 uses Frames, Layer 3"
+        "D": "Bits"
       },
       "correctAnswer": "D",
-      "explanation": "uses Packets, and Layer 4 uses Segments."
+      "explanation": "Data units at the physical layer are just raw 1s and 0s (Bits). Layer 2 uses Frames, Layer 3 uses Packets, and Layer 4 uses Segments."
     },
     {
       "id": "computer-networks-q027",
@@ -482,10 +482,10 @@
         "A": "Network Layer",
         "B": "Transport Layer",
         "C": "Session Layer",
-        "D": "Application Layer The Session Layer maintains the connection (dialogue) between two applications. It handles"
+        "D": "Application Layer"
       },
       "correctAnswer": "C",
-      "explanation": "the \"start, stop, and restart\" logic."
+      "explanation": "The Session Layer maintains the connection (dialogue) between two applications. It handles the \"start, stop, and restart\" logic."
     },
     {
       "id": "computer-networks-q029",
@@ -516,10 +516,10 @@
         "A": "MAC Address",
         "B": "IP Address",
         "C": "Port Number",
-        "D": "URL Layer 2 (Data Link) is concerned with physical delivery on a local network. It doesn't know"
+        "D": "URL"
       },
       "correctAnswer": "A",
-      "explanation": "about IPs; it uses the hardware MAC address of the physical Network Interface Card (NIC)."
+      "explanation": "Layer 2 (Data Link) is concerned with physical delivery on a local network. It doesn't know about IPs; it uses the hardware MAC address of the physical Network Interface Card (NIC)."
     },
     {
       "id": "computer-networks-q031",
@@ -550,10 +550,10 @@
         "A": "CSMA/CA",
         "B": "CSMA/CD",
         "C": "ALOHA",
-        "D": "Token Ring CSMA/CD (Carrier Sense Multiple Access with Collision Detection) is the classic wired"
+        "D": "Token Ring"
       },
       "correctAnswer": "B",
-      "explanation": "Ethernet protocol. If a collision is detected, both nodes stop, wait a random time, and retry."
+      "explanation": "CSMA/CD (Carrier Sense Multiple Access with Collision Detection) is the classic wired Ethernet protocol. If a collision is detected, both nodes stop, wait a random time, and retry."
     },
     {
       "id": "computer-networks-q033",
@@ -567,10 +567,10 @@
         "A": "8",
         "B": "12",
         "C": "4",
-        "D": "16 The frame consists of the original data (8 bits) plus the checksum (4 bits) calculated by the"
+        "D": "16"
       },
       "correctAnswer": "B",
-      "explanation": "sender. The receiver uses the same polynomial to verify the combined 12 bits."
+      "explanation": "The frame consists of the original data (8 bits) plus the checksum (4 bits) calculated by the sender. The receiver uses the same polynomial to verify the combined 12 bits."
     },
     {
       "id": "computer-networks-q034",
@@ -618,10 +618,10 @@
         "A": "FF:FF:FF:FF:FF:FF",
         "B": "00:0A:95:9D:68:16",
         "C": "0x0800",
-        "D": "None of the above The frame header explicitly labels the source. FF:FF... is the broadcast address for the"
+        "D": "None of the above"
       },
       "correctAnswer": "B",
-      "explanation": "destination, not the source."
+      "explanation": "The frame header explicitly labels the source. FF:FF... is the broadcast address for the destination, not the source."
     },
     {
       "id": "computer-networks-q037",
@@ -686,10 +686,10 @@
         "A": "Hub",
         "B": "Switch",
         "C": "Router",
-        "D": "Gateway A Switch is \"Layer 2 aware.\" It remembers which MAC address is on which cable, allowing it"
+        "D": "Gateway"
       },
       "correctAnswer": "B",
-      "explanation": "to send data only to the destination, whereas a Hub broadcasts it to every cable."
+      "explanation": "A Switch is \"Layer 2 aware.\" It remembers which MAC address is on which cable, allowing it to send data only to the destination, whereas a Hub broadcasts it to every cable."
     },
     {
       "id": "computer-networks-q041",
@@ -754,10 +754,10 @@
         "A": "00:00:00:00:00:00",
         "B": "FF:FF:FF:FF:FF:FF",
         "C": "127.0.0.1",
-        "D": "255.255.255.255 Every NIC is programmed to accept frames sent to FF:FF:FF:FF:FF:FF. This is used for ARP"
+        "D": "255.255.255.255"
       },
       "correctAnswer": "B",
-      "explanation": "requests and other network-wide announcements."
+      "explanation": "Every NIC is programmed to accept frames sent to FF:FF:FF:FF:FF:FF. This is used for ARP requests and other network-wide announcements."
     },
     {
       "id": "computer-networks-q045",
@@ -771,10 +771,10 @@
         "A": "Physical Layer",
         "B": "Data Link Layer",
         "C": "Network Layer",
-        "D": "Transport Layer VLAN tagging (802.1Q) adds a small tag inside the Ethernet frame header (Layer 2). This"
+        "D": "Transport Layer"
       },
       "correctAnswer": "B",
-      "explanation": "allows a single physical switch to behave as if it were multiple separate switches."
+      "explanation": "VLAN tagging (802.1Q) adds a small tag inside the Ethernet frame header (Layer 2). This allows a single physical switch to behave as if it were multiple separate switches."
     },
     {
       "id": "computer-networks-q046",
@@ -856,10 +856,10 @@
         "A": "Token Ring",
         "B": "TDM",
         "C": "CSMA/CD",
-        "D": "Polling Random access protocols (like ALOHA or CSMA/CD) allow stations to try to send data without"
+        "D": "Polling"
       },
       "correctAnswer": "C",
-      "explanation": "a pre-assigned turn or central controller, dealing with collisions after they happen."
+      "explanation": "Random access protocols (like ALOHA or CSMA/CD) allow stations to try to send data without a pre-assigned turn or central controller, dealing with collisions after they happen."
     },
     {
       "id": "computer-networks-q051",
@@ -873,10 +873,10 @@
         "A": "256",
         "B": "128",
         "C": "62",
-        "D": "64 A /26 prefix means 32 - 26 = 6 bits are for hosts. $2^6 = 64$ total addresses. Subtract 2"
+        "D": "64"
       },
       "correctAnswer": "C",
-      "explanation": "(Network address + Broadcast address) = 62 usable hosts."
+      "explanation": "A /26 prefix means 32 - 26 = 6 bits are for hosts. $2^6 = 64$ total addresses. Subtract 2 (Network address + Broadcast address) = 62 usable hosts."
     },
     {
       "id": "computer-networks-q052",
@@ -890,10 +890,10 @@
         "A": "Fragment Offset",
         "B": "Time to Live (TTL)",
         "C": "Protocol",
-        "D": "Header Checksum TTL is decremented by 1 at every router. If it reaches 0, the packet is discarded, preventing a"
+        "D": "Header Checksum"
       },
       "correctAnswer": "B",
-      "explanation": "packet from cycling through the network forever if there is a routing loop."
+      "explanation": "TTL is decremented by 1 at every router. If it reaches 0, the packet is discarded, preventing a packet from cycling through the network forever if there is a routing loop."
     },
     {
       "id": "computer-networks-q053",
@@ -907,10 +907,10 @@
         "A": "192.168.1.1",
         "B": "192.168.1.254",
         "C": "0.0.0.0",
-        "D": "10.0.5.1 The destination 10.0.5.1"
+        "D": "10.0.5.1"
       },
       "correctAnswer": "B",
-      "explanation": "matches the subnet 10.0.5.0/24 . Therefore, the router will use the most specific matching gateway, which is 192.168.1.254 ."
+      "explanation": "The destination 10.0.5.1 matches the subnet 10.0.5.0/24 . Therefore, the router will use the most specific matching gateway, which is 192.168.1.254 ."
     },
     {
       "id": "computer-networks-q054",
@@ -924,10 +924,10 @@
         "A": "RIP (Routing Information Protocol)",
         "B": "OSPF (Open Shortest Path First)",
         "C": "BGP (Border Gateway Protocol)",
-        "D": "ARP OSPF builds a map of the entire network topology, whereas RIP (a Distance-Vector protocol)"
+        "D": "ARP"
       },
       "correctAnswer": "B",
-      "explanation": "only knows the distance and direction to the next hop."
+      "explanation": "OSPF builds a map of the entire network topology, whereas RIP (a Distance-Vector protocol) only knows the distance and direction to the next hop."
     },
     {
       "id": "computer-networks-q055",
@@ -992,10 +992,10 @@
         "A": "255.255.0.0",
         "B": "255.255.255.0",
         "C": "255.0.0.0",
-        "D": "255.255.255.255 A /24 means the first 24 bits are 1s (8+8+8). Binary:"
+        "D": "255.255.255.255"
       },
       "correctAnswer": "B",
-      "explanation": "11111111.11111111.11111111.00000000 . This equals 255.255.255.0."
+      "explanation": "A /24 means the first 24 bits are 1s (8+8+8). Binary: 11111111.11111111.11111111.00000000 . This equals 255.255.255.0."
     },
     {
       "id": "computer-networks-q059",
@@ -1026,10 +1026,10 @@
         "A": "3",
         "B": "4",
         "C": "5",
-        "D": "8 255.255.255.224 is 11111111.11111111.11111111.11100000"
+        "D": "8"
       },
       "correctAnswer": "C",
-      "explanation": "(27 bits). Since IPv4 is 32 bits, 32 - 27 = 5 bits for hosts."
+      "explanation": "255.255.255.224 is 11111111.11111111.11111111.11100000 (27 bits). Since IPv4 is 32 bits, 32 - 27 = 5 bits for hosts."
     },
     {
       "id": "computer-networks-q061",
@@ -1060,10 +1060,10 @@
         "A": "Static IP",
         "B": "Public IP",
         "C": "APIPA (Automatic Private IP Addressing)",
-        "D": "Multicast IP APIPA (link-local address) is assigned by the OS when a client fails to receive an IP from a"
+        "D": "Multicast IP"
       },
       "correctAnswer": "C",
-      "explanation": "DHCP server. It allows devices to communicate locally but not across the internet."
+      "explanation": "APIPA (link-local address) is assigned by the OS when a client fails to receive an IP from a DHCP server. It allows devices to communicate locally but not across the internet."
     },
     {
       "id": "computer-networks-q063",
@@ -1094,10 +1094,10 @@
         "A": "8.8.8.8",
         "B": "1.1.1.1",
         "C": "192.168.x.x",
-        "D": "203.0.113.5 Private ranges include 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16. These are used inside"
+        "D": "203.0.113.5"
       },
       "correctAnswer": "C",
-      "explanation": "home/corporate networks and require NAT (Network Address Translation) to talk to the public web."
+      "explanation": "Private ranges include 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16. These are used inside home/corporate networks and require NAT (Network Address Translation) to talk to the public web."
     },
     {
       "id": "computer-networks-q065",
@@ -1162,10 +1162,10 @@
         "A": "Fragment Offset",
         "B": "Differentiated Services Code Point (DSCP)",
         "C": "Source IP",
-        "D": "Checksum DSCP (formerly Type of Service) allows routers to prioritize certain packets (like VoIP or"
+        "D": "Checksum"
       },
       "correctAnswer": "B",
-      "explanation": "streaming) over low-priority packets (like email or file downloads) based on traffic class."
+      "explanation": "DSCP (formerly Type of Service) allows routers to prioritize certain packets (like VoIP or streaming) over low-priority packets (like email or file downloads) based on traffic class."
     },
     {
       "id": "computer-networks-q069",
@@ -1213,10 +1213,10 @@
         "A": "Window Size",
         "B": "Sequence Number",
         "C": "Acknowledgement Number",
-        "D": "Checksum The Sequence Number keeps track of the byte-stream offset. The receiver uses this to"
+        "D": "Checksum"
       },
       "correctAnswer": "B",
-      "explanation": "reassemble out-of-order packets correctly."
+      "explanation": "The Sequence Number keeps track of the byte-stream offset. The receiver uses this to reassemble out-of-order packets correctly."
     },
     {
       "id": "computer-networks-q072",
@@ -1230,10 +1230,10 @@
         "A": "TCP",
         "B": "UDP",
         "C": "ICMP",
-        "D": "ARP UDP is connectionless and does not perform retransmissions. In voice/video, a slightly"
+        "D": "ARP"
       },
       "correctAnswer": "B",
-      "explanation": "distorted frame is better than a 2-second delay caused by TCP retransmission wait times."
+      "explanation": "UDP is connectionless and does not perform retransmissions. In voice/video, a slightly distorted frame is better than a 2-second delay caused by TCP retransmission wait times."
     },
     {
       "id": "computer-networks-q073",
@@ -1247,10 +1247,10 @@
         "A": "ACK",
         "B": "SYN",
         "C": "SYN-ACK",
-        "D": "FIN The handshake is: Client(SYN) Server(SYN-ACK) Client(ACK)."
+        "D": "FIN"
       },
       "correctAnswer": "C",
-      "explanation": ""
+      "explanation": "The handshake is: Client(SYN) Server(SYN-ACK) Client(ACK)."
     },
     {
       "id": "computer-networks-q074",
@@ -1264,10 +1264,10 @@
         "A": "640 KBps",
         "B": "640 KBps (64KB / 0.1s)",
         "C": "6.4 KBps",
-        "D": "64 MBps Throughput = Window Size / RTT. 64KB / 0.1s = 640KB per second."
+        "D": "64 MBps"
       },
       "correctAnswer": "B",
-      "explanation": ""
+      "explanation": "Throughput = Window Size / RTT. 64KB / 0.1s = 640KB per second."
     },
     {
       "id": "computer-networks-q075",
@@ -1298,10 +1298,10 @@
         "A": "ESTABLISHED",
         "B": "LISTEN",
         "C": "FIN_WAIT_1",
-        "D": "SYN_SENT FIN_WAIT_1 means the local TCP endpoint has sent a FIN packet (requesting to close the"
+        "D": "SYN_SENT"
       },
       "correctAnswer": "C",
-      "explanation": "connection) and is waiting for an acknowledgment or a FIN from the remote host. netstat -an Proto Local Address State TCP 192.168.1.5:80 FIN_WAIT_1"
+      "explanation": "FIN_WAIT_1 means the local TCP endpoint has sent a FIN packet (requesting to close the connection) and is waiting for an acknowledgment or a FIN from the remote host. netstat -an Proto Local Address State TCP 192.168.1.5:80 FIN_WAIT_1"
     },
     {
       "id": "computer-networks-q077",
@@ -1349,10 +1349,10 @@
         "A": "0-1023",
         "B": "1024-49151",
         "C": "49152-65535",
-        "D": "0-65535 0-1023 are Well-Known (System) ports. 1024-49151 are Registered (e.g., MySQL,"
+        "D": "0-65535"
       },
       "correctAnswer": "B",
-      "explanation": "PostgreSQL ports). 49152-65535 are Dynamic/Private."
+      "explanation": "0-1023 are Well-Known (System) ports. 1024-49151 are Registered (e.g., MySQL, PostgreSQL ports). 49152-65535 are Dynamic/Private."
     },
     {
       "id": "computer-networks-q080",
@@ -1553,10 +1553,10 @@
         "A": "1000",
         "B": "1001",
         "C": "1500",
-        "D": "500 The sequence number is the byte offset. If you start at 1000 and send 500 bytes, the next"
+        "D": "500"
       },
       "correctAnswer": "C",
-      "explanation": "available byte is 1000 + 500 = 1500."
+      "explanation": "The sequence number is the byte offset. If you start at 1000 and send 500 bytes, the next available byte is 1000 + 500 = 1500."
     },
     {
       "id": "computer-networks-q092",
@@ -1621,10 +1621,10 @@
         "A": "HTTP",
         "B": "FTP",
         "C": "SSH (Secure Shell)",
-        "D": "SMTP Port 22 is the standard, secure port for SSH remote administration."
+        "D": "SMTP"
       },
       "correctAnswer": "C",
-      "explanation": ""
+      "explanation": "Port 22 is the standard, secure port for SSH remote administration."
     },
     {
       "id": "computer-networks-q096",
@@ -1638,10 +1638,10 @@
         "A": "HTTP",
         "B": "TCP",
         "C": "DNS",
-        "D": "FTP DNS (Domain Name System) is the \"phonebook\" of the internet. Before the browser can send"
+        "D": "FTP"
       },
       "correctAnswer": "C",
-      "explanation": "an HTTP request, it must resolve the human-readable domain name (google.com) into a machine-readable IP address."
+      "explanation": "DNS (Domain Name System) is the \"phonebook\" of the internet. Before the browser can send an HTTP request, it must resolve the human-readable domain name (google.com) into a machine-readable IP address."
     },
     {
       "id": "computer-networks-q097",
@@ -1672,10 +1672,10 @@
         "A": "DNS",
         "B": "HTTP",
         "C": "DHCP",
-        "D": "SMTP DHCP (Dynamic Host Configuration Protocol) manages the automatic assignment of IP"
+        "D": "SMTP"
       },
       "correctAnswer": "C",
-      "explanation": "addresses and network configuration details to hosts on a network."
+      "explanation": "DHCP (Dynamic Host Configuration Protocol) manages the automatic assignment of IP addresses and network configuration details to hosts on a network."
     },
     {
       "id": "computer-networks-q099",
@@ -1706,10 +1706,10 @@
         "A": "IMAP",
         "B": "POP3",
         "C": "SMTP",
-        "D": "HTTP SMTP (Simple Mail Transfer Protocol) is strictly for sending email from the client to the server,"
+        "D": "HTTP"
       },
       "correctAnswer": "C",
-      "explanation": "or between servers. It is not used for retrieving emails. dig google.com ;; ANSWER SECTION: google.com. 300 IN A 142.250.190.46"
+      "explanation": "SMTP (Simple Mail Transfer Protocol) is strictly for sending email from the client to the server, or between servers. It is not used for retrieving emails. dig google.com ;; ANSWER SECTION: google.com. 300 IN A 142.250.190.46"
     },
     {
       "id": "computer-networks-q101",
@@ -1723,10 +1723,10 @@
         "A": "80",
         "B": "25",
         "C": "21",
-        "D": "53 FTP uses two ports: 21 for the control connection (commands) and 20 for the actual data"
+        "D": "53"
       },
       "correctAnswer": "C",
-      "explanation": "transfer."
+      "explanation": "FTP uses two ports: 21 for the control connection (commands) and 20 for the actual data transfer."
     },
     {
       "id": "computer-networks-q102",
@@ -1825,10 +1825,10 @@
         "A": "ping",
         "B": "tracert",
         "C": "dig or nslookup",
-        "D": "netstat dig (Domain Information Groper) or"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "nslookup are standard utilities to query DNS servers directly, bypassing your system's cached records to see the actual records held by the TLD/ Authoritative servers."
+      "explanation": "netstat dig (Domain Information Groper) or nslookup are standard utilities to query DNS servers directly, bypassing your system's cached records to see the actual records held by the TLD/ Authoritative servers."
     },
     {
       "id": "computer-networks-q108",
@@ -1910,10 +1910,10 @@
         "A": "HTTP",
         "B": "SSH",
         "C": "DHCP",
-        "D": "FTP SSH (Secure Shell) provides a secure, encrypted way to access a remote computer's"
+        "D": "FTP"
       },
       "correctAnswer": "B",
-      "explanation": "command line, replacing the insecure Telnet protocol."
+      "explanation": "SSH (Secure Shell) provides a secure, encrypted way to access a remote computer's command line, replacing the insecure Telnet protocol."
     },
     {
       "id": "computer-networks-q113",
@@ -2046,10 +2046,10 @@
         "A": "2.4 GHz",
         "B": "5 GHz",
         "C": "6 GHz",
-        "D": "All are equal Higher frequencies (6GHz) have higher bandwidth potential (data rate) but are more easily"
+        "D": "All are equal"
       },
       "correctAnswer": "C",
-      "explanation": "blocked by walls and objects, resulting in shorter effective range compared to 2.4GHz. wifi-analyzer.sh Frequency List: 1. 2.4 GHz 2. 5 GHz 3. 6 GHz (Wi-Fi 6E/7)"
+      "explanation": "Higher frequencies (6GHz) have higher bandwidth potential (data rate) but are more easily blocked by walls and objects, resulting in shorter effective range compared to 2.4GHz. wifi-analyzer.sh Frequency List: 1. 2.4 GHz 2. 5 GHz 3. 6 GHz (Wi-Fi 6E/7)"
     },
     {
       "id": "computer-networks-q121",
@@ -2114,10 +2114,10 @@
         "A": "Wi-Fi 6",
         "B": "Bluetooth",
         "C": "5G Satellite",
-        "D": "WiMAX Bluetooth uses FHSS (a type of Spread Spectrum) to jump between frequencies, allowing it to"
+        "D": "WiMAX"
       },
       "correctAnswer": "B",
-      "explanation": "stay resilient while operating at extremely low power levels for headphones, sensors, and mice."
+      "explanation": "Bluetooth uses FHSS (a type of Spread Spectrum) to jump between frequencies, allowing it to stay resilient while operating at extremely low power levels for headphones, sensors, and mice."
     },
     {
       "id": "computer-networks-q125",
@@ -2182,10 +2182,10 @@
         "A": "SaaS",
         "B": "PaaS",
         "C": "IaaS",
-        "D": "FaaS In IaaS (Infrastructure as a Service), the cloud provider gives you the virtual hardware. You"
+        "D": "FaaS"
       },
       "correctAnswer": "C",
-      "explanation": "are responsible for installing the OS, updating patches, and configuring the software stack."
+      "explanation": "In IaaS (Infrastructure as a Service), the cloud provider gives you the virtual hardware. You are responsible for installing the OS, updating patches, and configuring the software stack."
     },
     {
       "id": "computer-networks-q129",
@@ -2199,10 +2199,10 @@
         "A": "Measured Service",
         "B": "Rapid Elasticity",
         "C": "Resource Pooling",
-        "D": "Broad Network Access Elasticity allows the system to automatically increase or decrease compute resources based"
+        "D": "Broad Network Access"
       },
       "correctAnswer": "B",
-      "explanation": "on demand, ensuring performance during the spike and cost savings afterward."
+      "explanation": "Elasticity allows the system to automatically increase or decrease compute resources based on demand, ensuring performance during the spike and cost savings afterward."
     },
     {
       "id": "computer-networks-q130",
@@ -2267,10 +2267,10 @@
         "A": "Public Cloud",
         "B": "Private Cloud",
         "C": "Hybrid Cloud",
-        "D": "Community Cloud A Hybrid Cloud combines private infrastructure (on-premise) with public cloud services,"
+        "D": "Community Cloud"
       },
       "correctAnswer": "C",
-      "explanation": "allowing data to be moved between them as needed. terraform.tf resource \"aws_instance\" \"web_server\" { ami = \"ami-0c55b159\" instance_type = \"t2.micro\" }"
+      "explanation": "A Hybrid Cloud combines private infrastructure (on-premise) with public cloud services, allowing data to be moved between them as needed. terraform.tf resource \"aws_instance\" \"web_server\" { ami = \"ami-0c55b159\" instance_type = \"t2.micro\" }"
     },
     {
       "id": "computer-networks-q134",
@@ -2301,10 +2301,10 @@
         "A": "IaaS",
         "B": "PaaS",
         "C": "Serverless (FaaS)",
-        "D": "SaaS Serverless (Function as a Service) is \"event-driven.\" You don't have a long-running server."
+        "D": "SaaS"
       },
       "correctAnswer": "C",
-      "explanation": "You define a function, and the cloud provider runs it only when an event (like an HTTP request) triggers it."
+      "explanation": "Serverless (Function as a Service) is \"event-driven.\" You don't have a long-running server. You define a function, and the cloud provider runs it only when an event (like an HTTP request) triggers it."
     },
     {
       "id": "computer-networks-q136",
@@ -2437,10 +2437,10 @@
         "A": "AWS EC2",
         "B": "AWS Lambda",
         "C": "AWS S3 (as a Static Website)",
-        "D": "AWS RDS Object storage (like S3) is the cheapest and most scalable way to host a static website. You"
+        "D": "AWS RDS"
       },
       "correctAnswer": "C",
-      "explanation": "don't need a server/OS for static files."
+      "explanation": "Object storage (like S3) is the cheapest and most scalable way to host a static website. You don't need a server/OS for static files."
     },
     {
       "id": "computer-networks-q144",
@@ -2539,10 +2539,10 @@
         "A": "A public Proxy server",
         "B": "A VPN (Virtual Private Network)",
         "C": "A packet filtering firewall",
-        "D": "A static IP address A VPN creates an encrypted \"tunnel\" between the home user and the corporate network,"
+        "D": "A static IP address"
       },
       "correctAnswer": "B",
-      "explanation": "ensuring data integrity and confidentiality over the public Internet."
+      "explanation": "A VPN creates an encrypted \"tunnel\" between the home user and the corporate network, ensuring data integrity and confidentiality over the public Internet."
     },
     {
       "id": "computer-networks-q150",
@@ -2879,10 +2879,10 @@
         "A": "Control Plane",
         "B": "Data Plane (Forwarding Plane)",
         "C": "Management Plane",
-        "D": "Application Plane The Data Plane performs the high-speed \"heavy lifting\" of forwarding packets based on"
+        "D": "Application Plane"
       },
       "correctAnswer": "B",
-      "explanation": "instructions. The Control Plane holds the \"brains\" and tells the Data Plane what to do."
+      "explanation": "The Data Plane performs the high-speed \"heavy lifting\" of forwarding packets based on instructions. The Control Plane holds the \"brains\" and tells the Data Plane what to do."
     },
     {
       "id": "computer-networks-q170",
@@ -2896,10 +2896,10 @@
         "A": "SDN",
         "B": "NFV (Network Functions Virtualization)",
         "C": "5G Slicing",
-        "D": "MQTT NFV allows network functions (like firewalls or load balancers) to run as virtual software"
+        "D": "MQTT"
       },
       "correctAnswer": "B",
-      "explanation": "instances on standard servers rather than being \"hardcoded\" into proprietary hardware boxes."
+      "explanation": "NFV allows network functions (like firewalls or load balancers) to run as virtual software instances on standard servers rather than being \"hardcoded\" into proprietary hardware boxes."
     },
     {
       "id": "computer-networks-q171",
@@ -3049,10 +3049,10 @@
         "A": "MQTT",
         "B": "Zigbee (or Z-Wave)",
         "C": "Fiber Optic",
-        "D": "5G Zigbee is a low-power, mesh-network protocol perfect for smart home devices (sensors,"
+        "D": "5G"
       },
       "correctAnswer": "B",
-      "explanation": "lightbulbs) that communicate locally to a central smart home hub."
+      "explanation": "Zigbee is a low-power, mesh-network protocol perfect for smart home devices (sensors, lightbulbs) that communicate locally to a central smart home hub."
     },
     {
       "id": "computer-networks-q180",

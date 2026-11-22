@@ -40,10 +40,10 @@
         "A": "O(N)",
         "B": "O(50N)",
         "C": "O(N)",
-        "D": "O(1000) In asymptotic analysis, we drop all lower-order terms (50N, 1000) and all constant coefficients"
+        "D": "O(1000)"
       },
       "correctAnswer": "C",
-      "explanation": "(3). The dominant term is N ."
+      "explanation": "In asymptotic analysis, we drop all lower-order terms (50N, 1000) and all constant coefficients (3). The dominant term is N ."
     },
     {
       "id": "dsa-q003",
@@ -74,10 +74,10 @@
         "A": "O(n)",
         "B": "O(n)",
         "C": "O(log n)",
-        "D": "O(1) The loop variable i doubles in every iteration (1, 2, 4, 8, 16...). The number of times you can"
+        "D": "O(1)"
       },
       "correctAnswer": "C",
-      "explanation": "double a number before hitting n is log2(n) ."
+      "explanation": "The loop variable i doubles in every iteration (1, 2, 4, 8, 16...). The number of times you can double a number before hitting n is log2(n) ."
     },
     {
       "id": "dsa-q005",
@@ -108,10 +108,10 @@
         "A": "O(n)",
         "B": "O(100n)",
         "C": "O(n)",
-        "D": "O(1) The outer loop runs n times. The inner loop runs exactly"
+        "D": "O(1)"
       },
       "correctAnswer": "C",
-      "explanation": "100 times, which is a constant and does not grow with n . Thus, the total complexity is n * 100 , which simplifies to O(n) ."
+      "explanation": "The outer loop runs n times. The inner loop runs exactly 100 times, which is a constant and does not grow with n . Thus, the total complexity is n * 100 , which simplifies to O(n) ."
     },
     {
       "id": "dsa-q007",
@@ -125,10 +125,10 @@
         "A": "Big-O (O)",
         "B": "Big-Theta ()",
         "C": "Big-Omega ()",
-        "D": "Little-o (o) Big-Omega () provides the lower bound. For example, the best case for Bubble Sort (on a"
+        "D": "Little-o (o)"
       },
       "correctAnswer": "C",
-      "explanation": "sorted array) is (n) , even though its worst case is O(n) ."
+      "explanation": "Big-Omega () provides the lower bound. For example, the best case for Bubble Sort (on a sorted array) is (n) , even though its worst case is O(n) ."
     },
     {
       "id": "dsa-q008",
@@ -159,10 +159,10 @@
         "A": "O(n log n)",
         "B": "O(n)",
         "C": "O(n log n)",
-        "D": "O(n) Total complexity = O(n log n + n)"
+        "D": "O(n)"
       },
       "correctAnswer": "C",
-      "explanation": ". In Big-O, we only keep the dominant term. Since n log n grows faster than n , the result is O(n log n) ."
+      "explanation": "Total complexity = O(n log n + n) . In Big-O, we only keep the dominant term. Since n log n grows faster than n , the result is O(n log n) ."
     },
     {
       "id": "dsa-q010",
@@ -176,10 +176,10 @@
         "A": "O(1)",
         "B": "O(n)",
         "C": "O(log n)",
-        "D": "O(n) The complexity of a function includes the complexity of all the helper functions it calls. Since"
+        "D": "O(n)"
       },
       "correctAnswer": "B",
-      "explanation": "list.contains() is a linear search O(n) , the overall function becomes O(n) ."
+      "explanation": "The complexity of a function includes the complexity of all the helper functions it calls. Since list.contains() is a linear search O(n) , the overall function becomes O(n) ."
     },
     {
       "id": "dsa-q011",
@@ -193,10 +193,10 @@
         "A": "O(n)",
         "B": "O(log n)",
         "C": "O(n log n)",
-        "D": "O(2^n) Logarithmic growth is very slow. Doubling"
+        "D": "O(2^n)"
       },
       "correctAnswer": "B",
-      "explanation": "n only adds 1 unit of work to log n , whereas it adds n units of work to a linear function."
+      "explanation": "Logarithmic growth is very slow. Doubling n only adds 1 unit of work to log n , whereas it adds n units of work to a linear function."
     },
     {
       "id": "dsa-q012",
@@ -210,10 +210,10 @@
         "A": "O(n)",
         "B": "O(n)",
         "C": "O(log n)",
-        "D": "O(2^n) Each call spawns 2 more calls. This creates a binary tree of calls with depth"
+        "D": "O(2^n)"
       },
       "correctAnswer": "D",
-      "explanation": "n . The total number of nodes in such a tree is 2^n - 1 , resulting in Exponential complexity."
+      "explanation": "Each call spawns 2 more calls. This creates a binary tree of calls with depth n . The total number of nodes in such a tree is 2^n - 1 , resulting in Exponential complexity."
     },
     {
       "id": "dsa-q013",
@@ -244,10 +244,10 @@
         "A": "1 second",
         "B": "10 seconds",
         "C": "100 seconds",
-        "D": "0.2 seconds The input size n increased by 10x. Since the complexity is"
+        "D": "0.2 seconds"
       },
       "correctAnswer": "B",
-      "explanation": "n , the time increases by 10 = 100x . 0.1 seconds * 100 = 10 seconds ."
+      "explanation": "The input size n increased by 10x. Since the complexity is n , the time increases by 10 = 100x . 0.1 seconds * 100 = 10 seconds ."
     },
     {
       "id": "dsa-q015",
@@ -261,10 +261,10 @@
         "A": "Recursive Optimization",
         "B": "Space-Time Tradeoff",
         "C": "Asymptotic Decay",
-        "D": "Memory Fragmentation Engineers often trade memory (space) to gain speed (time). Hashing is the most common"
+        "D": "Memory Fragmentation"
       },
       "correctAnswer": "B",
-      "explanation": "example of this tradeoff."
+      "explanation": "Engineers often trade memory (space) to gain speed (time). Hashing is the most common example of this tradeoff."
     },
     {
       "id": "dsa-q016",
@@ -295,10 +295,10 @@
         "A": "10",
         "B": "20",
         "C": "30",
-        "D": "Error 1. [10] 2. [10, 20] 3. [10] (20 popped) 4. [10, 30] 5. Peek returns 30."
+        "D": "Error"
       },
       "correctAnswer": "C",
-      "explanation": ""
+      "explanation": "1. [10] 2. [10, 20] 3. [10] (20 popped) 4. [10, 30] 5. Peek returns 30."
     },
     {
       "id": "dsa-q018",
@@ -312,10 +312,10 @@
         "A": "Queue",
         "B": "Linked List",
         "C": "Stack",
-        "D": "Array Undo requires reversing the"
+        "D": "Array"
       },
       "correctAnswer": "C",
-      "explanation": "most recent action, which matches the LIFO (Last-In-First-Out) property of a Stack."
+      "explanation": "Undo requires reversing the most recent action, which matches the LIFO (Last-In-First-Out) property of a Stack."
     },
     {
       "id": "dsa-q019",
@@ -329,10 +329,10 @@
         "A": "O(1)",
         "B": "O(N)",
         "C": "O(log N)",
-        "D": "O(N) When the first element is removed, every remaining element (N-1) must be shifted one"
+        "D": "O(N)"
       },
       "correctAnswer": "B",
-      "explanation": "position to the left."
+      "explanation": "When the first element is removed, every remaining element (N-1) must be shifted one position to the left."
     },
     {
       "id": "dsa-q020",
@@ -346,10 +346,10 @@
         "A": "400 bytes",
         "B": "800 bytes",
         "C": "1200 bytes",
-        "D": "1000 bytes Each node = 4 (data) + 8 (pointer) = 12 bytes. 100 nodes * 12 bytes = 1200 bytes."
+        "D": "1000 bytes"
       },
       "correctAnswer": "C",
-      "explanation": ""
+      "explanation": "Each node = 4 (data) + 8 (pointer) = 12 bytes. 100 nodes * 12 bytes = 1200 bytes."
     },
     {
       "id": "dsa-q021",
@@ -363,10 +363,10 @@
         "A": "Stack",
         "B": "Queue",
         "C": "Linked List",
-        "D": "String Queues work like a real-world line; the first one to join is the first one to be served."
+        "D": "String"
       },
       "correctAnswer": "B",
-      "explanation": ""
+      "explanation": "Queues work like a real-world line; the first one to join is the first one to be served."
     },
     {
       "id": "dsa-q022",
@@ -380,10 +380,10 @@
         "A": "Array",
         "B": "Linked List",
         "C": "Stack",
-        "D": "String Linked Lists handle insertions in O(1) by just updating pointers, whereas arrays would require"
+        "D": "String"
       },
       "correctAnswer": "B",
-      "explanation": "massive O(N) shifts."
+      "explanation": "Linked Lists handle insertions in O(1) by just updating pointers, whereas arrays would require massive O(N) shifts."
     },
     {
       "id": "dsa-q023",
@@ -397,10 +397,10 @@
         "A": "5",
         "B": "0",
         "C": "3",
-        "D": "-1 Front moves using (front + 1) % size"
+        "D": "-1"
       },
       "correctAnswer": "B",
-      "explanation": ". (4 + 1) % 5 = 0 ."
+      "explanation": "Front moves using (front + 1) % size . (4 + 1) % 5 = 0 ."
     },
     {
       "id": "dsa-q024",
@@ -465,10 +465,10 @@
         "A": "Stack",
         "B": "Queue",
         "C": "Linked List",
-        "D": "Array Push opening brackets. When a closing bracket appears, Pop and check for a match. The"
+        "D": "Array"
       },
       "correctAnswer": "A",
-      "explanation": "LIFO nature ensures the innermost brackets are matched first."
+      "explanation": "Push opening brackets. When a closing bracket appears, Pop and check for a match. The LIFO nature ensures the innermost brackets are matched first."
     },
     {
       "id": "dsa-q028",
@@ -482,10 +482,10 @@
         "A": "5",
         "B": "13",
         "C": "23",
-        "D": "32 Formula: Row * TotalCols + Col"
+        "D": "32"
       },
       "correctAnswer": "C",
-      "explanation": ". 2 * 10 + 3 = 23 ."
+      "explanation": "Formula: Row * TotalCols + Col . 2 * 10 + 3 = 23 ."
     },
     {
       "id": "dsa-q029",
@@ -601,10 +601,10 @@
         "A": "Stack",
         "B": "Queue",
         "C": "Array",
-        "D": "Doubly Linked List Standard CPU scheduling (First-Come-First-Served) is a FIFO process."
+        "D": "Doubly Linked List"
       },
       "correctAnswer": "B",
-      "explanation": ""
+      "explanation": "Standard CPU scheduling (First-Come-First-Served) is a FIFO process."
     },
     {
       "id": "dsa-q036",
@@ -618,10 +618,10 @@
         "A": "A",
         "B": "B",
         "C": "C",
-        "D": "Empty Sequence: [A] [A, B] [A] [A, C]. Top is C."
+        "D": "Empty"
       },
       "correctAnswer": "C",
-      "explanation": ""
+      "explanation": "Sequence: [A] [A, B] [A] [A, C]. Top is C."
     },
     {
       "id": "dsa-q037",
@@ -635,10 +635,10 @@
         "A": "1",
         "B": "2",
         "C": "4",
-        "D": "0 1. NewNode.next = Prev.next."
+        "D": "0"
       },
       "correctAnswer": "B",
-      "explanation": "2. Prev.next = NewNode."
+      "explanation": "1. NewNode.next = Prev.next. 2. Prev.next = NewNode."
     },
     {
       "id": "dsa-q038",
@@ -669,10 +669,10 @@
         "A": "String Object",
         "B": "StringBuilder / char array",
         "C": "List of Integers",
-        "D": "Stack Mutable structures allow changes without re-copying the entire string."
+        "D": "Stack"
       },
       "correctAnswer": "B",
-      "explanation": ""
+      "explanation": "Mutable structures allow changes without re-copying the entire string."
     },
     {
       "id": "dsa-q040",
@@ -720,10 +720,10 @@
         "A": "N",
         "B": "N - 1",
         "C": "N + 1",
-        "D": "Log N Every node in a tree, except the root, has exactly one incoming edge from its parent."
+        "D": "Log N"
       },
       "correctAnswer": "B",
-      "explanation": "Therefore, N nodes require N-1 edges."
+      "explanation": "Every node in a tree, except the root, has exactly one incoming edge from its parent. Therefore, N nodes require N-1 edges."
     },
     {
       "id": "dsa-q043",
@@ -737,10 +737,10 @@
         "A": "Graph",
         "B": "Stack",
         "C": "Tree",
-        "D": "Queue Folders and sub-folders follow a parent-child relationship with a single root (the drive),"
+        "D": "Queue"
       },
       "correctAnswer": "C",
-      "explanation": "which is the definition of a Tree."
+      "explanation": "Folders and sub-folders follow a parent-child relationship with a single root (the drive), which is the definition of a Tree."
     },
     {
       "id": "dsa-q044",
@@ -754,10 +754,10 @@
         "A": "Binary Search Tree",
         "B": "Linked List",
         "C": "Graph",
-        "D": "Min-Heap Social networks have \"many-to-many\" relationships and cycles (A is friends with B, B"
+        "D": "Min-Heap"
       },
       "correctAnswer": "C",
-      "explanation": "with C, and C with A), which can only be modeled by a Graph."
+      "explanation": "Social networks have \"many-to-many\" relationships and cycles (A is friends with B, B with C, and C with A), which can only be modeled by a Graph."
     },
     {
       "id": "dsa-q045",
@@ -771,10 +771,10 @@
         "A": "1",
         "B": "0",
         "C": "2",
-        "D": "Infinite The degree of a node in a tree is the number of children it has. Since a leaf node has no"
+        "D": "Infinite"
       },
       "correctAnswer": "B",
-      "explanation": "children, its degree is 0."
+      "explanation": "The degree of a node in a tree is the number of children it has. Since a leaf node has no children, its degree is 0."
     },
     {
       "id": "dsa-q046",
@@ -788,10 +788,10 @@
         "A": "Bridge",
         "B": "Path",
         "C": "Self-loop",
-        "D": "Cycle A self-loop is an edge (v, v). It is often used in state machines to represent staying in the"
+        "D": "Cycle"
       },
       "correctAnswer": "C",
-      "explanation": "current state."
+      "explanation": "A self-loop is an edge (v, v). It is often used in state machines to represent staying in the current state."
     },
     {
       "id": "dsa-q047",
@@ -805,10 +805,10 @@
         "A": "Adjacency Matrix",
         "B": "Adjacency List",
         "C": "2D Array",
-        "D": "All are equal An Adjacency Matrix uses V^2 space regardless of edges. An Adjacency List only uses"
+        "D": "All are equal"
       },
       "correctAnswer": "B",
-      "explanation": "space proportional to the number of vertices and edges (V + E)."
+      "explanation": "An Adjacency Matrix uses V^2 space regardless of edges. An Adjacency List only uses space proportional to the number of vertices and edges (V + E)."
     },
     {
       "id": "dsa-q048",
@@ -856,10 +856,10 @@
         "A": "Bipartite Graph",
         "B": "Simple Graph",
         "C": "Complete Graph",
-        "D": "Connected Forest In a complete graph with V vertices, there are V(V-1)/2 edges, ensuring every pair of"
+        "D": "Connected Forest"
       },
       "correctAnswer": "C",
-      "explanation": "nodes has a direct link."
+      "explanation": "In a complete graph with V vertices, there are V(V-1)/2 edges, ensuring every pair of nodes has a direct link."
     },
     {
       "id": "dsa-q051",
@@ -924,10 +924,10 @@
         "A": "Depth-First Search (DFS)",
         "B": "Breadth-First Search (BFS)",
         "C": "In-order Traversal",
-        "D": "Pre-order Traversal BFS explores nodes in layers (distance 1, then 2, etc.). The first time it reaches a target"
+        "D": "Pre-order Traversal"
       },
       "correctAnswer": "B",
-      "explanation": "node, it is guaranteed to be the shortest path in an unweighted graph."
+      "explanation": "BFS explores nodes in layers (distance 1, then 2, etc.). The first time it reaches a target node, it is guaranteed to be the shortest path in an unweighted graph."
     },
     {
       "id": "dsa-q055",
@@ -975,10 +975,10 @@
         "A": "Full Binary Tree",
         "B": "Complete Binary Tree",
         "C": "Perfect Binary Tree",
-        "D": "Balanced Tree In a Full Binary Tree, every node has either 0 or 2 children. It is \"full\" because no node"
+        "D": "Balanced Tree"
       },
       "correctAnswer": "A",
-      "explanation": "has only 1 child."
+      "explanation": "In a Full Binary Tree, every node has either 0 or 2 children. It is \"full\" because no node has only 1 child."
     },
     {
       "id": "dsa-q058",
@@ -1026,10 +1026,10 @@
         "A": "512",
         "B": "1,024",
         "C": "11",
-        "D": "20 The maximum steps for Binary Search is ceil(log2 N) + 1. log2(1024) is 10. Adding the"
+        "D": "20"
       },
       "correctAnswer": "C",
-      "explanation": "final check makes it roughly 11 comparisons."
+      "explanation": "The maximum steps for Binary Search is ceil(log2 N) + 1. log2(1024) is 10. Adding the final check makes it roughly 11 comparisons."
     },
     {
       "id": "dsa-q061",
@@ -1060,10 +1060,10 @@
         "A": "Jump Search",
         "B": "Linear Search",
         "C": "Interpolation Search",
-        "D": "Ternary Search Interpolation search uses a slope-intercept formula to estimate where the target might be"
+        "D": "Ternary Search"
       },
       "correctAnswer": "C",
-      "explanation": "(similar to how humans open a dictionary near the end for the letter 'Z')."
+      "explanation": "Interpolation search uses a slope-intercept formula to estimate where the target might be (similar to how humans open a dictionary near the end for the letter 'Z')."
     },
     {
       "id": "dsa-q063",
@@ -1077,10 +1077,10 @@
         "A": "0",
         "B": "2",
         "C": "3",
-        "D": "4 Indices are 0 to 6. Mid = (0 + 6) / 2 = 3."
+        "D": "4"
       },
       "correctAnswer": "C",
-      "explanation": "arr[3] is 7. The target is found in the very first step."
+      "explanation": "Indices are 0 to 6. Mid = (0 + 6) / 2 = 3. arr[3] is 7. The target is found in the very first step."
     },
     {
       "id": "dsa-q064",
@@ -1094,10 +1094,10 @@
         "A": "O(log N)",
         "B": "O(N)",
         "C": "O(N)",
-        "D": "O(1) Jump search jumps N times to find the block, then does a linear search of at most N"
+        "D": "O(1)"
       },
       "correctAnswer": "C",
-      "explanation": "elements. N + N results in O(N)."
+      "explanation": "Jump search jumps N times to find the block, then does a linear search of at most N elements. N + N results in O(N)."
     },
     {
       "id": "dsa-q065",
@@ -1111,10 +1111,10 @@
         "A": "Binary Search",
         "B": "Exponential Search",
         "C": "Interpolation Search",
-        "D": "Jump Search Exponential Search finds the upper bound of the search range by doubling the index (1,"
+        "D": "Jump Search"
       },
       "correctAnswer": "B",
-      "explanation": "2, 4, 8, 16...) until it exceeds the target, then performs Binary Search in that limited range."
+      "explanation": "Exponential Search finds the upper bound of the search range by doubling the index (1, 2, 4, 8, 16...) until it exceeds the target, then performs Binary Search in that limited range."
     },
     {
       "id": "dsa-q066",
@@ -1162,10 +1162,10 @@
         "A": "O(1)",
         "B": "O(log N)",
         "C": "O(N)",
-        "D": "O(N log N) The iterative version only uses three integer variables (low, high, mid) regardless of the"
+        "D": "O(N log N)"
       },
       "correctAnswer": "A",
-      "explanation": "input size, making its extra space usage constant."
+      "explanation": "The iterative version only uses three integer variables (low, high, mid) regardless of the input size, making its extra space usage constant."
     },
     {
       "id": "dsa-q069",
@@ -1196,10 +1196,10 @@
         "A": "Linear Search",
         "B": "Interpolation Search",
         "C": "Binary Search",
-        "D": "Jump Search Just like Binary Search, at every node in a BST, you discard half of the remaining nodes"
+        "D": "Jump Search"
       },
       "correctAnswer": "C",
-      "explanation": "based on whether the target is smaller or larger than the current node."
+      "explanation": "Just like Binary Search, at every node in a BST, you discard half of the remaining nodes based on whether the target is smaller or larger than the current node."
     },
     {
       "id": "dsa-q071",
@@ -1213,10 +1213,10 @@
         "A": "Binary Search",
         "B": "Linear Search",
         "C": "Interpolation Search",
-        "D": "Jump Search Interpolation search relies on a uniform distribution. The sudden jump to 1,000,000 (an"
+        "D": "Jump Search"
       },
       "correctAnswer": "C",
-      "explanation": "outlier) will confuse the \"guess\" formula, causing it to perform closer to O(N)."
+      "explanation": "Interpolation search relies on a uniform distribution. The sudden jump to 1,000,000 (an outlier) will confuse the \"guess\" formula, causing it to perform closer to O(N)."
     },
     {
       "id": "dsa-q072",
@@ -1230,10 +1230,10 @@
         "A": "10",
         "B": "100",
         "C": "1,000",
-        "D": "5,000 The optimal step size is N. Since the square root of 10,000 is 100, that is the most"
+        "D": "5,000"
       },
       "correctAnswer": "B",
-      "explanation": "efficient jump interval."
+      "explanation": "The optimal step size is N. Since the square root of 10,000 is 100, that is the most efficient jump interval."
     },
     {
       "id": "dsa-q073",
@@ -1281,10 +1281,10 @@
         "A": "O(N)",
         "B": "O(N log N)",
         "C": "O(N)",
-        "D": "O(2^N) Worst case occurs when the pivot consistently results in highly unbalanced partitions"
+        "D": "O(2^N)"
       },
       "correctAnswer": "C",
-      "explanation": "(e.g., sorting a already sorted array using the first element as pivot). Average case is O(N \\log N)."
+      "explanation": "Worst case occurs when the pivot consistently results in highly unbalanced partitions (e.g., sorting a already sorted array using the first element as pivot). Average case is O(N \\log N)."
     },
     {
       "id": "dsa-q076",
@@ -1298,10 +1298,10 @@
         "A": "Quick Sort",
         "B": "Heap Sort",
         "C": "External Merge Sort",
-        "D": "Insertion Sort External sorting handles data that doesn't fit in RAM. It sorts small \"chunks\" in memory,"
+        "D": "Insertion Sort"
       },
       "correctAnswer": "C",
-      "explanation": "saves them to disk, and then merges the sorted files."
+      "explanation": "External sorting handles data that doesn't fit in RAM. It sorts small \"chunks\" in memory, saves them to disk, and then merges the sorted files."
     },
     {
       "id": "dsa-q077",
@@ -1315,10 +1315,10 @@
         "A": "Bubble Sort",
         "B": "Merge Sort",
         "C": "Counting Sort",
-        "D": "Quick Sort Counting Sort doesn't compare elements. It counts the occurrences of each value. It is"
+        "D": "Quick Sort"
       },
       "correctAnswer": "C",
-      "explanation": "very fast but only works when the range of input values is known and not too large."
+      "explanation": "Counting Sort doesn't compare elements. It counts the occurrences of each value. It is very fast but only works when the range of input values is known and not too large."
     },
     {
       "id": "dsa-q078",
@@ -1332,10 +1332,10 @@
         "A": "[1, 2, 4, 5, 8]",
         "B": "[1, 4, 2, 5, 8]",
         "C": "[5, 4, 2, 1, 8]",
-        "D": "[1, 5, 4, 2, 8] Pass 1: (5,1)1,5; (5,4)4,5; (5,2)2,5; (5,8)no swap. The largest element (8) has"
+        "D": "[1, 5, 4, 2, 8]"
       },
       "correctAnswer": "B",
-      "explanation": "\"bubbled\" to the end."
+      "explanation": "Pass 1: (5,1)1,5; (5,4)4,5; (5,2)2,5; (5,8)no swap. The largest element (8) has \"bubbled\" to the end."
     },
     {
       "id": "dsa-q079",
@@ -1366,10 +1366,10 @@
         "A": "Selection Sort",
         "B": "Heap Sort",
         "C": "Insertion Sort",
-        "D": "Merge Sort Insertion sort only performs swaps if an element is out of place. If the data is already"
+        "D": "Merge Sort"
       },
       "correctAnswer": "C",
-      "explanation": "sorted, it simply traverses the array once, resulting in linear time."
+      "explanation": "Insertion sort only performs swaps if an element is out of place. If the data is already sorted, it simply traverses the array once, resulting in linear time."
     },
     {
       "id": "dsa-q081",
@@ -1400,10 +1400,10 @@
         "A": "0",
         "B": "N - 1",
         "C": "N log N",
-        "D": "N For an array of size N, it checks each element once against its predecessor (starting"
+        "D": "N"
       },
       "correctAnswer": "B",
-      "explanation": "from the second element) and finds no swaps are needed."
+      "explanation": "For an array of size N, it checks each element once against its predecessor (starting from the second element) and finds no swaps are needed."
     },
     {
       "id": "dsa-q083",
@@ -1417,10 +1417,10 @@
         "A": "Quick Sort",
         "B": "Merge Sort",
         "C": "Heap Sort",
-        "D": "Radix Sort Heap Sort builds a Max-Heap (O(N)), then repeatedly extracts the root (largest element)"
+        "D": "Radix Sort"
       },
       "correctAnswer": "C",
-      "explanation": "and moves it to the end of the array (O(N \\log N) total)."
+      "explanation": "Heap Sort builds a Max-Heap (O(N)), then repeatedly extracts the root (largest element) and moves it to the end of the array (O(N \\log N) total)."
     },
     {
       "id": "dsa-q084",
@@ -1434,10 +1434,10 @@
         "A": "Quick Sort",
         "B": "Heap Sort",
         "C": "Merge Sort",
-        "D": "Shell Sort Merge Sort requires a temporary \"auxiliary\" array to hold the elements while they are"
+        "D": "Shell Sort"
       },
       "correctAnswer": "C",
-      "explanation": "being merged back in order."
+      "explanation": "Merge Sort requires a temporary \"auxiliary\" array to hold the elements while they are being merged back in order."
     },
     {
       "id": "dsa-q085",
@@ -1451,10 +1451,10 @@
         "A": "Merge Sort",
         "B": "Quick Sort",
         "C": "Heap Sort",
-        "D": "Counting Sort Merge sort uses O(N) space. Quick sort has an O(N^2) worst case. Heap sort is the only"
+        "D": "Counting Sort"
       },
       "correctAnswer": "C",
-      "explanation": "one that satisfies both requirements."
+      "explanation": "Merge sort uses O(N) space. Quick sort has an O(N^2) worst case. Heap sort is the only one that satisfies both requirements."
     },
     {
       "id": "dsa-q086",
@@ -1485,10 +1485,10 @@
         "A": "Selection Sort",
         "B": "Quick Sort",
         "C": "Counting Sort",
-        "D": "Bubble Sort Radix sort processes digits from least significant to most significant. It requires a stable"
+        "D": "Bubble Sort"
       },
       "correctAnswer": "C",
-      "explanation": "internal sort to maintain order from previous digit passes; Counting Sort is the standard choice."
+      "explanation": "Radix sort processes digits from least significant to most significant. It requires a stable internal sort to maintain order from previous digit passes; Counting Sort is the standard choice."
     },
     {
       "id": "dsa-q088",
@@ -1502,10 +1502,10 @@
         "A": "Standard Quick Sort",
         "B": "Three-way Partitioning (Variation of Quick Sort)",
         "C": "Merge Sort",
-        "D": "Bubble Sort Three-way partitioning is an optimization that handles arrays with many duplicate keys in"
+        "D": "Bubble Sort"
       },
       "correctAnswer": "B",
-      "explanation": "O(N) time."
+      "explanation": "Three-way partitioning is an optimization that handles arrays with many duplicate keys in O(N) time."
     },
     {
       "id": "dsa-q089",
@@ -1519,10 +1519,10 @@
         "A": "O(log N)",
         "B": "O(N)",
         "C": "O(N log N)",
-        "D": "O(1) While inserting N elements one by one into a heap is O(N \\log N), the bottom-up"
+        "D": "O(1)"
       },
       "correctAnswer": "B",
-      "explanation": "\"Heapify\" approach is mathematically proven to be O(N)."
+      "explanation": "While inserting N elements one by one into a heap is O(N \\log N), the bottom-up \"Heapify\" approach is mathematically proven to be O(N)."
     },
     {
       "id": "dsa-q090",
@@ -1536,10 +1536,10 @@
         "A": "Quick Sort",
         "B": "Merge Sort",
         "C": "Timsort",
-        "D": "Insertion Sort Timsort is a hybrid algorithm (derived from Merge Sort and Insertion Sort) designed to"
+        "D": "Insertion Sort"
       },
       "correctAnswer": "C",
-      "explanation": "perform very well on real-world data which often contains pre-existing sorted segments (runs)."
+      "explanation": "Timsort is a hybrid algorithm (derived from Merge Sort and Insertion Sort) designed to perform very well on real-world data which often contains pre-existing sorted segments (runs)."
     },
     {
       "id": "dsa-q091",
@@ -1570,10 +1570,10 @@
         "A": "Selection Sort",
         "B": "Heap Sort",
         "C": "Insertion Sort",
-        "D": "Quick Sort Insertion sort can maintain a sorted list as new elements are added one by one, making"
+        "D": "Quick Sort"
       },
       "correctAnswer": "C",
-      "explanation": "it \"online.\""
+      "explanation": "Insertion sort can maintain a sorted list as new elements are added one by one, making it \"online.\""
     },
     {
       "id": "dsa-q093",
@@ -1587,10 +1587,10 @@
         "A": "T(n) = T(n-1) + O(1)",
         "B": "T(n) = T(n/2) + O(1)",
         "C": "T(n) = 2T(n/2) + O(n)",
-        "D": "T(n) = 2T(n/2) + O(1) Merge sort divides the problem into two halves (2T(n/2)) and then performs an O(n)"
+        "D": "T(n) = 2T(n/2) + O(1)"
       },
       "correctAnswer": "C",
-      "explanation": "merge operation. This results in O(n \\log n) total complexity."
+      "explanation": "Merge sort divides the problem into two halves (2T(n/2)) and then performs an O(n) merge operation. This results in O(n \\log n) total complexity."
     },
     {
       "id": "dsa-q094",
@@ -1621,10 +1621,10 @@
         "A": "1",
         "B": "2",
         "C": "5",
-        "D": "7 1257 % 10 = 7 . The remainder of the division by the table size is the index."
+        "D": "7"
       },
       "correctAnswer": "D",
-      "explanation": ""
+      "explanation": "1257 % 10 = 7 . The remainder of the division by the table size is the index."
     },
     {
       "id": "dsa-q096",
@@ -1638,10 +1638,10 @@
         "A": "Separate Chaining",
         "B": "Linear Probing",
         "C": "Quadratic Probing",
-        "D": "Double Hashing In Chaining, each slot in the hash table points to the head of a linked list. All keys that"
+        "D": "Double Hashing"
       },
       "correctAnswer": "A",
-      "explanation": "hash to that index are stored in the list."
+      "explanation": "In Chaining, each slot in the hash table points to the head of a linked list. All keys that hash to that index are stored in the list."
     },
     {
       "id": "dsa-q097",
@@ -1689,10 +1689,10 @@
         "A": "Linear Probing",
         "B": "Double Hashing",
         "C": "Separate Chaining",
-        "D": "Quadratic Probing Load factor \\alpha = n/m. If n > m (more items than slots), Open Addressing fails"
+        "D": "Quadratic Probing"
       },
       "correctAnswer": "C",
-      "explanation": "because there are no empty slots. Chaining can handle an infinite load factor because the lists can grow indefinitely."
+      "explanation": "Load factor \\alpha = n/m. If n > m (more items than slots), Open Addressing fails because there are no empty slots. Chaining can handle an infinite load factor because the lists can grow indefinitely."
     },
     {
       "id": "dsa-q100",
@@ -1774,10 +1774,10 @@
         "A": "1.42",
         "B": "0.7",
         "C": "70",
-        "D": "30 \\alpha = \\text{Items} / \\text{Slots} = 70 / 100 = 0.7."
+        "D": "30"
       },
       "correctAnswer": "B",
-      "explanation": ""
+      "explanation": "\\alpha = \\text{Items} / \\text{Slots} = 70 / 100 = 0.7."
     },
     {
       "id": "dsa-q105",
@@ -1876,10 +1876,10 @@
         "A": "15",
         "B": "16",
         "C": "31",
-        "D": "32 Formula for max nodes in a tree of height"
+        "D": "32"
       },
       "correctAnswer": "C",
-      "explanation": "H is 2^(H+1) - 1 . 2^(4+1) - 1 = 2^5 - 1 = 32 - 1 = 31 ."
+      "explanation": "Formula for max nodes in a tree of height H is 2^(H+1) - 1 . 2^(4+1) - 1 = 2^5 - 1 = 32 - 1 = 31 ."
     },
     {
       "id": "dsa-q111",
@@ -1893,10 +1893,10 @@
         "A": "Pre-order",
         "B": "In-order",
         "C": "Post-order",
-        "D": "Level-order In-order traversal visits nodes in the order: Left Subtree (smaller), Root (middle), Right"
+        "D": "Level-order"
       },
       "correctAnswer": "B",
-      "explanation": "Subtree (larger). By definition, this yields sorted results for a BST."
+      "explanation": "In-order traversal visits nodes in the order: Left Subtree (smaller), Root (middle), Right Subtree (larger). By definition, this yields sorted results for a BST."
     },
     {
       "id": "dsa-q112",
@@ -1910,10 +1910,10 @@
         "A": "5",
         "B": "7",
         "C": "15",
-        "D": "12 1. 10 is Root. 2. 5 < 10 (Left of 10). 3. 15 > 10 (Right of 10). Node 15 becomes the"
+        "D": "12"
       },
       "correctAnswer": "C",
-      "explanation": "immediate right child of 10."
+      "explanation": "1. 10 is Root. 2. 5 < 10 (Left of 10). 3. 15 > 10 (Right of 10). Node 15 becomes the immediate right child of 10."
     },
     {
       "id": "dsa-q113",
@@ -1927,10 +1927,10 @@
         "A": "Height(Left) + Height(Right)",
         "B": "Height(Left) - Height(Right)",
         "C": "Number of children",
-        "D": "Depth of the node The balance factor is the difference between the heights of the left and right subtrees. In"
+        "D": "Depth of the node"
       },
       "correctAnswer": "B",
-      "explanation": "an AVL tree, this value must be -1, 0, or 1 for every node."
+      "explanation": "The balance factor is the difference between the heights of the left and right subtrees. In an AVL tree, this value must be -1, 0, or 1 for every node."
     },
     {
       "id": "dsa-q114",
@@ -1944,10 +1944,10 @@
         "A": "A",
         "B": "B",
         "C": "C",
-        "D": "Cannot be determined In Pre-order traversal (Root Left Right), the"
+        "D": "Cannot be determined"
       },
       "correctAnswer": "A",
-      "explanation": "first node visited is always the Root. Therefore, 'A' is the root."
+      "explanation": "In Pre-order traversal (Root Left Right), the first node visited is always the Root. Therefore, 'A' is the root."
     },
     {
       "id": "dsa-q115",
@@ -1961,10 +1961,10 @@
         "A": "O(1)",
         "B": "O(log N)",
         "C": "O(N)",
-        "D": "O(N log N) In a skewed tree, you have to visit every single node one by one to find the target (or"
+        "D": "O(N log N)"
       },
       "correctAnswer": "C",
-      "explanation": "confirm it's missing), effectively turning the tree into a linked list."
+      "explanation": "In a skewed tree, you have to visit every single node one by one to find the target (or confirm it's missing), effectively turning the tree into a linked list."
     },
     {
       "id": "dsa-q116",
@@ -2012,10 +2012,10 @@
         "A": "Left Rotation (RR)",
         "B": "Right Rotation (LL) or Double Rotation (LR)",
         "C": "No rotation needed",
-        "D": "Delete the node The balance factor is"
+        "D": "Delete the node"
       },
       "correctAnswer": "B",
-      "explanation": "3 - 1 = 2 . Since it is > 1 and the left side is heavier, a Right- leaning rotation (LL or LR) is required to pull the left side up."
+      "explanation": "The balance factor is 3 - 1 = 2 . Since it is > 1 and the left side is heavier, a Right- leaning rotation (LL or LR) is required to pull the left side up."
     },
     {
       "id": "dsa-q119",
@@ -2029,10 +2029,10 @@
         "A": "In-order",
         "B": "Post-order",
         "C": "Pre-order",
-        "D": "Level-order Level-order visits nodes level-by-level (Root, then Level 1, then Level 2). This is a"
+        "D": "Level-order"
       },
       "correctAnswer": "D",
-      "explanation": "Breadth-First approach, usually implemented using a Queue ."
+      "explanation": "Level-order visits nodes level-by-level (Root, then Level 1, then Level 2). This is a Breadth-First approach, usually implemented using a Queue ."
     },
     {
       "id": "dsa-q120",
@@ -2046,10 +2046,10 @@
         "A": "Pre-order",
         "B": "In-order",
         "C": "Post-order",
-        "D": "Level-order Post-order (Left Right Root) visits operands before their operators, which is the"
+        "D": "Level-order"
       },
       "correctAnswer": "C",
-      "explanation": "exact definition of Postfix notation (Reverse Polish Notation)."
+      "explanation": "Post-order (Left Right Root) visits operands before their operators, which is the exact definition of Postfix notation (Reverse Polish Notation)."
     },
     {
       "id": "dsa-q121",
@@ -2063,10 +2063,10 @@
         "A": "2",
         "B": "3",
         "C": "4",
-        "D": "15 Height of a complete tree is"
+        "D": "15"
       },
       "correctAnswer": "B",
-      "explanation": "floor(log2 N) . log2(15) is ~3.9. floor(3.9) = 3 . (Levels are 0, 1, 2, 3)."
+      "explanation": "Height of a complete tree is floor(log2 N) . log2(15) is ~3.9. floor(3.9) = 3 . (Levels are 0, 1, 2, 3)."
     },
     {
       "id": "dsa-q122",
@@ -2114,10 +2114,10 @@
         "A": "O(log N)",
         "B": "O(N)",
         "C": "O(N)",
-        "D": "O(1) Every traversal (In, Pre, Post, Level) must visit every single node exactly once."
+        "D": "O(1)"
       },
       "correctAnswer": "B",
-      "explanation": "Therefore, the time complexity is always linear, O(N) ."
+      "explanation": "Every traversal (In, Pre, Post, Level) must visit every single node exactly once. Therefore, the time complexity is always linear, O(N) ."
     },
     {
       "id": "dsa-q125",
@@ -2131,10 +2131,10 @@
         "A": "i + 1",
         "B": "2 * i",
         "C": "2 * i + 1",
-        "D": "i / 2 This is the standard array representation of heaps/complete trees. Left child is at"
+        "D": "i / 2"
       },
       "correctAnswer": "B",
-      "explanation": "2i , Right child at 2i + 1 , and Parent at floor(i/2) ."
+      "explanation": "This is the standard array representation of heaps/complete trees. Left child is at 2i , Right child at 2i + 1 , and Parent at floor(i/2) ."
     },
     {
       "id": "dsa-q126",
@@ -2165,10 +2165,10 @@
         "A": "3",
         "B": "4",
         "C": "7",
-        "D": "15 Formula: N(H) = N(H-1) + N(H-2) + 1"
+        "D": "15"
       },
       "correctAnswer": "C",
-      "explanation": ". N(0)=1, N(1)=2, N(2)=4, N(3)= 4 + 2 + 1 = 7."
+      "explanation": "Formula: N(H) = N(H-1) + N(H-2) + 1 . N(0)=1, N(1)=2, N(2)=4, N(3)= 4 + 2 + 1 = 7."
     },
     {
       "id": "dsa-q128",
@@ -2199,10 +2199,10 @@
         "A": "Linked List",
         "B": "Multi-way Tree (each node has an array of children for each letter of the alphabet)",
         "C": "Stack",
-        "D": "Binary Search Tree Tries are used for auto-complete and dictionary searches. Each node represents a"
+        "D": "Binary Search Tree"
       },
       "correctAnswer": "B",
-      "explanation": "character and points to possible next characters."
+      "explanation": "Tries are used for auto-complete and dictionary searches. Each node represents a character and points to possible next characters."
     },
     {
       "id": "dsa-q130",
@@ -2216,10 +2216,10 @@
         "A": "Stack",
         "B": "Queue",
         "C": "Priority Queue",
-        "D": "Hash Map BFS explores neighbors layer-by-layer. A Queue ensures that the nodes discovered first"
+        "D": "Hash Map"
       },
       "correctAnswer": "B",
-      "explanation": "are processed first (First-In-First-Out)."
+      "explanation": "BFS explores neighbors layer-by-layer. A Queue ensures that the nodes discovered first are processed first (First-In-First-Out)."
     },
     {
       "id": "dsa-q131",
@@ -2233,10 +2233,10 @@
         "A": "Adjacency Matrix",
         "B": "Adjacency List",
         "C": "Incidence Matrix",
-        "D": "2D Integer Array This is a \"Sparse Graph.\" An Adjacency Matrix would require (10^9)^2 entries (mostly"
+        "D": "2D Integer Array"
       },
       "correctAnswer": "B",
-      "explanation": "zeros), which is impossible to store. An Adjacency List only stores the actual connections (edges)."
+      "explanation": "This is a \"Sparse Graph.\" An Adjacency Matrix would require (10^9)^2 entries (mostly zeros), which is impossible to store. An Adjacency List only stores the actual connections (edges)."
     },
     {
       "id": "dsa-q132",
@@ -2250,10 +2250,10 @@
         "A": "O(V)",
         "B": "O(E)",
         "C": "O(V + E)",
-        "D": "O(V * E) DFS visits every vertex once and checks every edge once. In an adjacency list, this"
+        "D": "O(V * E)"
       },
       "correctAnswer": "C",
-      "explanation": "results in Linear time complexity relative to the size of the graph."
+      "explanation": "DFS visits every vertex once and checks every edge once. In an adjacency list, this results in Linear time complexity relative to the size of the graph."
     },
     {
       "id": "dsa-q133",
@@ -2267,10 +2267,10 @@
         "A": "A Tree Edge",
         "B": "A Forward Edge",
         "C": "A Cycle (Back Edge)",
-        "D": "A Shortest Path If a node points back to an ancestor currently being processed (in the recursion stack), a"
+        "D": "A Shortest Path"
       },
       "correctAnswer": "C",
-      "explanation": "cycle exists. This is called a \"Back Edge.\""
+      "explanation": "If a node points back to an ancestor currently being processed (in the recursion stack), a cycle exists. This is called a \"Back Edge.\""
     },
     {
       "id": "dsa-q134",
@@ -2284,10 +2284,10 @@
         "A": "Dijkstra's Algorithm",
         "B": "Bellman-Ford Algorithm",
         "C": "Prim's Algorithm",
-        "D": "Kruskal's Algorithm Dijkstra fails with negative weights. Bellman-Ford can handle them by \"relaxing\" edges"
+        "D": "Kruskal's Algorithm"
       },
       "correctAnswer": "B",
-      "explanation": "V-1 times, and it can also detect if a negative weight cycle exists."
+      "explanation": "Dijkstra fails with negative weights. Bellman-Ford can handle them by \"relaxing\" edges V-1 times, and it can also detect if a negative weight cycle exists."
     },
     {
       "id": "dsa-q135",
@@ -2301,10 +2301,10 @@
         "A": "n",
         "B": "n",
         "C": "n(n-1) / 2",
-        "D": "2n In a complete graph, every node is connected to every other node. For n nodes, the total"
+        "D": "2n"
       },
       "correctAnswer": "C",
-      "explanation": "unique pairs are \\binom{n}{2} = \\frac{n(n-1)}{2}."
+      "explanation": "In a complete graph, every node is connected to every other node. For n nodes, the total unique pairs are \\binom{n}{2} = \\frac{n(n-1)}{2}."
     },
     {
       "id": "dsa-q136",
@@ -2318,10 +2318,10 @@
         "A": "BFS",
         "B": "Dijkstra's Algorithm (often with A* optimization)",
         "C": "Floyd-Warshall",
-        "D": "DFS Dijkstra is the standard for Single-Source Shortest Path in weighted graphs with non-"
+        "D": "DFS"
       },
       "correctAnswer": "B",
-      "explanation": "negative weights. BFS only works for unweighted graphs."
+      "explanation": "Dijkstra is the standard for Single-Source Shortest Path in weighted graphs with non- negative weights. BFS only works for unweighted graphs."
     },
     {
       "id": "dsa-q137",
@@ -2369,10 +2369,10 @@
         "A": "Iterate through the whole matrix.",
         "B": "if (adj[3] == adj[5])",
         "C": "if (adj[3][5] == 1)",
-        "D": "if (adj.list.contains(5)) Adjacency matrices provide O(1) edge lookups. You simply access the cell at row 3 and"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "column 5."
+      "explanation": "if (adj.list.contains(5)) Adjacency matrices provide O(1) edge lookups. You simply access the cell at row 3 and column 5."
     },
     {
       "id": "dsa-q140",
@@ -2420,10 +2420,10 @@
         "A": "O(V + E)",
         "B": "O(E log V)",
         "C": "O(V)",
-        "D": "O(V) Floyd-Warshall uses three nested loops to compare every pair of vertices (i, j) through"
+        "D": "O(V)"
       },
       "correctAnswer": "C",
-      "explanation": "every possible intermediate vertex k. This results in O(V^3)."
+      "explanation": "Floyd-Warshall uses three nested loops to compare every pair of vertices (i, j) through every possible intermediate vertex k. This results in O(V^3)."
     },
     {
       "id": "dsa-q143",
@@ -2488,10 +2488,10 @@
         "A": "25",
         "B": "5",
         "C": "1",
-        "D": "0 For an unweighted graph, an adjacency matrix contains only 0 (no edge) or 1 (edge"
+        "D": "0"
       },
       "correctAnswer": "C",
-      "explanation": "exists)."
+      "explanation": "For an unweighted graph, an adjacency matrix contains only 0 (no edge) or 1 (edge exists)."
     },
     {
       "id": "dsa-q147",
@@ -2505,10 +2505,10 @@
         "A": "Shortest Path",
         "B": "Minimum Spanning Tree (MST)",
         "C": "Strongly Connected Components",
-        "D": "Maximum Flow An MST connects all nodes with the minimum total edge weight without any cycles. It is"
+        "D": "Maximum Flow"
       },
       "correctAnswer": "B",
-      "explanation": "the perfect model for physical infrastructure networks."
+      "explanation": "An MST connects all nodes with the minimum total edge weight without any cycles. It is the perfect model for physical infrastructure networks."
     },
     {
       "id": "dsa-q148",
@@ -2539,10 +2539,10 @@
         "A": "A-B",
         "B": "B-C",
         "C": "A-C",
-        "D": "All at once Kruskal is greedy based on edge weights. It sorts all edges and picks the smallest first"
+        "D": "All at once"
       },
       "correctAnswer": "C",
-      "explanation": "(A-C with weight 2)."
+      "explanation": "Kruskal is greedy based on edge weights. It sorts all edges and picks the smallest first (A-C with weight 2)."
     },
     {
       "id": "dsa-q150",
@@ -2556,10 +2556,10 @@
         "A": "Dijkstra's",
         "B": "Tarjan's or Kosaraju's Algorithm",
         "C": "Kruskal's",
-        "D": "BFS Tarjan's and Kosaraju's algorithms use DFS to identify groups of nodes where every"
+        "D": "BFS"
       },
       "correctAnswer": "B",
-      "explanation": "node in the group can reach every other node in the same group."
+      "explanation": "Tarjan's and Kosaraju's algorithms use DFS to identify groups of nodes where every node in the group can reach every other node in the same group."
     },
     {
       "id": "dsa-q151",
@@ -2573,10 +2573,10 @@
         "A": "O(V)",
         "B": "O(V)",
         "C": "O(V + E)",
-        "D": "O(E) A matrix requires a V \\times V grid, which is V^2 memory locations, regardless of how"
+        "D": "O(E)"
       },
       "correctAnswer": "B",
-      "explanation": "many edges exist."
+      "explanation": "A matrix requires a V \\times V grid, which is V^2 memory locations, regardless of how many edges exist."
     },
     {
       "id": "dsa-q152",
@@ -2624,10 +2624,10 @@
         "A": "Shortest Path",
         "B": "Minimum Spanning Tree",
         "C": "Hamiltonian Path (Visiting every vertex exactly once)",
-        "D": "Topological Sort While finding the shortest path is easy (O(V^2) or O(E \\log V)), finding a path that visits"
+        "D": "Topological Sort"
       },
       "correctAnswer": "C",
-      "explanation": "every node exactly once is a famous hard problem with no known polynomial-time solution."
+      "explanation": "While finding the shortest path is easy (O(V^2) or O(E \\log V)), finding a path that visits every node exactly once is a famous hard problem with no known polynomial-time solution."
     },
     {
       "id": "dsa-q155",
@@ -2641,10 +2641,10 @@
         "A": "Dynamic Programming",
         "B": "Backtracking",
         "C": "Greedy Algorithm",
-        "D": "Divide and Conquer Greedy algorithms are \"shortsighted.\" They pick the best local option. This works for"
+        "D": "Divide and Conquer"
       },
       "correctAnswer": "C",
-      "explanation": "problems like Huffman Coding or Dijkstra's, but fails for others like the 0/1 Knapsack."
+      "explanation": "Greedy algorithms are \"shortsighted.\" They pick the best local option. This works for problems like Huffman Coding or Dijkstra's, but fails for others like the 0/1 Knapsack."
     },
     {
       "id": "dsa-q156",
@@ -2658,10 +2658,10 @@
         "A": "Greedy Algorithm",
         "B": "Dynamic Programming",
         "C": "Divide and Conquer",
-        "D": "Interpolation The Greedy approach works for the *Fractional* Knapsack but fails for *0/1* because"
+        "D": "Interpolation"
       },
       "correctAnswer": "B",
-      "explanation": "picking the most valuable item first might prevent you from fitting a better combination of smaller items. DP explores all combinations efficiently."
+      "explanation": "The Greedy approach works for the *Fractional* Knapsack but fails for *0/1* because picking the most valuable item first might prevent you from fitting a better combination of smaller items. DP explores all combinations efficiently."
     },
     {
       "id": "dsa-q157",
@@ -2692,10 +2692,10 @@
         "A": "O(N)",
         "B": "O(N log N)",
         "C": "O(N)",
-        "D": "O(2^N) Without caching, every call branches into two more calls. The total number of calls grows"
+        "D": "O(2^N)"
       },
       "correctAnswer": "D",
-      "explanation": "exponentially, making it extremely inefficient for even N=50."
+      "explanation": "Without caching, every call branches into two more calls. The total number of calls grows exponentially, making it extremely inefficient for even N=50."
     },
     {
       "id": "dsa-q159",
@@ -2743,10 +2743,10 @@
         "A": "Greedy",
         "B": "Binary Search",
         "C": "Backtracking",
-        "D": "Hashing Generating permutations requires exploring every possible order. Backtracking allows"
+        "D": "Hashing"
       },
       "correctAnswer": "C",
-      "explanation": "you to swap characters and \"undo\" the swap to explore the next branch of the permutation tree."
+      "explanation": "Generating permutations requires exploring every possible order. Backtracking allows you to swap characters and \"undo\" the swap to explore the next branch of the permutation tree."
     },
     {
       "id": "dsa-q162",
@@ -2760,10 +2760,10 @@
         "A": "Greedy",
         "B": "Dynamic Programming",
         "C": "Backtracking",
-        "D": "Randomized Both are greedy: Kruskal picks the overall smallest edge, and Prim picks the smallest"
+        "D": "Randomized"
       },
       "correctAnswer": "A",
-      "explanation": "edge connected to the current tree."
+      "explanation": "Both are greedy: Kruskal picks the overall smallest edge, and Prim picks the smallest edge connected to the current tree."
     },
     {
       "id": "dsa-q163",
@@ -2811,10 +2811,10 @@
         "A": "Divide and Conquer",
         "B": "Backtracking",
         "C": "Tabulation (DP)",
-        "D": "Linear Search LCS is a classic DP problem. Using a 2D table to build the solution from base cases is"
+        "D": "Linear Search"
       },
       "correctAnswer": "C",
-      "explanation": "the Tabulation approach."
+      "explanation": "LCS is a classic DP problem. Using a 2D table to build the solution from base cases is the Tabulation approach."
     },
     {
       "id": "dsa-q166",
@@ -2828,10 +2828,10 @@
         "A": "Greedy",
         "B": "Backtracking (or Brute Force)",
         "C": "Binary Search",
-        "D": "Interpolation TSP is NP-Hard. To find the *absolute* shortest path, you must check all permutations,"
+        "D": "Interpolation"
       },
       "correctAnswer": "B",
-      "explanation": "which requires Backtracking. (Greedy only finds a \"good enough\" path)."
+      "explanation": "TSP is NP-Hard. To find the *absolute* shortest path, you must check all permutations, which requires Backtracking. (Greedy only finds a \"good enough\" path)."
     },
     {
       "id": "dsa-q167",
@@ -2845,10 +2845,10 @@
         "A": "Greedy",
         "B": "Dynamic Programming",
         "C": "Divide and Conquer",
-        "D": "Backtracking Strassen's algorithm divides matrices into sub-matrices and uses clever math to reduce"
+        "D": "Backtracking"
       },
       "correctAnswer": "C",
-      "explanation": "the number of recursive multiplications required."
+      "explanation": "Strassen's algorithm divides matrices into sub-matrices and uses clever math to reduce the number of recursive multiplications required."
     },
     {
       "id": "dsa-q168",
@@ -2879,10 +2879,10 @@
         "A": "O(N + W)",
         "B": "O(N * W)",
         "C": "O(N)",
-        "D": "O(1) The space complexity is determined by the size of the table used to store the sub-"
+        "D": "O(1)"
       },
       "correctAnswer": "B",
-      "explanation": "problem results."
+      "explanation": "The space complexity is determined by the size of the table used to store the sub- problem results."
     },
     {
       "id": "dsa-q170",
@@ -2913,10 +2913,10 @@
         "A": "Backtracking",
         "B": "Dynamic Programming",
         "C": "Greedy",
-        "D": "Divide and Conquer Huffman coding is greedy: it always picks the two nodes with the lowest frequencies and"
+        "D": "Divide and Conquer"
       },
       "correctAnswer": "C",
-      "explanation": "combines them into a new node."
+      "explanation": "Huffman coding is greedy: it always picks the two nodes with the lowest frequencies and combines them into a new node."
     },
     {
       "id": "dsa-q172",
@@ -2981,10 +2981,10 @@
         "A": "O(N)",
         "B": "O(N log N)",
         "C": "O(N)",
-        "D": "O(log N) The brute force is O(N^2). A divide and conquer approach (splitting the plane) achieves"
+        "D": "O(log N)"
       },
       "correctAnswer": "B",
-      "explanation": "O(N \\log N), similar to Merge Sort."
+      "explanation": "The brute force is O(N^2). A divide and conquer approach (splitting the plane) achieves O(N \\log N), similar to Merge Sort."
     },
     {
       "id": "dsa-q176",
@@ -3032,10 +3032,10 @@
         "A": "Hash Map",
         "B": "Balanced BST (AVL)",
         "C": "Trie (Prefix Tree)",
-        "D": "Linked List Tries are optimized for prefix matching. By following the path of the prefix, you"
+        "D": "Linked List"
       },
       "correctAnswer": "C",
-      "explanation": "immediately arrive at the root of all words containing that prefix."
+      "explanation": "Tries are optimized for prefix matching. By following the path of the prefix, you immediately arrive at the root of all words containing that prefix."
     },
     {
       "id": "dsa-q179",
@@ -3066,10 +3066,10 @@
         "A": "2i",
         "B": "2i + 1",
         "C": "2i + 2",
-        "D": "i / 2 In a 0-indexed array: Left Child ="
+        "D": "i / 2"
       },
       "correctAnswer": "C",
-      "explanation": "2i + 1 , Right Child = 2i + 2 , Parent = (i - 1) / 2 ."
+      "explanation": "In a 0-indexed array: Left Child = 2i + 1 , Right Child = 2i + 2 , Parent = (i - 1) / 2 ."
     },
     {
       "id": "dsa-q181",
@@ -3083,10 +3083,10 @@
         "A": "O(1)",
         "B": "O(log N)",
         "C": "O(N)",
-        "D": "O(N log N) Removing the root takes"
+        "D": "O(N log N)"
       },
       "correctAnswer": "B",
-      "explanation": "O(1) , but the heap must then \"Heapify\" (bubble down the new root) to restore the heap property, which takes O(log N) ."
+      "explanation": "Removing the root takes O(1) , but the heap must then \"Heapify\" (bubble down the new root) to restore the heap property, which takes O(log N) ."
     },
     {
       "id": "dsa-q182",
@@ -3100,10 +3100,10 @@
         "A": "Simple Array",
         "B": "Hash Table",
         "C": "Segment Tree",
-        "D": "Stack A Segment Tree allows both updates and range queries in"
+        "D": "Stack"
       },
       "correctAnswer": "C",
-      "explanation": "O(log N) , making it ideal for dynamic range problems. A simple array would take O(N) per query."
+      "explanation": "A Segment Tree allows both updates and range queries in O(log N) , making it ideal for dynamic range problems. A simple array would take O(N) per query."
     },
     {
       "id": "dsa-q183",
@@ -3151,10 +3151,10 @@
         "A": "O(log N)",
         "B": "O(N)",
         "C": "O(N log N)",
-        "D": "O(N) While inserting elements one by one is"
+        "D": "O(N)"
       },
       "correctAnswer": "B",
-      "explanation": "O(N log N) , the specialized bottom-up build- heap algorithm is mathematically proven to be O(N) ."
+      "explanation": "While inserting elements one by one is O(N log N) , the specialized bottom-up build- heap algorithm is mathematically proven to be O(N) ."
     },
     {
       "id": "dsa-q186",
@@ -3168,10 +3168,10 @@
         "A": "Priority Queue",
         "B": "AVL Tree",
         "C": "Disjoint Set Union (DSU)",
-        "D": "Adjacency Matrix Kruskal's uses DSU to keep track of connected components. If"
+        "D": "Adjacency Matrix"
       },
       "correctAnswer": "C",
-      "explanation": "Find(u) == Find(v) , then u and v are already in the same component, and adding edge (u, v) would create a cycle."
+      "explanation": "Kruskal's uses DSU to keep track of connected components. If Find(u) == Find(v) , then u and v are already in the same component, and adding edge (u, v) would create a cycle."
     },
     {
       "id": "dsa-q187",
@@ -3202,10 +3202,10 @@
         "A": "4",
         "B": "3",
         "C": "2",
-        "D": "6 Formula: (i - 1) / 2 ."
+        "D": "6"
       },
       "correctAnswer": "B",
-      "explanation": "(7 - 1) / 2 = 6 / 2 = 3 ."
+      "explanation": "Formula: (i - 1) / 2 . (7 - 1) / 2 = 6 / 2 = 3 ."
     },
     {
       "id": "dsa-q189",
@@ -3219,10 +3219,10 @@
         "A": "O(log N)",
         "B": "O(N)",
         "C": "O(L)",
-        "D": "O(1) Search time in a Trie depends only on the length of the string being searched, not the"
+        "D": "O(1)"
       },
       "correctAnswer": "C",
-      "explanation": "number of strings stored in the Trie."
+      "explanation": "Search time in a Trie depends only on the length of the string being searched, not the number of strings stored in the Trie."
     },
     {
       "id": "dsa-q190",
@@ -3253,10 +3253,10 @@
         "A": "Trie",
         "B": "Fenwick Tree (Binary Indexed Tree)",
         "C": "Max-Heap",
-        "D": "Doubly Linked List Fenwick Trees provide"
+        "D": "Doubly Linked List"
       },
       "correctAnswer": "B",
-      "explanation": "O(log N) updates and prefix sums like Segment Trees but use exactly N space (the same as the original array) and are easier to implement."
+      "explanation": "Fenwick Trees provide O(log N) updates and prefix sums like Segment Trees but use exactly N space (the same as the original array) and are easier to implement."
     },
     {
       "id": "dsa-q192",
@@ -3287,10 +3287,10 @@
         "A": "[0, 0, 1, 2, 3]",
         "B": "[0, 0, 1, 2, 0]",
         "C": "[0, 1, 0, 1, 0]",
-        "D": "[0, 0, 1, 0, 0] 'A': 0 'AB': no pref=suff, 0"
+        "D": "[0, 0, 1, 0, 0]"
       },
       "correctAnswer": "B",
-      "explanation": "'ABA': pref 'A', suff 'A', 1 'ABAB': pref 'AB', suff 'AB', 2 'ABABC': no pref=suff, 0."
+      "explanation": "'A': 0 'AB': no pref=suff, 0 'ABA': pref 'A', suff 'A', 1 'ABAB': pref 'AB', suff 'AB', 2 'ABABC': no pref=suff, 0."
     },
     {
       "id": "dsa-q194",
@@ -3304,10 +3304,10 @@
         "A": "Naive Search",
         "B": "KMP",
         "C": "Boyer-Moore",
-        "D": "Rabin-Karp Boyer-Moore is the industry standard for large-scale text search. Its \"Bad Character\""
+        "D": "Rabin-Karp"
       },
       "correctAnswer": "C",
-      "explanation": "heuristic allows it to skip many characters, often resulting in sub-linear performance in practice."
+      "explanation": "Boyer-Moore is the industry standard for large-scale text search. Its \"Bad Character\" heuristic allows it to skip many characters, often resulting in sub-linear performance in practice."
     },
     {
       "id": "dsa-q195",
@@ -3321,10 +3321,10 @@
         "A": "Dynamic Programming",
         "B": "Rolling Hash",
         "C": "Bitmasking",
-        "D": "Recursion Rabin-Karp calculates the hash of the pattern once. It then calculates the hash of a"
+        "D": "Recursion"
       },
       "correctAnswer": "B",
-      "explanation": "window in the text. As the window slides, it \"rolls\" the hash by removing the leading character and adding the trailing one in O(1) time."
+      "explanation": "Rabin-Karp calculates the hash of the pattern once. It then calculates the hash of a window in the text. As the window slides, it \"rolls\" the hash by removing the leading character and adding the trailing one in O(1) time."
     },
     {
       "id": "dsa-q196",
@@ -3355,10 +3355,10 @@
         "A": "O(N + M)",
         "B": "O(N log M)",
         "C": "O(N * M)",
-        "D": "O(M) Worst case occurs if the hash function is poor and results in a collision at every single"
+        "D": "O(M)"
       },
       "correctAnswer": "C",
-      "explanation": "window (e.g., searching \"aaaaa\" in \"aaaaaaaa\"). Every window would then require a full string comparison."
+      "explanation": "Worst case occurs if the hash function is poor and results in a collision at every single window (e.g., searching \"aaaaa\" in \"aaaaaaaa\"). Every window would then require a full string comparison."
     },
     {
       "id": "dsa-q198",
@@ -3372,10 +3372,10 @@
         "A": "KMP",
         "B": "Aho-Corasick",
         "C": "Boyer-Moore",
-        "D": "Z-Algorithm Aho-Corasick builds a finite automaton (similar to a Trie with failure links) to find all"
+        "D": "Z-Algorithm"
       },
       "correctAnswer": "B",
-      "explanation": "occurrences of multiple patterns in a single pass of the text."
+      "explanation": "Aho-Corasick builds a finite automaton (similar to a Trie with failure links) to find all occurrences of multiple patterns in a single pass of the text."
     },
     {
       "id": "dsa-q199",
@@ -3389,10 +3389,10 @@
         "A": "3",
         "B": "5",
         "C": "9",
-        "D": "15 There are 3 possible starting positions. At each position, the algorithm checks characters"
+        "D": "15"
       },
       "correctAnswer": "C",
-      "explanation": "until failure. Pos 0: 'A'=='A', 'A'=='A', 'A'=='A' (3) Pos 1: 'A'=='A', 'A'=='A', 'A'=='A' (3) Pos 2: 'A'=='A', 'A'=='A', 'A'=='A' (3). Total = 9."
+      "explanation": "There are 3 possible starting positions. At each position, the algorithm checks characters until failure. Pos 0: 'A'=='A', 'A'=='A', 'A'=='A' (3) Pos 1: 'A'=='A', 'A'=='A', 'A'=='A' (3) Pos 2: 'A'=='A', 'A'=='A', 'A'=='A' (3). Total = 9."
     },
     {
       "id": "dsa-q200",
@@ -3423,10 +3423,10 @@
         "A": "0",
         "B": "1",
         "C": "2",
-        "D": "3 The prefix is \"aba\" . The substring starting at index 4 is"
+        "D": "3"
       },
       "correctAnswer": "D",
-      "explanation": "\"aba\" . Since they match and have length 3, Z[4] = 3 ."
+      "explanation": "The prefix is \"aba\" . The substring starting at index 4 is \"aba\" . Since they match and have length 3, Z[4] = 3 ."
     },
     {
       "id": "dsa-q202",
@@ -3440,10 +3440,10 @@
         "A": "Segment Tree",
         "B": "Suffix Tree",
         "C": "Heap",
-        "D": "Disjoint Set A Suffix Tree is a powerful tool. Once built for a text of length N (in O(N) time), you can"
+        "D": "Disjoint Set"
       },
       "correctAnswer": "B",
-      "explanation": "check if any pattern of length M exists in only O(M) time."
+      "explanation": "A Suffix Tree is a powerful tool. Once built for a text of length N (in O(N) time), you can check if any pattern of length M exists in only O(M) time."
     },
     {
       "id": "dsa-q203",
@@ -3457,10 +3457,10 @@
         "A": "Naive Search",
         "B": "KMP",
         "C": "Boyer-Moore",
-        "D": "Z-Algorithm Boyer-Moore's strength is its skip distance, which is limited by the pattern length. For"
+        "D": "Z-Algorithm"
       },
       "correctAnswer": "C",
-      "explanation": "very short patterns, the overhead of its precomputation makes it less efficient than KMP or even Naive search."
+      "explanation": "Boyer-Moore's strength is its skip distance, which is limited by the pattern length. For very short patterns, the overhead of its precomputation makes it less efficient than KMP or even Naive search."
     },
     {
       "id": "dsa-q204",
@@ -3474,10 +3474,10 @@
         "A": "O(1)",
         "B": "O(M) (where M is pattern length)",
         "C": "O(N)",
-        "D": "O(N + M) KMP requires extra space to store the LPS array, which has a size equal to the length of"
+        "D": "O(N + M)"
       },
       "correctAnswer": "B",
-      "explanation": "the pattern being searched."
+      "explanation": "KMP requires extra space to store the LPS array, which has a size equal to the length of the pattern being searched."
     },
     {
       "id": "dsa-q205",
@@ -3491,10 +3491,10 @@
         "A": "1",
         "B": "2",
         "C": "3",
-        "D": "5 1. kitten sitten (substitute k with s)"
+        "D": "5"
       },
       "correctAnswer": "C",
-      "explanation": "2. sitten sittin (substitute e with i) 3. sittin sitting (insert g). Total operations = 3."
+      "explanation": "1. kitten sitten (substitute k with s) 2. sitten sittin (substitute e with i) 3. sittin sitting (insert g). Total operations = 3."
     },
     {
       "id": "dsa-q206",
@@ -3508,10 +3508,10 @@
         "A": "Brute Force nested loops (O(N^4))",
         "B": "Rabin-Karp",
         "C": "Suffix Tree or Dynamic Programming (O(N*M))",
-        "D": "Binary Search Suffix trees allow finding the longest common substring in linear time O(N+M), which is"
+        "D": "Binary Search"
       },
       "correctAnswer": "C",
-      "explanation": "essential for processing large genomic datasets."
+      "explanation": "Suffix trees allow finding the longest common substring in linear time O(N+M), which is essential for processing large genomic datasets."
     },
     {
       "id": "dsa-q207",
@@ -3559,10 +3559,10 @@
         "A": "26",
         "B": "256",
         "C": "2",
-        "D": "1 Alphabet size is the number of unique symbols. For binary, the symbols are {0, 1}, so ="
+        "D": "1"
       },
       "correctAnswer": "C",
-      "explanation": "2."
+      "explanation": "Alphabet size is the number of unique symbols. For binary, the symbols are {0, 1}, so = 2."
     },
     {
       "id": "dsa-q210",
@@ -3576,10 +3576,10 @@
         "A": "O(N)",
         "B": "O(N log N)",
         "C": "O(N)",
-        "D": "O(N log N) While simple algorithms take O(N^2 \\log N), advanced algorithms (like SA-IS) can build a"
+        "D": "O(N log N)"
       },
       "correctAnswer": "C",
-      "explanation": "suffix array in linear O(N) time."
+      "explanation": "While simple algorithms take O(N^2 \\log N), advanced algorithms (like SA-IS) can build a suffix array in linear O(N) time."
     },
     {
       "id": "dsa-q211",
@@ -3661,10 +3661,10 @@
         "A": "(N)",
         "B": "(N)",
         "C": "(N log N)",
-        "D": "(1) Information theory proves that a decision tree for sorting N elements must have a height"
+        "D": "(1)"
       },
       "correctAnswer": "C",
-      "explanation": "of at least \\log(N!), which simplifies to N \\log N. You cannot sort by comparison faster than this."
+      "explanation": "Information theory proves that a decision tree for sorting N elements must have a height of at least \\log(N!), which simplifies to N \\log N. You cannot sort by comparison faster than this."
     },
     {
       "id": "dsa-q216",
@@ -3695,10 +3695,10 @@
         "A": "O(1)",
         "B": "O(log N)",
         "C": "O(N)",
-        "D": "O(2^N) Even if the function only returns an integer, each recursive call adds a frame to the"
+        "D": "O(2^N)"
       },
       "correctAnswer": "C",
-      "explanation": "system stack. For a depth of N, N frames are stored, resulting in linear space complexity."
+      "explanation": "Even if the function only returns an integer, each recursive call adds a frame to the system stack. For a depth of N, N frames are stored, resulting in linear space complexity."
     },
     {
       "id": "dsa-q218",
@@ -3729,10 +3729,10 @@
         "A": "1.1 seconds",
         "B": "2 seconds",
         "C": "11 seconds",
-        "D": "110 seconds 11! = 11 \\times 10!. The work increases by a factor of N+1. Since 10! took 1 second, 11!"
+        "D": "110 seconds"
       },
       "correctAnswer": "C",
-      "explanation": "takes 11 seconds."
+      "explanation": "11! = 11 \\times 10!. The work increases by a factor of N+1. Since 10! took 1 second, 11! takes 11 seconds."
     },
     {
       "id": "dsa-q220",
@@ -3746,10 +3746,10 @@
         "A": "Memoization",
         "B": "Pruning",
         "C": "Hashing",
-        "D": "Loop Unrolling Pruning \"cuts\" branches of the search tree that are guaranteed to fail, preventing the"
+        "D": "Loop Unrolling"
       },
       "correctAnswer": "B",
-      "explanation": "algorithm from wasting time on invalid solutions."
+      "explanation": "Pruning \"cuts\" branches of the search tree that are guaranteed to fail, preventing the algorithm from wasting time on invalid solutions."
     },
     {
       "id": "dsa-q221",
@@ -3763,10 +3763,10 @@
         "A": "O(2^N)",
         "B": "O(N^k) where k is a constant.",
         "C": "O(\\log N) only.",
-        "D": "O(N!) Polynomial time means the input size N is the base, and it is raised to a fixed power"
+        "D": "O(N!)"
       },
       "correctAnswer": "B",
-      "explanation": "(e.g., N^1, N^2, N^3). This is considered \"efficient\" compared to exponential time where N is the exponent."
+      "explanation": "Polynomial time means the input size N is the base, and it is raised to a fixed power (e.g., N^1, N^2, N^3). This is considered \"efficient\" compared to exponential time where N is the exponent."
     },
     {
       "id": "dsa-q222",
@@ -3814,10 +3814,10 @@
         "A": "10 times",
         "B": "100 times",
         "C": "2 times",
-        "D": "1000 times 1000^3 = 1,000,000,000."
+        "D": "1000 times"
       },
       "correctAnswer": "B",
-      "explanation": "1000^2 \\log(1000) \\approx 1,000,000 \\times 10 = 10,000,000. 1 Billion / 10 Million = 100."
+      "explanation": "1000^3 = 1,000,000,000. 1000^2 \\log(1000) \\approx 1,000,000 \\times 10 = 10,000,000. 1 Billion / 10 Million = 100."
     },
     {
       "id": "dsa-q225",
@@ -3848,10 +3848,10 @@
         "A": "Time Complexity",
         "B": "Space Complexity",
         "C": "Big-O Upper Bound",
-        "D": "Code Readability An array of booleans often uses 1 byte per boolean. A bitset uses 1 bit. This reduces the"
+        "D": "Code Readability"
       },
       "correctAnswer": "B",
-      "explanation": "memory usage by a factor of 8."
+      "explanation": "An array of booleans often uses 1 byte per boolean. A bitset uses 1 bit. This reduces the memory usage by a factor of 8."
     },
     {
       "id": "dsa-q227",

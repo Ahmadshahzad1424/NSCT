@@ -57,10 +57,10 @@
         "A": "Monolithic Kernel",
         "B": "Microkernel",
         "C": "Virtual Machine Monitor",
-        "D": "Layered Structure In a Monolithic kernel (like Linux), device drivers are part of the kernel itself. A crash in a driver"
+        "D": "Layered Structure"
       },
       "correctAnswer": "A",
-      "explanation": "typically causes a kernel panic, crashing the entire system."
+      "explanation": "In a Monolithic kernel (like Linux), device drivers are part of the kernel itself. A crash in a driver typically causes a kernel panic, crashing the entire system."
     },
     {
       "id": "operating-systems-q004",
@@ -125,10 +125,10 @@
         "A": "Microkernel",
         "B": "Monolithic",
         "C": "Layered",
-        "D": "Virtual Machine The layered approach offers a hierarchy. Layer 0 is hardware, Layer N is the user interface. It"
+        "D": "Virtual Machine"
       },
       "correctAnswer": "C",
-      "explanation": "simplifies debugging because you only need to verify one layer at a time. asm_debug.s MOV EAX, 1 ; System call for 'write' INT 0x80 ; Trigger software interrupt"
+      "explanation": "The layered approach offers a hierarchy. Layer 0 is hardware, Layer N is the user interface. It simplifies debugging because you only need to verify one layer at a time. asm_debug.s MOV EAX, 1 ; System call for 'write' INT 0x80 ; Trigger software interrupt"
     },
     {
       "id": "operating-systems-q008",
@@ -210,10 +210,10 @@
         "A": "Monolithic",
         "B": "Microkernel",
         "C": "Layered",
-        "D": "Bare Metal Microkernels move almost everything out of the kernel. If you want to add a new file system,"
+        "D": "Bare Metal"
       },
       "correctAnswer": "B",
-      "explanation": "you just write a new user-space process; you don't need to recompile the kernel."
+      "explanation": "Microkernels move almost everything out of the kernel. If you want to add a new file system, you just write a new user-space process; you don't need to recompile the kernel."
     },
     {
       "id": "operating-systems-q013",
@@ -278,10 +278,10 @@
         "A": "Monolithic",
         "B": "Microkernel",
         "C": "Layered",
-        "D": "Virtualized The code initializes all subsystems (drivers, file system, memory, scheduler) in a single"
+        "D": "Virtualized"
       },
       "correctAnswer": "A",
-      "explanation": "routine, suggesting they are all tightly integrated and managed by the central kernel (Monolithic)."
+      "explanation": "The code initializes all subsystems (drivers, file system, memory, scheduler) in a single routine, suggesting they are all tightly integrated and managed by the central kernel (Monolithic)."
     },
     {
       "id": "operating-systems-q017",
@@ -312,10 +312,10 @@
         "A": "Monolithic Kernel",
         "B": "Layered Architecture",
         "C": "Virtual Machine Monitor (VMM / Hypervisor)",
-        "D": "Simple Monitor A VMM creates multiple virtual environments (Virtual Machines), allowing each to run its own"
+        "D": "Simple Monitor"
       },
       "correctAnswer": "C",
-      "explanation": "guest OS independently on the same hardware."
+      "explanation": "A VMM creates multiple virtual environments (Virtual Machines), allowing each to run its own guest OS independently on the same hardware."
     },
     {
       "id": "operating-systems-q019",
@@ -380,10 +380,10 @@
         "A": "Monolithic",
         "B": "Microkernel",
         "C": "Layered",
-        "D": "Bare Metal In a microkernel, the OS services act like servers (e.g., File Server, Print Server) and"
+        "D": "Bare Metal"
       },
       "correctAnswer": "B",
-      "explanation": "applications act as clients. They talk via IPC, effectively mimicking a client-server relationship within the machine."
+      "explanation": "In a microkernel, the OS services act like servers (e.g., File Server, Print Server) and applications act as clients. They talk via IPC, effectively mimicking a client-server relationship within the machine."
     },
     {
       "id": "operating-systems-q023",
@@ -414,10 +414,10 @@
         "A": "Ready Running",
         "B": "Running Waiting",
         "C": "Waiting Running (directly)",
-        "D": "Running Ready When a process finishes waiting (e.g., I/O completes), it must go back to the \"Ready\" queue."
+        "D": "Running Ready"
       },
       "correctAnswer": "C",
-      "explanation": "The CPU scheduler then decides if/when it moves to the \"Running\" state."
+      "explanation": "When a process finishes waiting (e.g., I/O completes), it must go back to the \"Ready\" queue. The CPU scheduler then decides if/when it moves to the \"Running\" state."
     },
     {
       "id": "operating-systems-q025",
@@ -448,10 +448,10 @@
         "A": "0",
         "B": "The Process ID (PID) of the newly created child.",
         "C": "-1",
-        "D": "null The parent process receives the PID of the child so it can track or wait for it. The child process"
+        "D": "null"
       },
       "correctAnswer": "B",
-      "explanation": "receives 0. If fork fails, both receive -1."
+      "explanation": "The parent process receives the PID of the child so it can track or wait for it. The child process receives 0. If fork fails, both receive -1."
     },
     {
       "id": "operating-systems-q027",
@@ -652,10 +652,10 @@
         "A": "4",
         "B": "6",
         "C": "8",
-        "D": "10 Sequence P1, P2, P3."
+        "D": "10"
       },
       "correctAnswer": "C",
-      "explanation": "P1 waits 0. P2 waits 10. P3 waits 14 (10+4). Total wait = (0+10+14) = 24. Avg = 24/3 = 8."
+      "explanation": "Sequence P1, P2, P3. P1 waits 0. P2 waits 10. P3 waits 14 (10+4). Total wait = (0+10+14) = 24. Avg = 24/3 = 8."
     },
     {
       "id": "operating-systems-q039",
@@ -669,10 +669,10 @@
         "A": "4",
         "B": "6",
         "C": "8",
-        "D": "10 Sequence P3(2), P2(4), P1(10)."
+        "D": "10"
       },
       "correctAnswer": "A",
-      "explanation": "P3 waits 0. P2 waits 2. P1 waits 6 (2+4). Total wait = (0+2+6) = 8. Avg = 8/3 2.66. (Correction: Wait P3=0, P2=2, P1=6. Total 8. 8/3 = 2.66. Wait, let me re-check: P3(2), P2(4), P1(10). Total Wait: P3=0, P2=2, P1=6. Total 8/3=2.66). *Wait, option 4 is wrong, let's re-calculate.* Sequence: 2, 4, 10. P3 starts 0. P2 starts 2. P1 starts 6. Avg = 8/3 = 2.66. Let's adjust Q. Option A is 4. Hmm, math P3=0, P2=2, P1=6. Sum=8/3=2.66. Okay, let's look for simple integers. Maybe I chose P1(10), P2(5), P3(3). No, stick to logic.*"
+      "explanation": "Sequence P3(2), P2(4), P1(10). P3 waits 0. P2 waits 2. P1 waits 6 (2+4). Total wait = (0+2+6) = 8. Avg = 8/3 2.66. (Correction: Wait P3=0, P2=2, P1=6. Total 8. 8/3 = 2.66. Wait, let me re-check: P3(2), P2(4), P1(10). Total Wait: P3=0, P2=2, P1=6. Total 8/3=2.66). *Wait, option 4 is wrong, let's re-calculate.* Sequence: 2, 4, 10. P3 starts 0. P2 starts 2. P1 starts 6. Avg = 8/3 = 2.66. Let's adjust Q. Option A is 4. Hmm, math P3=0, P2=2, P1=6. Sum=8/3=2.66. Okay, let's look for simple integers. Maybe I chose P1(10), P2(5), P3(3). No, stick to logic.*"
     },
     {
       "id": "operating-systems-q040",
@@ -686,10 +686,10 @@
         "A": "FCFS",
         "B": "SJF",
         "C": "Round Robin",
-        "D": "Priority Round Robin allocates a small time slice (quantum) to each process, ensuring every user gets"
+        "D": "Priority"
       },
       "correctAnswer": "C",
-      "explanation": "CPU time, which is the definition of time-sharing."
+      "explanation": "Round Robin allocates a small time slice (quantum) to each process, ensuring every user gets CPU time, which is the definition of time-sharing."
     },
     {
       "id": "operating-systems-q041",
@@ -703,10 +703,10 @@
         "A": "Shortest Job First",
         "B": "First-Come, First-Served",
         "C": "Priority Scheduling",
-        "D": "Random Scheduling If the quantum is larger than the longest burst time, no process is ever interrupted, so the"
+        "D": "Random Scheduling"
       },
       "correctAnswer": "B",
-      "explanation": "system simply processes them in arrival order."
+      "explanation": "If the quantum is larger than the longest burst time, no process is ever interrupted, so the system simply processes them in arrival order."
     },
     {
       "id": "operating-systems-q042",
@@ -873,10 +873,10 @@
         "A": "5",
         "B": "7",
         "C": "2",
-        "D": "8 T=0: A starts. T=1: B arrives. A has 4 left. B has 2. B is shorter, so B runs. T=3: B finishes. A"
+        "D": "8"
       },
       "correctAnswer": "B",
-      "explanation": "resumes. A finishes at 3+4=7."
+      "explanation": "T=0: A starts. T=1: B arrives. A has 4 left. B has 2. B is shorter, so B runs. T=3: B finishes. A resumes. A finishes at 3+4=7."
     },
     {
       "id": "operating-systems-q052",
@@ -890,10 +890,10 @@
         "A": "FCFS",
         "B": "Priority Scheduling (requires sorting/heap logic)",
         "C": "Random",
-        "D": "None Any non-FCFS algorithm requires a way to track, compare, and re-order processes in the"
+        "D": "None"
       },
       "correctAnswer": "B",
-      "explanation": "ready queue, which is computationally and logically more complex than a simple FIFO queue."
+      "explanation": "Any non-FCFS algorithm requires a way to track, compare, and re-order processes in the ready queue, which is computationally and logically more complex than a simple FIFO queue."
     },
     {
       "id": "operating-systems-q053",
@@ -924,10 +924,10 @@
         "A": "Stack pointer",
         "B": "Program Counter",
         "C": "Heap memory and Global variables",
-        "D": "CPU Registers Threads share the process's code, data (heap/globals), and open files. They maintain their"
+        "D": "CPU Registers"
       },
       "correctAnswer": "C",
-      "explanation": "own independent stack and register values for execution."
+      "explanation": "Threads share the process's code, data (heap/globals), and open files. They maintain their own independent stack and register values for execution."
     },
     {
       "id": "operating-systems-q055",
@@ -1145,10 +1145,10 @@
         "A": "Mutual Exclusion",
         "B": "Hold and Wait",
         "C": "No Preemption",
-        "D": "Bounded Waiting The four conditions for deadlock are: Mutual Exclusion, Hold and Wait, No Preemption, and"
+        "D": "Bounded Waiting"
       },
       "correctAnswer": "D",
-      "explanation": "Circular Wait. Bounded Waiting is actually a property that *prevents* starvation, not a cause of deadlock."
+      "explanation": "The four conditions for deadlock are: Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait. Bounded Waiting is actually a property that *prevents* starvation, not a cause of deadlock."
     },
     {
       "id": "operating-systems-q068",
@@ -1162,10 +1162,10 @@
         "A": "Starvation",
         "B": "Performance boost",
         "C": "Deadlock",
-        "D": "Memory leak Thread 1 holds A and waits for B. Thread 2 holds B and waits for A. This creates a circular"
+        "D": "Memory leak"
       },
       "correctAnswer": "C",
-      "explanation": "wait, causing a deadlock."
+      "explanation": "Thread 1 holds A and waits for B. Thread 2 holds B and waits for A. This creates a circular wait, causing a deadlock."
     },
     {
       "id": "operating-systems-q069",
@@ -1230,10 +1230,10 @@
         "A": "Deadlock Avoidance",
         "B": "Deadlock Detection and Recovery",
         "C": "Deadlock Prevention",
-        "D": "Banker's Algorithm Detection and Recovery techniques allow deadlocks to occur, detect them via a graph, and"
+        "D": "Banker's Algorithm"
       },
       "correctAnswer": "B",
-      "explanation": "then break them by aborting or restarting one or more processes."
+      "explanation": "Detection and Recovery techniques allow deadlocks to occur, detect them via a graph, and then break them by aborting or restarting one or more processes."
     },
     {
       "id": "operating-systems-q073",
@@ -1332,10 +1332,10 @@
         "A": "Mutual Exclusion",
         "B": ", you can never have a situation where P1 holds A waiting for B, while P2 holds B waiting for A.",
         "C": "No Preemption",
-        "D": "Circular Wait By forcing every process to request resources in a specific order (e.g., always lock A before"
+        "D": "Circular Wait"
       },
       "correctAnswer": "D",
-      "explanation": ""
+      "explanation": "By forcing every process to request resources in a specific order (e.g., always lock A before"
     },
     {
       "id": "operating-systems-q079",
@@ -1349,10 +1349,10 @@
         "A": "Starvation",
         "B": "Deadlock",
         "C": "Normal Operation",
-        "D": "Resource Allocation Graph This is a classic deadlock. A holds a resource B needs, and B holds a resource A needs. Both"
+        "D": "Resource Allocation Graph"
       },
       "correctAnswer": "B",
-      "explanation": "are in a state of \"Hold and Wait\" with a \"Circular Wait\" condition."
+      "explanation": "This is a classic deadlock. A holds a resource B needs, and B holds a resource A needs. Both are in a state of \"Hold and Wait\" with a \"Circular Wait\" condition."
     },
     {
       "id": "operating-systems-q080",
@@ -1366,10 +1366,10 @@
         "A": "Deadlock Prevention",
         "B": "Deadlock Avoidance",
         "C": "Deadlock Detection",
-        "D": "Deadlock Ignorance Avoidance schemes require the OS to know the maximum resource needs of each process in"
+        "D": "Deadlock Ignorance"
       },
       "correctAnswer": "B",
-      "explanation": "advance. The Banker's Algorithm uses this info to ensure the system never enters an \"unsafe\" state that could lead to deadlock."
+      "explanation": "Avoidance schemes require the OS to know the maximum resource needs of each process in advance. The Banker's Algorithm uses this info to ensure the system never enters an \"unsafe\" state that could lead to deadlock."
     },
     {
       "id": "operating-systems-q081",
@@ -1434,10 +1434,10 @@
         "A": "Banker's Algorithm",
         "B": "Deadlock Prevention",
         "C": "Deadlock Ignorance (The Ostrich Algorithm)",
-        "D": "Deadlock Detection Because deadlocks are relatively rare in general-purpose systems, and prevention/avoidance"
+        "D": "Deadlock Detection"
       },
       "correctAnswer": "C",
-      "explanation": "is complex and adds overhead, most OSs simply assume they won't happen and rely on the user to reboot or kill the stuck process if they do."
+      "explanation": "Because deadlocks are relatively rare in general-purpose systems, and prevention/avoidance is complex and adds overhead, most OSs simply assume they won't happen and rely on the user to reboot or kill the stuck process if they do."
     },
     {
       "id": "operating-systems-q085",
@@ -1553,10 +1553,10 @@
         "A": "2",
         "B": "2048",
         "C": "2048 (10240 mod 4096 = 2048)",
-        "D": "4096 Page size = 4KB = 4096 bytes. Page Number = 10240 / 4096 = 2. Offset = 10240 % 4096 ="
+        "D": "4096"
       },
       "correctAnswer": "C",
-      "explanation": "2048."
+      "explanation": "Page size = 4KB = 4096 bytes. Page Number = 10240 / 4096 = 2. Offset = 10240 % 4096 = 2048."
     },
     {
       "id": "operating-systems-q092",
@@ -1655,10 +1655,10 @@
         "A": "Caching",
         "B": "Thrashing",
         "C": "Multitasking",
-        "D": "Spooling Thrashing occurs when the system doesn't have enough memory to hold all the active"
+        "D": "Spooling"
       },
       "correctAnswer": "B",
-      "explanation": "\"working sets\" of its processes. The CPU becomes idle while waiting for the disk, and performance grinds to a halt."
+      "explanation": "Thrashing occurs when the system doesn't have enough memory to hold all the active \"working sets\" of its processes. The CPU becomes idle while waiting for the disk, and performance grinds to a halt."
     },
     {
       "id": "operating-systems-q098",
@@ -1723,10 +1723,10 @@
         "A": "LRU (Least Recently Used)",
         "B": "Optimal",
         "C": "FIFO (First-In, First-Out)",
-        "D": "All of the above Belady's Anomaly is a counter-intuitive phenomenon where increasing the number of memory"
+        "D": "All of the above"
       },
       "correctAnswer": "C",
-      "explanation": "frames can, in some cases, increase the number of page faults when using FIFO."
+      "explanation": "Belady's Anomaly is a counter-intuitive phenomenon where increasing the number of memory frames can, in some cases, increase the number of page faults when using FIFO."
     },
     {
       "id": "operating-systems-q102",
@@ -1791,10 +1791,10 @@
         "A": "Linked Allocation",
         "B": "Contiguous Allocation",
         "C": "Indexed Allocation",
-        "D": "Journaling Contiguous allocation requires a single solid block of free space. Over time, as files are"
+        "D": "Journaling"
       },
       "correctAnswer": "B",
-      "explanation": "created and deleted, the free space becomes broken up into many small, non-contiguous pieces."
+      "explanation": "Contiguous allocation requires a single solid block of free space. Over time, as files are created and deleted, the free space becomes broken up into many small, non-contiguous pieces."
     },
     {
       "id": "operating-systems-q106",
@@ -1808,10 +1808,10 @@
         "A": "Contiguous Allocation",
         "B": "Linked Allocation",
         "C": "Indexed Allocation",
-        "D": "Bitmap Allocation With Indexed allocation, to access block N, you just look up the Nth entry in the index block"
+        "D": "Bitmap Allocation"
       },
       "correctAnswer": "C",
-      "explanation": "and jump directly to that address. Linked allocation would require traversing N-1 pointers."
+      "explanation": "With Indexed allocation, to access block N, you just look up the Nth entry in the index block and jump directly to that address. Linked allocation would require traversing N-1 pointers."
     },
     {
       "id": "operating-systems-q107",
@@ -2012,10 +2012,10 @@
         "A": "SCAN",
         "B": "SSTF (Shortest Seek Time First)",
         "C": "FCFS",
-        "D": "C-LOOK SSTF is greedy. If a steady stream of requests arrives near the current head position, the"
+        "D": "C-LOOK"
       },
       "correctAnswer": "B",
-      "explanation": "head may never move to service far-away requests."
+      "explanation": "SSTF is greedy. If a steady stream of requests arrives near the current head position, the head may never move to service far-away requests."
     },
     {
       "id": "operating-systems-q119",
@@ -2080,10 +2080,10 @@
         "A": "10ms",
         "B": "15ms",
         "C": "16ms",
-        "D": "6ms Total Time = Seek Time + Rotational Latency + Transfer Time. 10 + 5 + 1 = 16ms."
+        "D": "6ms"
       },
       "correctAnswer": "C",
-      "explanation": ""
+      "explanation": "Total Time = Seek Time + Rotational Latency + Transfer Time. 10 + 5 + 1 = 16ms."
     },
     {
       "id": "operating-systems-q123",
@@ -2131,10 +2131,10 @@
         "A": "Caching",
         "B": "Spooling",
         "C": "Buffering",
-        "D": "Polling Spooling (Simultaneous Peripheral Operations On-Line) decouples the application from the"
+        "D": "Polling"
       },
       "correctAnswer": "B",
-      "explanation": "slow printer. The app \"prints\" instantly to the fast disk queue, and the OS handles the rest."
+      "explanation": "Spooling (Simultaneous Peripheral Operations On-Line) decouples the application from the slow printer. The app \"prints\" instantly to the fast disk queue, and the OS handles the rest."
     },
     {
       "id": "operating-systems-q126",

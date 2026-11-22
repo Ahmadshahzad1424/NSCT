@@ -288,11 +288,8 @@ def parse_full_subject(meta):
                 cur_q["correctAnswer"] = opt_key
 
             if opt_key == "D":
-                if cur_q["options"]["D"].endswith(".") or len(cur_q["options"]["D"]) > 30:
-                    state = "EXPLANATION"
-                    cur_q["explanation"] = text
-                else:
-                    cur_q["options"]["D"] += " " + text
+                state = "EXPLANATION"
+                cur_q["explanation"] = text
             else:
                 cur_q["options"][opt_key] += " " + text
 

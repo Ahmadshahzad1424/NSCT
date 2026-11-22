@@ -74,10 +74,10 @@
         "A": "The Pareto Principle",
         "B": "Brooks's Law",
         "C": "Moore's Law",
-        "D": "The Law of Diminishing Returns Brooks's Law states: \"Adding manpower to a late software project makes it later.\" This is"
+        "D": "The Law of Diminishing Returns"
       },
       "correctAnswer": "B",
-      "explanation": "because new developers need training from the existing ones, and the communication overhead increases exponentially."
+      "explanation": "Brooks's Law states: \"Adding manpower to a late software project makes it later.\" This is because new developers need training from the existing ones, and the communication overhead increases exponentially."
     },
     {
       "id": "software-engineering-q005",
@@ -142,10 +142,10 @@
         "A": "Efficiency (low memory usage)",
         "B": "Acceptability (pretty UI)",
         "C": "Dependability (Safety and Reliability)",
-        "D": "Maintainability Dependability includes reliability, security, and safety. In safety-critical systems, the software"
+        "D": "Maintainability"
       },
       "correctAnswer": "C",
-      "explanation": "must function correctly under all circumstances to prevent loss of life."
+      "explanation": "Dependability includes reliability, security, and safety. In safety-critical systems, the software must function correctly under all circumstances to prevent loss of life."
     },
     {
       "id": "software-engineering-q009",
@@ -176,10 +176,10 @@
         "A": "Randomized",
         "B": "Emotional",
         "C": "Quantifiable",
-        "D": "Theoretical The official definition emphasizes that SE is \"Systematic, Disciplined, and Quantifiable.\" This"
+        "D": "Theoretical"
       },
       "correctAnswer": "C",
-      "explanation": "means we measure things like bug counts, performance, and costs."
+      "explanation": "The official definition emphasizes that SE is \"Systematic, Disciplined, and Quantifiable.\" This means we measure things like bug counts, performance, and costs."
     },
     {
       "id": "software-engineering-q011",
@@ -193,10 +193,10 @@
         "A": "Software Efficiency Protocols",
         "B": "Professional Ethics and the ACM/IEEE Code of Ethics",
         "C": "Software Configuration Management",
-        "D": "The V-Model Professional software engineers have an ethical obligation to act in the public interest and"
+        "D": "The V-Model"
       },
       "correctAnswer": "B",
-      "explanation": "maintain the integrity of the profession. Maliciously exposing flaws violates professional conduct."
+      "explanation": "Professional software engineers have an ethical obligation to act in the public interest and maintain the integrity of the profession. Maliciously exposing flaws violates professional conduct."
     },
     {
       "id": "software-engineering-q012",
@@ -210,10 +210,10 @@
         "A": "Incremental Development",
         "B": "Evolutionary Prototyping",
         "C": "Waterfall Model",
-        "D": "Big Bang Model While Waterfall is often criticized for being slow, its rigid structure is ideal for high-security,"
+        "D": "Big Bang Model"
       },
       "correctAnswer": "C",
-      "explanation": "safety-critical systems with fixed requirements where massive documentation and traceability are legally required."
+      "explanation": "While Waterfall is often criticized for being slow, its rigid structure is ideal for high-security, safety-critical systems with fixed requirements where massive documentation and traceability are legally required."
     },
     {
       "id": "software-engineering-q013",
@@ -261,10 +261,10 @@
         "A": "Unit Testing",
         "B": "Integration Testing",
         "C": "System Testing",
-        "D": "Acceptance Testing The V-Model maps development steps to testing steps. Requirements Analysis (what the user"
+        "D": "Acceptance Testing"
       },
       "correctAnswer": "D",
-      "explanation": "wants) is validated during Acceptance Testing (checking if the user is happy with the final product)."
+      "explanation": "The V-Model maps development steps to testing steps. Requirements Analysis (what the user wants) is validated during Acceptance Testing (checking if the user is happy with the final product)."
     },
     {
       "id": "software-engineering-q016",
@@ -278,10 +278,10 @@
         "A": "Waterfall Model",
         "B": "Iterative Model",
         "C": "Spiral Model",
-        "D": "V-Model The Spiral Model, developed by Barry Boehm, is unique because its primary driver is \"Risk.\""
+        "D": "V-Model"
       },
       "correctAnswer": "C",
-      "explanation": "Every \"orbit\" of the spiral begins with risk analysis to determine if the project should continue or be abandoned."
+      "explanation": "The Spiral Model, developed by Barry Boehm, is unique because its primary driver is \"Risk.\" Every \"orbit\" of the spiral begins with risk analysis to determine if the project should continue or be abandoned."
     },
     {
       "id": "software-engineering-q017",
@@ -312,10 +312,10 @@
         "A": "Requirement Engineering",
         "B": "The Software Lifecycle (SDLC) as a repeatable process",
         "C": "Waterfall Documentation",
-        "D": "Risk Analysis Modern DevOps practices automate the Software Development Life Cycle (SDLC). The"
+        "D": "Risk Analysis"
       },
       "correctAnswer": "B",
-      "explanation": "stages in the YAML file represent the transition of a product through the \"Process,\" emphasizing continuous validation and delivery."
+      "explanation": "Modern DevOps practices automate the Software Development Life Cycle (SDLC). The stages in the YAML file represent the transition of a product through the \"Process,\" emphasizing continuous validation and delivery."
     },
     {
       "id": "software-engineering-q019",
@@ -329,10 +329,10 @@
         "A": "Specification",
         "B": "Development",
         "C": "Validation",
-        "D": "Evolution Validation (Testing) is the phase where we ask: \"Are we building the right product?\" and \"Is the"
+        "D": "Evolution"
       },
       "correctAnswer": "C",
-      "explanation": "product building correctly?\" to ensure it meets requirements."
+      "explanation": "Validation (Testing) is the phase where we ask: \"Are we building the right product?\" and \"Is the product building correctly?\" to ensure it meets requirements."
     },
     {
       "id": "software-engineering-q020",
@@ -346,10 +346,10 @@
         "A": "Waterfall Development",
         "B": "Formal Development",
         "C": "Evolutionary/Incremental Development",
-        "D": "Systems Engineering Evolutionary development (the foundation of Agile) involves creating a series of versions"
+        "D": "Systems Engineering"
       },
       "correctAnswer": "C",
-      "explanation": "(increments) and using feedback to refine the next version."
+      "explanation": "Evolutionary development (the foundation of Agile) involves creating a series of versions (increments) and using feedback to refine the next version."
     },
     {
       "id": "software-engineering-q021",
@@ -363,10 +363,10 @@
         "A": "Unit Testing",
         "B": "Integration Testing",
         "C": "System Testing",
-        "D": "Beta Testing Unit Testing is the lowest level of testing, corresponding to the \"Coding\" or \"Detailed Design\""
+        "D": "Beta Testing"
       },
       "correctAnswer": "A",
-      "explanation": "phase, where individual functions or classes are tested."
+      "explanation": "Unit Testing is the lowest level of testing, corresponding to the \"Coding\" or \"Detailed Design\" phase, where individual functions or classes are tested."
     },
     {
       "id": "software-engineering-q022",
@@ -397,10 +397,10 @@
         "A": "Waterfall Model",
         "B": "Spiral Model",
         "C": "Component-Based Software Engineering (CBSE)",
-        "D": "Cleanroom Development CBSE focuses on software reuse. Instead of writing code from scratch, the process is"
+        "D": "Cleanroom Development"
       },
       "correctAnswer": "C",
-      "explanation": "centered on integrating existing software \"components\" into a new system."
+      "explanation": "CBSE focuses on software reuse. Instead of writing code from scratch, the process is centered on integrating existing software \"components\" into a new system."
     },
     {
       "id": "software-engineering-q024",
@@ -448,10 +448,10 @@
         "A": "Waterfall Model",
         "B": "Spiral Model",
         "C": "Incremental Model",
-        "D": "Agile/Scrum For very small, short-term projects with zero requirement volatility, the overhead of Agile or the"
+        "D": "Agile/Scrum"
       },
       "correctAnswer": "A",
-      "explanation": "risk analysis of Spiral is unnecessary. Waterfall is the most direct path to completion."
+      "explanation": "For very small, short-term projects with zero requirement volatility, the overhead of Agile or the risk analysis of Spiral is unnecessary. Waterfall is the most direct path to completion."
     },
     {
       "id": "software-engineering-q027",
@@ -482,10 +482,10 @@
         "A": "Scrum Master",
         "B": "Product Owner",
         "C": "Lead Architect",
-        "D": "Project Manager The Product Owner is the \"voice of the customer.\" Their primary role is to maximize the value"
+        "D": "Project Manager"
       },
       "correctAnswer": "B",
-      "explanation": "of the product by managing and prioritizing the backlog items."
+      "explanation": "The Product Owner is the \"voice of the customer.\" Their primary role is to maximize the value of the product by managing and prioritizing the backlog items."
     },
     {
       "id": "software-engineering-q029",
@@ -516,10 +516,10 @@
         "A": "Test-Driven Development (TDD)",
         "B": "Continuous Deployment",
         "C": "Pair Programming",
-        "D": "Code Refactoring Pair Programming is a key practice in Extreme Programming (XP). It improves code quality,"
+        "D": "Code Refactoring"
       },
       "correctAnswer": "C",
-      "explanation": "reduces bugs, and facilitates knowledge sharing within the team."
+      "explanation": "Pair Programming is a key practice in Extreme Programming (XP). It improves code quality, reduces bugs, and facilitates knowledge sharing within the team."
     },
     {
       "id": "software-engineering-q031",
@@ -533,10 +533,10 @@
         "A": "3 Sprints",
         "B": "5 Sprints",
         "C": "10 Sprints",
-        "D": "30 Sprints Velocity is a measure of how much work a team can handle in a single Sprint. Total Points"
+        "D": "30 Sprints"
       },
       "correctAnswer": "B",
-      "explanation": "(150) / Velocity (30) = 5 Sprints."
+      "explanation": "Velocity is a measure of how much work a team can handle in a single Sprint. Total Points (150) / Velocity (30) = 5 Sprints."
     },
     {
       "id": "software-engineering-q032",
@@ -635,10 +635,10 @@
         "A": "Scrum",
         "B": "Kanban",
         "C": "Waterfall",
-        "D": "Spiral Scrum relies on fixed-length Sprints and planning. Kanban is \"flow-based\" and doesn't require"
+        "D": "Spiral"
       },
       "correctAnswer": "B",
-      "explanation": "Sprints, making it perfect for production support or maintenance where work arrives randomly."
+      "explanation": "Scrum relies on fixed-length Sprints and planning. Kanban is \"flow-based\" and doesn't require Sprints, making it perfect for production support or maintenance where work arrives randomly."
     },
     {
       "id": "software-engineering-q038",
@@ -737,10 +737,10 @@
         "A": "Accurate",
         "B": "Automated",
         "C": "Assignable (or sometimes Actionable, though Assignable is standard)",
-        "D": "Agile Actually, in the most common INVEST model: I-Independent, N-Negotiable, V-Valuable, E-"
+        "D": "Agile"
       },
       "correctAnswer": "C",
-      "explanation": "Estimable, S-Small, T-Testable . *Correction check*: The \"A\" in many variants stands for Assignable , but the classic acronym is INVEST where A isn't present. However, in some frameworks, \"A\" refers to Acceptance Criteria being clear. (The most professional answer for T is Testable)."
+      "explanation": "Actually, in the most common INVEST model: I-Independent, N-Negotiable, V-Valuable, E- Estimable, S-Small, T-Testable . *Correction check*: The \"A\" in many variants stands for Assignable , but the classic acronym is INVEST where A isn't present. However, in some frameworks, \"A\" refers to Acceptance Criteria being clear. (The most professional answer for T is Testable)."
     },
     {
       "id": "software-engineering-q044",
@@ -805,10 +805,10 @@
         "A": "A Functional Requirement",
         "B": "A Non-Functional Requirement",
         "C": "A User Requirement",
-        "D": "A Domain Requirement This describes \"how\" the system should behave regarding security and availability, not a"
+        "D": "A Domain Requirement"
       },
       "correctAnswer": "B",
-      "explanation": "specific service or feature provided to the end-user. Therefore, it is a Non-Functional Requirement (NFR)."
+      "explanation": "This describes \"how\" the system should behave regarding security and availability, not a specific service or feature provided to the end-user. Therefore, it is a Non-Functional Requirement (NFR)."
     },
     {
       "id": "software-engineering-q048",
@@ -856,10 +856,10 @@
         "A": "The Design Document",
         "B": "The Project Plan",
         "C": "The Software Requirements Specification (SRS)",
-        "D": "The User Manual The SRS is the baseline document for the project. It includes both user and system"
+        "D": "The User Manual"
       },
       "correctAnswer": "C",
-      "explanation": "requirements and serves as the \"source of truth\" for what the product is supposed to do."
+      "explanation": "The SRS is the baseline document for the project. It includes both user and system requirements and serves as the \"source of truth\" for what the product is supposed to do."
     },
     {
       "id": "software-engineering-q051",
@@ -873,10 +873,10 @@
         "A": "A Functional Requirement",
         "B": "A Non-Functional Requirement",
         "C": "An External Constraint",
-        "D": "A UI Mockup This defines a core service/rule of the application. It describes a \"What\" (managing seat"
+        "D": "A UI Mockup"
       },
       "correctAnswer": "A",
-      "explanation": "availability), making it a functional requirement."
+      "explanation": "This defines a core service/rule of the application. It describes a \"What\" (managing seat availability), making it a functional requirement."
     },
     {
       "id": "software-engineering-q052",
@@ -958,10 +958,10 @@
         "A": "Functional Requirement",
         "B": "Non-Functional Requirement (Portability)",
         "C": "Domain Requirement",
-        "D": "System Design Choice Compatibility and Portability are classic non-functional requirements. They place a constraint"
+        "D": "System Design Choice"
       },
       "correctAnswer": "B",
-      "explanation": "on the environment in which the functional code must run."
+      "explanation": "Compatibility and Portability are classic non-functional requirements. They place a constraint on the environment in which the functional code must run."
     },
     {
       "id": "software-engineering-q057",
@@ -1009,10 +1009,10 @@
         "A": "Elicitation",
         "B": "Analysis and Negotiation",
         "C": "Validation",
-        "D": "Maintenance Analysis is the phase where trade-offs are discussed and compromises are made between"
+        "D": "Maintenance"
       },
       "correctAnswer": "B",
-      "explanation": "conflicting stakeholder needs."
+      "explanation": "Analysis is the phase where trade-offs are discussed and compromises are made between conflicting stakeholder needs."
     },
     {
       "id": "software-engineering-q060",
@@ -1077,10 +1077,10 @@
         "A": "10 PM",
         "B": "27 PM",
         "C": "2.4 PM",
-        "D": "105 PM Calculation: E = 2.4 * (10)^1.05. Since 10^1.05 is slightly more than 10 (approx 11.22), then"
+        "D": "105 PM"
       },
       "correctAnswer": "B",
-      "explanation": "2.4 * 11.22 = 26.928. Rounding gives 27 Person-Months."
+      "explanation": "Calculation: E = 2.4 * (10)^1.05. Since 10^1.05 is slightly more than 10 (approx 11.22), then 2.4 * 11.22 = 26.928. Rounding gives 27 Person-Months."
     },
     {
       "id": "software-engineering-q064",
@@ -1111,10 +1111,10 @@
         "A": "10 days",
         "B": "5 days",
         "C": "4 days",
-        "D": "0 days Slack (or Float) is calculated as (Late Start - Early Start) or (Late Finish - Early Finish). Here,"
+        "D": "0 days"
       },
       "correctAnswer": "C",
-      "explanation": "14 - 10 = 4 days. This task can be delayed for 4 days without affecting the overall project deadline."
+      "explanation": "Slack (or Float) is calculated as (Late Start - Early Start) or (Late Finish - Early Finish). Here, 14 - 10 = 4 days. This task can be delayed for 4 days without affecting the overall project deadline."
     },
     {
       "id": "software-engineering-q066",
@@ -1128,10 +1128,10 @@
         "A": "12",
         "B": "14",
         "C": "21",
-        "D": "25 The formula for communication channels is n(n - 1) / 2. For 7 developers: 7(6) / 2 = 42 / 2 ="
+        "D": "25"
       },
       "correctAnswer": "C",
-      "explanation": "21. This exponential growth explains why adding people to a project increases complexity. task-metadata.json { \"task_id\" : \"FE-04\" , \"early_start\" : 10 , \"late_start\" : 14 , \"duration_days\" : 5 }"
+      "explanation": "The formula for communication channels is n(n - 1) / 2. For 7 developers: 7(6) / 2 = 42 / 2 = 21. This exponential growth explains why adding people to a project increases complexity. task-metadata.json { \"task_id\" : \"FE-04\" , \"early_start\" : 10 , \"late_start\" : 14 , \"duration_days\" : 5 }"
     },
     {
       "id": "software-engineering-q067",
@@ -1179,10 +1179,10 @@
         "A": "T1",
         "B": "T2",
         "C": "T3",
-        "D": "T4 pm-tool --status Task ID | Status | Dependency | Slack"
+        "D": "T4"
       },
       "correctAnswer": "B",
-      "explanation": "------------------------------------------ T1 | Completed | None | 0 T2 | In Progress | T1 | 0 T3 | Waiting | T2 | 0 T4 | In Progress | T1 | 8 T2 is on the Critical Path (Slack = 0) and is currently \"In Progress.\" Since T3 is waiting for T2 and there is zero slack, any delay in T2 will delay the entire project. T4 has 8 days of slack, so it is not a bottleneck."
+      "explanation": "pm-tool --status Task ID | Status | Dependency | Slack ------------------------------------------ T1 | Completed | None | 0 T2 | In Progress | T1 | 0 T3 | Waiting | T2 | 0 T4 | In Progress | T1 | 8 T2 is on the Critical Path (Slack = 0) and is currently \"In Progress.\" Since T3 is waiting for T2 and there is zero slack, any delay in T2 will delay the entire project. T4 has 8 days of slack, so it is not a bottleneck."
     },
     {
       "id": "software-engineering-q070",
@@ -1213,10 +1213,10 @@
         "A": "Agile Development",
         "B": "Feature Creep",
         "C": "Scope Creep",
-        "D": "Gold Plating Scope Creep refers to uncontrolled changes or continuous growth in a projects scope without"
+        "D": "Gold Plating"
       },
       "correctAnswer": "C",
-      "explanation": "corresponding adjustments to time, cost, and resources. (Gold Plating is when the *developer* adds features the client didn't ask for)."
+      "explanation": "Scope Creep refers to uncontrolled changes or continuous growth in a projects scope without corresponding adjustments to time, cost, and resources. (Gold Plating is when the *developer* adds features the client didn't ask for)."
     },
     {
       "id": "software-engineering-q072",
@@ -1230,10 +1230,10 @@
         "A": "10",
         "B": "40",
         "C": "60",
-        "D": "100 UFP = (5 * 4) + (2 * 5) + (3 * 10) = 20 + 10 + 30 = 60."
+        "D": "100"
       },
       "correctAnswer": "C",
-      "explanation": ""
+      "explanation": "UFP = (5 * 4) + (2 * 5) + (3 * 10) = 20 + 10 + 30 = 60."
     },
     {
       "id": "software-engineering-q073",
@@ -1298,10 +1298,10 @@
         "A": "Schedule Variance (SV)",
         "B": "Cost Performance Index (CPI)",
         "C": "Lines of Code per Day",
-        "D": "Defect Density The ratio of Earned Value (value of work actually performed) to Actual Cost (budget spent) is"
+        "D": "Defect Density"
       },
       "correctAnswer": "B",
-      "explanation": "the definition of CPI. A result > 1.0 is excellent."
+      "explanation": "The ratio of Earned Value (value of work actually performed) to Actual Cost (budget spent) is the definition of CPI. A result > 1.0 is excellent."
     },
     {
       "id": "software-engineering-q077",
@@ -1332,10 +1332,10 @@
         "A": "Inheritance",
         "B": "Polymorphism",
         "C": "Information Hiding (Encapsulation)",
-        "D": "Functional Programming The Car class is directly accessing and modifying the"
+        "D": "Functional Programming"
       },
       "correctAnswer": "C",
-      "explanation": "temperature attribute of the Engine class. This creates tight coupling and violates Information Hiding. The engine should provide a method like cool_down() instead."
+      "explanation": "The Car class is directly accessing and modifying the temperature attribute of the Engine class. This creates tight coupling and violates Information Hiding. The engine should provide a method like cool_down() instead."
     },
     {
       "id": "software-engineering-q079",
@@ -1400,10 +1400,10 @@
         "A": "Data Coupling",
         "B": "Stamp Coupling",
         "C": "Content Coupling (High/Bad)",
-        "D": "External Coupling Content coupling occurs when one module modifies or relies on the internal workings/data of"
+        "D": "External Coupling"
       },
       "correctAnswer": "C",
-      "explanation": "another. This is the highest (worst) form of coupling."
+      "explanation": "Content coupling occurs when one module modifies or relies on the internal workings/data of another. This is the highest (worst) form of coupling."
     },
     {
       "id": "software-engineering-q083",
@@ -1434,10 +1434,10 @@
         "A": "\"HAS-A\" relationship",
         "B": "\"IS-A\" relationship",
         "C": "\"PART-OF\" relationship",
-        "D": "\"USES-A\" relationship Inheritance represents an \"IS-A\" relationship (A Circle is a Shape). Composition/Aggregation"
+        "D": "\"USES-A\" relationship"
       },
       "correctAnswer": "B",
-      "explanation": "represents a \"HAS-A\" relationship (A Car has an Engine)."
+      "explanation": "Inheritance represents an \"IS-A\" relationship (A Circle is a Shape). Composition/Aggregation represents a \"HAS-A\" relationship (A Car has an Engine)."
     },
     {
       "id": "software-engineering-q085",
@@ -1485,10 +1485,10 @@
         "A": "Composition",
         "B": "Aggregation",
         "C": "Generalization",
-        "D": "Realization In UML, the hollow diamond"
+        "D": "Realization"
       },
       "correctAnswer": "B",
-      "explanation": "<>-- represents Aggregation. It is a \"part-of\" relationship where the child (Book) can exist independently of the parent (Library). A solid diamond would represent Composition (stronger bond)."
+      "explanation": "In UML, the hollow diamond <>-- represents Aggregation. It is a \"part-of\" relationship where the child (Book) can exist independently of the parent (Library). A solid diamond would represent Composition (stronger bond)."
     },
     {
       "id": "software-engineering-q088",
@@ -1502,10 +1502,10 @@
         "A": "The Singleton Pattern",
         "B": "The Observer Pattern",
         "C": "The Factory Pattern",
-        "D": "The Strategy Pattern The Factory Method pattern provides an interface for creating objects in a superclass but"
+        "D": "The Strategy Pattern"
       },
       "correctAnswer": "C",
-      "explanation": "allows subclasses to alter the type of objects that will be created."
+      "explanation": "The Factory Method pattern provides an interface for creating objects in a superclass but allows subclasses to alter the type of objects that will be created."
     },
     {
       "id": "software-engineering-q089",
@@ -1553,10 +1553,10 @@
         "A": "Usability",
         "B": "Availability and Fault Tolerance",
         "C": "Portability",
-        "D": "Testability Availability is the percentage of time a system is operational. By removing a single point of"
+        "D": "Testability"
       },
       "correctAnswer": "B",
-      "explanation": "failure (one server) and adding redundancy, the designer improves the system's ability to stay online during a crash."
+      "explanation": "Availability is the percentage of time a system is operational. By removing a single point of failure (one server) and adding redundancy, the designer improves the system's ability to stay online during a crash."
     },
     {
       "id": "software-engineering-q092",
@@ -1587,10 +1587,10 @@
         "A": "Pipes and Filters",
         "B": "Repository Pattern",
         "C": "Model-View-Controller (MVC)",
-        "D": "Master-Slave MVC is designed to decouple the UI (View) from the data (Model) and the logic (Controller)."
+        "D": "Master-Slave"
       },
       "correctAnswer": "C",
-      "explanation": "This allows the View to be changed or swapped out independently of the rest of the system."
+      "explanation": "MVC is designed to decouple the UI (View) from the data (Model) and the logic (Controller). This allows the View to be changed or swapped out independently of the rest of the system."
     },
     {
       "id": "software-engineering-q094",
@@ -1604,10 +1604,10 @@
         "A": "Client-Server",
         "B": "Peer-to-Peer",
         "C": "Pipes and Filters",
-        "D": "Blackboard The log shows multiple unique IP addresses (Clients) making requests to a single central IP"
+        "D": "Blackboard"
       },
       "correctAnswer": "A",
-      "explanation": "address (Server) on a standard web port (80). This is the characteristic \"many-to-one\" relationship of a Client-Server architecture."
+      "explanation": "The log shows multiple unique IP addresses (Clients) making requests to a single central IP address (Server) on a standard web port (80). This is the characteristic \"many-to-one\" relationship of a Client-Server architecture."
     },
     {
       "id": "software-engineering-q095",
@@ -1621,10 +1621,10 @@
         "A": "Logical View",
         "B": "Process View",
         "C": "Development View",
-        "D": "Physical View network-sniffer.log"
+        "D": "Physical View"
       },
       "correctAnswer": "B",
-      "explanation": "[REQ] 192.168.1.5:54322 -> 10.0.0.5:80 (GET /index.html) [RES] 10.0.0.5:80 -> 192.168.1.5:54322 (200 OK) [REQ] 192.168.1.12:51201 -> 10.0.0.5:80 (GET /style.css) The Process View describes the communication between processes and handles non- functional requirements like concurrency and performance. (The Physical View handles the mapping of software to hardware)."
+      "explanation": "network-sniffer.log [REQ] 192.168.1.5:54322 -> 10.0.0.5:80 (GET /index.html) [RES] 10.0.0.5:80 -> 192.168.1.5:54322 (200 OK) [REQ] 192.168.1.12:51201 -> 10.0.0.5:80 (GET /style.css) The Process View describes the communication between processes and handles non- functional requirements like concurrency and performance. (The Physical View handles the mapping of software to hardware)."
     },
     {
       "id": "software-engineering-q096",
@@ -1655,10 +1655,10 @@
         "A": "Order_Service",
         "B": "The [BUS] (Event Bus / Broker)",
         "C": "Email_Service",
-        "D": "The Developer In an Event-Driven (Pub-Sub) architecture, the Broker (or Bus) is responsible for receiving"
+        "D": "The Developer"
       },
       "correctAnswer": "B",
-      "explanation": "events from publishers and routing them to the correct subscribers, decoupling the services from each other."
+      "explanation": "In an Event-Driven (Pub-Sub) architecture, the Broker (or Bus) is responsible for receiving events from publishers and routing them to the correct subscribers, decoupling the services from each other."
     },
     {
       "id": "software-engineering-q098",
@@ -1689,10 +1689,10 @@
         "A": "Layered Architecture",
         "B": "MVC",
         "C": "Pipes and Filters",
-        "D": "Blackboard Pipes and Filters are ideal for systems that perform a series of discrete transformations on"
+        "D": "Blackboard"
       },
       "correctAnswer": "C",
-      "explanation": "data. Each \"Filter\" is an independent unit, and they are connected via \"Pipes\" (data streams)."
+      "explanation": "Pipes and Filters are ideal for systems that perform a series of discrete transformations on data. Each \"Filter\" is an independent unit, and they are connected via \"Pipes\" (data streams)."
     },
     {
       "id": "software-engineering-q100",
@@ -1740,10 +1740,10 @@
         "A": "SOAP",
         "B": "REST (Representational State Transfer)",
         "C": "GraphQL",
-        "D": "RPC (Remote Procedure Call) REST architecture uses standard HTTP methods (GET) and structured URIs that represent"
+        "D": "RPC (Remote Procedure Call)"
       },
       "correctAnswer": "B",
-      "explanation": "resources (customers, orders) rather than specific function calls."
+      "explanation": "REST architecture uses standard HTTP methods (GET) and structured URIs that represent resources (customers, orders) rather than specific function calls."
     },
     {
       "id": "software-engineering-q103",
@@ -1808,10 +1808,10 @@
         "A": "Model",
         "B": "View",
         "C": "Controller",
-        "D": "Event Bus The Model represents the data and the business rules. It is the only component that interacts"
+        "D": "Event Bus"
       },
       "correctAnswer": "A",
-      "explanation": "with the database or data source directly."
+      "explanation": "The Model represents the data and the business rules. It is the only component that interacts with the database or data source directly."
     },
     {
       "id": "software-engineering-q107",
@@ -1876,10 +1876,10 @@
         "A": "Moore's Law",
         "B": "Brooks's Law",
         "C": "Fitts's Law",
-        "D": "Pareto's Law Fitts's Law states that the time to acquire a target (like a button) is a function of the distance to"
+        "D": "Pareto's Law"
       },
       "correctAnswer": "C",
-      "explanation": "and the size of the target. Making the button larger and moving it away from conflicting actions reduces errors."
+      "explanation": "Fitts's Law states that the time to acquire a target (like a button) is a function of the distance to and the size of the target. Making the button larger and moving it away from conflicting actions reduces errors."
     },
     {
       "id": "software-engineering-q111",
@@ -1995,10 +1995,10 @@
         "A": "Extreme Programming",
         "B": "Premature Optimization",
         "C": "Defensive Programming",
-        "D": "Hardcoding Defensive programming involves writing code that anticipates potential errors and handles"
+        "D": "Hardcoding"
       },
       "correctAnswer": "C",
-      "explanation": "them gracefully, even if the \"official\" requirements assume inputs will always be correct."
+      "explanation": "Defensive programming involves writing code that anticipates potential errors and handles them gracefully, even if the \"official\" requirements assume inputs will always be correct."
     },
     {
       "id": "software-engineering-q118",
@@ -2063,10 +2063,10 @@
         "A": "Capital Expenditure",
         "B": "Scope Creep",
         "C": "Technical Debt",
-        "D": "Refactoring Technical debt is the interest paid on \"quick and dirty\" coding. While it allows for a faster"
+        "D": "Refactoring"
       },
       "correctAnswer": "C",
-      "explanation": "release now, it makes future changes much more difficult and expensive."
+      "explanation": "Technical debt is the interest paid on \"quick and dirty\" coding. While it allows for a faster release now, it makes future changes much more difficult and expensive."
     },
     {
       "id": "software-engineering-q122",
@@ -2165,10 +2165,10 @@
         "A": "Unit Testing",
         "B": "Stress Testing",
         "C": "Regression Testing",
-        "D": "Alpha Testing Regression testing is specifically designed to ensure that changes (like bug fixes) do not"
+        "D": "Alpha Testing"
       },
       "correctAnswer": "C",
-      "explanation": "negatively impact existing, previously working features."
+      "explanation": "Regression testing is specifically designed to ensure that changes (like bug fixes) do not negatively impact existing, previously working features."
     },
     {
       "id": "software-engineering-q128",
@@ -2182,10 +2182,10 @@
         "A": "20, 30, 40, 50",
         "B": "0, 18, 65, 100",
         "C": "17, 18, 19, 64, 65, 66",
-        "D": "18, 65 Boundary Value Analysis focuses on the edges: (Min-1, Min, Min+1) and (Max-1, Max,"
+        "D": "18, 65"
       },
       "correctAnswer": "C",
-      "explanation": "Max+1). Errors most frequently occur at these transition points."
+      "explanation": "Boundary Value Analysis focuses on the edges: (Min-1, Min, Min+1) and (Max-1, Max, Max+1). Errors most frequently occur at these transition points."
     },
     {
       "id": "software-engineering-q129",
@@ -2199,10 +2199,10 @@
         "A": "1",
         "B": "1 (if both inputs are True)",
         "C": "2",
-        "D": "4 To achieve statement coverage, every line must execute at least once. If we provide"
+        "D": "4"
       },
       "correctAnswer": "B",
-      "explanation": "(isAdmin=True, isActive=True), both 'if' blocks execute, covering every line in a single run. (Note: This does NOT achieve 100% Path or Branch coverage)."
+      "explanation": "To achieve statement coverage, every line must execute at least once. If we provide (isAdmin=True, isActive=True), both 'if' blocks execute, covering every line in a single run. (Note: This does NOT achieve 100% Path or Branch coverage)."
     },
     {
       "id": "software-engineering-q130",
@@ -2216,10 +2216,10 @@
         "A": "Black-Box Testing",
         "B": "White-Box Testing",
         "C": "Acceptance Testing",
-        "D": "Load Testing White-box testing looks inside the code structure. It uses techniques like basis path testing to"
+        "D": "Load Testing"
       },
       "correctAnswer": "B",
-      "explanation": "ensure all logical branches and paths are reachable and correct."
+      "explanation": "White-box testing looks inside the code structure. It uses techniques like basis path testing to ensure all logical branches and paths are reachable and correct."
     },
     {
       "id": "software-engineering-q131",
@@ -2233,10 +2233,10 @@
         "A": "Alpha Testing",
         "B": "Beta Testing",
         "C": "Integration Testing",
-        "D": "Unit Testing Beta testing is external acceptance testing where real users use the software in a real-world"
+        "D": "Unit Testing"
       },
       "correctAnswer": "B",
-      "explanation": "setting to find final bugs and usability issues."
+      "explanation": "Beta testing is external acceptance testing where real users use the software in a real-world setting to find final bugs and usability issues."
     },
     {
       "id": "software-engineering-q132",
@@ -2267,10 +2267,10 @@
         "A": "Unit Testing",
         "B": "Integration Testing",
         "C": "Stress Testing",
-        "D": "Security Testing The log shows two distinct modules (Auth and Database) being tested together to see how"
+        "D": "Security Testing"
       },
       "correctAnswer": "B",
-      "explanation": "they interact. This is the definition of integration testing."
+      "explanation": "The log shows two distinct modules (Auth and Database) being tested together to see how they interact. This is the definition of integration testing."
     },
     {
       "id": "software-engineering-q134",
@@ -2301,10 +2301,10 @@
         "A": "1",
         "B": "2 (Less than 0, and Greater than 100)",
         "C": "3",
-        "D": "0 Equivalence partitioning divides input into valid and invalid groups. Partition 1: marks < 0"
+        "D": "0"
       },
       "correctAnswer": "B",
-      "explanation": "(Invalid); Partition 2: 0-100 (Valid); Partition 3: marks > 100 (Invalid)."
+      "explanation": "Equivalence partitioning divides input into valid and invalid groups. Partition 1: marks < 0 (Invalid); Partition 2: 0-100 (Valid); Partition 3: marks > 100 (Invalid)."
     },
     {
       "id": "software-engineering-q136",
@@ -2318,10 +2318,10 @@
         "A": "Functional Testing",
         "B": "Regression Testing",
         "C": "Stress Testing",
-        "D": "Unit Testing Stress testing pushes a system beyond its specified limits to see how it fails and how it"
+        "D": "Unit Testing"
       },
       "correctAnswer": "C",
-      "explanation": "recovers."
+      "explanation": "Stress testing pushes a system beyond its specified limits to see how it fails and how it recovers."
     },
     {
       "id": "software-engineering-q137",
@@ -2335,10 +2335,10 @@
         "A": "Drivers",
         "B": "Stubs",
         "C": "A finished database",
-        "D": "At least 50 developers In Top-Down testing, high-level modules are tested before low-level ones. \"Stubs\" are used as"
+        "D": "At least 50 developers"
       },
       "correctAnswer": "B",
-      "explanation": "dummy replacements for the low-level modules that haven't been built yet. (Bottom-Up uses \"Drivers\")."
+      "explanation": "In Top-Down testing, high-level modules are tested before low-level ones. \"Stubs\" are used as dummy replacements for the low-level modules that haven't been built yet. (Bottom-Up uses \"Drivers\")."
     },
     {
       "id": "software-engineering-q138",
@@ -2369,10 +2369,10 @@
         "A": "Verification Failure",
         "B": "Validation Failure",
         "C": "Syntax Error",
-        "D": "Integration Error The pilot is saying the product does not meet their actual needs in the work environment,"
+        "D": "Integration Error"
       },
       "correctAnswer": "B",
-      "explanation": "which is a validation issue, even if the math (verification) was perfect."
+      "explanation": "The pilot is saying the product does not meet their actual needs in the work environment, which is a validation issue, even if the math (verification) was perfect."
     },
     {
       "id": "software-engineering-q140",
@@ -2403,10 +2403,10 @@
         "A": "Selenium",
         "B": "Jenkins",
         "C": "JUnit",
-        "D": "Postman JUnit is the industry-standard unit testing framework for Java. It allows developers to write and"
+        "D": "Postman"
       },
       "correctAnswer": "C",
-      "explanation": "run repeatable automated tests."
+      "explanation": "JUnit is the industry-standard unit testing framework for Java. It allows developers to write and run repeatable automated tests."
     },
     {
       "id": "software-engineering-q142",
@@ -2488,10 +2488,10 @@
         "A": "Reliability",
         "B": "Portability",
         "C": "Robustness (Concurrency Handling)",
-        "D": "Maintainability Robustness is the ability of software to cope with errors during execution and cope with"
+        "D": "Maintainability"
       },
       "correctAnswer": "C",
-      "explanation": "\"stressful\" or unusual user behavior (like rapid clicking)."
+      "explanation": "Robustness is the ability of software to cope with errors during execution and cope with \"stressful\" or unusual user behavior (like rapid clicking)."
     },
     {
       "id": "software-engineering-q147",
@@ -2505,10 +2505,10 @@
         "A": "Corrective Maintenance",
         "B": "Adaptive Maintenance",
         "C": "Perfective Maintenance",
-        "D": "Preventive Maintenance Adaptive maintenance is performed to make the software work in a changed environment"
+        "D": "Preventive Maintenance"
       },
       "correctAnswer": "B",
-      "explanation": "(new OS, hardware, or third-party APIs) without changing the core functionality."
+      "explanation": "Adaptive maintenance is performed to make the software work in a changed environment (new OS, hardware, or third-party APIs) without changing the core functionality."
     },
     {
       "id": "software-engineering-q148",
@@ -2539,10 +2539,10 @@
         "A": "Corrective Maintenance",
         "B": "Adaptive Maintenance",
         "C": "Perfective Maintenance",
-        "D": "Software Evolution The patch shows the addition of input validation and error handling to prevent a crash or"
+        "D": "Software Evolution"
       },
       "correctAnswer": "A",
-      "explanation": "unexpected behavior. Fixing faults to ensure the software works correctly is Corrective Maintenance. git-diff --patch - if (input == null) return; - process(input); + if (input == null || input.trim().isEmpty()) { + log.error(\"Invalid input received\"); + throw new IllegalArgumentException(); + } + process(input);"
+      "explanation": "The patch shows the addition of input validation and error handling to prevent a crash or unexpected behavior. Fixing faults to ensure the software works correctly is Corrective Maintenance. git-diff --patch - if (input == null) return; - process(input); + if (input == null || input.trim().isEmpty()) { + log.error(\"Invalid input received\"); + throw new IllegalArgumentException(); + } + process(input);"
     },
     {
       "id": "software-engineering-q150",
@@ -2556,10 +2556,10 @@
         "A": "Corrective Maintenance",
         "B": "Preventive Maintenance",
         "C": "Perfective Maintenance",
-        "D": "Reverse Engineering Perfective maintenance includes improvements to the software's non-functional attributes,"
+        "D": "Reverse Engineering"
       },
       "correctAnswer": "C",
-      "explanation": "such as performance (speed) or efficiency, even if no new user features are added."
+      "explanation": "Perfective maintenance includes improvements to the software's non-functional attributes, such as performance (speed) or efficiency, even if no new user features are added."
     },
     {
       "id": "software-engineering-q151",
@@ -2607,10 +2607,10 @@
         "A": "Code Refactoring",
         "B": "Reverse Engineering",
         "C": "Data Migration",
-        "D": "Regression Testing Reverse Engineering is the process of moving \"backward\" from lower levels of abstraction"
+        "D": "Regression Testing"
       },
       "correctAnswer": "B",
-      "explanation": "(code) to higher levels (design/requirements) to aid in understanding."
+      "explanation": "Reverse Engineering is the process of moving \"backward\" from lower levels of abstraction (code) to higher levels (design/requirements) to aid in understanding."
     },
     {
       "id": "software-engineering-q154",
@@ -2624,10 +2624,10 @@
         "A": "5 years",
         "B": "10 years",
         "C": "17 years (approx)",
-        "D": "25 years Savings per year = 10,000 - 1,000 = $9,000. Break-even = Cost of Replacement / Savings ="
+        "D": "25 years"
       },
       "correctAnswer": "C",
-      "explanation": "150,000 / 9,000 = 16.66 years. Management must decide if the system will live long enough to justify the replacement cost."
+      "explanation": "Savings per year = 10,000 - 1,000 = $9,000. Break-even = Cost of Replacement / Savings = 150,000 / 9,000 = 16.66 years. Management must decide if the system will live long enough to justify the replacement cost."
     },
     {
       "id": "software-engineering-q155",
@@ -2641,10 +2641,10 @@
         "A": "Continuing Change",
         "B": "Continuing Growth",
         "C": "Conservation of Familiarity",
-        "D": "Self Regulation Lehman's Law of Continuing Growth suggests that software must not just be maintained"
+        "D": "Self Regulation"
       },
       "correctAnswer": "B",
-      "explanation": "(fixed/adapted) but must also grow by adding new features to stay relevant in a competitive market."
+      "explanation": "Lehman's Law of Continuing Growth suggests that software must not just be maintained (fixed/adapted) but must also grow by adding new features to stay relevant in a competitive market."
     },
     {
       "id": "software-engineering-q156",
@@ -2658,10 +2658,10 @@
         "A": "Coupling",
         "B": "Cohesion",
         "C": "Portability",
-        "D": "Efficiency By splitting a multi-tasking function into smaller, specialized functions that each do \"one thing,\""
+        "D": "Efficiency"
       },
       "correctAnswer": "B",
-      "explanation": "the developer is increasing the Cohesion of the code, which is a key goal of Preventive Maintenance."
+      "explanation": "By splitting a multi-tasking function into smaller, specialized functions that each do \"one thing,\" the developer is increasing the Cohesion of the code, which is a key goal of Preventive Maintenance."
     },
     {
       "id": "software-engineering-q157",
@@ -2675,10 +2675,10 @@
         "A": "Software Quality Control (SQC)",
         "B": "Software Quality Assurance (SQA)",
         "C": "Software Testing",
-        "D": "Debugging SQA is process-oriented and focuses on prevention. By improving the process (reviews and"
+        "D": "Debugging"
       },
       "correctAnswer": "B",
-      "explanation": "training) rather than just checking the final product, the manager is performing Quality Assurance."
+      "explanation": "SQA is process-oriented and focuses on prevention. By improving the process (reviews and training) rather than just checking the final product, the manager is performing Quality Assurance."
     },
     {
       "id": "software-engineering-q158",
@@ -2692,10 +2692,10 @@
         "A": "Reliability",
         "B": "Portability",
         "C": "Maintainability",
-        "D": "Functional Suitability Maintainability includes sub-characteristics like Modularity, Reusability, Analysability,"
+        "D": "Functional Suitability"
       },
       "correctAnswer": "C",
-      "explanation": "Modifiability, and Testability. It focuses on the internal quality that allows the software to evolve."
+      "explanation": "Maintainability includes sub-characteristics like Modularity, Reusability, Analysability, Modifiability, and Testability. It focuses on the internal quality that allows the software to evolve."
     },
     {
       "id": "software-engineering-q159",
@@ -2709,10 +2709,10 @@
         "A": "Security",
         "B": "Efficiency",
         "C": "Maintainability",
-        "D": "Portability High cognitive complexity means the code is difficult to read and understand. Reducing"
+        "D": "Portability"
       },
       "correctAnswer": "C",
-      "explanation": "complexity directly improves \"Maintainability\" and \"Analysability\" for future developers."
+      "explanation": "High cognitive complexity means the code is difficult to read and understand. Reducing complexity directly improves \"Maintainability\" and \"Analysability\" for future developers."
     },
     {
       "id": "software-engineering-q160",
@@ -2743,10 +2743,10 @@
         "A": "Level 1 (Initial)",
         "B": "Level 2 (Managed)",
         "C": "Level 3 (Defined)",
-        "D": "Level 5 (Optimizing) At Level 2, processes are managed at a project level. At Level 3 (Defined), processes are"
+        "D": "Level 5 (Optimizing)"
       },
       "correctAnswer": "C",
-      "explanation": "standardized across the entire organization , ensuring consistency and predictability."
+      "explanation": "At Level 2, processes are managed at a project level. At Level 3 (Defined), processes are standardized across the entire organization , ensuring consistency and predictability."
     },
     {
       "id": "software-engineering-q162",
@@ -2794,10 +2794,10 @@
         "A": "1 hour",
         "B": "52 minutes (approx)",
         "C": "3 days",
-        "D": "8 hours Availability is a quality metric. 99.99% means the system is down for 0.01% of the time. 365"
+        "D": "8 hours"
       },
       "correctAnswer": "B",
-      "explanation": "days * 24 hours * 60 minutes * 0.0001 = 52.56 minutes. High availability is a key SQA goal."
+      "explanation": "Availability is a quality metric. 99.99% means the system is down for 0.01% of the time. 365 days * 24 hours * 60 minutes * 0.0001 = 52.56 minutes. High availability is a key SQA goal."
     },
     {
       "id": "software-engineering-q165",
@@ -2879,10 +2879,10 @@
         "A": "Defect Density",
         "B": "Defect Removal Efficiency (DRE)",
         "C": "Cyclomatic Complexity",
-        "D": "Response Time DRE = (Errors found during development / Errors found during development + Errors found by"
+        "D": "Response Time"
       },
       "correctAnswer": "B",
-      "explanation": "user). A high DRE indicates a very high-quality QA process that filters out bugs early."
+      "explanation": "DRE = (Errors found during development / Errors found during development + Errors found by user). A high DRE indicates a very high-quality QA process that filters out bugs early."
     },
     {
       "id": "software-engineering-q170",
@@ -2896,10 +2896,10 @@
         "A": "100%",
         "B": "80%",
         "C": "20%",
-        "D": "400% DRE = 80 / (80 + 20) = 80 / 100 = 0.8. Multiplying by 100 gives 80%. This means the internal"
+        "D": "400%"
       },
       "correctAnswer": "B",
-      "explanation": "team caught 80% of the total bugs that existed in the system."
+      "explanation": "DRE = 80 / (80 + 20) = 80 / 100 = 0.8. Multiplying by 100 gives 80%. This means the internal team caught 80% of the total bugs that existed in the system."
     },
     {
       "id": "software-engineering-q171",
@@ -2930,10 +2930,10 @@
         "A": "Portability",
         "B": "Efficiency",
         "C": "Reliability",
-        "D": "Scalability MTTF measures the average time a system runs without failing. It is the core quantitative"
+        "D": "Scalability"
       },
       "correctAnswer": "C",
-      "explanation": "metric for assessing software reliability."
+      "explanation": "MTTF measures the average time a system runs without failing. It is the core quantitative metric for assessing software reliability."
     },
     {
       "id": "software-engineering-q173",
@@ -2964,10 +2964,10 @@
         "A": "50 Person-Months",
         "B": "0.5 Person-Months",
         "C": "2 Person-Months",
-        "D": "15 Person-Months Effort = Total Size / Productivity. So, 10 FP / 5 FP per PM = 2 Person-Months."
+        "D": "15 Person-Months"
       },
       "correctAnswer": "C",
-      "explanation": ""
+      "explanation": "Effort = Total Size / Productivity. So, 10 FP / 5 FP per PM = 2 Person-Months."
     },
     {
       "id": "software-engineering-q175",
@@ -2998,10 +2998,10 @@
         "A": "Total KLOC of the system.",
         "B": "Number of tickets resolved per week.",
         "C": "Cyclomatic complexity of the legacy code.",
-        "D": "Number of private variables in the classes."
+        "D": "Number of"
       },
       "correctAnswer": "B",
-      "explanation": "Process metrics focus on the activities of the people. Throughput (tickets per week) measures the efficiency of the maintenance process, whereas KLOC and complexity are product metrics."
+      "explanation": "private variables in the classes. Process metrics focus on the activities of the people. Throughput (tickets per week) measures the efficiency of the maintenance process, whereas KLOC and complexity are product metrics."
     },
     {
       "id": "software-engineering-q177",
@@ -3185,10 +3185,10 @@
         "A": "$10,000",
         "B": "$20,000",
         "C": "$50,000",
-        "D": "$200,000 Risk Exposure = Probability * Impact. $50,000 * 0.4 = $20,000. This value helps managers"
+        "D": "$200,000"
       },
       "correctAnswer": "B",
-      "explanation": "prioritize which risks to address first."
+      "explanation": "Risk Exposure = Probability * Impact. $50,000 * 0.4 = $20,000. This value helps managers prioritize which risks to address first."
     },
     {
       "id": "software-engineering-q188",
@@ -3389,10 +3389,10 @@
         "A": "Integrity",
         "B": "Confidentiality",
         "C": "Availability",
-        "D": "Non-repudiation Confidentiality ensures that only authorized parties can access data. Exposing private user"
+        "D": "Non-repudiation"
       },
       "correctAnswer": "B",
-      "explanation": "records to an unauthorized person is a breach of confidentiality."
+      "explanation": "Confidentiality ensures that only authorized parties can access data. Exposing private user records to an unauthorized person is a breach of confidentiality."
     },
     {
       "id": "software-engineering-q200",
@@ -3406,10 +3406,10 @@
         "A": "printf()",
         "B": "malloc()",
         "C": "gets()",
-        "D": "strlen() The gets() function in C does not check the size of the buffer. If the user provides more than"
+        "D": ""
       },
       "correctAnswer": "C",
-      "explanation": "10 characters, it causes a \"Buffer Overflow,\" which can lead to memory corruption or arbitrary code execution."
+      "explanation": "strlen() The gets() function in C does not check the size of the buffer. If the user provides more than 10 characters, it causes a \"Buffer Overflow,\" which can lead to memory corruption or arbitrary code execution."
     },
     {
       "id": "software-engineering-q201",
@@ -3440,10 +3440,10 @@
         "A": "Cryptography",
         "B": "Denial of Service mitigation",
         "C": "Authentication and Access Control",
-        "D": "Input Validation Authentication is the process of verifying identity. Using default, well-known credentials"
+        "D": "Input Validation"
       },
       "correctAnswer": "C",
-      "explanation": "bypasses authentication entirely, making the system trivial to compromise."
+      "explanation": "Authentication is the process of verifying identity. Using default, well-known credentials bypasses authentication entirely, making the system trivial to compromise."
     },
     {
       "id": "software-engineering-q203",
@@ -3474,10 +3474,10 @@
         "A": "Single Sign-On (SSO)",
         "B": "Multi-Factor Authentication (MFA)",
         "C": "Authorization",
-        "D": "Role-Based Access Control MFA requires at least two of the three factors: something you know (password), something"
+        "D": "Role-Based Access Control"
       },
       "correctAnswer": "B",
-      "explanation": "you have (token), or something you are (biometrics)."
+      "explanation": "MFA requires at least two of the three factors: something you know (password), something you have (token), or something you are (biometrics)."
     },
     {
       "id": "software-engineering-q205",

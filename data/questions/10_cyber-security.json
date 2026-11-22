@@ -23,10 +23,10 @@
         "A": "Confidentiality",
         "B": "Integrity",
         "C": "Availability",
-        "D": "Authentication Availability ensures that systems and data are accessible when needed. A DDoS attack"
+        "D": "Authentication"
       },
       "correctAnswer": "C",
-      "explanation": "directly targets this by making a service unusable."
+      "explanation": "Availability ensures that systems and data are accessible when needed. A DDoS attack directly targets this by making a service unusable."
     },
     {
       "id": "cyber-security-q002",
@@ -40,10 +40,10 @@
         "A": "Separation of Duties",
         "B": "Principle of Least Privilege (PoLP)",
         "C": "Defense in Depth",
-        "D": "Auditing PoLP requires that users only have the permissions absolutely necessary for their current job"
+        "D": "Auditing"
       },
       "correctAnswer": "B",
-      "explanation": "role. Failing to remove old permissions (\"Privilege Creep\") creates a security risk."
+      "explanation": "PoLP requires that users only have the permissions absolutely necessary for their current job role. Failing to remove old permissions (\"Privilege Creep\") creates a security risk."
     },
     {
       "id": "cyber-security-q003",
@@ -91,10 +91,10 @@
         "A": "Confidentiality",
         "B": "Integrity",
         "C": "Availability",
-        "D": "Non-repudiation Integrity ensures the accuracy and trustworthiness of data. Unauthorized or incorrect"
+        "D": "Non-repudiation"
       },
       "correctAnswer": "B",
-      "explanation": "modification of data is a breach of integrity."
+      "explanation": "Integrity ensures the accuracy and trustworthiness of data. Unauthorized or incorrect modification of data is a breach of integrity."
     },
     {
       "id": "cyber-security-q006",
@@ -108,10 +108,10 @@
         "A": "Authentication",
         "B": "Authorization",
         "C": "Auditing",
-        "D": "Encryption Auditing is the process of reviewing logs to determine \"who did what, and when.\" It is crucial"
+        "D": "Encryption"
       },
       "correctAnswer": "C",
-      "explanation": "for accountability and forensic analysis."
+      "explanation": "Auditing is the process of reviewing logs to determine \"who did what, and when.\" It is crucial for accountability and forensic analysis."
     },
     {
       "id": "cyber-security-q007",
@@ -142,10 +142,10 @@
         "A": "Threat Vector",
         "B": "Attack Surface",
         "C": "Security Posture",
-        "D": "Risk Exposure A small attack surface (e.g., only one open port) is much easier to defend than a large one"
+        "D": "Risk Exposure"
       },
       "correctAnswer": "B",
-      "explanation": "(e.g., many open ports, complex APIs, and user-facing forms)."
+      "explanation": "A small attack surface (e.g., only one open port) is much easier to defend than a large one (e.g., many open ports, complex APIs, and user-facing forms)."
     },
     {
       "id": "cyber-security-q009",
@@ -193,10 +193,10 @@
         "A": "Confidentiality",
         "B": "Integrity",
         "C": "Availability",
-        "D": "Plausible Deniability Integrity is violated because the data was modified in transit by an unauthorized party."
+        "D": "Plausible Deniability"
       },
       "correctAnswer": "B",
-      "explanation": ""
+      "explanation": "Integrity is violated because the data was modified in transit by an unauthorized party."
     },
     {
       "id": "cyber-security-q012",
@@ -448,10 +448,10 @@
         "A": "Bob's Public Key",
         "B": "Bob's Private Key",
         "C": "Alice's Public Key",
-        "D": "Alice's Private Key Data encrypted with a public key can only be decrypted by the corresponding private key."
+        "D": "Alice's Private Key"
       },
       "correctAnswer": "C",
-      "explanation": "Since only Alice has her private key, she is the only one who can read the message."
+      "explanation": "Data encrypted with a public key can only be decrypted by the corresponding private key. Since only Alice has her private key, she is the only one who can read the message."
     },
     {
       "id": "cyber-security-q027",
@@ -499,10 +499,10 @@
         "A": "Brute-Force Attack",
         "B": "Rainbow Table Attack",
         "C": "Social Engineering Attack",
-        "D": "Denial of Service Attack A rainbow table is a lookup table. The attacker just looks up the stolen hash and finds the"
+        "D": "Denial of Service Attack"
       },
       "correctAnswer": "B",
-      "explanation": "corresponding plaintext password. Salting is the primary defense against this."
+      "explanation": "A rainbow table is a lookup table. The attacker just looks up the stolen hash and finds the corresponding plaintext password. Salting is the primary defense against this."
     },
     {
       "id": "cyber-security-q030",
@@ -533,10 +533,10 @@
         "A": "Packet Filtering Firewall",
         "B": "Stateful Inspection Firewall",
         "C": "Web Application Firewall (WAF)",
-        "D": "Circuit-Level Gateway A WAF operates at the Application Layer (Layer 7). Unlike traditional firewalls that look at IPs"
+        "D": "Circuit-Level Gateway"
       },
       "correctAnswer": "C",
-      "explanation": "and ports, a WAF looks at the actual HTML/HTTP content to find malicious patterns."
+      "explanation": "A WAF operates at the Application Layer (Layer 7). Unlike traditional firewalls that look at IPs and ports, a WAF looks at the actual HTML/HTTP content to find malicious patterns."
     },
     {
       "id": "cyber-security-q032",
@@ -550,10 +550,10 @@
         "A": "An open Proxy server",
         "B": "A Layer 2 Switch",
         "C": "An IPsec VPN",
-        "D": "A VLAN IPsec (Internet Protocol Security) is the industry standard for creating \"Site-to-Site\" VPNs,"
+        "D": "A VLAN"
       },
       "correctAnswer": "C",
-      "explanation": "providing encryption and authentication for all traffic between two network gateways."
+      "explanation": "IPsec (Internet Protocol Security) is the industry standard for creating \"Site-to-Site\" VPNs, providing encryption and authentication for all traffic between two network gateways."
     },
     {
       "id": "cyber-security-q033",
@@ -669,10 +669,10 @@
         "A": "Perimeter Defense",
         "B": "Walled Garden",
         "C": "Zero Trust Architecture",
-        "D": "Open Systems Interconnect Zero Trust removes the concept of an \"internal trusted network.\" Every request for a resource"
+        "D": "Open Systems Interconnect"
       },
       "correctAnswer": "C",
-      "explanation": "must be authenticated and authorized, regardless of where the request originates."
+      "explanation": "Zero Trust removes the concept of an \"internal trusted network.\" Every request for a resource must be authenticated and authorized, regardless of where the request originates."
     },
     {
       "id": "cyber-security-q040",
@@ -686,10 +686,10 @@
         "A": "Physical Layer",
         "B": "Data Link Layer (Layer 2)",
         "C": "Network Layer (Layer 3)",
-        "D": "Transport Layer (Layer 4) ARP (Address Resolution Protocol) maps IPs to MAC addresses. Since MAC addresses are a"
+        "D": "Transport Layer (Layer 4)"
       },
       "correctAnswer": "B",
-      "explanation": "Layer 2 concept, ARP spoofing is a Data Link layer attack."
+      "explanation": "ARP (Address Resolution Protocol) maps IPs to MAC addresses. Since MAC addresses are a Layer 2 concept, ARP spoofing is a Data Link layer attack."
     },
     {
       "id": "cyber-security-q041",
@@ -805,10 +805,10 @@
         "A": "Cross-Site Scripting",
         "B": "Horizontal Movement",
         "C": "Vertical Privilege Escalation",
-        "D": "Brute Force bash - hardening $ systemctl disable"
+        "D": "Brute Force"
       },
       "correctAnswer": "C",
-      "explanation": "telnet.socket $ systemctl stop telnet.socket Vertical Privilege Escalation occurs when a user gains a higher level of permission than they were originally granted (e.g., User to Admin). Horizontal would be User A gaining User B's permissions."
+      "explanation": "bash - hardening $ systemctl disable telnet.socket $ systemctl stop telnet.socket Vertical Privilege Escalation occurs when a user gains a higher level of permission than they were originally granted (e.g., User to Admin). Horizontal would be User A gaining User B's permissions."
     },
     {
       "id": "cyber-security-q048",
@@ -907,10 +907,10 @@
         "A": "SQL Injection",
         "B": "Cross-Site Scripting (XSS)",
         "C": "Cross-Site Request Forgery (CSRF)",
-        "D": "Directory Traversal This is a classic XSS attack where a script is executed in the victim's browser to steal session"
+        "D": "Directory Traversal"
       },
       "correctAnswer": "B",
-      "explanation": "cookies and send them to a malicious server."
+      "explanation": "This is a classic XSS attack where a script is executed in the victim's browser to steal session cookies and send them to a malicious server."
     },
     {
       "id": "cyber-security-q054",
@@ -958,10 +958,10 @@
         "A": "Broken Authentication",
         "B": "SQL Injection",
         "C": "Insecure Direct Object Reference (IDOR)",
-        "D": "Cross-Site Scripting IDOR happens when an application exposes a reference to an internal implementation object"
+        "D": "Cross-Site Scripting"
       },
       "correctAnswer": "C",
-      "explanation": "(like a row ID in a database) without an authorization check to ensure the user owns that object."
+      "explanation": "IDOR happens when an application exposes a reference to an internal implementation object (like a row ID in a database) without an authorization check to ensure the user owns that object."
     },
     {
       "id": "cyber-security-q057",
@@ -975,10 +975,10 @@
         "A": "Strict-Transport-Security",
         "B": "X-Frame-Options",
         "C": "Content-Type",
-        "D": "Access-Control-Allow-Origin The"
+        "D": "Access-Control-Allow-Origin"
       },
       "correctAnswer": "B",
-      "explanation": "X-Frame-Options header (or the frame-ancestors directive in CSP) tells the browser whether it's okay to frame the page. Setting it to DENY or SAMEORIGIN stops clickjacking."
+      "explanation": "The X-Frame-Options header (or the frame-ancestors directive in CSP) tells the browser whether it's okay to frame the page. Setting it to DENY or SAMEORIGIN stops clickjacking."
     },
     {
       "id": "cyber-security-q058",
@@ -992,10 +992,10 @@
         "A": "Hashing",
         "B": "Salting",
         "C": "Output Encoding",
-        "D": "Obfuscation Output encoding ensures that the browser treats user-supplied data as content (text) rather"
+        "D": "Obfuscation"
       },
       "correctAnswer": "C",
-      "explanation": "than executable code (HTML tags)."
+      "explanation": "Output encoding ensures that the browser treats user-supplied data as content (text) rather than executable code (HTML tags)."
     },
     {
       "id": "cyber-security-q059",
@@ -1060,10 +1060,10 @@
         "A": "Injection",
         "B": "Insecure Design",
         "C": "Security Misconfiguration",
-        "D": "Broken Access Control Failing to properly restrict access to sensitive pages or relying on \"secret\" URLs is a"
+        "D": "Broken Access Control"
       },
       "correctAnswer": "C",
-      "explanation": "configuration and access control failure. All sensitive pages must require explicit authorization."
+      "explanation": "Failing to properly restrict access to sensitive pages or relying on \"secret\" URLs is a configuration and access control failure. All sensitive pages must require explicit authorization."
     },
     {
       "id": "cyber-security-q063",
@@ -1179,10 +1179,10 @@
         "A": "Logic Bomb",
         "B": "Trojan Horse",
         "C": "Virus",
-        "D": "Ransomware A Trojan presents itself as a useful tool but hides a malicious function inside. Unlike viruses or"
+        "D": "Ransomware"
       },
       "correctAnswer": "B",
-      "explanation": "worms, Trojans do not attempt to replicate themselves; they rely on social engineering to be installed."
+      "explanation": "A Trojan presents itself as a useful tool but hides a malicious function inside. Unlike viruses or worms, Trojans do not attempt to replicate themselves; they rely on social engineering to be installed."
     },
     {
       "id": "cyber-security-q070",
@@ -1196,10 +1196,10 @@
         "A": "Adware",
         "B": "Spyware",
         "C": "Rootkit",
-        "D": "Macro Virus Rootkits operate at a deep level (often the kernel). They intercept system calls, so when an"
+        "D": "Macro Virus"
       },
       "correctAnswer": "C",
-      "explanation": "antivirus asks \"List all running processes,\" the rootkit removes itself from the list before the OS responds."
+      "explanation": "Rootkits operate at a deep level (often the kernel). They intercept system calls, so when an antivirus asks \"List all running processes,\" the rootkit removes itself from the list before the OS responds."
     },
     {
       "id": "cyber-security-q071",
@@ -1213,10 +1213,10 @@
         "A": "Ransomware",
         "B": "Trojan",
         "C": "Logic Bomb",
-        "D": "Phishing A Logic Bomb is malicious code that lies dormant until a specific \"trigger\" occurs (e.g., a"
+        "D": "Phishing"
       },
       "correctAnswer": "C",
-      "explanation": "specific date, or a user being deleted from the HR system)."
+      "explanation": "A Logic Bomb is malicious code that lies dormant until a specific \"trigger\" occurs (e.g., a specific date, or a user being deleted from the HR system)."
     },
     {
       "id": "cyber-security-q072",
@@ -1264,10 +1264,10 @@
         "A": "Spyware",
         "B": "Worm",
         "C": "Ransomware",
-        "D": "Adware Ransomware uses asymmetric encryption to lock files. The attacker keeps the private key,"
+        "D": "Adware"
       },
       "correctAnswer": "C",
-      "explanation": "making it mathematically impossible for the victim to recover the data without paying."
+      "explanation": "Ransomware uses asymmetric encryption to lock files. The attacker keeps the private key, making it mathematically impossible for the victim to recover the data without paying."
     },
     {
       "id": "cyber-security-q075",
@@ -1281,10 +1281,10 @@
         "A": "Brute-force Attack",
         "B": "Dictionary Attack",
         "C": "Social Engineering",
-        "D": "Replay Attack A dictionary attack uses pre-defined lists of likely passwords. A pure Brute-force attack would"
+        "D": "Replay Attack"
       },
       "correctAnswer": "B",
-      "explanation": "try \"aaaaa\", then \"aaaab\", then \"aaaac\", which takes much longer."
+      "explanation": "A dictionary attack uses pre-defined lists of likely passwords. A pure Brute-force attack would try \"aaaaa\", then \"aaaab\", then \"aaaac\", which takes much longer."
     },
     {
       "id": "cyber-security-q076",
@@ -1315,10 +1315,10 @@
         "A": "DoS (Denial of Service)",
         "B": "DDoS (Distributed Denial of Service)",
         "C": "SQL Injection",
-        "D": "Man-in-the-Middle While both aim to make the site unavailable, a DDoS is \"Distributed\"it uses a botnet (many"
+        "D": "Man-in-the-Middle"
       },
       "correctAnswer": "B",
-      "explanation": "sources), making it much harder to block than an attack from a single IP (DoS)."
+      "explanation": "While both aim to make the site unavailable, a DDoS is \"Distributed\"it uses a botnet (many sources), making it much harder to block than an attack from a single IP (DoS)."
     },
     {
       "id": "cyber-security-q078",
@@ -1349,10 +1349,10 @@
         "A": "Technical exploitation",
         "B": "Network sniffing",
         "C": "Social Engineering (Baiting)",
-        "D": "Logic Bombing Baiting exploits human curiosity. The \"payload\" is usually a Trojan or worm on the USB drive"
+        "D": "Logic Bombing"
       },
       "correctAnswer": "C",
-      "explanation": "that executes as soon as the curious employee opens the files."
+      "explanation": "Baiting exploits human curiosity. The \"payload\" is usually a Trojan or worm on the USB drive that executes as soon as the curious employee opens the files."
     },
     {
       "id": "cyber-security-q080",
@@ -1451,10 +1451,10 @@
         "A": "Multi-factor Authentication",
         "B": "Mandatory Access Control",
         "C": "Single Sign-On (SSO)",
-        "D": "Identity Proofing SSO allows a user to authenticate once and gain access to multiple independent software"
+        "D": "Identity Proofing"
       },
       "correctAnswer": "C",
-      "explanation": "systems, improving productivity and reducing password fatigue."
+      "explanation": "SSO allows a user to authenticate once and gain access to multiple independent software systems, improving productivity and reducing password fatigue."
     },
     {
       "id": "cyber-security-q086",
@@ -1485,10 +1485,10 @@
         "A": "RBAC",
         "B": "DAC",
         "C": "MAC (Mandatory Access Control)",
-        "D": "Free-Form Access MAC is the most restrictive model. The system (operating system or database) enforces a"
+        "D": "Free-Form Access"
       },
       "correctAnswer": "C",
-      "explanation": "security policy defined by the administrator, and users cannot change the access rights to their own data."
+      "explanation": "MAC is the most restrictive model. The system (operating system or database) enforces a security policy defined by the administrator, and users cannot change the access rights to their own data."
     },
     {
       "id": "cyber-security-q088",
@@ -1519,10 +1519,10 @@
         "A": "Alice",
         "B": "Bob",
         "C": "Both Alice and Bob",
-        "D": "Neither In this RBAC-style policy, Bob is assigned the \"editor\" role. The \"editor\" role has the \"WRITE\""
+        "D": "Neither"
       },
       "correctAnswer": "B",
-      "explanation": "permission, whereas Alice's \"analyst\" role is limited to \"READ.\""
+      "explanation": "In this RBAC-style policy, Bob is assigned the \"editor\" role. The \"editor\" role has the \"WRITE\" permission, whereas Alice's \"analyst\" role is limited to \"READ.\""
     },
     {
       "id": "cyber-security-q090",
@@ -1553,10 +1553,10 @@
         "A": "Biometrics",
         "B": "Hardware Tokens",
         "C": "SMS-based OTP (due to interception/phishing)",
-        "D": "Smart Cards SMS-based 2FA is considered the weakest form of MFA because it can be phished,"
+        "D": "Smart Cards"
       },
       "correctAnswer": "C",
-      "explanation": "intercepted via SIM swapping, or read by malware on the phone. Hardware tokens or app- based push notifications are more secure."
+      "explanation": "SMS-based 2FA is considered the weakest form of MFA because it can be phished, intercepted via SIM swapping, or read by malware on the phone. Hardware tokens or app- based push notifications are more secure."
     },
     {
       "id": "cyber-security-q092",
@@ -1621,10 +1621,10 @@
         "A": "Fuzz Testing",
         "B": "Threat Modeling",
         "C": "Regression Testing",
-        "D": "Penetration Testing Threat modeling (using frameworks like STRIDE) is a proactive design-time activity used to"
+        "D": "Penetration Testing"
       },
       "correctAnswer": "B",
-      "explanation": "identify potential security threats and define mitigation strategies before a single line of code is written."
+      "explanation": "Threat modeling (using frameworks like STRIDE) is a proactive design-time activity used to identify potential security threats and define mitigation strategies before a single line of code is written."
     },
     {
       "id": "cyber-security-q096",
@@ -1655,10 +1655,10 @@
         "A": "Output Encoding",
         "B": "Data Masking",
         "C": "Input Validation (Whitelisting)",
-        "D": "Cryptographic Hashing Input validation ensures that data adheres to the expected format (Length, Type, Range)"
+        "D": "Cryptographic Hashing"
       },
       "correctAnswer": "C",
-      "explanation": "before it is processed. Whitelisting (allowing only valid formats) is much more secure than blacklisting (trying to catch bad inputs)."
+      "explanation": "Input validation ensures that data adheres to the expected format (Length, Type, Range) before it is processed. Whitelisting (allowing only valid formats) is much more secure than blacklisting (trying to catch bad inputs)."
     },
     {
       "id": "cyber-security-q098",
@@ -1723,10 +1723,10 @@
         "A": "Bluejacking",
         "B": "Evil Twin",
         "C": "War Driving",
-        "D": "Replay Attack An Evil Twin is a rogue Access Point that appears to be a legitimate one. It is a highly effective"
+        "D": "Replay Attack"
       },
       "correctAnswer": "B",
-      "explanation": "way to perform Man-in-the-Middle (MITM) attacks on unsuspecting mobile users."
+      "explanation": "An Evil Twin is a rogue Access Point that appears to be a legitimate one. It is a highly effective way to perform Man-in-the-Middle (MITM) attacks on unsuspecting mobile users."
     },
     {
       "id": "cyber-security-q102",
@@ -1791,10 +1791,10 @@
         "A": "Heartbleed",
         "B": "KRACK (Key Reinstallation Attack)",
         "C": "SQL Injection",
-        "D": "Log4j The KRACK attack (2017) targets WPA2. It tricks the victim into reinstalling an already-in-use"
+        "D": "Log4j"
       },
       "correctAnswer": "B",
-      "explanation": "key, which allows the attacker to decrypt or forge Wi-Fi traffic."
+      "explanation": "The KRACK attack (2017) targets WPA2. It tricks the victim into reinstalling an already-in-use key, which allows the attacker to decrypt or forge Wi-Fi traffic."
     },
     {
       "id": "cyber-security-q106",
@@ -1825,10 +1825,10 @@
         "A": "Defense in Depth",
         "B": "Data Integrity",
         "C": "Principle of Least Privilege",
-        "D": "Non-repudiation Least Privilege states that an entity should only have access to the resources it"
+        "D": "Non-repudiation"
       },
       "correctAnswer": "C",
-      "explanation": "needs to function. A calculator has no functional requirement for location or contact data; such requests are a major privacy red flag."
+      "explanation": "Least Privilege states that an entity should only have access to the resources it needs to function. A calculator has no functional requirement for location or contact data; such requests are a major privacy red flag."
     },
     {
       "id": "cyber-security-q108",
@@ -1876,10 +1876,10 @@
         "A": "Physical Security",
         "B": "Hypervisor Isolation",
         "C": "Identity and Access Management (IAM) / Secret Management",
-        "D": "Data Integrity Secrets management is a core pillar of cloud security. Hardcoding keys is a critical mistake."
+        "D": "Data Integrity"
       },
       "correctAnswer": "C",
-      "explanation": "Professionals use \"Roles\" and \"Secret Managers\" to provide temporary, rotated credentials."
+      "explanation": "Secrets management is a core pillar of cloud security. Hardcoding keys is a critical mistake. Professionals use \"Roles\" and \"Secret Managers\" to provide temporary, rotated credentials."
     },
     {
       "id": "cyber-security-q111",
@@ -2012,10 +2012,10 @@
         "A": "Right to Privacy",
         "B": "Chain of Custody",
         "C": "Rules of Engagement",
-        "D": "Search and Seizure Chain of Custody must be unbroken. Any \"gap\" in the documentation of who handled the"
+        "D": "Search and Seizure"
       },
       "correctAnswer": "B",
-      "explanation": "evidence creates a window for potential tampering, making the evidence inadmissible."
+      "explanation": "Chain of Custody must be unbroken. Any \"gap\" in the documentation of who handled the evidence creates a window for potential tampering, making the evidence inadmissible."
     },
     {
       "id": "cyber-security-q119",
@@ -2097,10 +2097,10 @@
         "A": "Identification",
         "B": "Containment",
         "C": "Eradication",
-        "D": "Recovery Containment is the phase where you stop the attack from spreading or causing further"
+        "D": "Recovery"
       },
       "correctAnswer": "B",
-      "explanation": "damage. Disconnecting a machine prevents the attacker from sending further commands or exfiltrating more data."
+      "explanation": "Containment is the phase where you stop the attack from spreading or causing further damage. Disconnecting a machine prevents the attacker from sending further commands or exfiltrating more data."
     },
     {
       "id": "cyber-security-q124",
@@ -2114,10 +2114,10 @@
         "A": "Preparation",
         "B": "Identification",
         "C": "Eradication",
-        "D": "Recovery Eradication involves identifying all affected components and completely removing the threat."
+        "D": "Recovery"
       },
       "correctAnswer": "C",
-      "explanation": "This includes finding how the attacker got in and fixing that weakness so they cannot return."
+      "explanation": "Eradication involves identifying all affected components and completely removing the threat. This includes finding how the attacker got in and fixing that weakness so they cannot return."
     },
     {
       "id": "cyber-security-q125",
@@ -2131,10 +2131,10 @@
         "A": "Preparation",
         "B": "Containment",
         "C": "Recovery",
-        "D": "Lessons Learned The \"Lessons Learned\" phase occurs after the incident is resolved. It focuses on documenting"
+        "D": "Lessons Learned"
       },
       "correctAnswer": "D",
-      "explanation": "the cause and improving defenses and processes to prevent similar incidents in the future."
+      "explanation": "The \"Lessons Learned\" phase occurs after the incident is resolved. It focuses on documenting the cause and improving defenses and processes to prevent similar incidents in the future."
     },
     {
       "id": "cyber-security-q126",
@@ -2250,10 +2250,10 @@
         "A": "Vulnerability Scanning",
         "B": "Real-time Monitoring and Correlation",
         "C": "Compliance Auditing",
-        "D": "Digital Forensics Real-time monitoring involves set thresholds (e.g., X fails in Y minutes). When the rule is met,"
+        "D": "Digital Forensics"
       },
       "correctAnswer": "B",
-      "explanation": "the system alerts the SOC team immediately."
+      "explanation": "Real-time monitoring involves set thresholds (e.g., X fails in Y minutes). When the rule is met, the system alerts the SOC team immediately."
     },
     {
       "id": "cyber-security-q133",
@@ -2284,10 +2284,10 @@
         "A": "Application Log",
         "B": "Network Flow Log",
         "C": "Authentication/Security Log",
-        "D": "Kernel Log The auth.log (or secure"
+        "D": "Kernel Log"
       },
       "correctAnswer": "C",
-      "explanation": "log in some distros) specifically tracks login attempts, sudo usage, and SSH connections. It is the most important log for identifying brute force attacks."
+      "explanation": "The auth.log (or secure log in some distros) specifically tracks login attempts, sudo usage, and SSH connections. It is the most important log for identifying brute force attacks."
     },
     {
       "id": "cyber-security-q135",
@@ -2369,10 +2369,10 @@
         "A": "Right to Data Portability",
         "B": "Right of Access",
         "C": "Right to Erasure (Right to be Forgotten)",
-        "D": "Right to Rectification The Right to Erasure allows individuals to request the deletion of their personal data when"
+        "D": "Right to Rectification"
       },
       "correctAnswer": "C",
-      "explanation": "there is no compelling reason for its continued processing by the company."
+      "explanation": "The Right to Erasure allows individuals to request the deletion of their personal data when there is no compelling reason for its continued processing by the company."
     },
     {
       "id": "cyber-security-q140",
@@ -2386,10 +2386,10 @@
         "A": "Copyright",
         "B": "Patent",
         "C": "Trademark",
-        "D": "Service Mark Source code is treated as a \"literary work\" under international law. Therefore, it is"
+        "D": "Service Mark"
       },
       "correctAnswer": "A",
-      "explanation": "automatically protected by Copyright the moment it is written, preventing others from legally copying the text of the code."
+      "explanation": "Source code is treated as a \"literary work\" under international law. Therefore, it is automatically protected by Copyright the moment it is written, preventing others from legally copying the text of the code."
     },
     {
       "id": "cyber-security-q141",
@@ -2403,10 +2403,10 @@
         "A": "Full Disclosure",
         "B": "Responsible (Coordinated) Disclosure",
         "C": "Cyber Espionage",
-        "D": "Intellectual Theft Responsible disclosure is an ethical practice where researchers work with vendors to fix bugs"
+        "D": "Intellectual Theft"
       },
       "correctAnswer": "B",
-      "explanation": "before making them public, preventing attackers from exploiting the flaw in the meantime."
+      "explanation": "Responsible disclosure is an ethical practice where researchers work with vendors to fix bugs before making them public, preventing attackers from exploiting the flaw in the meantime."
     },
     {
       "id": "cyber-security-q142",
@@ -2522,10 +2522,10 @@
         "A": "SQL Injection",
         "B": "Man-in-the-Middle",
         "C": "Social Engineering (Vishing)",
-        "D": "Cross-Site Scripting Deepfakes use AI to enhance social engineering. By mimicking a trusted voice or face"
+        "D": "Cross-Site Scripting"
       },
       "correctAnswer": "C",
-      "explanation": "perfectly, attackers can bypass traditional human \"gut feeling\" checks that used to catch scammers."
+      "explanation": "Deepfakes use AI to enhance social engineering. By mimicking a trusted voice or face perfectly, attackers can bypass traditional human \"gut feeling\" checks that used to catch scammers."
     },
     {
       "id": "cyber-security-q149",
