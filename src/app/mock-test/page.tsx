@@ -34,9 +34,9 @@ export default function MockTestSetupPage() {
   };
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
+    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
       {/* Title */}
-      <div className="text-center space-y-3">
+      <div className="text-center space-y-3 pb-8 border-b border-slate-800/80">
         <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
           <ShieldCheck className="w-3.5 h-3.5" />
           <span>Computer-Based Test (CBT) Simulator</span>

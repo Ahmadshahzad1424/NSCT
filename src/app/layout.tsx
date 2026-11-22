@@ -17,10 +17,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="dark" suppressHydrationWarning>
-      <body className="min-h-screen flex flex-col antialiased bg-[#090d16] text-slate-100 selection:bg-emerald-500/30 selection:text-emerald-300">
+    <html lang="en" className="dark overflow-x-hidden" suppressHydrationWarning>
+      <body className="min-h-screen flex flex-col antialiased bg-[#090d16] text-slate-100 selection:bg-emerald-500/30 selection:text-emerald-300 overflow-x-hidden w-full max-w-full">
         <Navbar />
-        <main className="flex-1">
+        <main className="flex-1 w-full max-w-full overflow-x-hidden">
           {children}
         </main>
         <Footer />

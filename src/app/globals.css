@@ -30,6 +30,12 @@
   --accent-foreground: #0f172a;
 }
 
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
 body {
   color: var(--foreground);
   background-color: var(--background);
@@ -84,6 +90,28 @@ body {
 .bg-cyber-dots {
   background-image: radial-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px);
   background-size: 20px 20px;
+}
+
+/* High-polish SaaS Border Line & Divider Utilities */
+.saas-hairline-b {
+  position: relative;
+  border-bottom: 1px solid rgba(51, 65, 85, 0.65);
+}
+.saas-hairline-b::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(16, 185, 129, 0.25) 50%, transparent 100%);
+  pointer-events: none;
+}
+
+.saas-divider-line {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(90deg, transparent 0%, rgba(51, 65, 85, 0.8) 25%, rgba(51, 65, 85, 0.8) 75%, transparent 100%);
 }
 
 /* Animation utilities */
