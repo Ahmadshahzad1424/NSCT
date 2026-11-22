@@ -11,11 +11,12 @@ import {
   RotateCcw, 
   BookOpen, 
   ArrowRight,
-  TrendingUp,
-  Download,
   Filter,
   Check,
-  Star
+  Star,
+  Layers,
+  ChevronDown,
+  BarChart3
 } from 'lucide-react';
 import { useExamStore } from '@/lib/store/useExamStore';
 import { useProgressStore } from '@/lib/store/useProgressStore';
@@ -35,10 +36,10 @@ export default function MockResultPage() {
   if (!session || !session.isSubmitted) {
     return (
       <div className="max-w-md mx-auto py-24 text-center space-y-4">
-        <h2 className="text-xl font-bold">No Completed Exam Found</h2>
-        <p className="text-sm text-[var(--muted)]">Please start a mock exam first.</p>
-        <Link href="/mock-test" className="inline-block px-5 py-2.5 rounded-xl bg-emerald-600 text-white font-bold text-sm">
-          Go to Mock Test
+        <h2 className="text-lg font-semibold text-zinc-100">No Completed Exam Found</h2>
+        <p className="text-xs text-zinc-400">Launch a 100-Q CBT session to generate a diagnostic scorecard.</p>
+        <Link href="/mock-test" className="inline-block px-4 py-2 rounded-lg bg-white text-zinc-950 font-medium text-xs">
+          Go to Mock Test Simulator
         </Link>
       </div>
     );
@@ -48,23 +49,23 @@ export default function MockResultPage() {
   const total = session.questions.length;
   const percentage = session.percentage || 0;
 
-  // Performance tier
+  // National benchmarking
   let tier = 'Needs Remediation';
-  let tierBadge = 'bg-rose-100 text-rose-800 dark:bg-rose-950 dark:text-rose-300';
-  let tierAdvice = 'Your score is below the 50% passing threshold. Focus on Problem Solving and Core Subjects.';
+  let tierBadge = 'bg-rose-500/10 text-rose-300 border-rose-500/30';
+  let tierAdvice = 'Score is below the 50% passing threshold. Primary gaps lie in core foundational domains.';
 
   if (percentage >= 85) {
     tier = 'Distinction (Top 5% National Tier)';
-    tierBadge = 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300';
-    tierAdvice = 'Outstanding performance! You are in prime territory for direct PSEB National Talent Pool placement.';
+    tierBadge = 'bg-emerald-500/10 text-emerald-300 border-emerald-500/30';
+    tierAdvice = 'Candidate is in prime territory for direct PSEB National Talent Pool merit placement.';
   } else if (percentage >= 70) {
     tier = 'Merit (Top 20% Talent Pool)';
-    tierBadge = 'bg-blue-100 text-blue-800 dark:bg-blue-950 dark:text-blue-300';
-    tierAdvice = 'Strong competency shown across computing domains. Target your weakest subject to reach Distinction.';
+    tierBadge = 'bg-blue-500/10 text-blue-300 border-blue-500/30';
+    tierAdvice = 'Strong competency shown across computing domains. Target lowest-scoring subjects to reach Distinction.';
   } else if (percentage >= 50) {
     tier = 'Passing Competency (Qualifying)';
-    tierBadge = 'bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300';
-    tierAdvice = 'You cleared the national 50% benchmark, but review your missed questions to secure university credit.';
+    tierBadge = 'bg-amber-500/10 text-amber-300 border-amber-500/30';
+    tierAdvice = 'Cleared the national 50% benchmark, but review missed distractor traps to secure university credit.';
   }
 
   const handleAddAllMissed = () => {
@@ -88,223 +89,291 @@ export default function MockResultPage() {
     return true;
   });
 
+  // Calculate subject-by-subject score breakdown
+  const subjectScores = SUBJECT_METAS.map((m) => {
+    const qs = session.questions.filter((q) => q.subjectId === m.id);
+    const correct = qs.filter((q) => session.userAnswers[q.id] === q.correctAnswer).length;
+    const pct = qs.length > 0 ? Math.round((correct / qs.length) * 100) : 0;
+    return {
+      id: m.id,
+      name: m.name,
+      total: qs.length,
+      correct,
+      percentage: pct,
+    };
+  }).filter((s) => s.total > 0);
+
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-10">
-      {/* Scorecard Hero Banner */}
-      <div className="rounded-3xl border border-[var(--border)] bg-[var(--card)] p-6 sm:p-10 shadow-sm relative overflow-hidden">
-        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-          <div className="space-y-3">
-            <span className={`px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider inline-block ${tierBadge}`}>
+    <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
+      {/* Top Header */}
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-white/[0.08] pb-6">
+        <div>
+          <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md text-[11px] font-mono uppercase tracking-wider bg-zinc-900 border border-zinc-800 text-zinc-300 mb-2">
+            <Award className="w-3.5 h-3.5 text-emerald-400" />
+            <span>Official Examination Evaluation</span>
+          </div>
+          <h1 className="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-100">
+            CBT Diagnostic Scorecard
+          </h1>
+          <p className="text-xs text-zinc-400 font-mono mt-1">
+            Session ID: {session.id.slice(0, 16)} • {total} Questions Evaluated
+          </p>
+        </div>
+
+        <div className="flex items-center gap-2.5">
+          <button
+            onClick={() => {
+              resetExam();
+              router.push('/mock-test');
+            }}
+            className="px-3.5 py-2 rounded-lg border border-white/[0.08] bg-zinc-900 hover:bg-zinc-800 text-zinc-300 font-medium text-xs flex items-center gap-1.5 transition-colors"
+          >
+            <RotateCcw className="w-3.5 h-3.5" />
+            <span>Retake Exam</span>
+          </button>
+
+          <Link
+            href="/mistakes"
+            className="px-3.5 py-2 rounded-lg bg-white hover:bg-zinc-200 text-zinc-950 font-medium text-xs flex items-center gap-1.5 transition-colors shadow-sm"
+          >
+            <span>Open Mistake Bank</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+      </div>
+
+      {/* Primary Metric Strip */}
+      <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
+        {/* Total Score */}
+        <div className="saas-card rounded-xl p-5 space-y-2">
+          <span className="text-[11px] font-mono uppercase tracking-wider text-zinc-500">Total Score</span>
+          <div className="flex items-baseline gap-1.5 font-mono">
+            <span className="text-3xl font-semibold text-zinc-100 tabular-nums">{score}</span>
+            <span className="text-xs text-zinc-500">/ {total}</span>
+          </div>
+          <div className="text-[11px] font-mono text-emerald-400">
+            {percentage}% Overall Accuracy
+          </div>
+        </div>
+
+        {/* National Comparison */}
+        <div className="saas-card rounded-xl p-5 space-y-2">
+          <span className="text-[11px] font-mono uppercase tracking-wider text-zinc-500">National Benchmark</span>
+          <div className="flex items-baseline gap-1.5 font-mono">
+            <span className="text-3xl font-semibold text-zinc-100 tabular-nums">46.28</span>
+            <span className="text-xs text-zinc-500">avg</span>
+          </div>
+          <div className="text-[11px] font-mono text-zinc-400">
+            {score >= 47 ? `+${(score - 46.28).toFixed(1)} vs National Cohort` : `${(score - 46.28).toFixed(1)} vs National Cohort`}
+          </div>
+        </div>
+
+        {/* Candidate Standing */}
+        <div className="saas-card rounded-xl p-5 space-y-2 md:col-span-2">
+          <div className="flex items-center justify-between">
+            <span className="text-[11px] font-mono uppercase tracking-wider text-zinc-500">Projected Performance Tier</span>
+            <span className={`px-2 py-0.5 rounded text-[10px] font-mono font-medium border ${tierBadge}`}>
               {tier}
             </span>
-            <h1 className="text-3xl sm:text-4xl font-black text-[var(--foreground)] tracking-tight">
-              Mock Examination Scorecard
-            </h1>
-            <p className="text-sm text-[var(--muted)] max-w-lg">
-              {tierAdvice}
+          </div>
+          <p className="text-xs text-zinc-300 leading-relaxed pt-1">
+            {tierAdvice}
+          </p>
+        </div>
+      </div>
+
+      {/* Subject-Wise Competency Breakdown */}
+      <div className="saas-card rounded-xl p-6 space-y-4">
+        <div className="flex items-center justify-between border-b border-white/[0.08] pb-3">
+          <div className="flex items-center gap-2">
+            <BarChart3 className="w-4 h-4 text-zinc-400" />
+            <h3 className="text-xs font-mono font-medium uppercase tracking-wider text-zinc-200">
+              Domain Competency Breakdown
+            </h3>
+          </div>
+          <span className="text-xs font-mono text-zinc-500">10 Official Subjects</span>
+        </div>
+
+        <div className="space-y-3">
+          {subjectScores.map((s) => (
+            <div key={s.id} className="space-y-1">
+              <div className="flex items-center justify-between text-xs">
+                <span className="font-medium text-zinc-200">{s.name}</span>
+                <span className="font-mono text-zinc-400 tabular-nums">
+                  {s.correct} / {s.total} ({s.percentage}%)
+                </span>
+              </div>
+              <div className="w-full h-1.5 rounded-full bg-zinc-800 overflow-hidden">
+                <div 
+                  className={`h-full rounded-full transition-all duration-300 ${
+                    s.percentage >= 70 ? 'bg-emerald-500' : s.percentage >= 50 ? 'bg-amber-500' : 'bg-rose-500'
+                  }`}
+                  style={{ width: `${s.percentage}%` }}
+                ></div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Post-Test Question Review Section */}
+      <div className="space-y-4">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-white/[0.08] pb-3">
+          <div>
+            <h3 className="text-sm font-semibold text-zinc-100">
+              Complete Question Review & Trap Analysis
+            </h3>
+            <p className="text-xs text-zinc-500 font-mono">
+              Review every answer, syllabus explanation, and distractor misconception
             </p>
           </div>
 
-          {/* Big Score Display */}
-          <div className="p-6 rounded-2xl bg-[var(--accent)]/50 border border-[var(--border)] text-center min-w-[200px]">
-            <span className="text-xs font-bold text-[var(--muted)] uppercase tracking-wider block">Total Marks</span>
-            <div className="text-5xl font-black text-emerald-600 dark:text-emerald-400 mt-1">
-              {score} <span className="text-xl font-bold text-[var(--muted)]">/ {total}</span>
-            </div>
-            <span className="text-sm font-extrabold text-[var(--foreground)] mt-1 block">
-              {percentage}% Accuracy
-            </span>
-          </div>
-        </div>
-
-        {/* Quick Actions Bar */}
-        <div className="mt-8 pt-6 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-3">
-          <button
-            onClick={handleAddAllMissed}
-            disabled={addedAllMistakes}
-            className="px-4 py-2.5 rounded-xl border border-rose-300 dark:border-rose-900 bg-rose-50 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300 font-bold text-xs sm:text-sm hover:bg-rose-100 transition-colors flex items-center gap-2 disabled:opacity-60"
-          >
-            {addedAllMistakes ? <Check className="w-4 h-4 text-emerald-600" /> : <AlertTriangle className="w-4 h-4" />}
-            <span>{addedAllMistakes ? 'All Missed Questions Saved to Mistake Bank!' : 'Save All Missed to Mistake Notebook'}</span>
-          </button>
-
           <div className="flex items-center gap-2">
-            <Link
-              href="/mock-test"
-              onClick={() => resetExam()}
-              className="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm shadow-sm transition-colors flex items-center gap-1.5"
-            >
-              <RotateCcw className="w-4 h-4" />
-              <span>Retake New Mock</span>
-            </Link>
-          </div>
-        </div>
-      </div>
+            {/* Filter Buttons */}
+            <div className="inline-flex rounded-lg border border-white/[0.08] bg-zinc-900/60 p-0.5 text-xs font-mono">
+              <button
+                onClick={() => setFilterMode('ALL')}
+                className={`px-2.5 py-1 rounded-md transition-colors ${
+                  filterMode === 'ALL' ? 'bg-zinc-800 text-zinc-100' : 'text-zinc-400 hover:text-zinc-200'
+                }`}
+              >
+                All ({session.questions.length})
+              </button>
+              <button
+                onClick={() => setFilterMode('INCORRECT')}
+                className={`px-2.5 py-1 rounded-md transition-colors ${
+                  filterMode === 'INCORRECT' ? 'bg-zinc-800 text-rose-300' : 'text-zinc-400 hover:text-zinc-200'
+                }`}
+              >
+                Incorrect ({session.questions.filter((q) => session.userAnswers[q.id] && session.userAnswers[q.id] !== q.correctAnswer).length})
+              </button>
+              <button
+                onClick={() => setFilterMode('CORRECT')}
+                className={`px-2.5 py-1 rounded-md transition-colors ${
+                  filterMode === 'CORRECT' ? 'bg-zinc-800 text-emerald-300' : 'text-zinc-400 hover:text-zinc-200'
+                }`}
+              >
+                Correct ({score})
+              </button>
+            </div>
 
-      {/* Subject-by-Subject Breakdown */}
-      <div className="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-6 space-y-4 shadow-sm">
-        <h3 className="font-extrabold text-base text-[var(--foreground)] flex items-center gap-2">
-          <TrendingUp className="w-4 h-4 text-emerald-600" />
-          <span>Subject-by-Subject Performance Breakdown</span>
-        </h3>
-
-        <div className="overflow-x-auto">
-          <table className="w-full text-left text-sm border-collapse">
-            <thead>
-              <tr className="border-b border-[var(--border)] text-xs uppercase tracking-wider text-[var(--muted)]">
-                <th className="py-3 px-3">Subject Domain</th>
-                <th className="py-3 px-3 text-center">Weight</th>
-                <th className="py-3 px-3 text-center">Attempted</th>
-                <th className="py-3 px-3 text-center">Score</th>
-                <th className="py-3 px-3 text-right">Accuracy</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-[var(--border)]">
-              {SUBJECT_METAS.map((m) => {
-                const b = session.subjectBreakdown?.[m.id] || { total: 0, attempted: 0, correct: 0, accuracy: 0 };
-                if (b.total === 0) return null;
-
-                const isWeak = b.accuracy < 50;
-
-                return (
-                  <tr key={m.id} className="hover:bg-[var(--accent)]/30 transition-colors">
-                    <td className="py-3 px-3 font-semibold text-[var(--foreground)] flex items-center gap-2">
-                      <span className="w-2.5 h-2.5 rounded-full" style={{ backgroundColor: m.color }}></span>
-                      <span>{m.name}</span>
-                    </td>
-                    <td className="py-3 px-3 text-center text-[var(--muted)] font-medium">{m.weight}%</td>
-                    <td className="py-3 px-3 text-center text-[var(--muted)] font-medium">{b.attempted} / {b.total}</td>
-                    <td className="py-3 px-3 text-center font-bold text-[var(--foreground)]">{b.correct} / {b.total}</td>
-                    <td className="py-3 px-3 text-right font-black">
-                      <span className={`px-2 py-0.5 rounded-md text-xs ${
-                        isWeak ? 'bg-rose-100 text-rose-700 dark:bg-rose-950 dark:text-rose-300' : 'text-emerald-600 dark:text-emerald-400'
-                      }`}>
-                        {b.accuracy}%
-                      </span>
-                    </td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      {/* Question Review Section */}
-      <div className="space-y-6">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[var(--border)] pb-4">
-          <div>
-            <h3 className="text-xl font-black text-[var(--foreground)]">Comprehensive Question Review</h3>
-            <p className="text-xs text-[var(--muted)]">Review answers, detailed step-by-step logic, and Common Trap alerts.</p>
-          </div>
-
-          {/* Filter Pills */}
-          <div className="flex items-center gap-1.5 p-1 rounded-xl bg-[var(--accent)] border border-[var(--border)] text-xs font-bold">
             <button
-              onClick={() => setFilterMode('ALL')}
-              className={`px-3 py-1.5 rounded-lg transition-colors ${filterMode === 'ALL' ? 'bg-[var(--card)] text-[var(--foreground)] shadow-xs' : 'text-[var(--muted)]'}`}
+              onClick={handleAddAllMissed}
+              disabled={addedAllMistakes}
+              className="px-3 py-1.5 rounded-lg border border-white/[0.08] bg-zinc-900 hover:bg-zinc-800 text-zinc-300 font-medium text-xs transition-colors flex items-center gap-1.5 disabled:opacity-40"
             >
-              All ({total})
-            </button>
-            <button
-              onClick={() => setFilterMode('INCORRECT')}
-              className={`px-3 py-1.5 rounded-lg transition-colors ${filterMode === 'INCORRECT' ? 'bg-rose-500 text-white shadow-xs' : 'text-[var(--muted)]'}`}
-            >
-              Incorrect ({total - score})
-            </button>
-            <button
-              onClick={() => setFilterMode('CORRECT')}
-              className={`px-3 py-1.5 rounded-lg transition-colors ${filterMode === 'CORRECT' ? 'bg-emerald-600 text-white shadow-xs' : 'text-[var(--muted)]'}`}
-            >
-              Correct ({score})
-            </button>
-            <button
-              onClick={() => setFilterMode('FLAGGED')}
-              className={`px-3 py-1.5 rounded-lg transition-colors ${filterMode === 'FLAGGED' ? 'bg-purple-600 text-white shadow-xs' : 'text-[var(--muted)]'}`}
-            >
-              Flagged ({session.flaggedIds.length})
+              <Check className="w-3.5 h-3.5 text-emerald-400" />
+              <span>{addedAllMistakes ? 'Saved to Mistakes' : 'Log Missed Qs'}</span>
             </button>
           </div>
         </div>
 
-        {/* List of reviewed questions */}
+        {/* Questions List */}
         <div className="space-y-4">
           {filteredQuestions.map((q, idx) => {
             const chosen = session.userAnswers[q.id];
             const isCorrect = chosen === q.correctAnswer;
+            const isFlagged = session.flaggedIds.includes(q.id);
             const isBookmarked = bookmarks.includes(q.id);
 
             return (
               <div 
-                key={q.id}
-                className={`rounded-2xl border p-6 space-y-4 bg-[var(--card)] shadow-xs ${
-                  isCorrect ? 'border-emerald-300 dark:border-emerald-900/40' : 'border-rose-300 dark:border-rose-900/40'
+                key={q.id} 
+                className={`saas-card rounded-xl p-5 space-y-4 ${
+                  !chosen ? 'border-zinc-800' : isCorrect ? 'border-emerald-500/20' : 'border-rose-500/20'
                 }`}
               >
-                <div className="flex items-center justify-between">
+                <div className="flex items-center justify-between border-b border-white/[0.06] pb-2.5">
                   <div className="flex items-center gap-2">
-                    <span className="text-xs font-black text-[var(--muted)]">Q{q.originalNumber}</span>
-                    <span className="text-xs font-semibold px-2 py-0.5 rounded-md bg-[var(--accent)] text-[var(--muted)]">
+                    <span className="text-[11px] font-mono text-zinc-400">
+                      Q{idx + 1}
+                    </span>
+                    <span className="text-xs font-medium text-zinc-300">
                       {q.subjectName}
                     </span>
-                    <span className="text-xs font-medium text-[var(--muted)]">
-                      {q.subtopic}
+                    <span className="text-[10px] font-mono text-zinc-500">
+                      • {q.subtopic}
                     </span>
                   </div>
 
                   <div className="flex items-center gap-2">
-                    {isCorrect ? (
-                      <span className="flex items-center gap-1 text-xs font-bold text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-0.5 rounded-md">
-                        <CheckCircle2 className="w-3.5 h-3.5" /> Correct
-                      </span>
+                    {chosen ? (
+                      isCorrect ? (
+                        <span className="px-2 py-0.5 rounded text-[10px] font-mono font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                          ✓ Correct (+1)
+                        </span>
+                      ) : (
+                        <span className="px-2 py-0.5 rounded text-[10px] font-mono font-medium bg-rose-500/10 text-rose-400 border border-rose-500/20">
+                          ✗ Incorrect
+                        </span>
+                      )
                     ) : (
-                      <span className="flex items-center gap-1 text-xs font-bold text-rose-600 dark:text-rose-400 bg-rose-50 dark:bg-rose-950/60 px-2 py-0.5 rounded-md">
-                        <XCircle className="w-3.5 h-3.5" /> Incorrect
+                      <span className="px-2 py-0.5 rounded text-[10px] font-mono font-medium bg-zinc-800 text-zinc-400 border border-zinc-700">
+                        Unanswered
                       </span>
                     )}
 
                     <button
                       onClick={() => toggleBookmark(q.id)}
-                      className="p-1 text-[var(--muted)] hover:text-amber-500"
+                      className="p-1 rounded text-zinc-500 hover:text-amber-400"
+                      title="Bookmark Question"
                     >
-                      <Star className={`w-4 h-4 ${isBookmarked ? 'fill-amber-400 text-amber-500' : ''}`} />
+                      <Star className={`w-3.5 h-3.5 ${isBookmarked ? 'fill-amber-400 text-amber-400' : ''}`} />
                     </button>
                   </div>
                 </div>
 
-                <div className="text-base font-bold text-[var(--foreground)]">
+                {/* Prompt */}
+                <div className="text-sm font-medium text-zinc-100">
                   {q.question}
                 </div>
 
-                {/* Options display with correct/incorrect highlighting */}
+                {/* Options Grid */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
                   {(['A', 'B', 'C', 'D'] as const).map((optKey) => {
-                    const isRightAnswer = optKey === q.correctAnswer;
-                    const isUserChoice = optKey === chosen;
+                    const optText = q.options[optKey];
+                    const isUserChoice = chosen === optKey;
+                    const isActualAnswer = q.correctAnswer === optKey;
 
-                    let optStyle = 'border-[var(--border)] bg-[var(--background)] text-[var(--muted)]';
-                    if (isRightAnswer) {
-                      optStyle = 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-200 font-bold';
-                    } else if (isUserChoice && !isRightAnswer) {
-                      optStyle = 'border-rose-500 bg-rose-50 dark:bg-rose-950/40 text-rose-800 dark:text-rose-200 font-bold line-through';
+                    let optStyle = 'border-white/[0.06] bg-zinc-900/30 text-zinc-400';
+                    if (isActualAnswer) {
+                      optStyle = 'border-emerald-500/50 bg-emerald-500/10 text-emerald-200 font-medium';
+                    } else if (isUserChoice && !isActualAnswer) {
+                      optStyle = 'border-rose-500/50 bg-rose-500/10 text-rose-200';
                     }
 
                     return (
-                      <div key={optKey} className={`p-3 rounded-xl border flex items-start gap-2 ${optStyle}`}>
-                        <span className="font-bold">{optKey})</span>
-                        <span>{q.options[optKey]}</span>
+                      <div 
+                        key={optKey}
+                        className={`p-2.5 rounded-lg border flex items-start gap-2.5 ${optStyle}`}
+                      >
+                        <span className="font-mono font-semibold shrink-0">{optKey}.</span>
+                        <span className="leading-snug">{optText}</span>
                       </div>
                     );
                   })}
                 </div>
 
-                {/* Step-by-step solution box */}
-                <div className="p-4 rounded-xl bg-[var(--accent)]/40 border border-[var(--border)] space-y-2 text-xs">
-                  <div className="font-bold text-emerald-700 dark:text-emerald-300 flex items-center gap-1.5">
-                    <BookOpen className="w-3.5 h-3.5" />
-                    <span>Explanation & Core Concept:</span>
+                {/* Explanation & Trap Alert */}
+                <div className="pt-2 space-y-2 text-xs border-t border-white/[0.06]">
+                  <div className="text-zinc-300 leading-relaxed">
+                    <span className="font-mono text-[10px] uppercase tracking-wider text-zinc-500 block mb-0.5">
+                      Official Syllabus Explanation:
+                    </span>
+                    {q.explanation}
                   </div>
-                  <p className="text-[var(--foreground)] leading-relaxed">{q.explanation}</p>
+
+                  {q.trapAlert && (
+                    <div className="p-2.5 rounded-md bg-amber-500/5 border border-amber-500/20 text-xs text-amber-200/90 flex items-start gap-2">
+                      <AlertTriangle className="w-3.5 h-3.5 text-amber-400 shrink-0 mt-0.5" />
+                      <div>
+                        <strong className="text-amber-300 block font-mono text-[10px] uppercase">
+                          Distractor Trap Analysis:
+                        </strong>
+                        <span className="text-zinc-300">{q.trapAlert}</span>
+                      </div>
+                    </div>
+                  )}
                 </div>
               </div>
             );
