@@ -584,10 +584,10 @@
         "A": "(Age <= 18) AND (Is_Citizen == False)",
         "B": "(Age < 18) OR (Is_Citizen == False)",
         "C": "(Age <= 18) OR (Is_Citizen == False)",
-        "D": ""
+        "D": "(Age > 18) OR (Is_Citizen == True)"
       },
       "correctAnswer": "C",
-      "explanation": "(Age > 18) OR (Is_Citizen == True) De Morgan's Law: NOT (A AND B) becomes (NOT A) OR (NOT B) . The opposite of > 18 is <= 18 . The opposite of == True is == False ."
+      "explanation": "De Morgan's Law: NOT (A AND B) becomes (NOT A) OR (NOT B). The opposite of > 18 is <= 18. The opposite of == True is == False."
     },
     {
       "id": "problem-solving-q035",
@@ -706,7 +706,7 @@
         "D": "Premium Member, Cart = $49"
       },
       "correctAnswer": "C",
-      "explanation": "The condition is strictly > 50 , not >= 50 . Therefore, the cart must be at least $51 (or $50.01) alongside the Premium membership. Option C is the only one that satisfies both AND conditions."
+      "explanation": "The condition is strictly > 50 , not >= 50 . Therefore, the cart must be at least 51 (or 50.01) alongside the Premium membership. Option C is the only one that satisfies both AND conditions."
     },
     {
       "id": "problem-solving-q042",
@@ -737,10 +737,10 @@
         "A": "if (temperature > 30 OR humidity > 80)",
         "B": "if (temperature > 30 XOR humidity > 80)",
         "C": "if (temperature > 30 AND humidity > 80)",
-        "D": ""
+        "D": "if (temperature > 30) AND if (humidity > 80)"
       },
       "correctAnswer": "C",
-      "explanation": "if (temperature > 30) AND if (humidity > 80) Nested if statements mean \"If this is true, check if the next thing is also true.\" This is the exact definition of the logical AND operator."
+      "explanation": "Nested if statements mean \"If this is true, check if the next thing is also true.\" This is the exact definition of the logical AND operator."
     },
     {
       "id": "problem-solving-q044",
@@ -771,10 +771,10 @@
         "A": "You cannot chain three ANDs together.",
         "B": "It requires all three conditions to be true simultaneously, failing for years like 2024.",
         "C": "It will cause a division by zero error.",
-        "D": ""
+        "D": "% is not a valid operator."
       },
       "correctAnswer": "B",
-      "explanation": "% is not a valid operator. The logic is flawed. A year like 2024 is divisible by 4, but NOT by 100. Because it uses AND for all three, 2024 would fail. The correct logic is: (year % 4 == 0 AND year % 100 != 0) OR (year % 400 == 0) ."
+      "explanation": "The logic is flawed. A year like 2024 is divisible by 4, but NOT by 100. Because it uses AND for all three, 2024 would fail. The correct logic is: (year % 4 == 0 AND year % 100 != 0) OR (year % 400 == 0)."
     },
     {
       "id": "problem-solving-q046",
@@ -788,10 +788,10 @@
         "A": "(Blacklist AND Failed > 100) OR Whitelist",
         "B": "(Blacklist OR Failed > 100) AND Whitelist",
         "C": "(Blacklist OR Failed > 100) AND NOT Whitelist",
-        "D": ""
+        "D": "NOT Whitelist OR Blacklist OR Failed > 100"
       },
       "correctAnswer": "C",
-      "explanation": "NOT Whitelist OR Blacklist OR Failed > 100 To be blocked, you must meet the bad criteria (Blacklist OR Failed > 100) AND simultaneously NOT be excused by the exception (AND NOT Whitelist) ."
+      "explanation": "To be blocked, you must meet the bad criteria (Blacklist OR Failed > 100) AND simultaneously NOT be excused by the exception (AND NOT Whitelist)."
     },
     {
       "id": "problem-solving-q047",
@@ -924,10 +924,10 @@
         "A": "while (exitKey == True AND timer > 0)",
         "B": "while (exitKey == False OR timer > 0)",
         "C": "while (exitKey == False AND timer > 0)",
-        "D": ""
+        "D": "while (NOT exitKey OR timer > 0)"
       },
       "correctAnswer": "C",
-      "explanation": "while (NOT exitKey OR timer > 0) Both conditions must be met to keep running: The exit key must be False, AND the timer must be > 0. If you use OR, the loop would keep running even if the timer hit zero, simply because the exit key wasn't pressed."
+      "explanation": "Both conditions must be met to keep running: The exit key must be False, AND the timer must be > 0. If you use OR, the loop would keep running even if the timer hit zero, simply because the exit key wasn't pressed."
     },
     {
       "id": "problem-solving-q055",
@@ -1808,10 +1808,10 @@
         "A": "N = (Previous * 2) - 1",
         "B": "N = Sum of the two preceding numbers",
         "C": "N = Previous + Prime Number",
-        "D": ""
+        "D": "N = Previous squared"
       },
       "correctAnswer": "B",
-      "explanation": "N = Previous squared This is the Fibonacci sequence. The generalized pattern is F(n) = F(n-1) + F(n-2) ."
+      "explanation": "This is the Fibonacci sequence. The generalized pattern is F(n) = F(n-1) + F(n-2)."
     },
     {
       "id": "problem-solving-q107",
@@ -1927,10 +1927,11 @@
         "A": "next = i + 1",
         "B": "next = (i + 1) / N",
         "C": "next = (i + 1) % N",
-        "D": ""
+        "D": "next = i % (N + 1)"
       },
       "correctAnswer": "C",
-      "explanation": "next = i % (N + 1) The modulo operator ( % ) is the standard way to implement circular logic. If i = 9 and N = 10 , (9+1) % 10 results in 0 , successfully wrapping the index."
+      "explanation": "The modulo operator (%) is the standard way to implement circular logic. If i = 9 and N = 10, (9+1) % 10 results in 0, successfully wrapping the index.",
+      "trapAlert": "Circular Indexing Trap: Off-by-one errors using (i + 1) / N instead of modulo % N."
     },
     {
       "id": "problem-solving-q114",
@@ -1947,7 +1948,8 @@
         "D": "51"
       },
       "correctAnswer": "C",
-      "explanation": "Hexadecimal is Base 16. 2 is in the 16s place, and F (which is 15) is in the 1s place. Calculation: (2 * 16) + (15 * 1) = 32 + 15 = 47 ."
+      "explanation": "Hexadecimal is Base 16. 2 is in the 16s place, and F (which is 15) is in the 1s place. Calculation: (2 * 16) + (15 * 1) = 32 + 15 = 47 .",
+      "trapAlert": "Base Conversion Trap: Forgetting that F in Hexadecimal represents 15, not 16 or 5."
     },
     {
       "id": "problem-solving-q115",
@@ -1964,7 +1966,8 @@
         "D": "{5, 6}"
       },
       "correctAnswer": "B",
-      "explanation": "In Set Theory and SQL, INTERSECT returns only the elements that are present in BOTH sets. 3 and 4 are the only common IDs."
+      "explanation": "In Set Theory and SQL, INTERSECT returns only the elements that are present in BOTH sets. 3 and 4 are the only common IDs.",
+      "trapAlert": "Set Theory Trap: Confusing INTERSECT (common items only) with UNION (combined items)."
     },
     {
       "id": "problem-solving-q116",
@@ -2114,10 +2117,10 @@
         "A": "if (n / 2 == 0)",
         "B": "if (n % 2 == 0)",
         "C": "if (n % 2 != 0)",
-        "D": ""
+        "D": "if (n % 1 == 0)"
       },
       "correctAnswer": "B",
-      "explanation": "if (n % 1 == 0) Even numbers have no remainder when divided by 2. Therefore, n % 2 == 0 is the standard mathematical check for parity."
+      "explanation": "Even numbers have no remainder when divided by 2. Therefore, n % 2 == 0 is the standard mathematical check for parity."
     },
     {
       "id": "problem-solving-q125",
@@ -2148,10 +2151,11 @@
         "A": "n^2 (Quadratic)",
         "B": "n log n (Linearithmic)",
         "C": "2^n (Exponential)",
-        "D": ""
+        "D": "100n (Linear)"
       },
       "correctAnswer": "C",
-      "explanation": "100n (Linear) Exponential functions ( 2^n ) eventually surpass all polynomial functions (like n^2 or n^100 ) as n increases, making them highly inefficient for large-scale computing."
+      "explanation": "Exponential functions (2^n) eventually surpass all polynomial functions (like n^2 or n^100) as n increases, making them highly inefficient for large-scale computing.",
+      "trapAlert": "Asymptotic Growth Trap: Assuming high polynomial powers like n^100 grow faster than exponential 2^n."
     },
     {
       "id": "problem-solving-q127",
@@ -2270,7 +2274,8 @@
         "D": "NOT A"
       },
       "correctAnswer": "C",
-      "explanation": "In OR logic, if any input is True (1), the output is always True (1), regardless of the other input. This is known as the Null Law (or Identity Law for OR)."
+      "explanation": "In OR logic, if any input is True (1), the output is always True (1), regardless of the other input. This is known as the Null Law (or Identity Law for OR).",
+      "trapAlert": "Boolean Annihilation Trap: Confusing A + 1 = 1 (Annihilation Law) with A + 0 = A (Identity Law) or treating + as regular arithmetic addition."
     },
     {
       "id": "problem-solving-q134",
@@ -2284,10 +2289,11 @@
         "A": "row + col",
         "B": "row * col",
         "C": "(row * Cols) + col",
-        "D": ""
+        "D": "(col * Rows) + row"
       },
       "correctAnswer": "C",
-      "explanation": "(col * Rows) + row This is the \"Row-Major\" order formula. You skip all the rows above you ( row * Cols ) and then add your current column offset."
+      "explanation": "This is the \"Row-Major\" order formula. You skip all the rows above you (row * Cols) and then add your current column offset.",
+      "trapAlert": "Row-Major Formula Trap: Swapping row and column offsets in 2D array mapping."
     },
     {
       "id": "problem-solving-q135",
@@ -2848,7 +2854,7 @@
         "D": "Not enough information."
       },
       "correctAnswer": "B",
-      "explanation": "Option A: $100 (fee) + $100 (2 hrs * $50) = $200. Option B: $0 (fee) + $2,000 (40 hrs * $50) = $2,000. Critical thinking involves looking at the \"Total Cost of Ownership,\" not just the sticker price."
+      "explanation": "Option A: 100 (fee) + 100 (2 hrs * 50) = 200. Option B: 0 (fee) + 2,000 (40 hrs * 50) = 2,000. Critical thinking involves looking at the \"Total Cost of Ownership,\" not just the sticker price."
     },
     {
       "id": "problem-solving-q168",
@@ -4171,10 +4177,10 @@
         "A": "55 / 10 (Integer division)",
         "B": "55 % 10",
         "C": "ceil(55 / 10) (Ceiling of float division)",
-        "D": ""
+        "D": "55 - 10"
       },
       "correctAnswer": "C",
-      "explanation": "55 - 10 55 / 10 is 5.5. Since you cannot have half a page, you must round UP to 6. This is what the ceil (ceiling) function does."
+      "explanation": "55 / 10 is 5.5. Since you cannot have half a page, you must round UP to 6. This is what the ceil (ceiling) function does."
     },
     {
       "id": "problem-solving-q246",
@@ -4361,7 +4367,7 @@
         "D": "Standard Deviation"
       },
       "correctAnswer": "B",
-      "explanation": "The Mean is skewed by the CEO's $500k salary. The Median (the middle value when sorted) is $40k, which much more accurately represents what the \"average\" worker actually earns."
+      "explanation": "The Mean is skewed by the CEO's 500k salary. The Median (the middle value when sorted) is 40k, which much more accurately represents what the \"average\" worker actually earns."
     },
     {
       "id": "problem-solving-q257",
@@ -5225,10 +5231,10 @@
         "A": "(H1) and [code]",
         "B": "# and ```",
         "C": "<h1> and <script>",
-        "D": ""
+        "D": "* and /code/"
       },
       "correctAnswer": "B",
-      "explanation": "* and /code/ Markdown uses # for H1, ## for H2, etc. Triple backticks ( ``` ) are used to create code blocks with optional syntax highlighting."
+      "explanation": "Markdown uses # for H1, ## for H2, etc. Triple backticks (```) are used to create code blocks with optional syntax highlighting."
     },
     {
       "id": "problem-solving-q308",

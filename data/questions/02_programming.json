@@ -397,10 +397,10 @@
         "A": "Java's null is an integer 0.",
         "B": "C++ NULL is usually a macro for 0; Java/C# null is a literal representing an unassigned object reference.",
         "C": "There is no functional difference.",
-        "D": ""
+        "D": "null can be used with primitives in Java."
       },
       "correctAnswer": "B",
-      "explanation": "null can be used with primitives in Java. In C++, NULL is often just the number 0. In Java, null is a special value that can only be assigned to reference types (objects), not primitives."
+      "explanation": "In C++, NULL is often just the number 0. In Java, null is a special value that can only be assigned to reference types (objects), not primitives."
     },
     {
       "id": "programming-q024",
@@ -567,10 +567,10 @@
         "A": "N / 10 == 0",
         "B": "N % 10 == 0",
         "C": "N & 10 == 0",
-        "D": ""
+        "D": "N || 10"
       },
       "correctAnswer": "B",
-      "explanation": "N || 10 The modulo operator ( % ) returns the remainder. If a number is a multiple of 10, the remainder when divided by 10 will be exactly 0."
+      "explanation": "The modulo operator (%) returns the remainder. If a number is a multiple of 10, the remainder when divided by 10 will be exactly 0."
     },
     {
       "id": "programming-q034",
@@ -669,10 +669,10 @@
         "A": "There is no difference.",
         "B": "& is for booleans, && is for integers.",
         "C": "&& is a logical operator with short-circuiting; & is a bitwise operator that always evaluates both sides.",
-        "D": ""
+        "D": "& is faster than &&."
       },
       "correctAnswer": "C",
-      "explanation": "& is faster than && . If you use & with booleans, it will check the second condition even if the first is already false. && will stop immediately if the first is false."
+      "explanation": "If you use & with booleans, it will check the second condition even if the first is already false. && will stop immediately if the first is false."
     },
     {
       "id": "programming-q040",
@@ -754,10 +754,10 @@
         "A": "+ (Addition)",
         "B": "&& (Logical AND)",
         "C": "== (Equality)",
-        "D": ""
+        "D": "= (Assignment)"
       },
       "correctAnswer": "D",
-      "explanation": "= (Assignment) Assignment is almost always the last thing to happen in an expression so that the entire right- hand side can be calculated first."
+      "explanation": "Assignment is almost always the last thing to happen in an expression so that the entire right-hand side can be calculated first."
     },
     {
       "id": "programming-q045",
@@ -941,10 +941,10 @@
         "A": "Nested for loops",
         "B": "if-else chain",
         "C": "switch-case",
-        "D": ""
+        "D": "do-while"
       },
       "correctAnswer": "C",
-      "explanation": "do-while State machines transition between named states (e.g., IDLE, RUNNING, ERROR). A switch statement is the most readable and efficient way to map these discrete integer or enum-based states."
+      "explanation": "State machines transition between named states (e.g., IDLE, RUNNING, ERROR). A switch statement is the most readable and efficient way to map these discrete integer or enum-based states."
     },
     {
       "id": "programming-q056",
@@ -992,10 +992,10 @@
         "A": "switch (paused)",
         "B": "if (!paused) { applyGravity(); } inside the game loop.",
         "C": "A while (!paused) loop inside the gravity function.",
-        "D": ""
+        "D": "do { applyGravity(); } while (!paused);"
       },
       "correctAnswer": "B",
-      "explanation": "do { applyGravity(); } while (!paused); Game logic typically uses a main game loop. You check the state (paused) using an if in each frame to decide whether to execute specific logic."
+      "explanation": "Game logic typically uses a main game loop. You check the state (paused) using an if in each frame to decide whether to execute specific logic."
     },
     {
       "id": "programming-q059",
@@ -1791,10 +1791,10 @@
         "A": "reverse() and sort()",
         "B": "split(\",\") or indexOf() with substring()",
         "C": "toUpperCase() and trim()",
-        "D": ""
+        "D": "replace() and append()"
       },
       "correctAnswer": "B",
-      "explanation": "replace() and append() split(\",\") creates an array of all items, making the name easy to access by index. substring() allows you to cut a specific portion of the string based on index positions found by indexOf() ."
+      "explanation": "split(\",\") creates an array of all items, making the name easy to access by index. substring() allows you to cut a specific portion of the string based on index positions found by indexOf()."
     },
     {
       "id": "programming-q106",
@@ -2369,10 +2369,10 @@
         "A": "x must be private.",
         "B": "A static method cannot access a non-static (instance) variable.",
         "C": "display() must return an int.",
-        "D": ""
+        "D": "print is not a valid keyword."
       },
       "correctAnswer": "B",
-      "explanation": "print is not a valid keyword. Static methods exist at the class level. They don't know which specific object's x they should print, because they can be called even if zero objects of Test have been created."
+      "explanation": "Static methods exist at the class level. They don't know which specific object's x they should print, because they can be called even if zero objects of Test have been created."
     },
     {
       "id": "programming-q140",
@@ -2879,10 +2879,10 @@
         "A": "They are identical.",
         "B": "throw is used to actually trigger an exception; throws is used in the method header to declare potential exceptions.",
         "C": "throws is for errors; throw is for exceptions.",
-        "D": ""
+        "D": "throw is used in Python; throws is used in Java."
       },
       "correctAnswer": "B",
-      "explanation": "throw is used in Python; throws is used in Java. throw new Exception() is an action. void myMethod() throws IOException is a declaration (a warning to the caller)."
+      "explanation": "throw new Exception() is an action. void myMethod() throws IOException is a declaration (a warning to the caller)."
     },
     {
       "id": "programming-q170",

@@ -516,10 +516,10 @@
         "A": "<body>",
         "B": "<main>",
         "C": "<head>",
-        "D": ""
+        "D": "<section>"
       },
       "correctAnswer": "C",
-      "explanation": "<section> The <head> section is for machine-readable information. The <body> is for the content that the end-user sees."
+      "explanation": "The <head> section is for machine-readable information. The <body> is for the content that the end-user sees."
     },
     {
       "id": "web-development-q031",
@@ -550,10 +550,10 @@
         "A": "You must close it with </img> .",
         "B": "The alt attribute is missing, which is a bad practice for accessibility.",
         "C": "The img tag is obsolete in HTML5.",
-        "D": ""
+        "D": "src must be an absolute URL."
       },
       "correctAnswer": "B",
-      "explanation": "src must be an absolute URL. While the image might display, the alt attribute is required for web standards and accessibility. It provides a text alternative for images if they fail to load or for users with screen readers. index.html <img src = \"logo.png\" >"
+      "explanation": "While the image might display, the alt attribute is required for web standards and accessibility. It provides a text alternative for images if they fail to load or for users with screen readers."
     },
     {
       "id": "web-development-q033",
@@ -584,10 +584,10 @@
         "A": "<h6>",
         "B": "<header>",
         "C": "<h1>",
-        "D": ""
+        "D": "<title>"
       },
       "correctAnswer": "C",
-      "explanation": "<title> <h1> through <h6> are the heading tags, with <h1> representing the highest-level heading (most important) and <h6> the lowest."
+      "explanation": "<h1> through <h6> are the heading tags, with <h1> representing the highest-level heading (most important) and <h6> the lowest."
     },
     {
       "id": "web-development-q035",
@@ -754,10 +754,10 @@
         "A": ".menu-item { color: blue; }",
         "B": "#submit-btn { color: red; }",
         "C": "div.header #nav-link { color: green; }",
-        "D": ""
+        "D": "div { color: black; }"
       },
       "correctAnswer": "C",
-      "explanation": "div { color: black; } Specificity is calculated as (ID count, Class count, Element count). Option C has one ID, one class, and one element (1, 1, 1). Option B has one ID (1, 0, 0). (1,1,1) is higher than (1,0,0). style.css div { width: 100px; padding: 20px; border: 5px solid black; margin: 10px; }"
+      "explanation": "Specificity is calculated as (ID count, Class count, Element count). Option C has one ID, one class, and one element (1, 1, 1). Option B has one ID (1, 0, 0). (1,1,1) is higher than (1,0,0)."
     },
     {
       "id": "web-development-q045",
@@ -771,10 +771,10 @@
         "A": "visibility: hidden;",
         "B": "opacity: 0;",
         "C": "display: none;",
-        "D": ""
+        "D": "margin: auto;"
       },
       "correctAnswer": "C",
-      "explanation": "margin: auto; display: none; removes the element from the document flow. visibility: hidden; hides the element but keeps the space it occupied in the layout."
+      "explanation": "display: none; removes the element from the document flow. visibility: hidden; hides the element but keeps the space it occupied in the layout."
     },
     {
       "id": "web-development-q046",
@@ -856,10 +856,10 @@
         "A": "text-color:",
         "B": "font-color:",
         "C": "color:",
-        "D": ""
+        "D": "background-color:"
       },
       "correctAnswer": "C",
-      "explanation": "background-color: In CSS, the color property defines the foreground (text) color. font-color is a common beginner mistake; it does not exist."
+      "explanation": "In CSS, the color property defines the foreground (text) color. font-color is a common beginner mistake; it does not exist."
     },
     {
       "id": "web-development-q051",
@@ -907,10 +907,10 @@
         "A": "rem is always larger.",
         "B": "rem is relative to the root element's font size, making the UI accessible if the user changes their browser settings.",
         "C": "px is depreciated in HTML5.",
-        "D": ""
+        "D": "rem is only for mobile."
       },
       "correctAnswer": "B",
-      "explanation": "rem is only for mobile. px is an absolute unit. rem is relative. If a user sets their browser to \"Large Text,\" rem units will grow accordingly, whereas px will stay the same, which is a common accessibility failure."
+      "explanation": "px is an absolute unit. rem is relative. If a user sets their browser to \"Large Text,\" rem units will grow accordingly, whereas px will stay the same, which is a common accessibility failure."
     },
     {
       "id": "web-development-q054",
@@ -958,10 +958,10 @@
         "A": "display: none;",
         "B": "opacity: 0;",
         "C": "Using a \"visually-hidden\" CSS class (clip-path/off-screen).",
-        "D": ""
+        "D": "visibility: hidden;"
       },
       "correctAnswer": "C",
-      "explanation": "visibility: hidden; display: none and visibility: hidden often remove elements from screen reader accessibility. To hide them for visual users but keep them for screen readers, engineers move the element off-screen using CSS properties like clip: rect(0 0 0 0) ."
+      "explanation": "display: none and visibility: hidden often remove elements from screen reader accessibility. To hide them for visual users but keep them for screen readers, engineers move the element off-screen using CSS properties like clip: rect(0 0 0 0)."
     },
     {
       "id": "web-development-q057",
@@ -1026,10 +1026,10 @@
         "A": "justify-content: center;",
         "B": "align-items: center;",
         "C": "justify-content: center; align-items: center;",
-        "D": ""
+        "D": "text-align: center;"
       },
       "correctAnswer": "C",
-      "explanation": "text-align: center; justify-content centers along the main axis (usually horizontal), and align-items centers along the cross axis (usually vertical). Both are needed for perfect centering."
+      "explanation": "justify-content centers along the main axis (usually horizontal), and align-items centers along the cross axis (usually vertical). Both are needed for perfect centering."
     },
     {
       "id": "web-development-q061",
@@ -1111,10 +1111,10 @@
         "A": "image-width: 100%;",
         "B": "max-width: 100%; height: auto;",
         "C": "overflow: hidden;",
-        "D": ""
+        "D": "position: fixed;"
       },
       "correctAnswer": "B",
-      "explanation": "position: fixed; max-width: 100% ensures the image scales down if the container is smaller than the image, and height: auto maintains the aspect ratio."
+      "explanation": "max-width: 100% ensures the image scales down if the container is smaller than the image, and height: auto maintains the aspect ratio."
     },
     {
       "id": "web-development-q066",
@@ -1145,10 +1145,10 @@
         "A": "article p:nth-child(1)",
         "B": "article p:first-of-type",
         "C": "article p:first-paragraph",
-        "D": ""
+        "D": "article + p"
       },
       "correctAnswer": "B",
-      "explanation": "article + p :first-of-type selects the first element of that type within the parent. :first-child would fail if the first child of the article was an h1 instead of a p ."
+      "explanation": ":first-of-type selects the first element of that type within the parent. :first-child would fail if the first child of the article was an h1 instead of a p."
     },
     {
       "id": "web-development-q068",
@@ -1230,10 +1230,10 @@
         "A": "@transition",
         "B": "animation-name",
         "C": "@keyframe-map",
-        "D": ""
+        "D": "transform: move;"
       },
       "correctAnswer": "B",
-      "explanation": "transform: move; You define the frames using @keyframes myMove { ... } , and then link them to the element using animation-name: myMove; ."
+      "explanation": "You define the frames using @keyframes myMove { ... }, and then link them to the element using animation-name: myMove;."
     },
     {
       "id": "web-development-q073",
@@ -1264,10 +1264,10 @@
         "A": ":active",
         "B": ":hover",
         "C": ":focus",
-        "D": ""
+        "D": ":visited"
       },
       "correctAnswer": "B",
-      "explanation": ":visited The :hover pseudo-class applies styles when the pointer device (like a mouse) is over the element. :active is for the split second the button is clicked."
+      "explanation": "The :hover pseudo-class applies styles when the pointer device (like a mouse) is over the element. :active is for the split second the button is clicked."
     },
     {
       "id": "web-development-q075",
@@ -1315,10 +1315,10 @@
         "A": "They are identical in result.",
         "B": "opacity: 0 removes the element from layout; visibility: hidden keeps it.",
         "C": "opacity: 0 makes the element invisible but it can still receive click events; visibility: hidden hides it and disables interactions.",
-        "D": ""
+        "D": "opacity is only for images."
       },
       "correctAnswer": "C",
-      "explanation": "opacity is only for images. opacity: 0 just makes the element transparent (like a ghost). visibility: hidden hides it and effectively removes it from the \"click\" interaction layer."
+      "explanation": "opacity: 0 just makes the element transparent (like a ghost). visibility: hidden hides it and effectively removes it from the \"click\" interaction layer."
     },
     {
       "id": "web-development-q078",
@@ -1383,10 +1383,10 @@
         "A": "They are exactly the same.",
         "B": "null is automatically assigned by JS; undefined is assigned by the developer.",
         "C": "undefined means a variable has been declared but has no value; null is an assignment value representing \"no value\" or \"empty.\"",
-        "D": ""
+        "D": "null can only be used in objects."
       },
       "correctAnswer": "C",
-      "explanation": "null can only be used in objects. undefined is the default value for uninitialized variables. null is a special object type that developers intentionally assign to signify an empty or non-existent value."
+      "explanation": "undefined is the default value for uninitialized variables. null is a special object type that developers intentionally assign to signify an empty or non-existent value."
     },
     {
       "id": "web-development-q082",
@@ -1961,10 +1961,10 @@
         "A": "!",
         "B": "&",
         "C": "||",
-        "D": ""
+        "D": "??"
       },
       "correctAnswer": "C",
-      "explanation": "?? In (A || B) , if A is truthy, B is never evaluated (short-circuited). This is used heavily for setting defaults: const name = userInput || \"Default\";"
+      "explanation": "In (A || B), if A is truthy, B is never evaluated (short-circuited). This is used heavily for setting defaults: const name = userInput || \"Default\";"
     },
     {
       "id": "web-development-q116",
@@ -2814,7 +2814,7 @@
         "D": "Oracle"
       },
       "correctAnswer": "B",
-      "explanation": "The aggregate syntax with operators like $match and $group is the standard for MongoDB's data analysis pipelines."
+      "explanation": "The aggregate syntax with operators like match and group is the standard for MongoDB's data analysis pipelines."
     },
     {
       "id": "web-development-q166",
@@ -3746,10 +3746,10 @@
         "A": "response.lat",
         "B": "response.location.lat()",
         "C": "response.location.lat",
-        "D": ""
+        "D": "response.location[lat]"
       },
       "correctAnswer": "C",
-      "explanation": "response.location[lat] The lat key is a property inside the location object. The correct access path is dot notation: object.property.nested_property ."
+      "explanation": "The lat key is a property inside the location object. The correct access path is dot notation: object.property.nested_property."
     },
     {
       "id": "web-development-q221",
@@ -4001,10 +4001,10 @@
         "A": "package.json",
         "B": "index.php",
         "C": "manifest.json",
-        "D": ""
+        "D": "robots.txt"
       },
       "correctAnswer": "C",
-      "explanation": "robots.txt The manifest.json file tells the mobile OS the app's name, icons, and theme colors, which enables the \"Add to Home Screen\" functionality."
+      "explanation": "The manifest.json file tells the mobile OS the app's name, icons, and theme colors, which enables the 'Add to Home Screen' functionality."
     },
     {
       "id": "web-development-q236",

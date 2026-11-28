@@ -619,10 +619,10 @@
         "A": "(Age <= 18) AND (Is_Citizen == False)",
         "B": "(Age < 18) OR (Is_Citizen == False)",
         "C": "(Age <= 18) OR (Is_Citizen == False)",
-        "D": ""
+        "D": "(Age > 18) OR (Is_Citizen == True)"
       },
       "correctAnswer": "C",
-      "explanation": "(Age > 18) OR (Is_Citizen == True) De Morgan's Law: NOT (A AND B) becomes (NOT A) OR (NOT B) . The opposite of > 18 is <= 18 . The opposite of == True is == False .",
+      "explanation": "De Morgan's Law: NOT (A AND B) becomes (NOT A) OR (NOT B). The opposite of > 18 is <= 18. The opposite of == True is == False.",
       "trapAlert": "Nested IFs vs AND: Writing if (A) { if (B) { ... } }"
     },
     {
@@ -748,7 +748,7 @@
         "D": "Premium Member, Cart = $49"
       },
       "correctAnswer": "C",
-      "explanation": "The condition is strictly > 50 , not >= 50 . Therefore, the cart must be at least $51 (or $50.01) alongside the Premium membership. Option C is the only one that satisfies both AND conditions.",
+      "explanation": "The condition is strictly > 50 , not >= 50 . Therefore, the cart must be at least 51 (or 50.01) alongside the Premium membership. Option C is the only one that satisfies both AND conditions.",
       "trapAlert": "Nested IFs vs AND: Writing if (A) { if (B) { ... } }"
     },
     {
@@ -781,10 +781,10 @@
         "A": "if (temperature > 30 OR humidity > 80)",
         "B": "if (temperature > 30 XOR humidity > 80)",
         "C": "if (temperature > 30 AND humidity > 80)",
-        "D": ""
+        "D": "if (temperature > 30) AND if (humidity > 80)"
       },
       "correctAnswer": "C",
-      "explanation": "if (temperature > 30) AND if (humidity > 80) Nested if statements mean \"If this is true, check if the next thing is also true.\" This is the exact definition of the logical AND operator.",
+      "explanation": "Nested if statements mean \"If this is true, check if the next thing is also true.\" This is the exact definition of the logical AND operator.",
       "trapAlert": "Nested IFs vs AND: Writing if (A) { if (B) { ... } }"
     },
     {
@@ -817,10 +817,10 @@
         "A": "You cannot chain three ANDs together.",
         "B": "It requires all three conditions to be true simultaneously, failing for years like 2024.",
         "C": "It will cause a division by zero error.",
-        "D": ""
+        "D": "% is not a valid operator."
       },
       "correctAnswer": "B",
-      "explanation": "% is not a valid operator. The logic is flawed. A year like 2024 is divisible by 4, but NOT by 100. Because it uses AND for all three, 2024 would fail. The correct logic is: (year % 4 == 0 AND year % 100 != 0) OR (year % 400 == 0) .",
+      "explanation": "The logic is flawed. A year like 2024 is divisible by 4, but NOT by 100. Because it uses AND for all three, 2024 would fail. The correct logic is: (year % 4 == 0 AND year % 100 != 0) OR (year % 400 == 0).",
       "trapAlert": "Nested IFs vs AND: Writing if (A) { if (B) { ... } }"
     },
     {
@@ -835,10 +835,10 @@
         "A": "(Blacklist AND Failed > 100) OR Whitelist",
         "B": "(Blacklist OR Failed > 100) AND Whitelist",
         "C": "(Blacklist OR Failed > 100) AND NOT Whitelist",
-        "D": ""
+        "D": "NOT Whitelist OR Blacklist OR Failed > 100"
       },
       "correctAnswer": "C",
-      "explanation": "NOT Whitelist OR Blacklist OR Failed > 100 To be blocked, you must meet the bad criteria (Blacklist OR Failed > 100) AND simultaneously NOT be excused by the exception (AND NOT Whitelist) .",
+      "explanation": "To be blocked, you must meet the bad criteria (Blacklist OR Failed > 100) AND simultaneously NOT be excused by the exception (AND NOT Whitelist).",
       "trapAlert": "Nested IFs vs AND: Writing if (A) { if (B) { ... } }"
     },
     {
@@ -979,10 +979,10 @@
         "A": "while (exitKey == True AND timer > 0)",
         "B": "while (exitKey == False OR timer > 0)",
         "C": "while (exitKey == False AND timer > 0)",
-        "D": ""
+        "D": "while (NOT exitKey OR timer > 0)"
       },
       "correctAnswer": "C",
-      "explanation": "while (NOT exitKey OR timer > 0) Both conditions must be met to keep running: The exit key must be False, AND the timer must be > 0. If you use OR, the loop would keep running even if the timer hit zero, simply because the exit key wasn't pressed.",
+      "explanation": "Both conditions must be met to keep running: The exit key must be False, AND the timer must be > 0. If you use OR, the loop would keep running even if the timer hit zero, simply because the exit key wasn't pressed.",
       "trapAlert": "Nested IFs vs AND: Writing if (A) { if (B) { ... } }"
     },
     {
@@ -1915,10 +1915,10 @@
         "A": "N = (Previous * 2) - 1",
         "B": "N = Sum of the two preceding numbers",
         "C": "N = Previous + Prime Number",
-        "D": ""
+        "D": "N = Previous squared"
       },
       "correctAnswer": "B",
-      "explanation": "N = Previous squared This is the Fibonacci sequence. The generalized pattern is F(n) = F(n-1) + F(n-2) .",
+      "explanation": "This is the Fibonacci sequence. The generalized pattern is F(n) = F(n-1) + F(n-2).",
       "trapAlert": "Over-Generalization: Trying to make one function do too many"
     },
     {
@@ -2041,11 +2041,11 @@
         "A": "next = i + 1",
         "B": "next = (i + 1) / N",
         "C": "next = (i + 1) % N",
-        "D": ""
+        "D": "next = i % (N + 1)"
       },
       "correctAnswer": "C",
-      "explanation": "next = i % (N + 1) The modulo operator ( % ) is the standard way to implement circular logic. If i = 9 and N = 10 , (9+1) % 10 results in 0 , successfully wrapping the index.",
-      "trapAlert": "Mean vs. Median: If a company has 10 employees where 9 earn $20k and 1 CEO earns $1M, the"
+      "explanation": "The modulo operator (%) is the standard way to implement circular logic. If i = 9 and N = 10, (9+1) % 10 results in 0, successfully wrapping the index.",
+      "trapAlert": "Circular Indexing Trap: Off-by-one errors using (i + 1) / N instead of modulo % N."
     },
     {
       "id": "problem-solving-q114",
@@ -2063,7 +2063,7 @@
       },
       "correctAnswer": "C",
       "explanation": "Hexadecimal is Base 16. 2 is in the 16s place, and F (which is 15) is in the 1s place. Calculation: (2 * 16) + (15 * 1) = 32 + 15 = 47 .",
-      "trapAlert": "Mean vs. Median: If a company has 10 employees where 9 earn $20k and 1 CEO earns $1M, the"
+      "trapAlert": "Base Conversion Trap: Forgetting that F in Hexadecimal represents 15, not 16 or 5."
     },
     {
       "id": "problem-solving-q115",
@@ -2081,7 +2081,7 @@
       },
       "correctAnswer": "B",
       "explanation": "In Set Theory and SQL, INTERSECT returns only the elements that are present in BOTH sets. 3 and 4 are the only common IDs.",
-      "trapAlert": "Mean vs. Median: If a company has 10 employees where 9 earn $20k and 1 CEO earns $1M, the"
+      "trapAlert": "Set Theory Trap: Confusing INTERSECT (common items only) with UNION (combined items)."
     },
     {
       "id": "problem-solving-q116",
@@ -2239,10 +2239,10 @@
         "A": "if (n / 2 == 0)",
         "B": "if (n % 2 == 0)",
         "C": "if (n % 2 != 0)",
-        "D": ""
+        "D": "if (n % 1 == 0)"
       },
       "correctAnswer": "B",
-      "explanation": "if (n % 1 == 0) Even numbers have no remainder when divided by 2. Therefore, n % 2 == 0 is the standard mathematical check for parity.",
+      "explanation": "Even numbers have no remainder when divided by 2. Therefore, n % 2 == 0 is the standard mathematical check for parity.",
       "trapAlert": "Mean vs. Median: If a company has 10 employees where 9 earn $20k and 1 CEO earns $1M, the"
     },
     {
@@ -2275,11 +2275,11 @@
         "A": "n^2 (Quadratic)",
         "B": "n log n (Linearithmic)",
         "C": "2^n (Exponential)",
-        "D": ""
+        "D": "100n (Linear)"
       },
       "correctAnswer": "C",
-      "explanation": "100n (Linear) Exponential functions ( 2^n ) eventually surpass all polynomial functions (like n^2 or n^100 ) as n increases, making them highly inefficient for large-scale computing.",
-      "trapAlert": "Mean vs. Median: If a company has 10 employees where 9 earn $20k and 1 CEO earns $1M, the"
+      "explanation": "Exponential functions (2^n) eventually surpass all polynomial functions (like n^2 or n^100) as n increases, making them highly inefficient for large-scale computing.",
+      "trapAlert": "Asymptotic Growth Trap: Assuming high polynomial powers like n^100 grow faster than exponential 2^n."
     },
     {
       "id": "problem-solving-q127",
@@ -2405,7 +2405,7 @@
       },
       "correctAnswer": "C",
       "explanation": "In OR logic, if any input is True (1), the output is always True (1), regardless of the other input. This is known as the Null Law (or Identity Law for OR).",
-      "trapAlert": "Mean vs. Median: If a company has 10 employees where 9 earn $20k and 1 CEO earns $1M, the"
+      "trapAlert": "Boolean Annihilation Trap: Confusing A + 1 = 1 (Annihilation Law) with A + 0 = A (Identity Law) or treating + as regular arithmetic addition."
     },
     {
       "id": "problem-solving-q134",
@@ -2419,11 +2419,11 @@
         "A": "row + col",
         "B": "row * col",
         "C": "(row * Cols) + col",
-        "D": ""
+        "D": "(col * Rows) + row"
       },
       "correctAnswer": "C",
-      "explanation": "(col * Rows) + row This is the \"Row-Major\" order formula. You skip all the rows above you ( row * Cols ) and then add your current column offset.",
-      "trapAlert": "Mean vs. Median: If a company has 10 employees where 9 earn $20k and 1 CEO earns $1M, the"
+      "explanation": "This is the \"Row-Major\" order formula. You skip all the rows above you (row * Cols) and then add your current column offset.",
+      "trapAlert": "Row-Major Formula Trap: Swapping row and column offsets in 2D array mapping."
     },
     {
       "id": "problem-solving-q135",
@@ -3016,7 +3016,7 @@
         "D": "Not enough information."
       },
       "correctAnswer": "B",
-      "explanation": "Option A: $100 (fee) + $100 (2 hrs * $50) = $200. Option B: $0 (fee) + $2,000 (40 hrs * $50) = $2,000. Critical thinking involves looking at the \"Total Cost of Ownership,\" not just the sticker price.",
+      "explanation": "Option A: 100 (fee) + 100 (2 hrs * 50) = 200. Option B: 0 (fee) + 2,000 (40 hrs * 50) = 2,000. Critical thinking involves looking at the \"Total Cost of Ownership,\" not just the sticker price.",
       "trapAlert": "Correlation vs. Causation: Just because \"Server crashes increased\" when \"User count increased\" doesn't mean the users caused the crash. It could be a"
     },
     {
@@ -4417,10 +4417,10 @@
         "A": "55 / 10 (Integer division)",
         "B": "55 % 10",
         "C": "ceil(55 / 10) (Ceiling of float division)",
-        "D": ""
+        "D": "55 - 10"
       },
       "correctAnswer": "C",
-      "explanation": "55 - 10 55 / 10 is 5.5. Since you cannot have half a page, you must round UP to 6. This is what the ceil (ceiling) function does.",
+      "explanation": "55 / 10 is 5.5. Since you cannot have half a page, you must round UP to 6. This is what the ceil (ceiling) function does.",
       "trapAlert": "Hard-Coding vs. Dynamic Logic: Hard-coding values (e.g., if (tax == 0.15)"
     },
     {
@@ -4618,7 +4618,7 @@
         "D": "Standard Deviation"
       },
       "correctAnswer": "B",
-      "explanation": "The Mean is skewed by the CEO's $500k salary. The Median (the middle value when sorted) is $40k, which much more accurately represents what the \"average\" worker actually earns.",
+      "explanation": "The Mean is skewed by the CEO's 500k salary. The Median (the middle value when sorted) is 40k, which much more accurately represents what the \"average\" worker actually earns.",
       "trapAlert": "Mean vs. Median in Skewed Data: If 99 servers have 1ms latency and 1 server has 10,000ms latency, the"
     },
     {
@@ -5533,10 +5533,10 @@
         "A": "(H1) and [code]",
         "B": "# and ```",
         "C": "<h1> and <script>",
-        "D": ""
+        "D": "* and /code/"
       },
       "correctAnswer": "B",
-      "explanation": "* and /code/ Markdown uses # for H1, ## for H2, etc. Triple backticks ( ``` ) are used to create code blocks with optional syntax highlighting.",
+      "explanation": "Markdown uses # for H1, ## for H2, etc. Triple backticks (```) are used to create code blocks with optional syntax highlighting.",
       "trapAlert": "\"How\" vs. \"Why\" in Comments: Good comments explain Why"
     },
     {
@@ -6055,10 +6055,10 @@
         "A": "Java's null is an integer 0.",
         "B": "C++ NULL is usually a macro for 0; Java/C# null is a literal representing an unassigned object reference.",
         "C": "There is no functional difference.",
-        "D": ""
+        "D": "null can be used with primitives in Java."
       },
       "correctAnswer": "B",
-      "explanation": "null can be used with primitives in Java. In C++, NULL is often just the number 0. In Java, null is a special value that can only be assigned to reference types (objects), not primitives.",
+      "explanation": "In C++, NULL is often just the number 0. In Java, null is a special value that can only be assigned to reference types (objects), not primitives.",
       "trapAlert": "Floating Point Imprecision: 0.1 + 0.2 is not"
     },
     {
@@ -6235,10 +6235,10 @@
         "A": "N / 10 == 0",
         "B": "N % 10 == 0",
         "C": "N & 10 == 0",
-        "D": ""
+        "D": "N || 10"
       },
       "correctAnswer": "B",
-      "explanation": "N || 10 The modulo operator ( % ) returns the remainder. If a number is a multiple of 10, the remainder when divided by 10 will be exactly 0.",
+      "explanation": "The modulo operator (%) returns the remainder. If a number is a multiple of 10, the remainder when divided by 10 will be exactly 0.",
       "trapAlert": "Integer Division: 5 / 2 is"
     },
     {
@@ -6343,10 +6343,10 @@
         "A": "There is no difference.",
         "B": "& is for booleans, && is for integers.",
         "C": "&& is a logical operator with short-circuiting; & is a bitwise operator that always evaluates both sides.",
-        "D": ""
+        "D": "& is faster than &&."
       },
       "correctAnswer": "C",
-      "explanation": "& is faster than && . If you use & with booleans, it will check the second condition even if the first is already false. && will stop immediately if the first is false.",
+      "explanation": "If you use & with booleans, it will check the second condition even if the first is already false. && will stop immediately if the first is false.",
       "trapAlert": "Integer Division: 5 / 2 is"
     },
     {
@@ -6433,10 +6433,10 @@
         "A": "+ (Addition)",
         "B": "&& (Logical AND)",
         "C": "== (Equality)",
-        "D": ""
+        "D": "= (Assignment)"
       },
       "correctAnswer": "D",
-      "explanation": "= (Assignment) Assignment is almost always the last thing to happen in an expression so that the entire right- hand side can be calculated first.",
+      "explanation": "Assignment is almost always the last thing to happen in an expression so that the entire right-hand side can be calculated first.",
       "trapAlert": "Integer Division: 5 / 2 is"
     },
     {
@@ -6631,10 +6631,10 @@
         "A": "Nested for loops",
         "B": "if-else chain",
         "C": "switch-case",
-        "D": ""
+        "D": "do-while"
       },
       "correctAnswer": "C",
-      "explanation": "do-while State machines transition between named states (e.g., IDLE, RUNNING, ERROR). A switch statement is the most readable and efficient way to map these discrete integer or enum-based states.",
+      "explanation": "State machines transition between named states (e.g., IDLE, RUNNING, ERROR). A switch statement is the most readable and efficient way to map these discrete integer or enum-based states.",
       "trapAlert": "Dangling Else: In many languages, an else"
     },
     {
@@ -6685,10 +6685,10 @@
         "A": "switch (paused)",
         "B": "if (!paused) { applyGravity(); } inside the game loop.",
         "C": "A while (!paused) loop inside the gravity function.",
-        "D": ""
+        "D": "do { applyGravity(); } while (!paused);"
       },
       "correctAnswer": "B",
-      "explanation": "do { applyGravity(); } while (!paused); Game logic typically uses a main game loop. You check the state (paused) using an if in each frame to decide whether to execute specific logic.",
+      "explanation": "Game logic typically uses a main game loop. You check the state (paused) using an if in each frame to decide whether to execute specific logic.",
       "trapAlert": "Dangling Else: In many languages, an else"
     },
     {
@@ -7531,10 +7531,10 @@
         "A": "reverse() and sort()",
         "B": "split(\",\") or indexOf() with substring()",
         "C": "toUpperCase() and trim()",
-        "D": ""
+        "D": "replace() and append()"
       },
       "correctAnswer": "B",
-      "explanation": "replace() and append() split(\",\") creates an array of all items, making the name easy to access by index. substring() allows you to cut a specific portion of the string based on index positions found by indexOf() .",
+      "explanation": "split(\",\") creates an array of all items, making the name easy to access by index. substring() allows you to cut a specific portion of the string based on index positions found by indexOf().",
       "trapAlert": "== vs .equals(): == checks if two variables point to the"
     },
     {
@@ -8143,10 +8143,10 @@
         "A": "x must be private.",
         "B": "A static method cannot access a non-static (instance) variable.",
         "C": "display() must return an int.",
-        "D": ""
+        "D": "print is not a valid keyword."
       },
       "correctAnswer": "B",
-      "explanation": "print is not a valid keyword. Static methods exist at the class level. They don't know which specific object's x they should print, because they can be called even if zero objects of Test have been created.",
+      "explanation": "Static methods exist at the class level. They don't know which specific object's x they should print, because they can be called even if zero objects of Test have been created.",
       "trapAlert": "The Diamond Problem: In languages with Multiple Inheritance (like C++), if a class inherits from two parents who both have the same method, the compiler gets"
     },
     {
@@ -8683,10 +8683,10 @@
         "A": "They are identical.",
         "B": "throw is used to actually trigger an exception; throws is used in the method header to declare potential exceptions.",
         "C": "throws is for errors; throw is for exceptions.",
-        "D": ""
+        "D": "throw is used in Python; throws is used in Java."
       },
       "correctAnswer": "B",
-      "explanation": "throw is used in Python; throws is used in Java. throw new Exception() is an action. void myMethod() throws IOException is a declaration (a warning to the caller).",
+      "explanation": "throw new Exception() is an action. void myMethod() throws IOException is a declaration (a warning to the caller).",
       "trapAlert": "Swallowing Exceptions: An empty catch"
     },
     {
@@ -12409,10 +12409,10 @@
         "A": "Iterate through the whole matrix.",
         "B": "if (adj[3] == adj[5])",
         "C": "if (adj[3][5] == 1)",
-        "D": ""
+        "D": "if (adj.list.contains(5))"
       },
       "correctAnswer": "C",
-      "explanation": "if (adj.list.contains(5)) Adjacency matrices provide O(1) edge lookups. You simply access the cell at row 3 and column 5.",
+      "explanation": "Adjacency matrices provide O(1) edge lookups. You simply access the cell at row 3 and column 5.",
       "trapAlert": "BFS vs DFS Memory: BFS uses more memory in \"wide\" graphs (queue size); DFS uses more memory in \"deep\" graphs (recursion stack size)."
     },
     {
@@ -16552,7 +16552,7 @@
         "D": "27"
       },
       "correctAnswer": "B",
-      "explanation": "A serial schedule executes transactions one after another in some order. For $n$ transactions, there are $n!$ possible serial schedules. $3! = 3 \\times 2 \\times 1 = 6$.",
+      "explanation": "A serial schedule executes transactions one after another in some order. For n transactions, there are n! possible serial schedules. 3! = 3 \\times 2 \\times 1 = 6.",
       "trapAlert": "Deadlock vs. Starvation: A deadlock is a circular wait where no one can move. Starvation is where one transaction is repeatedly passed over and waits indefinitely"
     },
     {
@@ -16912,7 +16912,7 @@
         "D": "256"
       },
       "correctAnswer": "C",
-      "explanation": "mysql - explain_output EXPLAIN SELECT * FROM orders WHERE status != 'SHIPPED' ; -- Output: type: ALL (Full Table Scan) Possible Keys: idx_status key: NULL Each internal node has $n$ pointers and $n-1$ keys. Formula: $(n \\times 8) + ((n-1) \\times 4) \\le 4096$. $8n + 4n - 4 \\le 4096 \\rightarrow 12n \\le 4100 \\rightarrow n \\le 341.6$. The fan-out is 341.",
+      "explanation": "mysql - explain_output EXPLAIN SELECT * FROM orders WHERE status != 'SHIPPED' ; -- Output: type: ALL (Full Table Scan) Possible Keys: idx_status key: NULL Each internal node has n pointers and n-1 keys. Formula: (n \\times 8) + ((n-1) \\times 4) \\le 4096. 8n + 4n - 4 \\le 4096 \\rightarrow 12n \\le 4100 \\rightarrow n \\le 341.6. The fan-out is 341.",
       "trapAlert": "Index on Every Column: While indexes speed up SELECT"
     },
     {
@@ -19324,7 +19324,7 @@
         "D": "The project has too many bugs."
       },
       "correctAnswer": "C",
-      "explanation": "CPI = Earned Value (EV) / Actual Cost (AC). A CPI < 1.0 means you are getting less than $1 worth of work for every $1 spent. 0.85 indicates the project is significantly over budget.",
+      "explanation": "CPI = Earned Value (EV) / Actual Cost (AC). A CPI < 1.0 means you are getting less than 1 worth of work for every 1 spent. 0.85 indicates the project is significantly over budget.",
       "trapAlert": "Effort vs. Duration: Effort is measured in Person-Months (total work). Duration is the calendar time. Adding people reduces duration (up to a point) but usually"
     },
     {
@@ -21466,7 +21466,7 @@
         "D": "$200,000"
       },
       "correctAnswer": "B",
-      "explanation": "Risk Exposure = Probability * Impact. $50,000 * 0.4 = $20,000. This value helps managers prioritize which risks to address first.",
+      "explanation": "Risk Exposure = Probability * Impact. 50,000 * 0.4 = 20,000. This value helps managers prioritize which risks to address first.",
       "trapAlert": "Risk vs. Issue: A Risk"
     },
     {
@@ -21697,10 +21697,10 @@
         "A": "printf()",
         "B": "malloc()",
         "C": "gets()",
-        "D": ""
+        "D": "strlen()"
       },
       "correctAnswer": "C",
-      "explanation": "strlen() The gets() function in C does not check the size of the buffer. If the user provides more than 10 characters, it causes a \"Buffer Overflow,\" which can lead to memory corruption or arbitrary code execution.",
+      "explanation": "The gets() function in C does not check the size of the buffer. If the user provides more than 10 characters, it causes a \"Buffer Overflow,\" which can lead to memory corruption or arbitrary code execution.",
       "trapAlert": "Security vs. Safety: Security protects against malicious intent;"
     },
     {
@@ -22345,10 +22345,10 @@
         "A": "<body>",
         "B": "<main>",
         "C": "<head>",
-        "D": ""
+        "D": "<section>"
       },
       "correctAnswer": "C",
-      "explanation": "<section> The <head> section is for machine-readable information. The <body> is for the content that the end-user sees.",
+      "explanation": "The <head> section is for machine-readable information. The <body> is for the content that the end-user sees.",
       "trapAlert": "Block vs. Inline: Block-level elements (e.g., <div>"
     },
     {
@@ -22381,10 +22381,10 @@
         "A": "You must close it with </img> .",
         "B": "The alt attribute is missing, which is a bad practice for accessibility.",
         "C": "The img tag is obsolete in HTML5.",
-        "D": ""
+        "D": "src must be an absolute URL."
       },
       "correctAnswer": "B",
-      "explanation": "src must be an absolute URL. While the image might display, the alt attribute is required for web standards and accessibility. It provides a text alternative for images if they fail to load or for users with screen readers. index.html <img src = \"logo.png\" >",
+      "explanation": "While the image might display, the alt attribute is required for web standards and accessibility. It provides a text alternative for images if they fail to load or for users with screen readers.",
       "trapAlert": "Block vs. Inline: Block-level elements (e.g., <div>"
     },
     {
@@ -22417,10 +22417,10 @@
         "A": "<h6>",
         "B": "<header>",
         "C": "<h1>",
-        "D": ""
+        "D": "<title>"
       },
       "correctAnswer": "C",
-      "explanation": "<title> <h1> through <h6> are the heading tags, with <h1> representing the highest-level heading (most important) and <h6> the lowest.",
+      "explanation": "<h1> through <h6> are the heading tags, with <h1> representing the highest-level heading (most important) and <h6> the lowest.",
       "trapAlert": "Block vs. Inline: Block-level elements (e.g., <div>"
     },
     {
@@ -22597,10 +22597,10 @@
         "A": ".menu-item { color: blue; }",
         "B": "#submit-btn { color: red; }",
         "C": "div.header #nav-link { color: green; }",
-        "D": ""
+        "D": "div { color: black; }"
       },
       "correctAnswer": "C",
-      "explanation": "div { color: black; } Specificity is calculated as (ID count, Class count, Element count). Option C has one ID, one class, and one element (1, 1, 1). Option B has one ID (1, 0, 0). (1,1,1) is higher than (1,0,0). style.css div { width: 100px; padding: 20px; border: 5px solid black; margin: 10px; }",
+      "explanation": "Specificity is calculated as (ID count, Class count, Element count). Option C has one ID, one class, and one element (1, 1, 1). Option B has one ID (1, 0, 0). (1,1,1) is higher than (1,0,0).",
       "trapAlert": "Margin vs. Padding: Margin is the space outside"
     },
     {
@@ -22615,10 +22615,10 @@
         "A": "visibility: hidden;",
         "B": "opacity: 0;",
         "C": "display: none;",
-        "D": ""
+        "D": "margin: auto;"
       },
       "correctAnswer": "C",
-      "explanation": "margin: auto; display: none; removes the element from the document flow. visibility: hidden; hides the element but keeps the space it occupied in the layout.",
+      "explanation": "display: none; removes the element from the document flow. visibility: hidden; hides the element but keeps the space it occupied in the layout.",
       "trapAlert": "Margin vs. Padding: Margin is the space outside"
     },
     {
@@ -22705,10 +22705,10 @@
         "A": "text-color:",
         "B": "font-color:",
         "C": "color:",
-        "D": ""
+        "D": "background-color:"
       },
       "correctAnswer": "C",
-      "explanation": "background-color: In CSS, the color property defines the foreground (text) color. font-color is a common beginner mistake; it does not exist.",
+      "explanation": "In CSS, the color property defines the foreground (text) color. font-color is a common beginner mistake; it does not exist.",
       "trapAlert": "Margin vs. Padding: Margin is the space outside"
     },
     {
@@ -22759,10 +22759,10 @@
         "A": "rem is always larger.",
         "B": "rem is relative to the root element's font size, making the UI accessible if the user changes their browser settings.",
         "C": "px is depreciated in HTML5.",
-        "D": ""
+        "D": "rem is only for mobile."
       },
       "correctAnswer": "B",
-      "explanation": "rem is only for mobile. px is an absolute unit. rem is relative. If a user sets their browser to \"Large Text,\" rem units will grow accordingly, whereas px will stay the same, which is a common accessibility failure.",
+      "explanation": "px is an absolute unit. rem is relative. If a user sets their browser to \"Large Text,\" rem units will grow accordingly, whereas px will stay the same, which is a common accessibility failure.",
       "trapAlert": "Margin vs. Padding: Margin is the space outside"
     },
     {
@@ -22813,10 +22813,10 @@
         "A": "display: none;",
         "B": "opacity: 0;",
         "C": "Using a \"visually-hidden\" CSS class (clip-path/off-screen).",
-        "D": ""
+        "D": "visibility: hidden;"
       },
       "correctAnswer": "C",
-      "explanation": "visibility: hidden; display: none and visibility: hidden often remove elements from screen reader accessibility. To hide them for visual users but keep them for screen readers, engineers move the element off-screen using CSS properties like clip: rect(0 0 0 0) .",
+      "explanation": "display: none and visibility: hidden often remove elements from screen reader accessibility. To hide them for visual users but keep them for screen readers, engineers move the element off-screen using CSS properties like clip: rect(0 0 0 0).",
       "trapAlert": "Margin vs. Padding: Margin is the space outside"
     },
     {
@@ -22885,10 +22885,10 @@
         "A": "justify-content: center;",
         "B": "align-items: center;",
         "C": "justify-content: center; align-items: center;",
-        "D": ""
+        "D": "text-align: center;"
       },
       "correctAnswer": "C",
-      "explanation": "text-align: center; justify-content centers along the main axis (usually horizontal), and align-items centers along the cross axis (usually vertical). Both are needed for perfect centering.",
+      "explanation": "justify-content centers along the main axis (usually horizontal), and align-items centers along the cross axis (usually vertical). Both are needed for perfect centering.",
       "trapAlert": "Flex vs. Grid: Use Flexbox for one-dimensional layouts (a navbar, a row of buttons). Use Grid for two-dimensional layouts (a full page dashboard or a photo"
     },
     {
@@ -22975,10 +22975,10 @@
         "A": "image-width: 100%;",
         "B": "max-width: 100%; height: auto;",
         "C": "overflow: hidden;",
-        "D": ""
+        "D": "position: fixed;"
       },
       "correctAnswer": "B",
-      "explanation": "position: fixed; max-width: 100% ensures the image scales down if the container is smaller than the image, and height: auto maintains the aspect ratio.",
+      "explanation": "max-width: 100% ensures the image scales down if the container is smaller than the image, and height: auto maintains the aspect ratio.",
       "trapAlert": "Flex vs. Grid: Use Flexbox for one-dimensional layouts (a navbar, a row of buttons). Use Grid for two-dimensional layouts (a full page dashboard or a photo"
     },
     {
@@ -23011,10 +23011,10 @@
         "A": "article p:nth-child(1)",
         "B": "article p:first-of-type",
         "C": "article p:first-paragraph",
-        "D": ""
+        "D": "article + p"
       },
       "correctAnswer": "B",
-      "explanation": "article + p :first-of-type selects the first element of that type within the parent. :first-child would fail if the first child of the article was an h1 instead of a p .",
+      "explanation": ":first-of-type selects the first element of that type within the parent. :first-child would fail if the first child of the article was an h1 instead of a p.",
       "trapAlert": "Flex vs. Grid: Use Flexbox for one-dimensional layouts (a navbar, a row of buttons). Use Grid for two-dimensional layouts (a full page dashboard or a photo"
     },
     {
@@ -23101,10 +23101,10 @@
         "A": "@transition",
         "B": "animation-name",
         "C": "@keyframe-map",
-        "D": ""
+        "D": "transform: move;"
       },
       "correctAnswer": "B",
-      "explanation": "transform: move; You define the frames using @keyframes myMove { ... } , and then link them to the element using animation-name: myMove; .",
+      "explanation": "You define the frames using @keyframes myMove { ... }, and then link them to the element using animation-name: myMove;.",
       "trapAlert": "Flex vs. Grid: Use Flexbox for one-dimensional layouts (a navbar, a row of buttons). Use Grid for two-dimensional layouts (a full page dashboard or a photo"
     },
     {
@@ -23137,10 +23137,10 @@
         "A": ":active",
         "B": ":hover",
         "C": ":focus",
-        "D": ""
+        "D": ":visited"
       },
       "correctAnswer": "B",
-      "explanation": ":visited The :hover pseudo-class applies styles when the pointer device (like a mouse) is over the element. :active is for the split second the button is clicked.",
+      "explanation": "The :hover pseudo-class applies styles when the pointer device (like a mouse) is over the element. :active is for the split second the button is clicked.",
       "trapAlert": "Flex vs. Grid: Use Flexbox for one-dimensional layouts (a navbar, a row of buttons). Use Grid for two-dimensional layouts (a full page dashboard or a photo"
     },
     {
@@ -23191,10 +23191,10 @@
         "A": "They are identical in result.",
         "B": "opacity: 0 removes the element from layout; visibility: hidden keeps it.",
         "C": "opacity: 0 makes the element invisible but it can still receive click events; visibility: hidden hides it and disables interactions.",
-        "D": ""
+        "D": "opacity is only for images."
       },
       "correctAnswer": "C",
-      "explanation": "opacity is only for images. opacity: 0 just makes the element transparent (like a ghost). visibility: hidden hides it and effectively removes it from the \"click\" interaction layer.",
+      "explanation": "opacity: 0 just makes the element transparent (like a ghost). visibility: hidden hides it and effectively removes it from the \"click\" interaction layer.",
       "trapAlert": "Flex vs. Grid: Use Flexbox for one-dimensional layouts (a navbar, a row of buttons). Use Grid for two-dimensional layouts (a full page dashboard or a photo"
     },
     {
@@ -23263,10 +23263,10 @@
         "A": "They are exactly the same.",
         "B": "null is automatically assigned by JS; undefined is assigned by the developer.",
         "C": "undefined means a variable has been declared but has no value; null is an assignment value representing \"no value\" or \"empty.\"",
-        "D": ""
+        "D": "null can only be used in objects."
       },
       "correctAnswer": "C",
-      "explanation": "null can only be used in objects. undefined is the default value for uninitialized variables. null is a special object type that developers intentionally assign to signify an empty or non-existent value.",
+      "explanation": "undefined is the default value for uninitialized variables. null is a special object type that developers intentionally assign to signify an empty or non-existent value.",
       "trapAlert": "Hoisting: var declarations are \"lifted\" to the top of their scope but remain"
     },
     {
@@ -23875,10 +23875,10 @@
         "A": "!",
         "B": "&",
         "C": "||",
-        "D": ""
+        "D": "??"
       },
       "correctAnswer": "C",
-      "explanation": "?? In (A || B) , if A is truthy, B is never evaluated (short-circuited). This is used heavily for setting defaults: const name = userInput || \"Default\";",
+      "explanation": "In (A || B), if A is truthy, B is never evaluated (short-circuited). This is used heavily for setting defaults: const name = userInput || \"Default\";",
       "trapAlert": "Shadowing: If a local variable has the same name as a global variable, the local one \"shadows\" it inside the function."
     },
     {
@@ -24778,7 +24778,7 @@
         "D": "Oracle"
       },
       "correctAnswer": "B",
-      "explanation": "The aggregate syntax with operators like $match and $group is the standard for MongoDB's data analysis pipelines.",
+      "explanation": "The aggregate syntax with operators like match and group is the standard for MongoDB's data analysis pipelines.",
       "trapAlert": "ORM Overuse: ORMs are great, but for complex analytical queries (e.g., reporting), raw SQL is often 10x faster and more efficient. Don't fear the raw query."
     },
     {
@@ -25765,10 +25765,10 @@
         "A": "response.lat",
         "B": "response.location.lat()",
         "C": "response.location.lat",
-        "D": ""
+        "D": "response.location[lat]"
       },
       "correctAnswer": "C",
-      "explanation": "response.location[lat] The lat key is a property inside the location object. The correct access path is dot notation: object.property.nested_property .",
+      "explanation": "The lat key is a property inside the location object. The correct access path is dot notation: object.property.nested_property.",
       "trapAlert": "REST is not a Protocol: It is an architectural style. You can implement REST using HTTP, but \"REST\" itself isn't a wire-level protocol."
     },
     {
@@ -26035,10 +26035,10 @@
         "A": "package.json",
         "B": "index.php",
         "C": "manifest.json",
-        "D": ""
+        "D": "robots.txt"
       },
       "correctAnswer": "C",
-      "explanation": "robots.txt The manifest.json file tells the mobile OS the app's name, icons, and theme colors, which enables the \"Add to Home Screen\" functionality.",
+      "explanation": "The manifest.json file tells the mobile OS the app's name, icons, and theme colors, which enables the 'Add to Home Screen' functionality.",
       "trapAlert": "Service Workers: They run in the background (not in the DOM thread). They are the \"secret sauce\" of offline-capable PWAs but cannot directly access the DOM."
     },
     {
@@ -26344,7 +26344,7 @@
         "D": "Application Layer (Layer 7)"
       },
       "correctAnswer": "B",
-      "explanation": "network_trace.log [2024-05-12] Packet arriving at gateway... [2024-05-12] Checking IP Header destination... [2024-05-12] Forwarding to next hop... Routers operate at the Network Layer, making routing decisions based on IP addresses found in the packet's IP header.",
+      "explanation": "Routers operate at the Network Layer (Layer 3), making routing decisions based on IP addresses found in the packet's IP header.",
       "trapAlert": "OSI vs. TCP/IP: TCP/IP is a working protocol suite"
     },
     {
@@ -26380,7 +26380,7 @@
         "D": "20"
       },
       "correctAnswer": "C",
-      "explanation": "The formula for links in a full mesh is $n(n-1)/2$. For 5 nodes: $5(4)/2 = 20/2 = 10$. Mesh networks are expensive due to cabling costs.",
+      "explanation": "The formula for links in a full mesh is n(n-1)/2. For 5 nodes: 5(4)/2 = 20/2 = 10. Mesh networks are expensive due to cabling costs.",
       "trapAlert": "OSI vs. TCP/IP: TCP/IP is a working protocol suite"
     },
     {
@@ -26992,7 +26992,7 @@
         "D": "64"
       },
       "correctAnswer": "C",
-      "explanation": "A /26 prefix means 32 - 26 = 6 bits are for hosts. $2^6 = 64$ total addresses. Subtract 2 (Network address + Broadcast address) = 62 usable hosts.",
+      "explanation": "A /26 prefix means 32 - 26 = 6 bits are for hosts. 2^6 = 64 total addresses. Subtract 2 (Network address + Broadcast address) = 62 usable hosts.",
       "trapAlert": "Default Gateway: The device (usually a router) that acts as the \"exit door\" for a network. If a packet's destination IP is outside the local subnet, it is sent to the"
     },
     {
@@ -27997,10 +27997,10 @@
         "A": "ping",
         "B": "tracert",
         "C": "dig or nslookup",
-        "D": ""
+        "D": "netstat"
       },
       "correctAnswer": "C",
-      "explanation": "netstat dig (Domain Information Groper) or nslookup are standard utilities to query DNS servers directly, bypassing your system's cached records to see the actual records held by the TLD/ Authoritative servers.",
+      "explanation": "dig (Domain Information Groper) or nslookup are standard utilities to query DNS servers directly, bypassing your system's cached records to see the actual records held by the TLD/ Authoritative servers.",
       "trapAlert": "TCP vs. UDP: TCP is NOT \"slower\"; it just has more overhead. For reliable data (Web/Email), TCP is essential. For speed (Live VoIP/Gaming), UDP is preferred"
     },
     {
@@ -29746,7 +29746,7 @@
         "D": "A matrix with only one column."
       },
       "correctAnswer": "C",
-      "explanation": "stats.py import numpy as np arr = np.array([ 2 , 4 , 6 , 8 ]) print (np.mean(arr)) The transpose of a matrix $A$ (denoted $A^T$) switches the indices: $A_{ij}$ becomes $A_{ji}$. It is a critical operation for geometric transformations and backpropagation.",
+      "explanation": "stats.py import numpy as np arr = np.array([ 2 , 4 , 6 , 8 ]) print (np.mean(arr)) The transpose of a matrix A (denoted A^T) switches the indices: A_{ij} becomes A_{ji}. It is a critical operation for geometric transformations and backpropagation.",
       "trapAlert": "Gradient Descent vs. Global Minimum: Gradient descent can get stuck in a \"local minimum\" instead of finding the best global solution."
     },
     {
@@ -29800,7 +29800,7 @@
         "D": "16"
       },
       "correctAnswer": "C",
-      "explanation": "Standard Deviation is the square root of the Variance. $\\sqrt{16} = 4$.",
+      "explanation": "Standard Deviation is the square root of the Variance: √16 = 4.",
       "trapAlert": "Gradient Descent vs. Global Minimum: Gradient descent can get stuck in a \"local minimum\" instead of finding the best global solution."
     },
     {
@@ -29818,7 +29818,7 @@
         "D": "Because it automatically corrects bugs."
       },
       "correctAnswer": "B",
-      "explanation": "A layer in a neural network is essentially an operation: $Y = Activation(X \\cdot W + b)$. Here, $X$ is the input and $W$ is the matrix of weights. The \"dot product\" is the core calculation.",
+      "explanation": "A layer in a neural network is essentially an operation: Y = Activation(X \\cdot W + b). Here, X is the input and W is the matrix of weights. The \"dot product\" is the core calculation.",
       "trapAlert": "Gradient Descent vs. Global Minimum: Gradient descent can get stuck in a \"local minimum\" instead of finding the best global solution."
     },
     {
@@ -30013,10 +30013,10 @@
         "A": "df.drop_na()",
         "B": "df.fillna(df.mean())",
         "C": "df.replace_mean()",
-        "D": ""
+        "D": "df.mean().fillna()"
       },
       "correctAnswer": "B",
-      "explanation": "df.mean().fillna() fillna() allows you to fill missing values with a scalar (e.g., 0) or a computed series (e.g., the mean of the column).",
+      "explanation": "fillna() allows you to fill missing values with a scalar (e.g., 0) or a computed series (e.g., the mean of the column).",
       "trapAlert": "Loc vs. Iloc: .loc[] uses label-based indexing (name of the row/column)."
     },
     {
@@ -30049,10 +30049,10 @@
         "A": "They are exactly the same.",
         "B": "loc searches for an index label named '0'; iloc retrieves the row at integer position 0.",
         "C": "loc is for columns; iloc is for rows.",
-        "D": ""
+        "D": "loc is slower."
       },
       "correctAnswer": "B",
-      "explanation": "loc is slower. loc is label-based (if your index is names, e.g., 'Row1', 'Row2', loc['Row1'] works). iloc is positional (integer index), ignoring names.",
+      "explanation": "loc is label-based (if your index is names, e.g., 'Row1', 'Row2', loc['Row1'] works). iloc is positional (integer index), ignoring names.",
       "trapAlert": "Loc vs. Iloc: .loc[] uses label-based indexing (name of the row/column)."
     },
     {
@@ -31708,7 +31708,7 @@
         "D": "The number of training iterations."
       },
       "correctAnswer": "B",
-      "explanation": "An $R^2$ of 1.0 means the model explains 100% of the variance in the data. An $R^2$ of 0 means the model explains none of it (no better than the mean).",
+      "explanation": "An R^2 of 1.0 means the model explains 100% of the variance in the data. An R^2 of 0 means the model explains none of it (no better than the mean).",
       "trapAlert": "Accuracy vs. Precision: Accuracy is the total correct divided by total predictions. Precision is \"Out of all predicted positives, how many were actually"
     },
     {
@@ -32194,7 +32194,7 @@
         "D": "ReLU works better for binary output."
       },
       "correctAnswer": "B",
-      "explanation": "For $x > 0$, the derivative of ReLU is 1, so the gradient doesn't shrink. Sigmoid's derivative gets very small for large values, leading to vanishing gradients.",
+      "explanation": "For x > 0, the derivative of ReLU is 1, so the gradient doesn't shrink. Sigmoid's derivative gets very small for large values, leading to vanishing gradients.",
       "trapAlert": "Linearity in NNs: If you use a Neural Network without non-linear activation functions (like ReLU), the entire network collapses into a single Linear"
     },
     {
@@ -34534,7 +34534,7 @@
         "D": "It tracks the mouse cursor."
       },
       "correctAnswer": "B",
-      "explanation": "The M:M model allows the OS to map $N$ user threads to $M$ kernel threads. The LWP is the abstraction that allows this multiplexing to happen dynamically.",
+      "explanation": "The M:M model allows the OS to map N user threads to M kernel threads. The LWP is the abstraction that allows this multiplexing to happen dynamically.",
       "trapAlert": "Thread vs. Process: A process is a \"container\" for threads. Processes are heavy (isolated memory); threads are \"light\" (shared memory)."
     },
     {
@@ -35938,7 +35938,7 @@
         "D": "That the user can change their password."
       },
       "correctAnswer": "B",
-      "explanation": "Non-repudiation is typically achieved through digital signatures. It provides undeniable proof of an action, which is essential for legal and financial transactions. auth.log [2024-05-15] User 'admin' deleted file '/etc/config.sh' [2024-05-15] User 'guest' accessed '/home/guest/docs'",
+      "explanation": "Non-repudiation is typically achieved through digital signatures. It provides undeniable proof of an action, which is essential for legal and financial transactions.",
       "trapAlert": "Encoding vs Encryption vs Hashing: Encoding is for data representation (reversible without key). Encryption is for confidentiality (reversible with key). Hashing is one-way for integrity verification."
     },
     {
@@ -36658,7 +36658,7 @@
         "D": "Brute Force"
       },
       "correctAnswer": "C",
-      "explanation": "bash - hardening $ systemctl disable telnet.socket $ systemctl stop telnet.socket Vertical Privilege Escalation occurs when a user gains a higher level of permission than they were originally granted (e.g., User to Admin). Horizontal would be User A gaining User B's permissions.",
+      "explanation": "bash - hardening systemctl disable telnet.socket systemctl stop telnet.socket Vertical Privilege Escalation occurs when a user gains a higher level of permission than they were originally granted (e.g., User to Admin). Horizontal would be User A gaining User B's permissions.",
       "trapAlert": "Root/Administrator: Running as a superuser is the most common OS security mistake. If a browser is hacked while running as root, the attacker has full system"
     },
     {
@@ -37914,7 +37914,7 @@
       "options": {
         "A": "To speed up the imaging process.",
         "B": "To encrypt the original drive.",
-        "C": "To physically prevent the OS from writing even a single byte of metadata back to forensic-verify.log [Source Drive] SHA-256: 8f43...a12e [Forensic Image] SHA-256: 8f43...a12e [Status]: VERIFIED MATCH the evidence drive.",
+        "C": "To physically prevent the OS from writing even a single byte of metadata back to the evidence drive.",
         "D": "To find deleted files automatically."
       },
       "correctAnswer": "C",
@@ -38242,7 +38242,7 @@
         "D": "To install new antivirus software."
       },
       "correctAnswer": "B",
-      "explanation": "/var/log/auth.log May 20 10:00:01 server sshd[1234]: Failed password for root from 192.168.1.100 May 20 10:00:05 server sshd[1234]: Failed password for root from 192.168.1.100 Compliance audits are legal or contractual requirements. An auditor checks if you are \"doing what you said you would do\" to protect sensitive data.",
+      "explanation": "Compliance audits are legal or contractual requirements. An auditor checks if you are 'doing what you said you would do' to protect sensitive data.",
       "trapAlert": "Monitoring vs. Auditing: Monitoring is ongoing and real-time (\"What is"
     },
     {
@@ -38561,7 +38561,7 @@
       "question": "An organization adopts SASE (Secure Access Service Edge) . What does this emerging trend combine?",
       "options": {
         "A": "Hardware routers and physical security guards.",
-        "B": "WAN capabilities (networking) with cloud-native security functions (like firewalls and CASB) into a single service model. ai-security-monitor.log [EVENT] User 'Admin' Login: SUCCESS [ANALYSIS] IP: 192.168.5.10 (Known) [ANALYSIS] Time: 03:15 AM (Unexpected) [ANALYSIS] Payload: 50GB egress in 2 minutes (Anomaly) [ACTION] BLOCK_ACCOUNT_TEMPORARILY",
+        "B": "WAN capabilities (networking) with cloud-native security functions (like firewalls and CASB) into a single service model.",
         "C": "Blockchain and AI.",
         "D": "Desktop security and mobile security."
       },

@@ -298,7 +298,7 @@
         "D": "A matrix with only one column."
       },
       "correctAnswer": "C",
-      "explanation": "stats.py import numpy as np arr = np.array([ 2 , 4 , 6 , 8 ]) print (np.mean(arr)) The transpose of a matrix $A$ (denoted $A^T$) switches the indices: $A_{ij}$ becomes $A_{ji}$. It is a critical operation for geometric transformations and backpropagation."
+      "explanation": "stats.py import numpy as np arr = np.array([ 2 , 4 , 6 , 8 ]) print (np.mean(arr)) The transpose of a matrix A (denoted A^T) switches the indices: A_{ij} becomes A_{ji}. It is a critical operation for geometric transformations and backpropagation."
     },
     {
       "id": "ai-ml-q018",
@@ -349,7 +349,7 @@
         "D": "16"
       },
       "correctAnswer": "C",
-      "explanation": "Standard Deviation is the square root of the Variance. $\\sqrt{16} = 4$."
+      "explanation": "Standard Deviation is the square root of the Variance: √16 = 4."
     },
     {
       "id": "ai-ml-q021",
@@ -366,7 +366,7 @@
         "D": "Because it automatically corrects bugs."
       },
       "correctAnswer": "B",
-      "explanation": "A layer in a neural network is essentially an operation: $Y = Activation(X \\cdot W + b)$. Here, $X$ is the input and $W$ is the matrix of weights. The \"dot product\" is the core calculation."
+      "explanation": "A layer in a neural network is essentially an operation: Y = Activation(X \\cdot W + b). Here, X is the input and W is the matrix of weights. The \"dot product\" is the core calculation."
     },
     {
       "id": "ai-ml-q022",
@@ -550,10 +550,10 @@
         "A": "df.drop_na()",
         "B": "df.fillna(df.mean())",
         "C": "df.replace_mean()",
-        "D": ""
+        "D": "df.mean().fillna()"
       },
       "correctAnswer": "B",
-      "explanation": "df.mean().fillna() fillna() allows you to fill missing values with a scalar (e.g., 0) or a computed series (e.g., the mean of the column)."
+      "explanation": "fillna() allows you to fill missing values with a scalar (e.g., 0) or a computed series (e.g., the mean of the column)."
     },
     {
       "id": "ai-ml-q033",
@@ -584,10 +584,10 @@
         "A": "They are exactly the same.",
         "B": "loc searches for an index label named '0'; iloc retrieves the row at integer position 0.",
         "C": "loc is for columns; iloc is for rows.",
-        "D": ""
+        "D": "loc is slower."
       },
       "correctAnswer": "B",
-      "explanation": "loc is slower. loc is label-based (if your index is names, e.g., 'Row1', 'Row2', loc['Row1'] works). iloc is positional (integer index), ignoring names."
+      "explanation": "loc is label-based (if your index is names, e.g., 'Row1', 'Row2', loc['Row1'] works). iloc is positional (integer index), ignoring names."
     },
     {
       "id": "ai-ml-q035",
@@ -2151,7 +2151,7 @@
         "D": "The number of training iterations."
       },
       "correctAnswer": "B",
-      "explanation": "An $R^2$ of 1.0 means the model explains 100% of the variance in the data. An $R^2$ of 0 means the model explains none of it (no better than the mean)."
+      "explanation": "An R^2 of 1.0 means the model explains 100% of the variance in the data. An R^2 of 0 means the model explains none of it (no better than the mean)."
     },
     {
       "id": "ai-ml-q127",
@@ -2610,7 +2610,7 @@
         "D": "ReLU works better for binary output."
       },
       "correctAnswer": "B",
-      "explanation": "For $x > 0$, the derivative of ReLU is 1, so the gradient doesn't shrink. Sigmoid's derivative gets very small for large values, leading to vanishing gradients."
+      "explanation": "For x > 0, the derivative of ReLU is 1, so the gradient doesn't shrink. Sigmoid's derivative gets very small for large values, leading to vanishing gradients."
     },
     {
       "id": "ai-ml-q154",

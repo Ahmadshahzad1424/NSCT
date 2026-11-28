@@ -128,7 +128,7 @@
         "D": "That the user can change their password."
       },
       "correctAnswer": "B",
-      "explanation": "Non-repudiation is typically achieved through digital signatures. It provides undeniable proof of an action, which is essential for legal and financial transactions. auth.log [2024-05-15] User 'admin' deleted file '/etc/config.sh' [2024-05-15] User 'guest' accessed '/home/guest/docs'"
+      "explanation": "Non-repudiation is typically achieved through digital signatures. It provides undeniable proof of an action, which is essential for legal and financial transactions."
     },
     {
       "id": "cyber-security-q008",
@@ -808,7 +808,7 @@
         "D": "Brute Force"
       },
       "correctAnswer": "C",
-      "explanation": "bash - hardening $ systemctl disable telnet.socket $ systemctl stop telnet.socket Vertical Privilege Escalation occurs when a user gains a higher level of permission than they were originally granted (e.g., User to Admin). Horizontal would be User A gaining User B's permissions."
+      "explanation": "bash - hardening systemctl disable telnet.socket systemctl stop telnet.socket Vertical Privilege Escalation occurs when a user gains a higher level of permission than they were originally granted (e.g., User to Admin). Horizontal would be User A gaining User B's permissions."
     },
     {
       "id": "cyber-security-q048",
@@ -1994,7 +1994,7 @@
       "options": {
         "A": "To speed up the imaging process.",
         "B": "To encrypt the original drive.",
-        "C": "To physically prevent the OS from writing even a single byte of metadata back to forensic-verify.log [Source Drive] SHA-256: 8f43...a12e [Forensic Image] SHA-256: 8f43...a12e [Status]: VERIFIED MATCH the evidence drive.",
+        "C": "To physically prevent the OS from writing even a single byte of metadata back to the evidence drive.",
         "D": "To find deleted files automatically."
       },
       "correctAnswer": "C",
@@ -2304,7 +2304,7 @@
         "D": "To install new antivirus software."
       },
       "correctAnswer": "B",
-      "explanation": "/var/log/auth.log May 20 10:00:01 server sshd[1234]: Failed password for root from 192.168.1.100 May 20 10:00:05 server sshd[1234]: Failed password for root from 192.168.1.100 Compliance audits are legal or contractual requirements. An auditor checks if you are \"doing what you said you would do\" to protect sensitive data."
+      "explanation": "Compliance audits are legal or contractual requirements. An auditor checks if you are 'doing what you said you would do' to protect sensitive data."
     },
     {
       "id": "cyber-security-q136",
@@ -2605,7 +2605,7 @@
       "question": "An organization adopts SASE (Secure Access Service Edge) . What does this emerging trend combine?",
       "options": {
         "A": "Hardware routers and physical security guards.",
-        "B": "WAN capabilities (networking) with cloud-native security functions (like firewalls and CASB) into a single service model. ai-security-monitor.log [EVENT] User 'Admin' Login: SUCCESS [ANALYSIS] IP: 192.168.5.10 (Known) [ANALYSIS] Time: 03:15 AM (Unexpected) [ANALYSIS] Payload: 50GB egress in 2 minutes (Anomaly) [ACTION] BLOCK_ACCOUNT_TEMPORARILY",
+        "B": "WAN capabilities (networking) with cloud-native security functions (like firewalls and CASB) into a single service model.",
         "C": "Blockchain and AI.",
         "D": "Desktop security and mobile security."
       },

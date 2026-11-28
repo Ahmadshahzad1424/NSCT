@@ -264,7 +264,7 @@
         "D": "Application Layer (Layer 7)"
       },
       "correctAnswer": "B",
-      "explanation": "network_trace.log [2024-05-12] Packet arriving at gateway... [2024-05-12] Checking IP Header destination... [2024-05-12] Forwarding to next hop... Routers operate at the Network Layer, making routing decisions based on IP addresses found in the packet's IP header."
+      "explanation": "Routers operate at the Network Layer (Layer 3), making routing decisions based on IP addresses found in the packet's IP header."
     },
     {
       "id": "computer-networks-q016",
@@ -298,7 +298,7 @@
         "D": "20"
       },
       "correctAnswer": "C",
-      "explanation": "The formula for links in a full mesh is $n(n-1)/2$. For 5 nodes: $5(4)/2 = 20/2 = 10$. Mesh networks are expensive due to cabling costs."
+      "explanation": "The formula for links in a full mesh is n(n-1)/2. For 5 nodes: 5(4)/2 = 20/2 = 10. Mesh networks are expensive due to cabling costs."
     },
     {
       "id": "computer-networks-q018",
@@ -876,7 +876,7 @@
         "D": "64"
       },
       "correctAnswer": "C",
-      "explanation": "A /26 prefix means 32 - 26 = 6 bits are for hosts. $2^6 = 64$ total addresses. Subtract 2 (Network address + Broadcast address) = 62 usable hosts."
+      "explanation": "A /26 prefix means 32 - 26 = 6 bits are for hosts. 2^6 = 64 total addresses. Subtract 2 (Network address + Broadcast address) = 62 usable hosts."
     },
     {
       "id": "computer-networks-q052",
@@ -1825,10 +1825,10 @@
         "A": "ping",
         "B": "tracert",
         "C": "dig or nslookup",
-        "D": ""
+        "D": "netstat"
       },
       "correctAnswer": "C",
-      "explanation": "netstat dig (Domain Information Groper) or nslookup are standard utilities to query DNS servers directly, bypassing your system's cached records to see the actual records held by the TLD/ Authoritative servers."
+      "explanation": "dig (Domain Information Groper) or nslookup are standard utilities to query DNS servers directly, bypassing your system's cached records to see the actual records held by the TLD/ Authoritative servers."
     },
     {
       "id": "computer-networks-q108",

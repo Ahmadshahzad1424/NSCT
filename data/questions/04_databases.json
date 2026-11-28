@@ -2355,7 +2355,7 @@
         "D": "27"
       },
       "correctAnswer": "B",
-      "explanation": "A serial schedule executes transactions one after another in some order. For $n$ transactions, there are $n!$ possible serial schedules. $3! = 3 \\times 2 \\times 1 = 6$."
+      "explanation": "A serial schedule executes transactions one after another in some order. For n transactions, there are n! possible serial schedules. 3! = 3 \\times 2 \\times 1 = 6."
     },
     {
       "id": "databases-q139",
@@ -2695,7 +2695,7 @@
         "D": "256"
       },
       "correctAnswer": "C",
-      "explanation": "mysql - explain_output EXPLAIN SELECT * FROM orders WHERE status != 'SHIPPED' ; -- Output: type: ALL (Full Table Scan) Possible Keys: idx_status key: NULL Each internal node has $n$ pointers and $n-1$ keys. Formula: $(n \\times 8) + ((n-1) \\times 4) \\le 4096$. $8n + 4n - 4 \\le 4096 \\rightarrow 12n \\le 4100 \\rightarrow n \\le 341.6$. The fan-out is 341."
+      "explanation": "mysql - explain_output EXPLAIN SELECT * FROM orders WHERE status != 'SHIPPED' ; -- Output: type: ALL (Full Table Scan) Possible Keys: idx_status key: NULL Each internal node has n pointers and n-1 keys. Formula: (n \\times 8) + ((n-1) \\times 4) \\le 4096. 8n + 4n - 4 \\le 4096 \\rightarrow 12n \\le 4100 \\rightarrow n \\le 341.6. The fan-out is 341."
     },
     {
       "id": "databases-q159",

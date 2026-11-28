@@ -1063,7 +1063,7 @@
         "D": "It tracks the mouse cursor."
       },
       "correctAnswer": "B",
-      "explanation": "The M:M model allows the OS to map $N$ user threads to $M$ kernel threads. The LWP is the abstraction that allows this multiplexing to happen dynamically."
+      "explanation": "The M:M model allows the OS to map N user threads to M kernel threads. The LWP is the abstraction that allows this multiplexing to happen dynamically."
     },
     {
       "id": "operating-systems-q063",

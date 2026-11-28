@@ -1165,7 +1165,7 @@
         "D": "The project has too many bugs."
       },
       "correctAnswer": "C",
-      "explanation": "CPI = Earned Value (EV) / Actual Cost (AC). A CPI < 1.0 means you are getting less than $1 worth of work for every $1 spent. 0.85 indicates the project is significantly over budget."
+      "explanation": "CPI = Earned Value (EV) / Actual Cost (AC). A CPI < 1.0 means you are getting less than 1 worth of work for every 1 spent. 0.85 indicates the project is significantly over budget."
     },
     {
       "id": "software-engineering-q069",
@@ -3188,7 +3188,7 @@
         "D": "$200,000"
       },
       "correctAnswer": "B",
-      "explanation": "Risk Exposure = Probability * Impact. $50,000 * 0.4 = $20,000. This value helps managers prioritize which risks to address first."
+      "explanation": "Risk Exposure = Probability * Impact. 50,000 * 0.4 = 20,000. This value helps managers prioritize which risks to address first."
     },
     {
       "id": "software-engineering-q188",
@@ -3406,10 +3406,10 @@
         "A": "printf()",
         "B": "malloc()",
         "C": "gets()",
-        "D": ""
+        "D": "strlen()"
       },
       "correctAnswer": "C",
-      "explanation": "strlen() The gets() function in C does not check the size of the buffer. If the user provides more than 10 characters, it causes a \"Buffer Overflow,\" which can lead to memory corruption or arbitrary code execution."
+      "explanation": "The gets() function in C does not check the size of the buffer. If the user provides more than 10 characters, it causes a \"Buffer Overflow,\" which can lead to memory corruption or arbitrary code execution."
     },
     {
       "id": "software-engineering-q201",

@@ -2369,10 +2369,10 @@
         "A": "Iterate through the whole matrix.",
         "B": "if (adj[3] == adj[5])",
         "C": "if (adj[3][5] == 1)",
-        "D": ""
+        "D": "if (adj.list.contains(5))"
       },
       "correctAnswer": "C",
-      "explanation": "if (adj.list.contains(5)) Adjacency matrices provide O(1) edge lookups. You simply access the cell at row 3 and column 5."
+      "explanation": "Adjacency matrices provide O(1) edge lookups. You simply access the cell at row 3 and column 5."
     },
     {
       "id": "dsa-q140",
