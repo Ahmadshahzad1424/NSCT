@@ -415,7 +415,15 @@ export default function LiveExamPage() {
               if (isFlag) {
                 badgeStyle = 'bg-amber-100 text-amber-900 border-amber-300 font-bold';
               } else if (isAns) {
-                badgeStyle = 'bg-emerald-700 text-white font-bold border-emerald-800';
+                const chosen = session.userAnswers[q.id];
+                const isRight = chosen === q.correctAnswer;
+                if (instantFeedback) {
+                  badgeStyle = isRight
+                    ? 'bg-emerald-600 text-white font-bold border-emerald-700 shadow-2xs'
+                    : 'bg-rose-600 text-white font-bold border-rose-700 shadow-2xs';
+                } else {
+                  badgeStyle = 'bg-emerald-700 text-white font-bold border-emerald-800';
+                }
               }
 
               return (
@@ -425,8 +433,8 @@ export default function LiveExamPage() {
                     goToQuestion(idx);
                     if (mobilePaletteOpen) setMobilePaletteOpen(false);
                   }}
-                  className={`h-8 rounded-lg border text-xs font-medium transition-colors relative flex items-center justify-center ${badgeStyle} ${
-                    isCurrent ? 'ring-2 ring-emerald-700 z-10' : ''
+                  className={`h-8 rounded-lg border text-xs font-medium transition-all duration-200 ease-out active:scale-95 relative flex items-center justify-center ${badgeStyle} ${
+                    isCurrent ? 'ring-2 ring-emerald-700 ring-offset-1 z-10' : ''
                   }`}
                 >
                   <span>{idx + 1}</span>
