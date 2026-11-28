@@ -325,7 +325,114 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 4. Simple Call to Action */}
+      {/* 4. Visual Scorecard Showcase */}
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-slate-200 pb-4">
+          <div>
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200/60 mb-2">
+              <Award className="w-3.5 h-3.5 text-emerald-700" />
+              <span>Diagnostic Scorecard Preview</span>
+            </div>
+            <h2 className="text-2xl font-bold text-[#0b132b] tracking-tight">
+              Instant CBT Evaluation & Diagnostics
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-500 mt-1">
+              Every completed mock exam generates immediate domain-by-domain diagnostic bars, national cohort percentiles, and standing tier analytics.
+            </p>
+          </div>
+          <Link
+            href="/mock-test"
+            className="text-xs font-semibold text-emerald-700 hover:text-emerald-800 flex items-center gap-1"
+          >
+            <span>Take Test to Generate Scorecard</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        {/* Visual Scorecard Preview Window */}
+        <div className="craft-card-static p-6 sm:p-8 rounded-2xl border border-slate-200 bg-white shadow-sm space-y-6">
+          {/* Header row */}
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-100">
+            <div>
+              <span className="text-xs font-bold text-slate-400 uppercase tracking-wider block">
+                Sample CBT Scorecard • 100 Questions Evaluated
+              </span>
+              <h3 className="text-xl font-black text-[#0b132b]">
+                Candidate Evaluation: 82 / 100 Marks
+              </h3>
+            </div>
+            <span className="px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-200 w-fit">
+              QUALIFIED: TOP 5% NATIONAL TALENT TIER
+            </span>
+          </div>
+
+          {/* 3 Metric Cards */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="p-4 rounded-xl border border-slate-100 bg-slate-50/50 space-y-1">
+              <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wide">Candidate Score</span>
+              <div className="flex items-baseline gap-2">
+                <span className="text-3xl font-black text-[#0b132b]">82</span>
+                <span className="text-xs font-bold text-slate-400">/ 100</span>
+              </div>
+              <span className="text-xs font-bold text-emerald-700">82% Overall Accuracy (Passed)</span>
+            </div>
+
+            <div className="p-4 rounded-xl border border-slate-100 bg-slate-50/50 space-y-1">
+              <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wide">2026 National Cohort</span>
+              <div className="flex items-baseline gap-2">
+                <span className="text-3xl font-black text-[#0b132b]">46.28</span>
+                <span className="text-xs font-bold text-slate-400">National Avg</span>
+              </div>
+              <span className="text-xs font-bold text-emerald-700">+35.7% vs National Average</span>
+            </div>
+
+            <div className="p-4 rounded-xl border border-slate-100 bg-slate-50/50 space-y-1">
+              <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wide">Standing Tier</span>
+              <div className="text-base font-black text-[#0b132b]">Distinction Tier</div>
+              <span className="text-xs text-slate-500">Direct PSEB National IT Talent Pool Candidate</span>
+            </div>
+          </div>
+
+          {/* 3 Domain Competency Bars Preview */}
+          <div className="pt-2 space-y-3">
+            <span className="text-xs font-bold text-slate-600 block uppercase tracking-wide">
+              Domain Competency Diagnostics:
+            </span>
+
+            <div className="space-y-1 text-xs">
+              <div className="flex items-center justify-between">
+                <span className="font-semibold text-slate-700">Problem Solving & Analytical Skills (20% Weight)</span>
+                <span className="font-bold text-emerald-800">18 / 20 Marks (90%)</span>
+              </div>
+              <div className="relative w-full h-2 rounded-full bg-slate-100 overflow-hidden">
+                <div className="h-full rounded-full bg-emerald-600 w-[90%]"></div>
+              </div>
+            </div>
+
+            <div className="space-y-1 text-xs">
+              <div className="flex items-center justify-between">
+                <span className="font-semibold text-slate-700">Programming (C++ / Java / Python) (10% Weight)</span>
+                <span className="font-bold text-emerald-800">8 / 10 Marks (80%)</span>
+              </div>
+              <div className="relative w-full h-2 rounded-full bg-slate-100 overflow-hidden">
+                <div className="h-full rounded-full bg-emerald-600 w-[80%]"></div>
+              </div>
+            </div>
+
+            <div className="space-y-1 text-xs">
+              <div className="flex items-center justify-between">
+                <span className="font-semibold text-slate-700">Data Structures & Algorithms (10% Weight)</span>
+                <span className="font-bold text-emerald-800">9 / 10 Marks (90%)</span>
+              </div>
+              <div className="relative w-full h-2 rounded-full bg-slate-100 overflow-hidden">
+                <div className="h-full rounded-full bg-emerald-600 w-[90%]"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 5. Simple Call to Action */}
       <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div className="bg-emerald-50/70 border border-emerald-200/80 rounded-2xl p-8 sm:p-12 space-y-4">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0b132b] tracking-tight">

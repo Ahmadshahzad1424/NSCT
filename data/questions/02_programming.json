@@ -1825,7 +1825,7 @@
         "A": "O(1)",
         "B": "O(log N)",
         "C": "O(N)",
-        "D": "O(N)"
+        "D": "O(N^2)"
       },
       "correctAnswer": "C",
       "explanation": "To reverse a string, you must visit every character at least once (or half of them). This results in a Linear growth rate relative to the string's length."
@@ -1924,7 +1924,7 @@
       "type": "Code-Tracing",
       "question": "Trace the output of this logic involving a Dynamic Array (ArrayList): list = [10, 20, 30] list.add(1, 15) list.remove(2) print(list)",
       "options": {
-        "A": "[10, 15, 30]",
+        "A": "[10, 20, 30]",
         "B": "[10, 15, 30]",
         "C": "[15, 20, 30]",
         "D": "[10, 20, 15]"

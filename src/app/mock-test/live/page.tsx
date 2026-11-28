@@ -18,7 +18,7 @@ import {
 } from 'lucide-react';
 import { useExamStore } from '@/lib/store/useExamStore';
 import { useProgressStore } from '@/lib/store/useProgressStore';
-import { formatFullTime } from '@/lib/utils';
+import { formatFullTime, cleanText } from '@/lib/utils';
 
 export default function LiveExamPage() {
   const router = useRouter();
@@ -121,7 +121,11 @@ export default function LiveExamPage() {
           {/* Left: Test Info */}
           <div>
             <span className="text-xs font-semibold text-slate-500 uppercase tracking-wide block">
-              {session.mode === 'OFFICIAL_100' ? 'Official 100-Q CBT' : '120-Q Endurance Drill'}
+              {session.mode === 'DRILL'
+                ? (session.questions.length === 1 ? 'Targeted 1-Question Drill' : `Targeted ${session.questions.length}-Question Drill`)
+                : session.mode === 'ENDURANCE_120'
+                ? '120-Q Endurance Exam'
+                : 'Official 100-Q CBT'}
             </span>
             <span className="text-sm font-bold text-slate-900 truncate max-w-[200px] sm:max-w-xs block">
               {currentQ?.subjectName}
@@ -213,13 +217,13 @@ export default function LiveExamPage() {
 
             {/* Question Prompt */}
             <div className="text-base sm:text-lg font-semibold text-slate-900 leading-relaxed">
-              {currentQ?.question}
+              {cleanText(currentQ?.question)}
             </div>
 
             {/* Options List */}
             <div className="space-y-3 pt-2">
               {(['A', 'B', 'C', 'D'] as const).map((optKey) => {
-                const optText = currentQ?.options[optKey];
+                const optText = cleanText(currentQ?.options[optKey]);
                 const isSelected = selectedAnswer === optKey;
                 const isCorrect = currentQ?.correctAnswer === optKey;
 
@@ -297,7 +301,7 @@ export default function LiveExamPage() {
                     Official Explanation:
                   </span>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                    {currentQ.explanation}
+                    {cleanText(currentQ.explanation)}
                   </p>
                 </div>
 
@@ -308,7 +312,7 @@ export default function LiveExamPage() {
                       <strong className="text-amber-900 block mb-0.5 font-bold uppercase tracking-wide text-[11px]">
                         Common Distractor Trap:
                       </strong>
-                      <span className="leading-relaxed">{currentQ.trapAlert}</span>
+                      <span className="leading-relaxed">{cleanText(currentQ.trapAlert)}</span>
                     </div>
                   </div>
                 )}
@@ -390,7 +394,7 @@ export default function LiveExamPage() {
               onChange={(e) => setPaletteFilter(e.target.value)}
               className="w-full text-xs font-medium p-2 rounded-lg border border-slate-200 bg-white text-slate-700"
             >
-              <option value="ALL">All Subjects (100 Qs)</option>
+              <option value="ALL">All Subjects ({session.questions.length} Qs)</option>
               {Array.from(new Set(session.questions.map((q) => q.subjectId))).map((sId) => {
                 const sName = session.questions.find((q) => q.subjectId === sId)?.subjectName;
                 return (

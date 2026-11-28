@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { getQuestionsBySubject, SUBJECT_METAS } from '@/lib/data-loader';
 import { useProgressStore } from '@/lib/store/useProgressStore';
+import { cleanText } from '@/lib/utils';
 
 export default function SubjectPracticePage() {
   const params = useParams();
@@ -161,13 +162,13 @@ export default function SubjectPracticePage() {
 
         {/* Question Text */}
         <div className="text-base sm:text-lg font-semibold text-slate-900 leading-relaxed">
-          {currentQ.question}
+          {cleanText(currentQ.question)}
         </div>
 
         {/* Options List */}
         <div className="space-y-3 pt-1">
           {(['A', 'B', 'C', 'D'] as const).map((optKey) => {
-            const optText = currentQ.options[optKey];
+            const optText = cleanText(currentQ.options[optKey]);
             const isChosen = selectedOption === optKey;
             const isRight = currentQ.correctAnswer === optKey;
 
@@ -242,7 +243,7 @@ export default function SubjectPracticePage() {
                 Official Explanation:
               </span>
               <p className="text-slate-700 leading-relaxed">
-                {currentQ.explanation}
+                {cleanText(currentQ.explanation)}
               </p>
             </div>
 
@@ -254,7 +255,7 @@ export default function SubjectPracticePage() {
                   <strong className="text-amber-900 block mb-0.5 font-bold uppercase tracking-wide text-[11px]">
                     Common Distractor Trap:
                   </strong>
-                  <span className="leading-relaxed">{currentQ.trapAlert}</span>
+                  <span className="leading-relaxed">{cleanText(currentQ.trapAlert)}</span>
                 </div>
               </div>
             )}

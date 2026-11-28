@@ -46,17 +46,8 @@ export const useProgressStore = create<ProgressStoreState>()(
             correctStreak: 0,
           };
         } else if (currentMistakes[question.id]) {
-          // If answered correctly in retry, increment streak
-          const item = currentMistakes[question.id];
-          if (item.correctStreak >= 1) {
-            // Graduate/resolve mistake on 2 correct answers
-            delete currentMistakes[question.id];
-          } else {
-            currentMistakes[question.id] = {
-              ...item,
-              correctStreak: item.correctStreak + 1,
-            };
-          }
+          // Resolve and clear mistake immediately upon answering correctly
+          delete currentMistakes[question.id];
         }
 
         set({

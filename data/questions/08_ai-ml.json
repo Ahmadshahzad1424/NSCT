@@ -1942,8 +1942,8 @@
       "question": "Using the same data (80 TP, 10 FP, 10 FN), what is the Recall ?",
       "options": {
         "A": "0.80",
-        "B": "0.88",
-        "C": "0.88",
+        "B": "0.75",
+        "C": "0.89",
         "D": "0.50"
       },
       "correctAnswer": "C",

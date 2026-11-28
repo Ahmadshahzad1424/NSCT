@@ -13,6 +13,7 @@ import {
 import { useProgressStore } from '@/lib/store/useProgressStore';
 import { useExamStore } from '@/lib/store/useExamStore';
 import { useRouter } from 'next/navigation';
+import { cleanText } from '@/lib/utils';
 
 export default function MistakesPage() {
   const router = useRouter();
@@ -31,7 +32,7 @@ export default function MistakesPage() {
   const handleStartMistakesQuiz = () => {
     if (filteredMistakes.length === 0) return;
     const questions = filteredMistakes.map((m) => m.question);
-    startExam('OFFICIAL_100', questions);
+    startExam('DRILL', questions);
     router.push('/mock-test/live');
   };
 
@@ -137,7 +138,7 @@ export default function MistakesPage() {
                   </div>
 
                   <h3 className="text-sm sm:text-base font-semibold text-slate-900 leading-relaxed">
-                    {q.question}
+                    {cleanText(q.question)}
                   </h3>
 
                   {/* Options */}
@@ -156,7 +157,7 @@ export default function MistakesPage() {
                       return (
                         <div key={optKey} className={`p-3 rounded-lg border flex items-start gap-2.5 ${style}`}>
                           <span className="font-bold">{optKey}.</span>
-                          <span className="leading-relaxed">{q.options[optKey]}</span>
+                          <span className="leading-relaxed">{cleanText(q.options[optKey])}</span>
                         </div>
                       );
                     })}
@@ -165,7 +166,7 @@ export default function MistakesPage() {
                   {/* Explanation */}
                   <div className="p-4 rounded-lg bg-slate-50 border border-slate-200 space-y-1 text-xs">
                     <span className="font-bold text-slate-800 block">Core Concept & Explanation:</span>
-                    <p className="text-slate-700 leading-relaxed">{q.explanation}</p>
+                    <p className="text-slate-700 leading-relaxed">{cleanText(q.explanation)}</p>
                   </div>
                 </div>
               );

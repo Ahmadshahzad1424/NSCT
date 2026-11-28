@@ -30,6 +30,7 @@ import {
 import { useExamStore } from '@/lib/store/useExamStore';
 import { useProgressStore } from '@/lib/store/useProgressStore';
 import { SUBJECT_METAS } from '@/lib/data-loader';
+import { cleanText } from '@/lib/utils';
 
 function DomainIcon({ iconName, className = "w-4 h-4" }: { iconName: string; className?: string }) {
   switch (iconName) {
@@ -473,7 +474,7 @@ export default function MockResultPage() {
 
                 {/* Question Text */}
                 <p className="font-bold text-sm sm:text-base text-[#0b132b] leading-relaxed">
-                  {q.question}
+                  {cleanText(q.question)}
                 </p>
 
                 {/* 4 Options Grid */}
@@ -504,7 +505,7 @@ export default function MockResultPage() {
                           }`}>
                             {opt}
                           </span>
-                          <span>{q.options[opt]}</span>
+                          <span>{cleanText(q.options[opt])}</span>
                         </div>
 
                         {isRightAnswer && (
@@ -529,7 +530,7 @@ export default function MockResultPage() {
                       Official Explanation:
                     </span>
                     <p className="leading-relaxed text-slate-700">
-                      {q.explanation}
+                      {cleanText(q.explanation)}
                     </p>
                   </div>
                 )}
@@ -542,7 +543,7 @@ export default function MockResultPage() {
                       <span>COMMON DISTRACTOR TRAP:</span>
                     </div>
                     <p className="leading-relaxed text-amber-900/90">
-                      {q.trapAlert}
+                      {cleanText(q.trapAlert)}
                     </p>
                   </div>
                 )}

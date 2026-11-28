@@ -1682,7 +1682,7 @@
       "originalNumber": 1,
       "subjectId": "problem-solving",
       "subjectName": "Problem Solving & Analytical Skills",
-      "subtopic": "Pattern Recognition & Generalization (18 MCQs)",
+      "subtopic": "Pattern Recognition & Generalization (14 MCQs)",
       "type": "Conceptual",
       "question": "In the context of computational thinking, what is the primary relationship between Pattern Recognition and Generalization?",
       "options": {
@@ -1699,7 +1699,7 @@
       "originalNumber": 2,
       "subjectId": "problem-solving",
       "subjectName": "Problem Solving & Analytical Skills",
-      "subtopic": "Pattern Recognition & Generalization (18 MCQs)",
+      "subtopic": "Pattern Recognition & Generalization (14 MCQs)",
       "type": "Scenario-Based",
       "question": "A developer notices that the code for \"Validate User Phone Number,\" \"Validate User Zip Code,\" and \"Validate User ID\" all involve checking if a string consists only of digits of a specific length. The developer decides to write one function isValidNumeric(input, length) . This is an example of:",
       "options": {
@@ -1716,7 +1716,7 @@
       "originalNumber": 3,
       "subjectId": "problem-solving",
       "subjectName": "Problem Solving & Analytical Skills",
-      "subtopic": "Pattern Recognition & Generalization (18 MCQs)",
+      "subtopic": "Pattern Recognition & Generalization (14 MCQs)",
       "type": "Code Output / Regex",
       "question": "A system uses a Regular Expression (Regex) to recognize a specific pattern in user-submitted filenames. The pattern is: ^[a-zA-Z]+[0-9]{2}$ . Which of the following strings will be recognized (matched) by this pattern?",
       "options": {
@@ -1733,7 +1733,7 @@
       "originalNumber": 4,
       "subjectId": "problem-solving",
       "subjectName": "Problem Solving & Analytical Skills",
-      "subtopic": "Pattern Recognition & Generalization (18 MCQs)",
+      "subtopic": "Pattern Recognition & Generalization (14 MCQs)",
       "type": "Comparison",
       "question": "A programmer observes that every time they use a \"Bubble Sort\" on a nearly sorted array, it runs very quickly. They conclude: \"Bubble Sort is efficient for nearly sorted data.\" This type of logical reasoning is:",
       "options": {
@@ -1750,7 +1750,7 @@
       "originalNumber": 5,
       "subjectId": "problem-solving",
       "subjectName": "Problem Solving & Analytical Skills",
-      "subtopic": "Pattern Recognition & Generalization (18 MCQs)",
+      "subtopic": "Pattern Recognition & Generalization (14 MCQs)",
       "type": "Scenario-Based",
       "question": "An antivirus software recognizes a new virus because its binary code contains a sequence of instructions very similar to an older, known piece of malware. This detection method is primarily based on:",
       "options": {
@@ -1767,7 +1767,7 @@
       "originalNumber": 6,
       "subjectId": "problem-solving",
       "subjectName": "Problem Solving & Analytical Skills",
-      "subtopic": "Pattern Recognition & Generalization (18 MCQs)",
+      "subtopic": "Pattern Recognition & Generalization (14 MCQs)",
       "type": "Debugging",
       "question": "A developer creates a \"Universal Database Connector\" that handles SQL, NoSQL, and CSV files all in one massive function. Later, they find that changing one SQL parameter breaks the CSV logic. This is a classic example of:",
       "options": {
@@ -1784,7 +1784,7 @@
       "originalNumber": 7,
       "subjectId": "problem-solving",
       "subjectName": "Problem Solving & Analytical Skills",
-      "subtopic": "Pattern Recognition & Generalization (18 MCQs)",
+      "subtopic": "Pattern Recognition & Generalization (14 MCQs)",
       "type": "Conceptual",
       "question": "In Machine Learning, what is the purpose of \"Feature Extraction\"?",
       "options": {
@@ -1801,7 +1801,7 @@
       "originalNumber": 8,
       "subjectId": "problem-solving",
       "subjectName": "Problem Solving & Analytical Skills",
-      "subtopic": "Pattern Recognition & Generalization (18 MCQs)",
+      "subtopic": "Pattern Recognition & Generalization (14 MCQs)",
       "type": "Code Output / Logic",
       "question": "Trace the pattern in this sequence of numbers: 1, 1, 2, 3, 5, 8, 13... . What is the generalized rule to find the next number N ?",
       "options": {
@@ -1818,7 +1818,7 @@
       "originalNumber": 9,
       "subjectId": "problem-solving",
       "subjectName": "Problem Solving & Analytical Skills",
-      "subtopic": "Pattern Recognition & Generalization (18 MCQs)",
+      "subtopic": "Pattern Recognition & Generalization (14 MCQs)",
       "type": "Scenario-Based",
       "question": "You are designing a system that must handle IntList , StringList , and DoubleList . Instead of writing three separate classes, you use C++ Templates or Java Generics: List . This technical implementation is an example of:",
       "options": {
@@ -1835,7 +1835,7 @@
       "originalNumber": 10,
       "subjectId": "problem-solving",
       "subjectName": "Problem Solving & Analytical Skills",
-      "subtopic": "Pattern Recognition & Generalization (18 MCQs)",
+      "subtopic": "Pattern Recognition & Generalization (14 MCQs)",
       "type": "Conceptual",
       "question": "Which of the following is an example of \"Pattern Recognition\" applied to User Experience (UX) design?",
       "options": {
@@ -1852,7 +1852,7 @@
       "originalNumber": 11,
       "subjectId": "problem-solving",
       "subjectName": "Problem Solving & Analytical Skills",
-      "subtopic": "Pattern Recognition & Generalization (18 MCQs)",
+      "subtopic": "Pattern Recognition & Generalization (14 MCQs)",
       "type": "Code Output",
       "question": "What pattern is being checked in the following pseudocode? function check(str): for i from 0 to length(str)/2: if (str[i] != str[length(str) - 1 - i]): return False return True",
       "options": {
@@ -1869,7 +1869,7 @@
       "originalNumber": 12,
       "subjectId": "problem-solving",
       "subjectName": "Problem Solving & Analytical Skills",
-      "subtopic": "Pattern Recognition & Generalization (18 MCQs)",
+      "subtopic": "Pattern Recognition & Generalization (14 MCQs)",
       "type": "Comparison",
       "question": "What is the primary difference between a \"Standard Pattern\" and an \"Anti-Pattern\" in software engineering?",
       "options": {
@@ -1886,7 +1886,7 @@
       "originalNumber": 13,
       "subjectId": "problem-solving",
       "subjectName": "Problem Solving & Analytical Skills",
-      "subtopic": "Pattern Recognition & Generalization (18 MCQs)",
+      "subtopic": "Pattern Recognition & Generalization (14 MCQs)",
       "type": "Debugging / Regex",
       "question": "A developer writes a regex to capture text inside parentheses: \\ (.*\\) . However, when given the string (A) and (B) , the regex captures (A) and (B) instead of just (A) . This pattern failure is known as:",
       "options": {
@@ -1903,7 +1903,7 @@
       "originalNumber": 18,
       "subjectId": "problem-solving",
       "subjectName": "Problem Solving & Analytical Skills",
-      "subtopic": "Pattern Recognition & Generalization (18 MCQs)",
+      "subtopic": "Pattern Recognition & Generalization (14 MCQs)",
       "type": "Conceptual",
       "question": "Why is \"Pattern Recognition\" considered a core pillar of Computational Thinking?",
       "options": {
@@ -2298,7 +2298,7 @@
       "type": "Calculation",
       "question": "What is the \"Mode\" of the following set of server response times (in ms): {10, 20, 20, 30, 40, 50, 20}?",
       "options": {
-        "A": "20",
+        "A": "10",
         "B": "30",
         "C": "20",
         "D": "27"
@@ -3522,7 +3522,7 @@
       "type": "Calculation",
       "question": "An algorithm processes an array of size N . It contains two separate (not nested) loops: the first loop runs N times, and the second loop runs N times. What is the Big- O complexity?",
       "options": {
-        "A": "O(N)",
+        "A": "O(1)",
         "B": "O(2N)",
         "C": "O(N)",
         "D": "O(log N)"
@@ -3541,7 +3541,7 @@
       "options": {
         "A": "O(N)",
         "B": "O(2N)",
-        "C": "O(N)",
+        "C": "O(N^2)",
         "D": "O(N log N)"
       },
       "correctAnswer": "C",
@@ -3610,7 +3610,7 @@
         "A": "O(N)",
         "B": "O(log N)",
         "C": "O(1)",
-        "D": "O(N)"
+        "D": "O(N^2)"
       },
       "correctAnswer": "B",
       "explanation": "The loop variable i doubles each time (1, 2, 4, 8, 16...). The number of times you can double a number before reaching N is log2(N) . This is Logarithmic complexity."
@@ -3626,8 +3626,8 @@
       "options": {
         "A": "O(N)",
         "B": "O(N log N)",
-        "C": "O(N)",
-        "D": "O(N)"
+        "C": "O(N^2)",
+        "D": "O(1)"
       },
       "correctAnswer": "C",
       "explanation": "This involves a nested structure: for each N, do N work. This is the definition of Quadratic complexity, O(N) ."
@@ -3658,7 +3658,7 @@
       "type": "Code-Analysis",
       "question": "What is the time complexity of this nested loop? for (int i = 0; i < N; i++) { for (int j = 0; j < 500; j++) { print(i, j); } }",
       "options": {
-        "A": "O(N)",
+        "A": "O(N^2)",
         "B": "O(N)",
         "C": "O(500N)",
         "D": "O(1)"
@@ -3728,8 +3728,8 @@
       "options": {
         "A": "500",
         "B": "100 log n",
-        "C": "n",
-        "D": "n"
+        "C": "n^3",
+        "D": "n^2"
       },
       "correctAnswer": "C",
       "explanation": "Big-O only cares about the fastest-growing term. As n approaches infinity, n will dwarf all other terms. Coefficients (5) are also dropped."
@@ -3761,7 +3761,7 @@
       "question": "What is the space complexity of an algorithm that creates a 2D matrix of size N x N to store results?",
       "options": {
         "A": "O(N)",
-        "B": "O(N)",
+        "B": "O(N^2)",
         "C": "O(1)",
         "D": "O(log N)"
       },
@@ -3778,8 +3778,8 @@
       "question": "How many times will the \"action\" be performed in this loop? for (int i = 0; i < N; i++) { for (int j = i; j < N; j++) { // action } }",
       "options": {
         "A": "N",
-        "B": "Approximately N / 2",
-        "C": "N",
+        "B": "Approximately N^2 / 2",
+        "C": "N^2",
         "D": "log N"
       },
       "correctAnswer": "B",
@@ -3831,7 +3831,7 @@
         "A": "O(1)",
         "B": "O(N)",
         "C": "O(log N)",
-        "D": "O(N)"
+        "D": "O(N^2)"
       },
       "correctAnswer": "B",
       "explanation": "Every recursive call adds a new \"frame\" to the call stack in memory. If the recursion goes N levels deep, it uses O(N) space in the stack, even if no new arrays are created."

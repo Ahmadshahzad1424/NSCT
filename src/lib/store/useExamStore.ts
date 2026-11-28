@@ -4,7 +4,7 @@ import { Question, ExamSession } from '@/types';
 
 interface ExamStoreState {
   currentSession: ExamSession | null;
-  startExam: (mode: 'OFFICIAL_100' | 'ENDURANCE_120', questions: Question[]) => void;
+  startExam: (mode: 'OFFICIAL_100' | 'ENDURANCE_120' | 'DRILL', questions: Question[]) => void;
   selectAnswer: (questionId: string, answer: 'A' | 'B' | 'C' | 'D') => void;
   clearAnswer: (questionId: string) => void;
   toggleFlag: (questionId: string) => void;
@@ -22,7 +22,14 @@ export const useExamStore = create<ExamStoreState>()(
       currentSession: null,
 
       startExam: (mode, questions) => {
-        const totalTime = mode === 'OFFICIAL_100' ? 120 * 60 : 120 * 60; // 120 minutes in seconds
+        let totalTime = 120 * 60;
+        if (mode === 'DRILL') {
+          // Allocate 2 minutes (120s) per drill question (e.g. 1 question = 00:02:00)
+          totalTime = Math.max(questions.length * 120, 120);
+        } else {
+          totalTime = 120 * 60; // 120 minutes standard CBT
+        }
+
         const newSession: ExamSession = {
           id: `exam-${Date.now()}`,
           mode,

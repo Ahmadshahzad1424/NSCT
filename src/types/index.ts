@@ -40,7 +40,7 @@ export interface SubjectMeta {
 
 export interface ExamSession {
   id: string;
-  mode: 'OFFICIAL_100' | 'ENDURANCE_120';
+  mode: 'OFFICIAL_100' | 'ENDURANCE_120' | 'DRILL';
   startTime: number;
   endTime?: number;
   totalTimeSeconds: number;

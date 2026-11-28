@@ -39,7 +39,7 @@
       "options": {
         "A": "O(N)",
         "B": "O(50N)",
-        "C": "O(N)",
+        "C": "O(N^2)",
         "D": "O(1000)"
       },
       "correctAnswer": "C",
@@ -71,10 +71,10 @@
       "type": "Code-Tracing",
       "question": "What is the time complexity of the following loop? for (int i = 1; i < n; i = i * 2) { // constant time operation }",
       "options": {
-        "A": "O(n)",
+        "A": "O(1)",
         "B": "O(n)",
         "C": "O(log n)",
-        "D": "O(1)"
+        "D": "O(n^2)"
       },
       "correctAnswer": "C",
       "explanation": "The loop variable i doubles in every iteration (1, 2, 4, 8, 16...). The number of times you can double a number before hitting n is log2(n) ."
@@ -105,7 +105,7 @@
       "type": "Code-Tracing",
       "question": "Analyze the complexity of this nested loop: for (int i = 0; i < n; i++) { for (int j = 0; j < 100; j++) { print(i, j); } }",
       "options": {
-        "A": "O(n)",
+        "A": "O(n^2)",
         "B": "O(100n)",
         "C": "O(n)",
         "D": "O(1)"
@@ -158,10 +158,10 @@
       "options": {
         "A": "O(n log n)",
         "B": "O(n)",
-        "C": "O(n log n)",
-        "D": "O(n)"
+        "C": "O(n^2)",
+        "D": "O(1)"
       },
-      "correctAnswer": "C",
+      "correctAnswer": "A",
       "explanation": "Total complexity = O(n log n + n) . In Big-O, we only keep the dominant term. Since n log n grows faster than n , the result is O(n log n) ."
     },
     {
@@ -176,7 +176,7 @@
         "A": "O(1)",
         "B": "O(n)",
         "C": "O(log n)",
-        "D": "O(n)"
+        "D": "O(n^2)"
       },
       "correctAnswer": "B",
       "explanation": "The complexity of a function includes the complexity of all the helper functions it calls. Since list.contains() is a linear search O(n) , the overall function becomes O(n) ."
@@ -207,7 +207,7 @@
       "type": "Code-Tracing",
       "question": "What is the time complexity of a recursive function that calls itself twice with (n-1) each time? (e.g., f(n) { f(n-1); f(n-1); } )",
       "options": {
-        "A": "O(n)",
+        "A": "O(1)",
         "B": "O(n)",
         "C": "O(log n)",
         "D": "O(2^n)"
@@ -329,7 +329,7 @@
         "A": "O(1)",
         "B": "O(N)",
         "C": "O(log N)",
-        "D": "O(N)"
+        "D": "O(N^2)"
       },
       "correctAnswer": "B",
       "explanation": "When the first element is removed, every remaining element (N-1) must be shifted one position to the left."
@@ -1093,7 +1093,7 @@
       "options": {
         "A": "O(log N)",
         "B": "O(N)",
-        "C": "O(N)",
+        "C": "O(sqrt(N))",
         "D": "O(1)"
       },
       "correctAnswer": "C",
@@ -1280,7 +1280,7 @@
       "options": {
         "A": "O(N)",
         "B": "O(N log N)",
-        "C": "O(N)",
+        "C": "O(N^2)",
         "D": "O(2^N)"
       },
       "correctAnswer": "C",
@@ -1823,7 +1823,7 @@
       "question": "In Quadratic Probing , if the initial hash is h , the sequence of probes is:",
       "options": {
         "A": "h+1, h+2, h+3...",
-        "B": "h+1, h+2, h+3...",
+        "B": "h+1^2, h+2^2, h+3^2...",
         "C": "h*1, h*2, h*3...",
         "D": "h+k1, h+k2..."
       },
@@ -2113,7 +2113,7 @@
       "options": {
         "A": "O(log N)",
         "B": "O(N)",
-        "C": "O(N)",
+        "C": "O(N^2)",
         "D": "O(1)"
       },
       "correctAnswer": "B",
@@ -2299,7 +2299,7 @@
       "question": "How many edges are in a Complete Undirected Graph with n vertices?",
       "options": {
         "A": "n",
-        "B": "n",
+        "B": "n^2",
         "C": "n(n-1) / 2",
         "D": "2n"
       },
@@ -2419,8 +2419,8 @@
       "options": {
         "A": "O(V + E)",
         "B": "O(E log V)",
-        "C": "O(V)",
-        "D": "O(V)"
+        "C": "O(V^3)",
+        "D": "O(V^2)"
       },
       "correctAnswer": "C",
       "explanation": "Floyd-Warshall uses three nested loops to compare every pair of vertices (i, j) through every possible intermediate vertex k. This results in O(V^3)."
@@ -2571,7 +2571,7 @@
       "question": "What is the Space Complexity of an Adjacency Matrix for a graph with V vertices?",
       "options": {
         "A": "O(V)",
-        "B": "O(V)",
+        "B": "O(V^2)",
         "C": "O(V + E)",
         "D": "O(E)"
       },
@@ -2691,7 +2691,7 @@
       "options": {
         "A": "O(N)",
         "B": "O(N log N)",
-        "C": "O(N)",
+        "C": "O(N^2)",
         "D": "O(2^N)"
       },
       "correctAnswer": "D",
@@ -2980,7 +2980,7 @@
       "options": {
         "A": "O(N)",
         "B": "O(N log N)",
-        "C": "O(N)",
+        "C": "O(N^2)",
         "D": "O(log N)"
       },
       "correctAnswer": "B",
@@ -3151,7 +3151,7 @@
         "A": "O(log N)",
         "B": "O(N)",
         "C": "O(N log N)",
-        "D": "O(N)"
+        "D": "O(1)"
       },
       "correctAnswer": "B",
       "explanation": "While inserting elements one by one is O(N log N) , the specialized bottom-up build- heap algorithm is mathematically proven to be O(N) ."
@@ -3573,10 +3573,10 @@
       "type": "Calculation",
       "question": "What is the Time Complexity to build a Suffix Array of a string of length N using the most efficient known algorithm?",
       "options": {
-        "A": "O(N)",
+        "A": "O(1)",
         "B": "O(N log N)",
         "C": "O(N)",
-        "D": "O(N log N)"
+        "D": "O(N^2)"
       },
       "correctAnswer": "C",
       "explanation": "While simple algorithms take O(N^2 \\log N), advanced algorithms (like SA-IS) can build a suffix array in linear O(N) time."
@@ -3658,10 +3658,10 @@
       "type": "Calculation",
       "question": "What is the Lower Bound for the number of comparisons required to sort N elements using any Comparison-based sorting algorithm?",
       "options": {
-        "A": "(N)",
-        "B": "(N)",
-        "C": "(N log N)",
-        "D": "(1)"
+        "A": "Omega(1)",
+        "B": "Omega(N)",
+        "C": "Omega(N log N)",
+        "D": "Omega(N^2)"
       },
       "correctAnswer": "C",
       "explanation": "Information theory proves that a decision tree for sorting N elements must have a height of at least \\log(N!), which simplifies to N \\log N. You cannot sort by comparison faster than this."
