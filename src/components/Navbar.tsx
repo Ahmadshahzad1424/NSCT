@@ -3,18 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { 
-  Terminal,
-  Clock, 
-  BookOpen, 
-  FileText, 
-  AlertTriangle, 
-  Network, 
-  BarChart3, 
-  Sparkles,
-  Menu,
-  X
-} from 'lucide-react';
+import { Menu, X, BookOpen, Clock, FileText, AlertCircle } from 'lucide-react';
 import { useProgressStore } from '@/lib/store/useProgressStore';
 
 export default function Navbar() {
@@ -34,128 +23,76 @@ export default function Navbar() {
   }, [pathname]);
 
   const navLinks = [
-    { href: '/mock-test', label: 'CBT Exam Simulator', icon: Clock, badge: '100 Qs' },
-    { href: '/practice', label: 'Practice & Traps', icon: BookOpen },
-    { href: '/knowledge-map', label: 'Knowledge Graph', icon: Network, badge: '149 Topics' },
-    { href: '/ai-generator', label: 'AI Question Lab', icon: Sparkles, highlight: true },
-    { href: '/notes', label: 'Cheat Sheets', icon: FileText },
-    { href: '/analytics', label: 'Readiness Index', icon: BarChart3 },
+    { href: '/mock-test', label: 'CBT Exam Simulator' },
+    { href: '/practice', label: '10 Subjects' },
+    { href: '/notes', label: 'Study Notes' },
+    { href: '/mistakes', label: 'Mistake Bank', count: mounted ? mistakeCount : 0 },
   ];
 
   return (
-    <header className="sticky top-0 z-50 w-full max-w-full backdrop-blur-xl bg-[#090d16]/90 border-b border-slate-800/80 transition-colors">
-      {/* SaaS Hairline Ambient Glow Line */}
-      <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-emerald-500/40 via-50% to-transparent pointer-events-none overflow-hidden" />
-
-      <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-10">
-        <div className="flex items-center justify-between h-16 gap-3 lg:gap-6">
+    <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-colors">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between h-16">
           
-          {/* Logo & Brand */}
-          <div className="flex items-center flex-shrink-0 min-w-0">
-            <Link href="/" className="flex items-center gap-2.5 sm:gap-3 group">
-              <div className="relative flex-shrink-0 flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-b from-emerald-500/20 via-slate-900 to-slate-950 border border-emerald-500/35 shadow-[0_0_15px_-3px_rgba(16,185,129,0.3)] group-hover:border-emerald-400/50 group-hover:scale-105 transition-all duration-200">
-                <Terminal className="w-4 h-4 text-emerald-400" />
-                <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-emerald-400/90 shadow-[0_0_6px_rgba(52,211,153,0.9)]"></span>
-              </div>
-              <div className="flex flex-col min-w-0">
-                <div className="flex items-center gap-1.5 leading-none">
-                  <span className="font-extrabold text-[16px] sm:text-[17px] tracking-tight text-white">
-                    NSCT<span className="bg-gradient-to-r from-emerald-400 to-teal-300 bg-clip-text text-transparent">2027</span>
-                  </span>
-                  <span className="text-[9px] font-mono uppercase px-1.5 py-0.5 rounded-md bg-emerald-500/10 text-emerald-400 border border-emerald-500/25 font-bold tracking-wider">
-                    CBT PRO
-                  </span>
-                </div>
-                <span className="hidden sm:block text-[10px] text-slate-400 tracking-wider uppercase font-semibold mt-1 truncate">
-                  HEC / VU Test Prep Terminal
-                </span>
-              </div>
-            </Link>
-          </div>
+          {/* Logo */}
+          <Link href="/" className="flex items-center gap-2 group">
+            <span className="font-extrabold text-xl tracking-tight text-slate-900">
+              NSCT<span className="text-emerald-700">Prep</span>
+            </span>
+            <span className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">
+              HEC / VU
+            </span>
+          </Link>
 
-          {/* Desktop Navigation Links */}
-          <nav className="hidden xl:flex items-center gap-1 2xl:gap-1.5 flex-shrink-0">
+          {/* Desktop Navigation */}
+          <nav className="hidden md:flex items-center gap-6">
             {navLinks.map((link) => {
-              const Icon = link.icon;
-              const isActive = pathname === link.href || pathname?.startsWith(link.href + '/');
+              const isActive = pathname === link.href || (link.href !== '/' && pathname?.startsWith(link.href));
               return (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`group relative px-2.5 py-1.5 2xl:px-3 2xl:py-2 rounded-lg text-[13px] font-medium tracking-tight transition-all duration-150 flex items-center gap-1.5 whitespace-nowrap ${
+                  className={`text-sm font-medium transition-colors flex items-center gap-1.5 ${
                     isActive
-                      ? 'bg-emerald-500/[0.12] text-emerald-300 border border-emerald-500/30 shadow-xs'
-                      : 'text-slate-300 hover:text-white hover:bg-slate-800/60 border border-transparent'
+                      ? 'text-emerald-800 font-semibold'
+                      : 'text-slate-600 hover:text-slate-900'
                   }`}
                 >
-                  <Icon className={`w-3.5 h-3.5 transition-colors ${isActive ? 'text-emerald-400' : 'text-slate-400 group-hover:text-slate-200'}`} />
                   <span>{link.label}</span>
-                  {link.badge && (
-                    <span className="hidden 2xl:inline-flex text-[10px] font-mono px-1.5 py-0.2 rounded-full bg-slate-800/80 text-slate-300 border border-slate-700/60">
-                      {link.badge}
+                  {link.count !== undefined && link.count > 0 && (
+                    <span className="px-1.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-800">
+                      {link.count}
                     </span>
-                  )}
-                  {link.highlight && (
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
                   )}
                 </Link>
               );
             })}
           </nav>
 
-          {/* Right Action Tools */}
-          <div className="hidden sm:flex items-center gap-2 xl:gap-3 flex-shrink-0">
-            {/* Mistakes Counter */}
+          {/* Desktop Action */}
+          <div className="hidden md:flex items-center gap-3">
             <Link
-              href="/mistakes"
-              className="relative p-2 rounded-lg text-slate-400 hover:text-rose-400 hover:bg-slate-800/60 border border-slate-800 transition-colors flex items-center gap-1 text-xs font-semibold"
-              title="Mistake Notebook"
+              href="/mock-test"
+              className="px-4 py-2 rounded-lg text-sm font-medium text-white bg-emerald-700 hover:bg-emerald-800 transition-colors shadow-xs"
             >
-              <AlertTriangle className="w-4 h-4 text-rose-400" />
-              <span className="hidden md:inline">Mistakes</span>
-              {mounted && mistakeCount > 0 && (
-                <span className="px-1.5 py-0.2 rounded-full text-[10px] font-mono font-bold bg-rose-500 text-white">
-                  {mistakeCount}
-                </span>
-              )}
-            </Link>
-
-            {/* Subtle Divider */}
-            <div className="h-4 w-px bg-slate-800/90 mx-0.5" />
-
-            {/* Live CBT Simulation CTA */}
-            <Link
-              href="/mock-test/live"
-              className="relative group overflow-hidden px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-950 bg-gradient-to-r from-emerald-400 via-emerald-300 to-teal-400 hover:from-emerald-300 hover:to-teal-300 shadow-[0_0_20px_-3px_rgba(16,185,129,0.4)] hover:shadow-[0_0_25px_-2px_rgba(16,185,129,0.6)] transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] flex items-center gap-2 whitespace-nowrap"
-            >
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-slate-950/60 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-slate-950"></span>
-              </span>
-              <span>Live CBT Exam</span>
+              Start 100-Q Exam
             </Link>
           </div>
 
-          {/* Mobile Right Controls */}
-          <div className="flex xl:hidden items-center gap-2 flex-shrink-0">
+          {/* Mobile Menu Button */}
+          <div className="flex md:hidden items-center gap-2">
             <Link
-              href="/mock-test/live"
-              className="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-400 hover:bg-emerald-300 text-slate-950 shadow-xs flex items-center gap-1.5 transition-colors whitespace-nowrap"
+              href="/mock-test"
+              className="px-3 py-1.5 rounded-lg text-xs font-medium text-white bg-emerald-700"
             >
-              <span className="relative flex h-1.5 w-1.5">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-slate-950 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-slate-950"></span>
-              </span>
-              <span>Live CBT Exam</span>
+              Start Exam
             </Link>
-
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/60 border border-slate-800/80 transition-colors focus:outline-none"
-              aria-label="Toggle navigation menu"
-              aria-expanded={mobileMenuOpen}
+              className="p-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100"
+              aria-label="Toggle menu"
             >
-              {mobileMenuOpen ? <X className="w-5 h-5 text-white" /> : <Menu className="w-5 h-5" />}
+              {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
           </div>
         </div>
@@ -163,51 +100,29 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="xl:hidden w-full max-w-full border-b border-slate-800/90 bg-[#090d16]/95 backdrop-blur-2xl px-4 sm:px-6 pt-3 pb-6 space-y-1.5 animate-in slide-in-from-top-2 shadow-2xl">
+        <div className="md:hidden border-b border-slate-200 bg-white px-4 pt-3 pb-5 space-y-1">
           {navLinks.map((link) => {
-            const Icon = link.icon;
-            const isActive = pathname === link.href || pathname?.startsWith(link.href + '/');
+            const isActive = pathname === link.href || (link.href !== '/' && pathname?.startsWith(link.href));
             return (
               <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className={`flex items-center justify-between px-3.5 py-2.5 rounded-lg text-[13px] font-semibold transition-all ${
+                className={`flex items-center justify-between px-3 py-2 rounded-lg text-sm font-medium ${
                   isActive 
-                    ? 'bg-emerald-500/10 text-emerald-300 border border-emerald-500/25' 
-                    : 'text-slate-300 hover:bg-slate-800/60 hover:text-white'
+                    ? 'bg-emerald-50 text-emerald-800 font-semibold' 
+                    : 'text-slate-700 hover:bg-slate-50'
                 }`}
               >
-                <div className="flex items-center gap-2.5">
-                  <Icon className={`w-4 h-4 ${isActive ? 'text-emerald-400' : 'text-slate-400'}`} />
-                  <span>{link.label}</span>
-                </div>
-                {link.badge && (
-                  <span className="text-[11px] font-mono px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700/60">
-                    {link.badge}
+                <span>{link.label}</span>
+                {link.count !== undefined && link.count > 0 && (
+                  <span className="px-2 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-800">
+                    {link.count}
                   </span>
                 )}
               </Link>
             );
           })}
-          
-          <div className="pt-3 mt-2 border-t border-slate-800/80 flex items-center justify-between px-1">
-            <Link
-              href="/mistakes"
-              onClick={() => setMobileMenuOpen(false)}
-              className="text-xs font-bold text-rose-400 flex items-center gap-1.5 hover:text-rose-300 transition-colors"
-            >
-              <AlertTriangle className="w-4 h-4" />
-              <span>Mistakes ({mounted ? mistakeCount : 0})</span>
-            </Link>
-            <Link
-              href="/resources"
-              onClick={() => setMobileMenuOpen(false)}
-              className="text-xs font-semibold text-slate-400 hover:text-white transition-colors"
-            >
-              External Resources →
-            </Link>
-          </div>
         </div>
       )}
     </header>
