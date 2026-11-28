@@ -13,6 +13,7 @@ export const SUBJECT_METAS: SubjectMeta[] = [
     name: "Problem Solving & Analytical Skills",
     weight: 20,
     official_topics_count: 16,
+    questionsCount: 313,
     icon: "Brain",
     color: "#ef4444"
   },
@@ -23,6 +24,7 @@ export const SUBJECT_METAS: SubjectMeta[] = [
     name: "Programming (C++ / Java / Python)",
     weight: 10,
     official_topics_count: 16,
+    questionsCount: 237,
     icon: "Code",
     color: "#f97316"
   },
@@ -33,6 +35,7 @@ export const SUBJECT_METAS: SubjectMeta[] = [
     name: "Data Structures & Algorithms",
     weight: 10,
     official_topics_count: 12,
+    questionsCount: 231,
     icon: "Binary",
     color: "#f59e0b"
   },
@@ -43,6 +46,7 @@ export const SUBJECT_METAS: SubjectMeta[] = [
     name: "Databases & SQL",
     weight: 10,
     official_topics_count: 17,
+    questionsCount: 224,
     icon: "Database",
     color: "#10b981"
   },
@@ -53,6 +57,7 @@ export const SUBJECT_METAS: SubjectMeta[] = [
     name: "Software Engineering",
     weight: 10,
     official_topics_count: 16,
+    questionsCount: 206,
     icon: "GitBranch",
     color: "#06b6d4"
   },
@@ -63,6 +68,7 @@ export const SUBJECT_METAS: SubjectMeta[] = [
     name: "Web Development",
     weight: 10,
     official_topics_count: 17,
+    questionsCount: 237,
     icon: "Globe",
     color: "#3b82f6"
   },
@@ -73,6 +79,7 @@ export const SUBJECT_METAS: SubjectMeta[] = [
     name: "Computer Networks & Cloud Computing",
     weight: 10,
     official_topics_count: 10,
+    questionsCount: 187,
     icon: "Network",
     color: "#6366f1"
   },
@@ -83,6 +90,7 @@ export const SUBJECT_METAS: SubjectMeta[] = [
     name: "AI / Machine Learning & Data Analytics",
     weight: 10,
     official_topics_count: 17,
+    questionsCount: 221,
     icon: "Sparkles",
     color: "#8b5cf6"
   },
@@ -93,6 +101,7 @@ export const SUBJECT_METAS: SubjectMeta[] = [
     name: "Operating Systems",
     weight: 5,
     official_topics_count: 12,
+    questionsCount: 133,
     icon: "Cpu",
     color: "#ec4899"
   },
@@ -103,6 +112,7 @@ export const SUBJECT_METAS: SubjectMeta[] = [
     name: "Cyber Security",
     weight: 5,
     official_topics_count: 16,
+    questionsCount: 155,
     icon: "ShieldCheck",
     color: "#14b8a6"
   }

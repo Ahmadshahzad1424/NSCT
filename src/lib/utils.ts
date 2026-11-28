@@ -17,3 +17,8 @@ export function formatFullTime(seconds: number): string {
   const secs = seconds % 60;
   return `${hours.toString().padStart(2, '0')}:${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
 }
+
+export function cleanText(text: string): string {
+  if (!text) return '';
+  return text.replace(/\*\*(.*?)\*\*/g, '$1');
+}

@@ -13,7 +13,9 @@
 # production
 /build
 
-# misc
+# playwright
+.playwright-mcp/
+
 .DS_Store
 *.pem
 __pycache__/

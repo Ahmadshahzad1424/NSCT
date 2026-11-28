@@ -409,7 +409,7 @@
       "subjectName": "AI / Machine Learning & Data Analytics",
       "subtopic": "Mathematical Foundations (15 MCQs)",
       "type": "Code/Logic",
-      "question": "What does the following expression calculate? result = np.sum((data - np.mean(data))**2) / len(data)",
+      "question": "What does the following expression calculate? result = np.sum((data - np.mean(data))2) / len(data)",
       "options": {
         "A": "Mean",
         "B": "Median",

@@ -44,7 +44,7 @@ export default function PracticeHubPage() {
                   {m.name}
                 </h3>
                 <p className="text-xs text-slate-500 mt-1">
-                  {m.official_topics_count} Subtopics • 200+ Practice MCQs
+                  {m.questionsCount} Practice MCQs • {m.official_topics_count} Subtopics
                 </p>
               </div>
             </div>

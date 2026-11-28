@@ -103,7 +103,7 @@
       "subjectName": "Web Development",
       "subtopic": "Introduction to Web Development (12 MCQs)",
       "type": "Comparison",
-      "question": "Compare **Static Web Pages** and **Dynamic Web Pages**. What makes a page \"Dynamic\"?",
+      "question": "Compare Static Web Pages and Dynamic Web Pages. What makes a page \"Dynamic\"?",
       "options": {
         "A": "It contains animated GIF images.",
         "B": "It uses a lot of colors and fonts.",
@@ -171,7 +171,7 @@
       "subjectName": "Web Development",
       "subtopic": "Introduction to Web Development (12 MCQs)",
       "type": "Calculation/Logic",
-      "question": "A web page consists of 1 HTML file, 2 CSS files, and 5 images. How many total **HTTP Requests** will the browser typically make to fully render this page?",
+      "question": "A web page consists of 1 HTML file, 2 CSS files, and 5 images. How many total HTTP Requests will the browser typically make to fully render this page?",
       "options": {
         "A": "1",
         "B": "3",

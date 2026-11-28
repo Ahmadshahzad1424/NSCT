@@ -1276,7 +1276,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
       "type": "Calculation",
-      "question": "What is the **Worst-Case** time complexity of Quick Sort ?",
+      "question": "What is the Worst-Case time complexity of Quick Sort ?",
       "options": {
         "A": "O(N)",
         "B": "O(N log N)",
@@ -1395,7 +1395,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
       "type": "Calculation",
-      "question": "How many comparisons does Insertion Sort perform in the **Best Case** (already sorted array of size N)?",
+      "question": "How many comparisons does Insertion Sort perform in the Best Case (already sorted array of size N)?",
       "options": {
         "A": "0",
         "B": "N - 1",
@@ -1412,7 +1412,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
       "type": "Conceptual",
-      "question": "Which sorting algorithm utilizes a **Max-Heap** data structure to maintain the unsorted part of the array?",
+      "question": "Which sorting algorithm utilizes a Max-Heap data structure to maintain the unsorted part of the array?",
       "options": {
         "A": "Quick Sort",
         "B": "Merge Sort",
@@ -1429,7 +1429,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
       "type": "Comparison",
-      "question": "Which of the following O(N \\log N) algorithms is **not in-place** (requires O(N) extra space)?",
+      "question": "Which of the following O(N \\log N) algorithms is not in-place (requires O(N) extra space)?",
       "options": {
         "A": "Quick Sort",
         "B": "Heap Sort",
@@ -1735,7 +1735,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Foundations of Data Structure and Algorithms (15 MCQs)",
       "type": "Conceptual",
-      "question": "Why is it recommended to use a **Prime Number** for the size of a Hash Table?",
+      "question": "Why is it recommended to use a Prime Number for the size of a Hash Table?",
       "options": {
         "A": "Primes take up less memory.",
         "B": "It helps in distributing keys more uniformly, especially if the keys have patterns related to powers of 2.",
@@ -2041,7 +2041,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
       "type": "Scenario-Based",
-      "question": "An expression tree represents (3 + 5) * 2 . Which traversal will yield the correct **Postfix** notation 3 5 + 2 * ?",
+      "question": "An expression tree represents (3 + 5) * 2 . Which traversal will yield the correct Postfix notation 3 5 + 2 * ?",
       "options": {
         "A": "Pre-order",
         "B": "In-order",
@@ -2075,7 +2075,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
       "type": "Conceptual",
-      "question": "In a **Max-Heap** (which is a special type of complete binary tree), where is the largest element always located?",
+      "question": "In a Max-Heap (which is a special type of complete binary tree), where is the largest element always located?",
       "options": {
         "A": "The Root",
         "B": "The leftmost leaf",
@@ -2126,7 +2126,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
       "type": "Code-Tracing",
-      "question": "Trace the output of **Post-order** traversal for a tree where A is Root, B is Left Child, and C is Right Child.",
+      "question": "Trace the output of Post-order traversal for a tree where A is Root, B is Left Child, and C is Right Child.",
       "options": {
         "A": "i + 1",
         "B": "2 * i",
@@ -2177,7 +2177,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Tree Algorithms (Binary, BST, AVL) (25 MCQs)",
       "type": "Conceptual",
-      "question": "In a **Red-Black Tree**, which is true?",
+      "question": "In a Red-Black Tree, which is true?",
       "options": {
         "A": "Every node is blue.",
         "B": "The root is always black.",
@@ -2347,7 +2347,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Graph Algorithms (25 MCQs)",
       "type": "Comparison",
-      "question": "What is the primary difference between **Kruskal's** and **Prim's** algorithms for finding an MST?",
+      "question": "What is the primary difference between Kruskal's and Prim's algorithms for finding an MST?",
       "options": {
         "A": "Prim's handles negative weights; Kruskal's does not.",
         "B": "Kruskal's adds the shortest available edge (using Union-Find); Prim's grows the tree from a starting vertex (using Priority Queue).",
@@ -2483,7 +2483,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Graph Algorithms (25 MCQs)",
       "type": "Calculation",
-      "question": "In a graph with 5 vertices, what is the maximum possible value in its **Adjacency Matrix** (assuming unweighted)?",
+      "question": "In a graph with 5 vertices, what is the maximum possible value in its Adjacency Matrix (assuming unweighted)?",
       "options": {
         "A": "25",
         "B": "5",
@@ -2534,7 +2534,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Graph Algorithms (25 MCQs)",
       "type": "Code-Tracing",
-      "question": "Trace the result of **Kruskal's Algorithm** on three edges: (A-B, 5), (B-C, 10), (A-C, 2). Which edge is picked first?",
+      "question": "Trace the result of Kruskal's Algorithm on three edges: (A-B, 5), (B-C, 10), (A-C, 2). Which edge is picked first?",
       "options": {
         "A": "A-B",
         "B": "B-C",
@@ -2568,7 +2568,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Graph Algorithms (25 MCQs)",
       "type": "Calculation",
-      "question": "What is the Space Complexity of an **Adjacency Matrix** for a graph with V vertices?",
+      "question": "What is the Space Complexity of an Adjacency Matrix for a graph with V vertices?",
       "options": {
         "A": "O(V)",
         "B": "O(V)",
@@ -2874,7 +2874,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Graph Algorithms (25 MCQs)",
       "type": "Calculation",
-      "question": "If a DP table for a problem has dimensions N \\times W, what is the **Space Complexity** of the algorithm?",
+      "question": "If a DP table for a problem has dimensions N \\times W, what is the Space Complexity of the algorithm?",
       "options": {
         "A": "O(N + W)",
         "B": "O(N * W)",
@@ -2942,7 +2942,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Graph Algorithms (25 MCQs)",
       "type": "Conceptual",
-      "question": "Which of the following is an example of an **NP-Complete** problem that is often solved using Backtracking?",
+      "question": "Which of the following is an example of an NP-Complete problem that is often solved using Backtracking?",
       "options": {
         "A": "Binary Search",
         "B": "Sorting an array",
@@ -2959,7 +2959,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Graph Algorithms (25 MCQs)",
       "type": "Code-Tracing",
-      "question": "What happens to the **Time Complexity** of a recursive algorithm when we add **Memoization**?",
+      "question": "What happens to the Time Complexity of a recursive algorithm when we add Memoization?",
       "options": {
         "A": "It stays the same.",
         "B": "It often reduces from Exponential (2^N) to Linear (N) or Quadratic (N^2).",
@@ -2967,7 +2967,7 @@
         "D": "It becomes O(1)."
       },
       "correctAnswer": "B",
-      "explanation": "Memoization ensures each sub-problem is only solved **once**. For Fibonacci, this turns the tree of 2^N calls into a single line of N calls."
+      "explanation": "Memoization ensures each sub-problem is only solved once. For Fibonacci, this turns the tree of 2^N calls into a single line of N calls."
     },
     {
       "id": "dsa-q175",
@@ -3112,7 +3112,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Graph Algorithms (25 MCQs)",
       "type": "Conceptual",
-      "question": "In a **Trie**, how do we represent the end of a word if one word is a prefix of another (e.g., \"fast\" and \"faster\")?",
+      "question": "In a Trie, how do we represent the end of a word if one word is a prefix of another (e.g., \"fast\" and \"faster\")?",
       "options": {
         "A": "By adding a NULL node.",
         "B": "By using a boolean flag isEndOfWord at the node representing the last character.",
@@ -3163,7 +3163,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Graph Algorithms (25 MCQs)",
       "type": "Scenario-Based",
-      "question": "You are implementing **Kruskals Algorithm** to find a Minimum Spanning Tree. Which data structure is essential to efficiently detect if adding an edge will form a cycle?",
+      "question": "You are implementing Kruskals Algorithm to find a Minimum Spanning Tree. Which data structure is essential to efficiently detect if adding an edge will form a cycle?",
       "options": {
         "A": "Priority Queue",
         "B": "AVL Tree",
@@ -3180,7 +3180,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Graph Algorithms (25 MCQs)",
       "type": "Conceptual",
-      "question": "In DSU, what is the purpose of **\"Union by Rank\"** (or Size)?",
+      "question": "In DSU, what is the purpose of \"Union by Rank\" (or Size)?",
       "options": {
         "A": "To compress the file size.",
         "B": "To ensure the smaller tree is always attached under the root of the larger tree, keeping the combined tree shallow.",
@@ -3248,7 +3248,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Graph Algorithms (25 MCQs)",
       "type": "Conceptual",
-      "question": "Which data structure is a more memory-efficient alternative to a Segment Tree for simple **Prefix Sum** queries?",
+      "question": "Which data structure is a more memory-efficient alternative to a Segment Tree for simple Prefix Sum queries?",
       "options": {
         "A": "Trie",
         "B": "Fenwick Tree (Binary Indexed Tree)",
@@ -3350,7 +3350,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Graph Algorithms (25 MCQs)",
       "type": "Conceptual",
-      "question": "What is the **Worst-Case** time complexity of Rabin-Karp?",
+      "question": "What is the Worst-Case time complexity of Rabin-Karp?",
       "options": {
         "A": "O(N + M)",
         "B": "O(N log M)",
@@ -3469,7 +3469,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Graph Algorithms (25 MCQs)",
       "type": "Conceptual",
-      "question": "What is the **Space Complexity** of the KMP algorithm (excluding the input)?",
+      "question": "What is the Space Complexity of the KMP algorithm (excluding the input)?",
       "options": {
         "A": "O(1)",
         "B": "O(M) (where M is pattern length)",
@@ -3690,7 +3690,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Graph Algorithms (25 MCQs)",
       "type": "Code-Tracing",
-      "question": "Trace the **Space Complexity** of a recursive function that calculates Fibonacci numbers with a depth of N.",
+      "question": "Trace the Space Complexity of a recursive function that calculates Fibonacci numbers with a depth of N.",
       "options": {
         "A": "O(1)",
         "B": "O(log N)",
@@ -3775,7 +3775,7 @@
       "subjectName": "Data Structures & Algorithms",
       "subtopic": "Graph Algorithms (25 MCQs)",
       "type": "Comparison",
-      "question": "Why might a **Binary Search** (O(\\log N)) be slower than a **Linear Search** (O(N)) for an array of size N = 5?",
+      "question": "Why might a Binary Search (O(\\log N)) be slower than a Linear Search (O(N)) for an array of size N = 5?",
       "options": {
         "A": "Log N is larger than N for small values.",
         "B": "The \"Constant Overhead\" (calculating mid-points, multiple comparisons) in Binary Search is higher than the simple increment in Linear Search.",

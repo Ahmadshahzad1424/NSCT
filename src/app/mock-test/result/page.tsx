@@ -159,7 +159,9 @@ export default function MockResultPage() {
             <span className="text-sm font-semibold text-slate-500">avg</span>
           </div>
           <p className="text-xs text-slate-600">
-            {score >= 47 ? `+${(score - 46.28).toFixed(1)} vs national average` : `${(score - 46.28).toFixed(1)} vs national average`}
+            {percentage >= 46.3 
+              ? `+${(percentage - 46.28).toFixed(1)}% vs national average` 
+              : `${(percentage - 46.28).toFixed(1)}% vs national average`}
           </p>
         </div>
 

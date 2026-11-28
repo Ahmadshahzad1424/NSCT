@@ -1888,7 +1888,7 @@
       "subjectName": "Cyber Security",
       "subtopic": "Cloud & Virtualization Security (8 MCQs)",
       "type": "Comparison",
-      "question": "Compare **Software-as-a-Service (SaaS)** and **Infrastructure-as-a- Service (IaaS)** security. In which model does the Customer have the least amount of security responsibility?",
+      "question": "Compare Software-as-a-Service (SaaS) and Infrastructure-as-a- Service (IaaS) security. In which model does the Customer have the least amount of security responsibility?",
       "options": {
         "A": "IaaS",
         "B": "PaaS",

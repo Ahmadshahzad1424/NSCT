@@ -2551,7 +2551,7 @@
       "subjectName": "Problem Solving & Analytical Skills",
       "subtopic": "Algorithmic Thinking (25 MCQs)",
       "type": "Code Output / Logic",
-      "question": "Trace the state of the array [5, 1, 4, 2] after **one full pass** of the Bubble Sort algorithm (ascending order).",
+      "question": "Trace the state of the array [5, 1, 4, 2] after one full pass of the Bubble Sort algorithm (ascending order).",
       "options": {
         "A": "[1, 2, 4, 5]",
         "B": "[1, 4, 2, 5]",
@@ -2619,7 +2619,7 @@
       "subjectName": "Problem Solving & Analytical Skills",
       "subtopic": "Algorithmic Thinking (25 MCQs)",
       "type": "Calculation",
-      "question": "What is the Time Complexity of Merge Sort in the **worst case**?",
+      "question": "What is the Time Complexity of Merge Sort in the worst case?",
       "options": {
         "A": "O(N)",
         "B": "O(N log N)",
@@ -2636,7 +2636,7 @@
       "subjectName": "Problem Solving & Analytical Skills",
       "subtopic": "Algorithmic Thinking (25 MCQs)",
       "type": "Code Output / Logic",
-      "question": "In a Selection Sort of [29, 10, 14, 37, 13] , what is the **first** swap that occurs?",
+      "question": "In a Selection Sort of [29, 10, 14, 37, 13] , what is the first swap that occurs?",
       "options": {
         "A": "29 and 37",
         "B": "29 and 10",
@@ -2704,7 +2704,7 @@
       "subjectName": "Problem Solving & Analytical Skills",
       "subtopic": "Algorithmic Thinking (25 MCQs)",
       "type": "Code Output / Logic",
-      "question": "Trace the two-pointer algorithm to reverse the string \"ABCD\" . What is the state of the string after the **first** swap?",
+      "question": "Trace the two-pointer algorithm to reverse the string \"ABCD\" . What is the state of the string after the first swap?",
       "options": {
         "A": "DCBA",
         "B": "DBCA",
@@ -3231,7 +3231,7 @@
       "subjectName": "Problem Solving & Analytical Skills",
       "subtopic": "Debugging & Error Analysis (25 MCQs)",
       "type": "Conceptual",
-      "question": "When analyzing a \"Stack Trace\" after a crash, the function at the very **top** of the list usually represents:",
+      "question": "When analyzing a \"Stack Trace\" after a crash, the function at the very top of the list usually represents:",
       "options": {
         "A": "The main() function where the program started.",
         "B": "The specific function where the error occurred and caused the crash.",
@@ -3265,7 +3265,7 @@
       "subjectName": "Problem Solving & Analytical Skills",
       "subtopic": "Debugging & Error Analysis (25 MCQs)",
       "type": "Calculation/Logic",
-      "question": "In terms of software engineering costs, a bug found during the **Testing Phase** is generally how much more expensive to fix than a bug found during the **Requirement Analysis Phase**?",
+      "question": "In terms of software engineering costs, a bug found during the Testing Phase is generally how much more expensive to fix than a bug found during the Requirement Analysis Phase?",
       "options": {
         "A": "It is cheaper.",
         "B": "The cost is the same.",
@@ -3477,7 +3477,7 @@
         "D": "Ignore it until 10% are affected."
       },
       "correctAnswer": "C",
-      "explanation": "In professional software engineering, **Severity** (how bad is the impact?) and **Priority** (how fast must we fix it?) are different. Any bug causing financial loss or data corruption is an immediate High Priority, regardless of frequency."
+      "explanation": "In professional software engineering, Severity (how bad is the impact?) and Priority (how fast must we fix it?) are different. Any bug causing financial loss or data corruption is an immediate High Priority, regardless of frequency."
     },
     {
       "id": "problem-solving-q205",
@@ -4035,7 +4035,7 @@
         "A": "Division (/)",
         "B": "Multiplication (*)",
         "C": "Modulo (%)",
-        "D": "Exponent (**)"
+        "D": "Exponent ()"
       },
       "correctAnswer": "C",
       "explanation": "The modulo operator returns the remainder of a division. 100 % 3 would return 1 , which is the leftover task."
@@ -4812,7 +4812,7 @@
       "subjectName": "Problem Solving & Analytical Skills",
       "subtopic": "Real-World Problem Solving (20 MCQs)",
       "type": "Conceptual",
-      "question": "What is the primary \"interest\" paid on **Technical Debt** in a long-term software project?",
+      "question": "What is the primary \"interest\" paid on Technical Debt in a long-term software project?",
       "options": {
         "A": "The monthly cloud hosting bill.",
         "B": "The salary of the junior developers.",
@@ -4846,7 +4846,7 @@
       "subjectName": "Problem Solving & Analytical Skills",
       "subtopic": "Real-World Problem Solving (20 MCQs)",
       "type": "Comparison",
-      "question": "When comparing **Microservices** to **Monolithic** architecture, what is a major \"Real-World\" disadvantage of Microservices?",
+      "question": "When comparing Microservices to Monolithic architecture, what is a major \"Real-World\" disadvantage of Microservices?",
       "options": {
         "A": "They are harder to scale.",
         "B": "They introduce significant \"Operational Complexity\" (networking, deployment, and monitoring multiple services).",
@@ -4982,7 +4982,7 @@
       "subjectName": "Problem Solving & Analytical Skills",
       "subtopic": "Real-World Problem Solving (20 MCQs)",
       "type": "Conceptual",
-      "question": "What is the purpose of a **\"Post-Mortem\"** meeting after a major system outage?",
+      "question": "What is the purpose of a \"Post-Mortem\" meeting after a major system outage?",
       "options": {
         "A": "To find which developer to fire.",
         "B": "To apologize to the customers.",

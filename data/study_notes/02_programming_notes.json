@@ -351,8 +351,8 @@
         "Local variables exist only inside the function. Global variables exist for the",
         "life of the program.",
         "Recursion:",
-        "A function calling itself. Must have a **Base Case** to stop and a",
-        "**Recursive Step** to reach it.",
+        "A function calling itself. Must have a Base Case to stop and a",
+        "Recursive Step to reach it.",
         "Overloading:",
         "Multiple functions with the same name but different parameters",
         "(compile-time polymorphism)."

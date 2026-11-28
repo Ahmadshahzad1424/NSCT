@@ -132,7 +132,7 @@ export default function HomePage() {
                 {m.name}
               </h3>
               <p className="text-xs text-slate-500 mt-1">
-                {m.official_topics_count} subtopics • Practice MCQs & Traps →
+                {m.questionsCount} MCQs • {m.official_topics_count} subtopics • Practice →
               </p>
             </Link>
           ))}

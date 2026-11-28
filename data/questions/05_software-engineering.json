@@ -681,7 +681,7 @@
       "subjectName": "Software Engineering",
       "subtopic": "Agile Software Development (20 MCQs)",
       "type": "Comparison",
-      "question": "Compare **Continuous Integration (CI)** and **Continuous Delivery (CD)**. What is the specific goal of CI?",
+      "question": "Compare Continuous Integration (CI) and Continuous Delivery (CD). What is the specific goal of CI?",
       "options": {
         "A": "To deliver software to the customer every hour.",
         "B": "To ensure that code from different developers is frequently merged and tested to detect integration errors early.",
@@ -1548,7 +1548,7 @@
       "subjectName": "Software Engineering",
       "subtopic": "Software Design (15 MCQs)",
       "type": "Scenario-Based",
-      "question": "A developer is worried about \"Single Point of Failure\" in their system design. They decide to use a **Load Balancer** to distribute traffic across three identical servers. This is a design decision related to:",
+      "question": "A developer is worried about \"Single Point of Failure\" in their system design. They decide to use a Load Balancer to distribute traffic across three identical servers. This is a design decision related to:",
       "options": {
         "A": "Usability",
         "B": "Availability and Fault Tolerance",
@@ -1752,7 +1752,7 @@
       "subjectName": "Software Engineering",
       "subtopic": "Software Architecture (15 MCQs)",
       "type": "Comparison",
-      "question": "Compare **Monolithic** and **Service-Oriented Architecture (SOA)**. What is a key characteristic of SOA?",
+      "question": "Compare Monolithic and Service-Oriented Architecture (SOA). What is a key characteristic of SOA?",
       "options": {
         "A": "SOA uses only one programming language.",
         "B": "SOA provides services to other components via a communications protocol over a network (interoperability).",
